@@ -1,492 +1,54 @@
 {
-  "last_updated": "November 29, 2026 at 02:51 AM UTC",
-  "total_games": 17,
+  "last_updated": "November 29, 2026 at 06:32 AM UTC",
+  "total_games": 14,
   "games": [
-    {
-      "game": "Indiana Pacers @ Chicago Bulls",
-      "home_team": "Chicago Bulls",
-      "away_team": "Indiana Pacers",
-      "home_abbr": "CHI",
-      "away_abbr": "IND",
-      "home_ml": "+340",
-      "away_ml": "-475",
-      "home_ml_raw": 340,
-      "away_ml_raw": -475,
-      "home_prob": 21.6,
-      "away_prob": 78.4,
-      "spread": "CHI +6.5",
-      "favorite": "Indiana Pacers",
-      "pick": "Indiana Pacers",
-      "pick_abbr": "IND",
-      "moneyline": "-475",
-      "win_probability": 78.4,
-      "confidence": "HIGH",
-      "confidence_stars": "\u2605\u2605\u2605",
-      "commence_time": "2026-11-29T01:11:00Z",
-      "line_movement": {
-        "home": {
-          "direction": "longer",
-          "points_moved": 455,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM +340 \u2190 -115",
-          "old_ml": "-115",
-          "new_ml": "+340"
-        },
-        "away": {
-          "direction": "shorter",
-          "points_moved": 372,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -475 \u2190 -103",
-          "old_ml": "-103",
-          "new_ml": "-475"
-        },
-        "pick": {
-          "direction": "shorter",
-          "points_moved": 372,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -475 \u2190 -103",
-          "old_ml": "-103",
-          "new_ml": "-475"
-        },
-        "snapshot_time": "November 28, 2026 at 06:41 PM UTC"
-      },
-      "fatigue": {
-        "home": {
-          "status": "B2B",
-          "label": "Back-to-Back \u26a0\ufe0f",
-          "battery": 20,
-          "last_game": "Nov 28",
-          "days_rest": 1,
-          "games_last_4d": 2,
-          "travel_miles": 589,
-          "travel_desc": "589 mi road trip",
-          "source": "ESPN Scoreboard API"
-        },
-        "away": {
-          "status": "B2B",
-          "label": "Back-to-Back \u26a0\ufe0f",
-          "battery": 20,
-          "last_game": "Nov 28",
-          "days_rest": 1,
-          "games_last_4d": 2,
-          "travel_miles": 166,
-          "travel_desc": "166 mi road trip",
-          "source": "ESPN Scoreboard API"
-        }
-      },
-      "edge_factors": [
-        "\ud83d\udd25 Sharp steam detected",
-        "\ud83d\udca4 CHI fatigued (B2B) \u2014 source: ESPN"
-      ],
-      "injury_notes": "No key injuries.",
-      "sharp": {
-        "away_t": null,
-        "home_t": null,
-        "source": null,
-        "sharp_signal": null,
-        "sharp_label": "Pending \u2014 check closer to tip-off",
-        "rlm": false
-      },
-      "form": {
-        "home": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        },
-        "away": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        }
-      },
-      "h2h": {
-        "total_meetings": 0,
-        "home_wins": 0,
-        "away_wins": 0,
-        "meetings": [],
-        "source": "\u2014"
-      },
-      "briefing": {
-        "trend": "CHI on Back-to-Back \u26a0\ufe0f per ESPN schedule data. IND on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
-        "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line steamed from -103 to -475 (372pt move) \u2014 heavy professional action on Indiana Pacers.",
-        "injury_notes": "No key injuries."
-      },
-      "live": {
-        "status": "pre",
-        "status_detail": "Upcoming",
-        "period": 0,
-        "clock": "",
-        "home_score": 0,
-        "away_score": 0,
-        "spread_alert": null
-      },
-      "news": [
-        {
-          "title": "Heat hold on for harrowing 108-105 NBA Cup victory over Knicks",
-          "source": "Sun Sentinel",
-          "link": "https://www.sun-sentinel.com/2026/11/27/heat-hold-on-for-harrowing-108-105-nba-cup-victory-over-knicks/",
-          "published": "2026-11-28T02:50:00Z"
-        },
-        {
-          "title": "Bulls Legend Ron Harper Mourns Death Of His Favorite Aunt As Robert Griffin III And Fans Send Prayers And Love",
-          "source": "Ibtimes.com.au",
-          "link": "https://www.ibtimes.com.au/ron-harper-mourns-favourite-aunt-thanksgiving-message-1879484",
-          "published": "2026-11-28T02:46:16Z"
-        },
-        {
-          "title": "It\u2019s time for Basketball: San Antonio Spurs vs Los Angeles Lakers",
-          "source": "Pounding The Rock ",
-          "link": "https://www.poundingtherock.com/spurs-discussion-threads/110855/its-time-for-basketball-san-antonio-spurs-vs-los-angeles-lakers",
-          "published": "2026-11-28T02:30:00Z"
-        }
-      ]
-    },
-    {
-      "game": "Oklahoma City Thunder @ Milwaukee Bucks",
-      "home_team": "Milwaukee Bucks",
-      "away_team": "Oklahoma City Thunder",
-      "home_abbr": "MIL",
-      "away_abbr": "OKC",
-      "home_ml": "+100",
-      "away_ml": "-130",
-      "home_ml_raw": 100,
-      "away_ml_raw": -130,
-      "home_prob": 46.9,
-      "away_prob": 53.1,
-      "spread": "MIL +1.5",
-      "favorite": "Oklahoma City Thunder",
-      "pick": "Oklahoma City Thunder",
-      "pick_abbr": "OKC",
-      "moneyline": "-130",
-      "win_probability": 53.1,
-      "confidence": "LOW",
-      "confidence_stars": "\u2605\u2606\u2606",
-      "commence_time": "2026-11-29T01:11:00Z",
-      "line_movement": {
-        "home": {
-          "direction": "shorter",
-          "points_moved": 320,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM +100 \u2190 +420",
-          "old_ml": "+420",
-          "new_ml": "+100"
-        },
-        "away": {
-          "direction": "longer",
-          "points_moved": 431,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -130 \u2190 -561",
-          "old_ml": "-561",
-          "new_ml": "-130"
-        },
-        "pick": {
-          "direction": "longer",
-          "points_moved": 431,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -130 \u2190 -561",
-          "old_ml": "-561",
-          "new_ml": "-130"
-        },
-        "snapshot_time": "November 28, 2026 at 06:41 PM UTC"
-      },
-      "fatigue": {
-        "home": {
-          "status": "B2B",
-          "label": "Back-to-Back \u26a0\ufe0f",
-          "battery": 20,
-          "last_game": "Nov 28",
-          "days_rest": 1,
-          "games_last_4d": 3,
-          "travel_miles": 252,
-          "travel_desc": "252 mi road trip",
-          "source": "ESPN Scoreboard API"
-        },
-        "away": {
-          "status": "B2B",
-          "label": "Back-to-Back \u26a0\ufe0f",
-          "battery": 20,
-          "last_game": "Nov 28",
-          "days_rest": 1,
-          "games_last_4d": 2,
-          "travel_miles": 733,
-          "travel_desc": "733 mi road trip",
-          "source": "ESPN Scoreboard API"
-        }
-      },
-      "edge_factors": [
-        "\ud83d\udd25 Sharp steam detected",
-        "\ud83d\udca4 MIL fatigued (B2B) \u2014 source: ESPN"
-      ],
-      "injury_notes": "No key injuries.",
-      "sharp": {
-        "away_t": null,
-        "home_t": null,
-        "source": null,
-        "sharp_signal": null,
-        "sharp_label": "Pending \u2014 check closer to tip-off",
-        "rlm": false
-      },
-      "form": {
-        "home": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        },
-        "away": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        }
-      },
-      "h2h": {
-        "total_meetings": 0,
-        "home_wins": 0,
-        "away_wins": 0,
-        "meetings": [],
-        "source": "\u2014"
-      },
-      "briefing": {
-        "trend": "MIL on Back-to-Back \u26a0\ufe0f per ESPN schedule data. OKC on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
-        "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line steamed from -561 to -130 (431pt move) \u2014 heavy professional action on Oklahoma City Thunder.",
-        "injury_notes": "No key injuries."
-      },
-      "live": {
-        "status": "pre",
-        "status_detail": "Upcoming",
-        "period": 0,
-        "clock": "",
-        "home_score": 0,
-        "away_score": 0,
-        "spread_alert": null
-      },
-      "news": [
-        {
-          "title": "Heat hold on for harrowing 108-105 NBA Cup victory over Knicks",
-          "source": "Sun Sentinel",
-          "link": "https://www.sun-sentinel.com/2026/11/27/heat-hold-on-for-harrowing-108-105-nba-cup-victory-over-knicks/",
-          "published": "2026-11-28T02:50:00Z"
-        },
-        {
-          "title": "Bulls Legend Ron Harper Mourns Death Of His Favorite Aunt As Robert Griffin III And Fans Send Prayers And Love",
-          "source": "Ibtimes.com.au",
-          "link": "https://www.ibtimes.com.au/ron-harper-mourns-favourite-aunt-thanksgiving-message-1879484",
-          "published": "2026-11-28T02:46:16Z"
-        },
-        {
-          "title": "It\u2019s time for Basketball: San Antonio Spurs vs Los Angeles Lakers",
-          "source": "Pounding The Rock ",
-          "link": "https://www.poundingtherock.com/spurs-discussion-threads/110855/its-time-for-basketball-san-antonio-spurs-vs-los-angeles-lakers",
-          "published": "2026-11-28T02:30:00Z"
-        }
-      ]
-    },
-    {
-      "game": "Philadelphia 76ers @ Houston Rockets",
-      "home_team": "Houston Rockets",
-      "away_team": "Philadelphia 76ers",
-      "home_abbr": "HOU",
-      "away_abbr": "PHI",
-      "home_ml": "-1600",
-      "away_ml": "+850",
-      "home_ml_raw": -1600,
-      "away_ml_raw": 850,
-      "home_prob": 89.9,
-      "away_prob": 10.1,
-      "spread": "HOU -14.5",
-      "favorite": "Houston Rockets",
-      "pick": "Houston Rockets",
-      "pick_abbr": "HOU",
-      "moneyline": "-1600",
-      "win_probability": 89.9,
-      "confidence": "HIGH",
-      "confidence_stars": "\u2605\u2605\u2605",
-      "commence_time": "2026-11-29T01:41:00Z",
-      "line_movement": {
-        "home": {
-          "direction": "shorter",
-          "points_moved": 1033,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -1600 \u2190 -567",
-          "old_ml": "-567",
-          "new_ml": "-1600"
-        },
-        "away": {
-          "direction": "longer",
-          "points_moved": 426,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM +850 \u2190 +424",
-          "old_ml": "+424",
-          "new_ml": "+850"
-        },
-        "pick": {
-          "direction": "shorter",
-          "points_moved": 1033,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -1600 \u2190 -567",
-          "old_ml": "-567",
-          "new_ml": "-1600"
-        },
-        "snapshot_time": "November 28, 2026 at 06:41 PM UTC"
-      },
-      "fatigue": {
-        "home": {
-          "status": "B2B",
-          "label": "Back-to-Back \u26a0\ufe0f",
-          "battery": 20,
-          "last_game": "Nov 28",
-          "days_rest": 1,
-          "games_last_4d": 2,
-          "travel_miles": 0,
-          "travel_desc": "",
-          "source": "ESPN Scoreboard API"
-        },
-        "away": {
-          "status": "B2B",
-          "label": "Back-to-Back \u26a0\ufe0f",
-          "battery": 20,
-          "last_game": "Nov 28",
-          "days_rest": 1,
-          "games_last_4d": 3,
-          "travel_miles": 1338,
-          "travel_desc": "1,338 mi road trip",
-          "source": "ESPN Scoreboard API"
-        }
-      },
-      "edge_factors": [
-        "\ud83d\udd25 Sharp steam detected",
-        "\ud83d\udca4 PHI fatigued (B2B) \u2014 source: ESPN"
-      ],
-      "injury_notes": "No key injuries.",
-      "sharp": {
-        "away_t": null,
-        "home_t": null,
-        "source": null,
-        "sharp_signal": null,
-        "sharp_label": "Pending \u2014 check closer to tip-off",
-        "rlm": false
-      },
-      "form": {
-        "home": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        },
-        "away": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        }
-      },
-      "h2h": {
-        "total_meetings": 0,
-        "home_wins": 0,
-        "away_wins": 0,
-        "meetings": [],
-        "source": "\u2014"
-      },
-      "briefing": {
-        "trend": "HOU on Back-to-Back \u26a0\ufe0f per ESPN schedule data. PHI on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
-        "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line steamed from -567 to -1600 (1033pt move) \u2014 heavy professional action on Houston Rockets.",
-        "injury_notes": "No key injuries."
-      },
-      "live": {
-        "status": "pre",
-        "status_detail": "Upcoming",
-        "period": 0,
-        "clock": "",
-        "home_score": 0,
-        "away_score": 0,
-        "spread_alert": null
-      },
-      "news": [
-        {
-          "title": "Heat hold on for harrowing 108-105 NBA Cup victory over Knicks",
-          "source": "Sun Sentinel",
-          "link": "https://www.sun-sentinel.com/2026/11/27/heat-hold-on-for-harrowing-108-105-nba-cup-victory-over-knicks/",
-          "published": "2026-11-28T02:50:00Z"
-        },
-        {
-          "title": "Bulls Legend Ron Harper Mourns Death Of His Favorite Aunt As Robert Griffin III And Fans Send Prayers And Love",
-          "source": "Ibtimes.com.au",
-          "link": "https://www.ibtimes.com.au/ron-harper-mourns-favourite-aunt-thanksgiving-message-1879484",
-          "published": "2026-11-28T02:46:16Z"
-        },
-        {
-          "title": "It\u2019s time for Basketball: San Antonio Spurs vs Los Angeles Lakers",
-          "source": "Pounding The Rock ",
-          "link": "https://www.poundingtherock.com/spurs-discussion-threads/110855/its-time-for-basketball-san-antonio-spurs-vs-los-angeles-lakers",
-          "published": "2026-11-28T02:30:00Z"
-        }
-      ]
-    },
     {
       "game": "Miami Heat @ Cleveland Cavaliers",
       "home_team": "Cleveland Cavaliers",
       "away_team": "Miami Heat",
       "home_abbr": "CLE",
       "away_abbr": "MIA",
-      "home_ml": "-119",
-      "away_ml": "+101",
-      "home_ml_raw": -119,
-      "away_ml_raw": 101,
-      "home_prob": 52.2,
-      "away_prob": 47.8,
-      "spread": "CLE -1.5",
-      "favorite": "Cleveland Cavaliers",
-      "pick": "Cleveland Cavaliers",
-      "pick_abbr": "CLE",
-      "moneyline": "-119",
-      "win_probability": 52.2,
+      "home_ml": "-103",
+      "away_ml": "-115",
+      "home_ml_raw": -103,
+      "away_ml_raw": -115,
+      "home_prob": 48.7,
+      "away_prob": 51.3,
+      "spread": "CLE +1.5",
+      "favorite": "Miami Heat",
+      "pick": "Miami Heat",
+      "pick_abbr": "MIA",
+      "moneyline": "-115",
+      "win_probability": 51.3,
       "confidence": "LOW",
       "confidence_stars": "\u2605\u2606\u2606",
       "commence_time": "2026-11-29T20:40:00Z",
       "line_movement": {
         "home": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "direction": "longer",
+          "points_moved": 16,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM -103 \u2190 -119",
+          "old_ml": "-119",
+          "new_ml": "-103"
         },
         "away": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "direction": "shorter",
+          "points_moved": 216,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM -115 \u2190 +101",
+          "old_ml": "+101",
+          "new_ml": "-115"
         },
         "pick": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "direction": "shorter",
+          "points_moved": 216,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM -115 \u2190 +101",
+          "old_ml": "+101",
+          "new_ml": "-115"
         },
-        "snapshot_time": "\u2014"
+        "snapshot_time": "November 29, 2026 at 02:51 AM UTC"
       },
       "fatigue": {
         "home": {
@@ -513,9 +75,9 @@
         }
       },
       "edge_factors": [
-        "\ud83d\udcca 4.4pt probability edge"
+        "\ud83d\udd25 Sharp steam detected"
       ],
-      "injury_notes": "No key injuries.",
+      "injury_notes": "Nae'Qwan Tomlin (F); Evan Mobley (C)",
       "sharp": {
         "away_t": null,
         "home_t": null,
@@ -550,10 +112,10 @@
         "source": "\u2014"
       },
       "briefing": {
-        "trend": "Cleveland Cavaliers hold a 52.2% edge.",
+        "trend": "Miami Heat hold a 51.3% edge.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
-        "injury_notes": "No key injuries."
+        "steam": "Line steamed from +101 to -115 (216pt move) \u2014 heavy professional action on Miami Heat.",
+        "injury_notes": "Nae'Qwan Tomlin (F); Evan Mobley (C)"
       },
       "live": {
         "status": "pre",
@@ -566,22 +128,10 @@
       },
       "news": [
         {
-          "title": "Heat hold on for harrowing 108-105 NBA Cup victory over Knicks",
-          "source": "Sun Sentinel",
-          "link": "https://www.sun-sentinel.com/2026/11/27/heat-hold-on-for-harrowing-108-105-nba-cup-victory-over-knicks/",
-          "published": "2026-11-28T02:50:00Z"
-        },
-        {
-          "title": "Bulls Legend Ron Harper Mourns Death Of His Favorite Aunt As Robert Griffin III And Fans Send Prayers And Love",
-          "source": "Ibtimes.com.au",
-          "link": "https://www.ibtimes.com.au/ron-harper-mourns-favourite-aunt-thanksgiving-message-1879484",
-          "published": "2026-11-28T02:46:16Z"
-        },
-        {
-          "title": "It\u2019s time for Basketball: San Antonio Spurs vs Los Angeles Lakers",
-          "source": "Pounding The Rock ",
-          "link": "https://www.poundingtherock.com/spurs-discussion-threads/110855/its-time-for-basketball-san-antonio-spurs-vs-los-angeles-lakers",
-          "published": "2026-11-28T02:30:00Z"
+          "title": "Brown cautions against Knicks 'playing with fire,' eyes consistency on offense",
+          "source": "www.espn.com - NBA",
+          "link": "https://www.espn.com/nba/story/_/id/50619152/mike-brown-calls-more-consistency-offense-knicks-lose-close-one-heat",
+          "published": "Sun, 29 Nov 2026 00:56:03 EST"
         }
       ]
     },
@@ -591,47 +141,47 @@
       "away_team": "Boston Celtics",
       "home_abbr": "SAS",
       "away_abbr": "BOS",
-      "home_ml": "-199",
-      "away_ml": "+166",
-      "home_ml_raw": -199,
-      "away_ml_raw": 166,
-      "home_prob": 63.9,
-      "away_prob": 36.1,
+      "home_ml": "-191",
+      "away_ml": "+160",
+      "home_ml_raw": -191,
+      "away_ml_raw": 160,
+      "home_prob": 63.1,
+      "away_prob": 36.9,
       "spread": "SAS -4.5",
       "favorite": "San Antonio Spurs",
       "pick": "San Antonio Spurs",
       "pick_abbr": "SAS",
-      "moneyline": "-199",
-      "win_probability": 63.9,
+      "moneyline": "-191",
+      "win_probability": 63.1,
       "confidence": "MEDIUM",
       "confidence_stars": "\u2605\u2605\u2606",
       "commence_time": "2026-11-29T21:10:00Z",
       "line_movement": {
         "home": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "direction": "longer",
+          "points_moved": 8,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM -191 \u2190 -199",
+          "old_ml": "-199",
+          "new_ml": "-191"
         },
         "away": {
-          "direction": "none",
-          "points_moved": 0,
+          "direction": "shorter",
+          "points_moved": 6,
           "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "label": "\ud83d\udfe2 +160 \u2190 +166",
+          "old_ml": "+166",
+          "new_ml": "+160"
         },
         "pick": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "direction": "longer",
+          "points_moved": 8,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM -191 \u2190 -199",
+          "old_ml": "-199",
+          "new_ml": "-191"
         },
-        "snapshot_time": "\u2014"
+        "snapshot_time": "November 29, 2026 at 02:51 AM UTC"
       },
       "fatigue": {
         "home": {
@@ -658,9 +208,9 @@
         }
       },
       "edge_factors": [
-        "\ud83d\udcca 27.8pt probability edge"
+        "\ud83d\udd25 Sharp steam detected"
       ],
-      "injury_notes": "No key injuries.",
+      "injury_notes": "Keldon Johnson (F); Tobias Harris (F); Jayden Quaintance (F); Mitchell Robinson (C)",
       "sharp": {
         "away_t": null,
         "home_t": null,
@@ -695,10 +245,10 @@
         "source": "\u2014"
       },
       "briefing": {
-        "trend": "San Antonio Spurs hold a 63.9% edge.",
+        "trend": "San Antonio Spurs hold a 63.1% edge.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
-        "injury_notes": "No key injuries."
+        "steam": "Line steamed from -199 to -191 (8pt move) \u2014 heavy professional action on San Antonio Spurs.",
+        "injury_notes": "Keldon Johnson (F); Tobias Harris (F); Jayden Quaintance (F); Mitchell Robinson (C)"
       },
       "live": {
         "status": "pre",
@@ -711,22 +261,16 @@
       },
       "news": [
         {
-          "title": "Heat hold on for harrowing 108-105 NBA Cup victory over Knicks",
-          "source": "Sun Sentinel",
-          "link": "https://www.sun-sentinel.com/2026/11/27/heat-hold-on-for-harrowing-108-105-nba-cup-victory-over-knicks/",
-          "published": "2026-11-28T02:50:00Z"
+          "title": "Luka shoved by fan after tossing wristband into stands following Lakers' loss",
+          "source": "www.espn.com - NBA",
+          "link": "https://www.espn.com/nba/story/_/id/50619658/lakers-luka-doncic-altercation-fan-loss-spurs",
+          "published": "Sun, 29 Nov 2026 00:56:03 EST"
         },
         {
-          "title": "Bulls Legend Ron Harper Mourns Death Of His Favorite Aunt As Robert Griffin III And Fans Send Prayers And Love",
-          "source": "Ibtimes.com.au",
-          "link": "https://www.ibtimes.com.au/ron-harper-mourns-favourite-aunt-thanksgiving-message-1879484",
-          "published": "2026-11-28T02:46:16Z"
-        },
-        {
-          "title": "It\u2019s time for Basketball: San Antonio Spurs vs Los Angeles Lakers",
-          "source": "Pounding The Rock ",
-          "link": "https://www.poundingtherock.com/spurs-discussion-threads/110855/its-time-for-basketball-san-antonio-spurs-vs-los-angeles-lakers",
-          "published": "2026-11-28T02:30:00Z"
+          "title": "The Lakers just got an important playoff lesson from the Spurs: Why co-stars matter",
+          "source": "www.espn.com - NBA",
+          "link": "https://www.espn.com/nba/story/_/id/50619806/lakers-spurs-luka-wemby-playoff-lesson-mvp",
+          "published": "Sun, 29 Nov 2026 01:03:54 EST"
         }
       ]
     },
@@ -756,27 +300,27 @@
           "direction": "none",
           "points_moved": 0,
           "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "label": "No movement",
+          "old_ml": "+146",
+          "new_ml": "+146"
         },
         "away": {
           "direction": "none",
           "points_moved": 0,
           "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "label": "No movement",
+          "old_ml": "-174",
+          "new_ml": "-174"
         },
         "pick": {
           "direction": "none",
           "points_moved": 0,
           "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "label": "No movement",
+          "old_ml": "-174",
+          "new_ml": "-174"
         },
-        "snapshot_time": "\u2014"
+        "snapshot_time": "November 29, 2026 at 02:51 AM UTC"
       },
       "fatigue": {
         "home": {
@@ -805,7 +349,7 @@
       "edge_factors": [
         "\ud83d\udcca 22.0pt probability edge"
       ],
-      "injury_notes": "No key injuries.",
+      "injury_notes": "Isaiah Stewart (C); Zach Edey (C); Scotty Pippen Jr. (G); Cameron Boozer (F)",
       "sharp": {
         "away_t": null,
         "home_t": null,
@@ -843,7 +387,7 @@
         "trend": "Los Angeles Lakers hold a 61.0% edge.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
         "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
-        "injury_notes": "No key injuries."
+        "injury_notes": "Isaiah Stewart (C); Zach Edey (C); Scotty Pippen Jr. (G); Cameron Boozer (F)"
       },
       "live": {
         "status": "pre",
@@ -856,22 +400,16 @@
       },
       "news": [
         {
-          "title": "Heat hold on for harrowing 108-105 NBA Cup victory over Knicks",
-          "source": "Sun Sentinel",
-          "link": "https://www.sun-sentinel.com/2026/11/27/heat-hold-on-for-harrowing-108-105-nba-cup-victory-over-knicks/",
-          "published": "2026-11-28T02:50:00Z"
+          "title": "Luka shoved by fan after tossing wristband into stands following Lakers' loss",
+          "source": "www.espn.com - NBA",
+          "link": "https://www.espn.com/nba/story/_/id/50619658/lakers-luka-doncic-altercation-fan-loss-spurs",
+          "published": "Sun, 29 Nov 2026 00:56:03 EST"
         },
         {
-          "title": "Bulls Legend Ron Harper Mourns Death Of His Favorite Aunt As Robert Griffin III And Fans Send Prayers And Love",
-          "source": "Ibtimes.com.au",
-          "link": "https://www.ibtimes.com.au/ron-harper-mourns-favourite-aunt-thanksgiving-message-1879484",
-          "published": "2026-11-28T02:46:16Z"
-        },
-        {
-          "title": "It\u2019s time for Basketball: San Antonio Spurs vs Los Angeles Lakers",
-          "source": "Pounding The Rock ",
-          "link": "https://www.poundingtherock.com/spurs-discussion-threads/110855/its-time-for-basketball-san-antonio-spurs-vs-los-angeles-lakers",
-          "published": "2026-11-28T02:30:00Z"
+          "title": "The Lakers just got an important playoff lesson from the Spurs: Why co-stars matter",
+          "source": "www.espn.com - NBA",
+          "link": "https://www.espn.com/nba/story/_/id/50619806/lakers-spurs-luka-wemby-playoff-lesson-mvp",
+          "published": "Sun, 29 Nov 2026 01:03:54 EST"
         }
       ]
     },
@@ -901,27 +439,27 @@
           "direction": "none",
           "points_moved": 0,
           "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "label": "No movement",
+          "old_ml": "+171",
+          "new_ml": "+171"
         },
         "away": {
           "direction": "none",
           "points_moved": 0,
           "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "label": "No movement",
+          "old_ml": "-205",
+          "new_ml": "-205"
         },
         "pick": {
           "direction": "none",
           "points_moved": 0,
           "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "label": "No movement",
+          "old_ml": "-205",
+          "new_ml": "-205"
         },
-        "snapshot_time": "\u2014"
+        "snapshot_time": "November 29, 2026 at 02:51 AM UTC"
       },
       "fatigue": {
         "home": {
@@ -950,7 +488,7 @@
       "edge_factors": [
         "\ud83d\udcca 29.2pt probability edge"
       ],
-      "injury_notes": "No key injuries.",
+      "injury_notes": "Mo Bamba (C); Svi Mykhailiuk (G); Lauri Markkanen (F); Jaren Jackson Jr. (F)",
       "sharp": {
         "away_t": null,
         "home_t": null,
@@ -988,7 +526,7 @@
         "trend": "Phoenix Suns hold a 64.6% edge.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
         "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
-        "injury_notes": "No key injuries."
+        "injury_notes": "Mo Bamba (C); Svi Mykhailiuk (G); Lauri Markkanen (F); Jaren Jackson Jr. (F)"
       },
       "live": {
         "status": "pre",
@@ -1001,22 +539,22 @@
       },
       "news": [
         {
-          "title": "Heat hold on for harrowing 108-105 NBA Cup victory over Knicks",
-          "source": "Sun Sentinel",
-          "link": "https://www.sun-sentinel.com/2026/11/27/heat-hold-on-for-harrowing-108-105-nba-cup-victory-over-knicks/",
-          "published": "2026-11-28T02:50:00Z"
+          "title": "Warriors, Yaxel Lendeborg can't find starting burst or closing edge in loss to Portland",
+          "source": "San Francisco Chronicle",
+          "link": "https://www.sfchronicle.com/sports/warriors/article/warriors-dig-big-hole-early-fall-trail-blazers-22553290.php",
+          "published": "2026-11-28T06:28:49Z"
         },
         {
-          "title": "Bulls Legend Ron Harper Mourns Death Of His Favorite Aunt As Robert Griffin III And Fans Send Prayers And Love",
+          "title": "\u2018I ain\u2019t tampering\u2026\u2019 \u2013 Draymond Green makes Valkyries pitch to highly coveted Indiana Fever free agent",
+          "source": "HITC - Football, Gaming, Movies, TV, Music",
+          "link": "https://www.hitc.com/i-aint-tampering-draymond-green-makes-valkyries-pitch-to-highly-coveted-indiana-fever-free-agent/",
+          "published": "2026-11-28T06:27:12Z"
+        },
+        {
+          "title": "Jamal Murray Erupts For 36 As Nuggets Close On 12-0 Run To Beat Jazz, But Late Rally Can't Save NBA Cup Hopes",
           "source": "Ibtimes.com.au",
-          "link": "https://www.ibtimes.com.au/ron-harper-mourns-favourite-aunt-thanksgiving-message-1879484",
-          "published": "2026-11-28T02:46:16Z"
-        },
-        {
-          "title": "It\u2019s time for Basketball: San Antonio Spurs vs Los Angeles Lakers",
-          "source": "Pounding The Rock ",
-          "link": "https://www.poundingtherock.com/spurs-discussion-threads/110855/its-time-for-basketball-san-antonio-spurs-vs-los-angeles-lakers",
-          "published": "2026-11-28T02:30:00Z"
+          "link": "https://www.ibtimes.com.au/jamal-murray-nuggets-rally-past-jazz-nba-cup-1879521",
+          "published": "2026-11-28T06:25:58Z"
         }
       ]
     },
@@ -1032,7 +570,7 @@
       "away_ml_raw": 203,
       "home_prob": 68.3,
       "away_prob": 31.7,
-      "spread": "NYK -7.5",
+      "spread": "NYK -6.5",
       "favorite": "New York Knicks",
       "pick": "New York Knicks",
       "pick_abbr": "NYK",
@@ -1046,27 +584,27 @@
           "direction": "none",
           "points_moved": 0,
           "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "label": "No movement",
+          "old_ml": "-246",
+          "new_ml": "-246"
         },
         "away": {
           "direction": "none",
           "points_moved": 0,
           "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "label": "No movement",
+          "old_ml": "+203",
+          "new_ml": "+203"
         },
         "pick": {
           "direction": "none",
           "points_moved": 0,
           "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "label": "No movement",
+          "old_ml": "-246",
+          "new_ml": "-246"
         },
-        "snapshot_time": "\u2014"
+        "snapshot_time": "November 29, 2026 at 02:51 AM UTC"
       },
       "fatigue": {
         "home": {
@@ -1095,7 +633,7 @@
       "edge_factors": [
         "\ud83d\udcca 36.6pt probability edge"
       ],
-      "injury_notes": "No key injuries.",
+      "injury_notes": "Andre Drummond (C); Jordan Clarkson (G); Josh Hart (G); Miles McBride (G)",
       "sharp": {
         "away_t": null,
         "home_t": null,
@@ -1133,7 +671,7 @@
         "trend": "New York Knicks hold a 68.3% edge.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
         "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
-        "injury_notes": "No key injuries."
+        "injury_notes": "Andre Drummond (C); Jordan Clarkson (G); Josh Hart (G); Miles McBride (G)"
       },
       "live": {
         "status": "pre",
@@ -1146,22 +684,10 @@
       },
       "news": [
         {
-          "title": "Heat hold on for harrowing 108-105 NBA Cup victory over Knicks",
-          "source": "Sun Sentinel",
-          "link": "https://www.sun-sentinel.com/2026/11/27/heat-hold-on-for-harrowing-108-105-nba-cup-victory-over-knicks/",
-          "published": "2026-11-28T02:50:00Z"
-        },
-        {
-          "title": "Bulls Legend Ron Harper Mourns Death Of His Favorite Aunt As Robert Griffin III And Fans Send Prayers And Love",
-          "source": "Ibtimes.com.au",
-          "link": "https://www.ibtimes.com.au/ron-harper-mourns-favourite-aunt-thanksgiving-message-1879484",
-          "published": "2026-11-28T02:46:16Z"
-        },
-        {
-          "title": "It\u2019s time for Basketball: San Antonio Spurs vs Los Angeles Lakers",
-          "source": "Pounding The Rock ",
-          "link": "https://www.poundingtherock.com/spurs-discussion-threads/110855/its-time-for-basketball-san-antonio-spurs-vs-los-angeles-lakers",
-          "published": "2026-11-28T02:30:00Z"
+          "title": "Brown cautions against Knicks 'playing with fire,' eyes consistency on offense",
+          "source": "www.espn.com - NBA",
+          "link": "https://www.espn.com/nba/story/_/id/50619152/mike-brown-calls-more-consistency-offense-knicks-lose-close-one-heat",
+          "published": "Sun, 29 Nov 2026 00:56:03 EST"
         }
       ]
     },
@@ -1191,27 +717,27 @@
           "direction": "none",
           "points_moved": 0,
           "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "label": "No movement",
+          "old_ml": "+142",
+          "new_ml": "+142"
         },
         "away": {
           "direction": "none",
           "points_moved": 0,
           "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "label": "No movement",
+          "old_ml": "-169",
+          "new_ml": "-169"
         },
         "pick": {
           "direction": "none",
           "points_moved": 0,
           "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "label": "No movement",
+          "old_ml": "-169",
+          "new_ml": "-169"
         },
-        "snapshot_time": "\u2014"
+        "snapshot_time": "November 29, 2026 at 02:51 AM UTC"
       },
       "fatigue": {
         "home": {
@@ -1240,7 +766,7 @@
       "edge_factors": [
         "\ud83d\udcca 20.6pt probability edge"
       ],
-      "injury_notes": "No key injuries.",
+      "injury_notes": "Immanuel Quickley (G); Collin Murray-Boyles (F); Ja'Kobe Walter (G); Kawhi Leonard (F)",
       "sharp": {
         "away_t": null,
         "home_t": null,
@@ -1278,7 +804,7 @@
         "trend": "Denver Nuggets hold a 60.3% edge.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
         "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
-        "injury_notes": "No key injuries."
+        "injury_notes": "Immanuel Quickley (G); Collin Murray-Boyles (F); Ja'Kobe Walter (G); Kawhi Leonard (F)"
       },
       "live": {
         "status": "pre",
@@ -1291,22 +817,22 @@
       },
       "news": [
         {
-          "title": "Heat hold on for harrowing 108-105 NBA Cup victory over Knicks",
-          "source": "Sun Sentinel",
-          "link": "https://www.sun-sentinel.com/2026/11/27/heat-hold-on-for-harrowing-108-105-nba-cup-victory-over-knicks/",
-          "published": "2026-11-28T02:50:00Z"
+          "title": "Warriors, Yaxel Lendeborg can't find starting burst or closing edge in loss to Portland",
+          "source": "San Francisco Chronicle",
+          "link": "https://www.sfchronicle.com/sports/warriors/article/warriors-dig-big-hole-early-fall-trail-blazers-22553290.php",
+          "published": "2026-11-28T06:28:49Z"
         },
         {
-          "title": "Bulls Legend Ron Harper Mourns Death Of His Favorite Aunt As Robert Griffin III And Fans Send Prayers And Love",
+          "title": "\u2018I ain\u2019t tampering\u2026\u2019 \u2013 Draymond Green makes Valkyries pitch to highly coveted Indiana Fever free agent",
+          "source": "HITC - Football, Gaming, Movies, TV, Music",
+          "link": "https://www.hitc.com/i-aint-tampering-draymond-green-makes-valkyries-pitch-to-highly-coveted-indiana-fever-free-agent/",
+          "published": "2026-11-28T06:27:12Z"
+        },
+        {
+          "title": "Jamal Murray Erupts For 36 As Nuggets Close On 12-0 Run To Beat Jazz, But Late Rally Can't Save NBA Cup Hopes",
           "source": "Ibtimes.com.au",
-          "link": "https://www.ibtimes.com.au/ron-harper-mourns-favourite-aunt-thanksgiving-message-1879484",
-          "published": "2026-11-28T02:46:16Z"
-        },
-        {
-          "title": "It\u2019s time for Basketball: San Antonio Spurs vs Los Angeles Lakers",
-          "source": "Pounding The Rock ",
-          "link": "https://www.poundingtherock.com/spurs-discussion-threads/110855/its-time-for-basketball-san-antonio-spurs-vs-los-angeles-lakers",
-          "published": "2026-11-28T02:30:00Z"
+          "link": "https://www.ibtimes.com.au/jamal-murray-nuggets-rally-past-jazz-nba-cup-1879521",
+          "published": "2026-11-28T06:25:58Z"
         }
       ]
     },
@@ -1316,47 +842,47 @@
       "away_team": "Orlando Magic",
       "home_abbr": "DET",
       "away_abbr": "ORL",
-      "home_ml": "-195",
-      "away_ml": "+163",
-      "home_ml_raw": -195,
-      "away_ml_raw": 163,
-      "home_prob": 63.5,
-      "away_prob": 36.5,
-      "spread": "DET -5.5",
+      "home_ml": "-197",
+      "away_ml": "+164",
+      "home_ml_raw": -197,
+      "away_ml_raw": 164,
+      "home_prob": 63.7,
+      "away_prob": 36.3,
+      "spread": "DET -4.5",
       "favorite": "Detroit Pistons",
       "pick": "Detroit Pistons",
       "pick_abbr": "DET",
-      "moneyline": "-195",
-      "win_probability": 63.5,
+      "moneyline": "-197",
+      "win_probability": 63.7,
       "confidence": "MEDIUM",
       "confidence_stars": "\u2605\u2605\u2606",
       "commence_time": "2026-11-29T23:10:00Z",
       "line_movement": {
         "home": {
-          "direction": "none",
-          "points_moved": 0,
+          "direction": "shorter",
+          "points_moved": 2,
           "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "label": "\ud83d\udfe2 -197 \u2190 -195",
+          "old_ml": "-195",
+          "new_ml": "-197"
         },
         "away": {
-          "direction": "none",
-          "points_moved": 0,
+          "direction": "longer",
+          "points_moved": 1,
           "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "label": "\ud83d\udd34 +164 \u2190 +163",
+          "old_ml": "+163",
+          "new_ml": "+164"
         },
         "pick": {
-          "direction": "none",
-          "points_moved": 0,
+          "direction": "shorter",
+          "points_moved": 2,
           "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "label": "\ud83d\udfe2 -197 \u2190 -195",
+          "old_ml": "-195",
+          "new_ml": "-197"
         },
-        "snapshot_time": "\u2014"
+        "snapshot_time": "November 29, 2026 at 02:51 AM UTC"
       },
       "fatigue": {
         "home": {
@@ -1385,7 +911,7 @@
       "edge_factors": [
         "\ud83d\udca4 ORL fatigued (B2B) \u2014 source: ESPN"
       ],
-      "injury_notes": "No key injuries.",
+      "injury_notes": "Duncan Robinson (F); Cade Cunningham (G); Jalen Duren (C); Ebuka Okorie (G)",
       "sharp": {
         "away_t": null,
         "home_t": null,
@@ -1422,8 +948,8 @@
       "briefing": {
         "trend": "ORL on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
-        "injury_notes": "No key injuries."
+        "steam": "Line moved -195\u2192-197 (2pts). Pending \u2014 check closer to tip-off",
+        "injury_notes": "Duncan Robinson (F); Cade Cunningham (G); Jalen Duren (C); Ebuka Okorie (G)"
       },
       "live": {
         "status": "pre",
@@ -1436,22 +962,10 @@
       },
       "news": [
         {
-          "title": "Heat hold on for harrowing 108-105 NBA Cup victory over Knicks",
-          "source": "Sun Sentinel",
-          "link": "https://www.sun-sentinel.com/2026/11/27/heat-hold-on-for-harrowing-108-105-nba-cup-victory-over-knicks/",
-          "published": "2026-11-28T02:50:00Z"
-        },
-        {
-          "title": "Bulls Legend Ron Harper Mourns Death Of His Favorite Aunt As Robert Griffin III And Fans Send Prayers And Love",
-          "source": "Ibtimes.com.au",
-          "link": "https://www.ibtimes.com.au/ron-harper-mourns-favourite-aunt-thanksgiving-message-1879484",
-          "published": "2026-11-28T02:46:16Z"
-        },
-        {
-          "title": "It\u2019s time for Basketball: San Antonio Spurs vs Los Angeles Lakers",
-          "source": "Pounding The Rock ",
-          "link": "https://www.poundingtherock.com/spurs-discussion-threads/110855/its-time-for-basketball-san-antonio-spurs-vs-los-angeles-lakers",
-          "published": "2026-11-28T02:30:00Z"
+          "title": "Wizards fire head coach Keefe after latest blowout loss",
+          "source": "www.espn.com - NBA",
+          "link": "https://www.espn.com/nba/story/_/id/50629103/wizards-fire-head-coach-brian-keefe-sources-say",
+          "published": "Sun, 29 Nov 2026 00:56:03 EST"
         }
       ]
     },
@@ -1461,47 +975,47 @@
       "away_team": "New Orleans Pelicans",
       "home_abbr": "POR",
       "away_abbr": "NOP",
-      "home_ml": "-423",
-      "away_ml": "+331",
-      "home_ml_raw": -423,
-      "away_ml_raw": 331,
-      "home_prob": 77.7,
-      "away_prob": 22.3,
-      "spread": "POR -9.5",
+      "home_ml": "-452",
+      "away_ml": "+351",
+      "home_ml_raw": -452,
+      "away_ml_raw": 351,
+      "home_prob": 78.7,
+      "away_prob": 21.3,
+      "spread": "POR -10.5",
       "favorite": "Portland Trail Blazers",
       "pick": "Portland Trail Blazers",
       "pick_abbr": "POR",
-      "moneyline": "-423",
-      "win_probability": 77.7,
+      "moneyline": "-452",
+      "win_probability": 78.7,
       "confidence": "HIGH",
       "confidence_stars": "\u2605\u2605\u2605",
       "commence_time": "2026-11-29T23:10:00Z",
       "line_movement": {
         "home": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "direction": "shorter",
+          "points_moved": 29,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM -452 \u2190 -423",
+          "old_ml": "-423",
+          "new_ml": "-452"
         },
         "away": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "direction": "longer",
+          "points_moved": 20,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM +351 \u2190 +331",
+          "old_ml": "+331",
+          "new_ml": "+351"
         },
         "pick": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "direction": "shorter",
+          "points_moved": 29,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM -452 \u2190 -423",
+          "old_ml": "-423",
+          "new_ml": "-452"
         },
-        "snapshot_time": "\u2014"
+        "snapshot_time": "November 29, 2026 at 02:51 AM UTC"
       },
       "fatigue": {
         "home": {
@@ -1528,9 +1042,9 @@
         }
       },
       "edge_factors": [
-        "\ud83d\udcca 55.4pt probability edge"
+        "\ud83d\udd25 Sharp steam detected"
       ],
-      "injury_notes": "No key injuries.",
+      "injury_notes": "Ja Morant (G); Yang Hansen (C); Damian Lillard (G); Chris Youngblood (G)",
       "sharp": {
         "away_t": null,
         "home_t": null,
@@ -1565,10 +1079,10 @@
         "source": "\u2014"
       },
       "briefing": {
-        "trend": "Portland Trail Blazers hold a 77.7% edge.",
+        "trend": "Portland Trail Blazers hold a 78.7% edge.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
-        "injury_notes": "No key injuries."
+        "steam": "Line steamed from -423 to -452 (29pt move) \u2014 heavy professional action on Portland Trail Blazers.",
+        "injury_notes": "Ja Morant (G); Yang Hansen (C); Damian Lillard (G); Chris Youngblood (G)"
       },
       "live": {
         "status": "pre",
@@ -1581,22 +1095,22 @@
       },
       "news": [
         {
-          "title": "Heat hold on for harrowing 108-105 NBA Cup victory over Knicks",
-          "source": "Sun Sentinel",
-          "link": "https://www.sun-sentinel.com/2026/11/27/heat-hold-on-for-harrowing-108-105-nba-cup-victory-over-knicks/",
-          "published": "2026-11-28T02:50:00Z"
+          "title": "Warriors, Yaxel Lendeborg can't find starting burst or closing edge in loss to Portland",
+          "source": "San Francisco Chronicle",
+          "link": "https://www.sfchronicle.com/sports/warriors/article/warriors-dig-big-hole-early-fall-trail-blazers-22553290.php",
+          "published": "2026-11-28T06:28:49Z"
         },
         {
-          "title": "Bulls Legend Ron Harper Mourns Death Of His Favorite Aunt As Robert Griffin III And Fans Send Prayers And Love",
+          "title": "\u2018I ain\u2019t tampering\u2026\u2019 \u2013 Draymond Green makes Valkyries pitch to highly coveted Indiana Fever free agent",
+          "source": "HITC - Football, Gaming, Movies, TV, Music",
+          "link": "https://www.hitc.com/i-aint-tampering-draymond-green-makes-valkyries-pitch-to-highly-coveted-indiana-fever-free-agent/",
+          "published": "2026-11-28T06:27:12Z"
+        },
+        {
+          "title": "Jamal Murray Erupts For 36 As Nuggets Close On 12-0 Run To Beat Jazz, But Late Rally Can't Save NBA Cup Hopes",
           "source": "Ibtimes.com.au",
-          "link": "https://www.ibtimes.com.au/ron-harper-mourns-favourite-aunt-thanksgiving-message-1879484",
-          "published": "2026-11-28T02:46:16Z"
-        },
-        {
-          "title": "It\u2019s time for Basketball: San Antonio Spurs vs Los Angeles Lakers",
-          "source": "Pounding The Rock ",
-          "link": "https://www.poundingtherock.com/spurs-discussion-threads/110855/its-time-for-basketball-san-antonio-spurs-vs-los-angeles-lakers",
-          "published": "2026-11-28T02:30:00Z"
+          "link": "https://www.ibtimes.com.au/jamal-murray-nuggets-rally-past-jazz-nba-cup-1879521",
+          "published": "2026-11-28T06:25:58Z"
         }
       ]
     },
@@ -1626,27 +1140,27 @@
           "direction": "none",
           "points_moved": 0,
           "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "label": "No movement",
+          "old_ml": "-155",
+          "new_ml": "-155"
         },
         "away": {
           "direction": "none",
           "points_moved": 0,
           "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "label": "No movement",
+          "old_ml": "+130",
+          "new_ml": "+130"
         },
         "pick": {
           "direction": "none",
           "points_moved": 0,
           "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "label": "No movement",
+          "old_ml": "-155",
+          "new_ml": "-155"
         },
-        "snapshot_time": "\u2014"
+        "snapshot_time": "November 29, 2026 at 02:51 AM UTC"
       },
       "fatigue": {
         "home": {
@@ -1675,7 +1189,7 @@
       "edge_factors": [
         "\ud83d\udcca 16.6pt probability edge"
       ],
-      "injury_notes": "No key injuries.",
+      "injury_notes": "Gui Santos (F); Stephen Curry (G); Kristaps Porzingis (C); Moses Moody (G)",
       "sharp": {
         "away_t": null,
         "home_t": null,
@@ -1713,7 +1227,7 @@
         "trend": "Golden State Warriors hold a 58.3% edge.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
         "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
-        "injury_notes": "No key injuries."
+        "injury_notes": "Gui Santos (F); Stephen Curry (G); Kristaps Porzingis (C); Moses Moody (G)"
       },
       "live": {
         "status": "pre",
@@ -1726,22 +1240,22 @@
       },
       "news": [
         {
-          "title": "Heat hold on for harrowing 108-105 NBA Cup victory over Knicks",
-          "source": "Sun Sentinel",
-          "link": "https://www.sun-sentinel.com/2026/11/27/heat-hold-on-for-harrowing-108-105-nba-cup-victory-over-knicks/",
-          "published": "2026-11-28T02:50:00Z"
+          "title": "Warriors, Yaxel Lendeborg can't find starting burst or closing edge in loss to Portland",
+          "source": "San Francisco Chronicle",
+          "link": "https://www.sfchronicle.com/sports/warriors/article/warriors-dig-big-hole-early-fall-trail-blazers-22553290.php",
+          "published": "2026-11-28T06:28:49Z"
         },
         {
-          "title": "Bulls Legend Ron Harper Mourns Death Of His Favorite Aunt As Robert Griffin III And Fans Send Prayers And Love",
+          "title": "\u2018I ain\u2019t tampering\u2026\u2019 \u2013 Draymond Green makes Valkyries pitch to highly coveted Indiana Fever free agent",
+          "source": "HITC - Football, Gaming, Movies, TV, Music",
+          "link": "https://www.hitc.com/i-aint-tampering-draymond-green-makes-valkyries-pitch-to-highly-coveted-indiana-fever-free-agent/",
+          "published": "2026-11-28T06:27:12Z"
+        },
+        {
+          "title": "Jamal Murray Erupts For 36 As Nuggets Close On 12-0 Run To Beat Jazz, But Late Rally Can't Save NBA Cup Hopes",
           "source": "Ibtimes.com.au",
-          "link": "https://www.ibtimes.com.au/ron-harper-mourns-favourite-aunt-thanksgiving-message-1879484",
-          "published": "2026-11-28T02:46:16Z"
-        },
-        {
-          "title": "It\u2019s time for Basketball: San Antonio Spurs vs Los Angeles Lakers",
-          "source": "Pounding The Rock ",
-          "link": "https://www.poundingtherock.com/spurs-discussion-threads/110855/its-time-for-basketball-san-antonio-spurs-vs-los-angeles-lakers",
-          "published": "2026-11-28T02:30:00Z"
+          "link": "https://www.ibtimes.com.au/jamal-murray-nuggets-rally-past-jazz-nba-cup-1879521",
+          "published": "2026-11-28T06:25:58Z"
         }
       ]
     },
@@ -1751,47 +1265,47 @@
       "away_team": "Minnesota Timberwolves",
       "home_abbr": "SAC",
       "away_abbr": "MIN",
-      "home_ml": "+284",
-      "away_ml": "-356",
-      "home_ml_raw": 284,
-      "away_ml_raw": -356,
-      "home_prob": 25.0,
-      "away_prob": 75.0,
+      "home_ml": "+261",
+      "away_ml": "-324",
+      "home_ml_raw": 261,
+      "away_ml_raw": -324,
+      "home_prob": 26.6,
+      "away_prob": 73.4,
       "spread": "SAC +7.5",
       "favorite": "Minnesota Timberwolves",
       "pick": "Minnesota Timberwolves",
       "pick_abbr": "MIN",
-      "moneyline": "-356",
-      "win_probability": 75.0,
+      "moneyline": "-324",
+      "win_probability": 73.4,
       "confidence": "HIGH",
       "confidence_stars": "\u2605\u2605\u2605",
       "commence_time": "2026-11-30T02:10:00Z",
       "line_movement": {
         "home": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "direction": "shorter",
+          "points_moved": 23,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM +261 \u2190 +284",
+          "old_ml": "+284",
+          "new_ml": "+261"
         },
         "away": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "direction": "longer",
+          "points_moved": 32,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM -324 \u2190 -356",
+          "old_ml": "-356",
+          "new_ml": "-324"
         },
         "pick": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "direction": "longer",
+          "points_moved": 32,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM -324 \u2190 -356",
+          "old_ml": "-356",
+          "new_ml": "-324"
         },
-        "snapshot_time": "\u2014"
+        "snapshot_time": "November 29, 2026 at 02:51 AM UTC"
       },
       "fatigue": {
         "home": {
@@ -1818,9 +1332,9 @@
         }
       },
       "edge_factors": [
-        "\ud83d\udcca 50.0pt probability edge"
+        "\ud83d\udd25 Sharp steam detected"
       ],
-      "injury_notes": "No key injuries.",
+      "injury_notes": "Zach LaVine (G); Maxime Raynaud (C); Ben Simmons (G); Rudy Gobert (C)",
       "sharp": {
         "away_t": null,
         "home_t": null,
@@ -1855,10 +1369,10 @@
         "source": "\u2014"
       },
       "briefing": {
-        "trend": "Minnesota Timberwolves hold a 75.0% edge.",
+        "trend": "Minnesota Timberwolves hold a 73.4% edge.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
-        "injury_notes": "No key injuries."
+        "steam": "Line steamed from -356 to -324 (32pt move) \u2014 heavy professional action on Minnesota Timberwolves.",
+        "injury_notes": "Zach LaVine (G); Maxime Raynaud (C); Ben Simmons (G); Rudy Gobert (C)"
       },
       "live": {
         "status": "pre",
@@ -1871,22 +1385,16 @@
       },
       "news": [
         {
-          "title": "Heat hold on for harrowing 108-105 NBA Cup victory over Knicks",
-          "source": "Sun Sentinel",
-          "link": "https://www.sun-sentinel.com/2026/11/27/heat-hold-on-for-harrowing-108-105-nba-cup-victory-over-knicks/",
-          "published": "2026-11-28T02:50:00Z"
+          "title": "NBA Power Rankings: One player, coach or exec for whom each team is most thankful",
+          "source": "www.espn.com - NBA",
+          "link": "https://www.espn.com/nba/story/_/id/50583781/nba-power-rankings-one-player-coach-exec-thanksgiving",
+          "published": "Sat, 28 Nov 2026 01:02:32 EST"
         },
         {
-          "title": "Bulls Legend Ron Harper Mourns Death Of His Favorite Aunt As Robert Griffin III And Fans Send Prayers And Love",
-          "source": "Ibtimes.com.au",
-          "link": "https://www.ibtimes.com.au/ron-harper-mourns-favourite-aunt-thanksgiving-message-1879484",
-          "published": "2026-11-28T02:46:16Z"
-        },
-        {
-          "title": "It\u2019s time for Basketball: San Antonio Spurs vs Los Angeles Lakers",
-          "source": "Pounding The Rock ",
-          "link": "https://www.poundingtherock.com/spurs-discussion-threads/110855/its-time-for-basketball-san-antonio-spurs-vs-los-angeles-lakers",
-          "published": "2026-11-28T02:30:00Z"
+          "title": "NBA Rookie Rankings: Which stars are rising early in season?",
+          "source": "www.espn.com - NBA",
+          "link": "https://www.espn.com/nba/story/_/id/50544296/nba-rookie-rankings-early-stats",
+          "published": "Sat, 28 Nov 2026 01:02:32 EST"
         }
       ]
     },
@@ -1896,47 +1404,47 @@
       "away_team": "Philadelphia 76ers",
       "home_abbr": "ATL",
       "away_abbr": "PHI",
-      "home_ml": "-101",
-      "away_ml": "-117",
-      "home_ml_raw": -101,
-      "away_ml_raw": -117,
-      "home_prob": 48.2,
-      "away_prob": 51.8,
+      "home_ml": "-105",
+      "away_ml": "-113",
+      "home_ml_raw": -105,
+      "away_ml_raw": -113,
+      "home_prob": 49.1,
+      "away_prob": 50.9,
       "spread": "ATL +1.5",
       "favorite": "Philadelphia 76ers",
       "pick": "Philadelphia 76ers",
       "pick_abbr": "PHI",
-      "moneyline": "-117",
-      "win_probability": 51.8,
+      "moneyline": "-113",
+      "win_probability": 50.9,
       "confidence": "LOW",
       "confidence_stars": "\u2605\u2606\u2606",
       "commence_time": "2026-12-05T00:10:00Z",
       "line_movement": {
         "home": {
-          "direction": "none",
-          "points_moved": 0,
+          "direction": "shorter",
+          "points_moved": 4,
           "steam": false,
-          "label": "No movement",
+          "label": "\ud83d\udfe2 -105 \u2190 -101",
           "old_ml": "-101",
-          "new_ml": "-101"
+          "new_ml": "-105"
         },
         "away": {
-          "direction": "none",
-          "points_moved": 0,
+          "direction": "longer",
+          "points_moved": 4,
           "steam": false,
-          "label": "No movement",
+          "label": "\ud83d\udd34 -113 \u2190 -117",
           "old_ml": "-117",
-          "new_ml": "-117"
+          "new_ml": "-113"
         },
         "pick": {
-          "direction": "none",
-          "points_moved": 0,
+          "direction": "longer",
+          "points_moved": 4,
           "steam": false,
-          "label": "No movement",
+          "label": "\ud83d\udd34 -113 \u2190 -117",
           "old_ml": "-117",
-          "new_ml": "-117"
+          "new_ml": "-113"
         },
-        "snapshot_time": "November 28, 2026 at 06:41 PM UTC"
+        "snapshot_time": "November 29, 2026 at 02:51 AM UTC"
       },
       "fatigue": {
         "home": {
@@ -1963,9 +1471,9 @@
         }
       },
       "edge_factors": [
-        "\ud83d\udcca 3.6pt probability edge"
+        "\ud83d\udcca 1.8pt probability edge"
       ],
-      "injury_notes": "No key injuries.",
+      "injury_notes": "Jock Landale (C); Asa Newell (F); CJ McCollum (G); Mouhamed Gueye (F)",
       "sharp": {
         "away_t": null,
         "home_t": null,
@@ -2002,8 +1510,8 @@
       "briefing": {
         "trend": "PHI on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
-        "injury_notes": "No key injuries."
+        "steam": "Line moved -117\u2192-113 (4pts). Pending \u2014 check closer to tip-off",
+        "injury_notes": "Jock Landale (C); Asa Newell (F); CJ McCollum (G); Mouhamed Gueye (F)"
       },
       "live": {
         "status": "pre",
@@ -2016,22 +1524,10 @@
       },
       "news": [
         {
-          "title": "Heat hold on for harrowing 108-105 NBA Cup victory over Knicks",
-          "source": "Sun Sentinel",
-          "link": "https://www.sun-sentinel.com/2026/11/27/heat-hold-on-for-harrowing-108-105-nba-cup-victory-over-knicks/",
-          "published": "2026-11-28T02:50:00Z"
-        },
-        {
-          "title": "Bulls Legend Ron Harper Mourns Death Of His Favorite Aunt As Robert Griffin III And Fans Send Prayers And Love",
-          "source": "Ibtimes.com.au",
-          "link": "https://www.ibtimes.com.au/ron-harper-mourns-favourite-aunt-thanksgiving-message-1879484",
-          "published": "2026-11-28T02:46:16Z"
-        },
-        {
-          "title": "It\u2019s time for Basketball: San Antonio Spurs vs Los Angeles Lakers",
-          "source": "Pounding The Rock ",
-          "link": "https://www.poundingtherock.com/spurs-discussion-threads/110855/its-time-for-basketball-san-antonio-spurs-vs-los-angeles-lakers",
-          "published": "2026-11-28T02:30:00Z"
+          "title": "LeBron stays in groove, scores 21 as 76ers cruise into NBA Cup knockout round",
+          "source": "www.espn.com - NBA",
+          "link": "https://www.espn.com/nba/story/_/id/50619012/lebron-scores-21-76ers-cruise-nba-cup-knockout-round",
+          "published": "Sun, 29 Nov 2026 00:56:03 EST"
         }
       ]
     },
@@ -2041,47 +1537,47 @@
       "away_team": "San Antonio Spurs",
       "home_abbr": "DAL",
       "away_abbr": "SAS",
-      "home_ml": "+270",
-      "away_ml": "-336",
-      "home_ml_raw": 270,
-      "away_ml_raw": -336,
-      "home_prob": 26.0,
-      "away_prob": 74.0,
+      "home_ml": "+261",
+      "away_ml": "-324",
+      "home_ml_raw": 261,
+      "away_ml_raw": -324,
+      "home_prob": 26.6,
+      "away_prob": 73.4,
       "spread": "DAL +8.5",
       "favorite": "San Antonio Spurs",
       "pick": "San Antonio Spurs",
       "pick_abbr": "SAS",
-      "moneyline": "-336",
-      "win_probability": 74.0,
+      "moneyline": "-324",
+      "win_probability": 73.4,
       "confidence": "HIGH",
       "confidence_stars": "\u2605\u2605\u2605",
       "commence_time": "2026-12-05T02:40:00Z",
       "line_movement": {
         "home": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "No movement",
+          "direction": "shorter",
+          "points_moved": 9,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM +261 \u2190 +270",
           "old_ml": "+270",
-          "new_ml": "+270"
+          "new_ml": "+261"
         },
         "away": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "No movement",
+          "direction": "longer",
+          "points_moved": 12,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM -324 \u2190 -336",
           "old_ml": "-336",
-          "new_ml": "-336"
+          "new_ml": "-324"
         },
         "pick": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "No movement",
+          "direction": "longer",
+          "points_moved": 12,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM -324 \u2190 -336",
           "old_ml": "-336",
-          "new_ml": "-336"
+          "new_ml": "-324"
         },
-        "snapshot_time": "November 28, 2026 at 06:41 PM UTC"
+        "snapshot_time": "November 29, 2026 at 02:51 AM UTC"
       },
       "fatigue": {
         "home": {
@@ -2108,9 +1604,9 @@
         }
       },
       "edge_factors": [
-        "\ud83d\udcca 48.0pt probability edge"
+        "\ud83d\udd25 Sharp steam detected"
       ],
-      "injury_notes": "No key injuries.",
+      "injury_notes": "Caleb Martin (F); Kyrie Irving (G); Tobi Lawal (F); Sergio de Larrea (F)",
       "sharp": {
         "away_t": null,
         "home_t": null,
@@ -2145,10 +1641,10 @@
         "source": "\u2014"
       },
       "briefing": {
-        "trend": "San Antonio Spurs hold a 74.0% edge.",
+        "trend": "San Antonio Spurs hold a 73.4% edge.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
-        "injury_notes": "No key injuries."
+        "steam": "Line steamed from -336 to -324 (12pt move) \u2014 heavy professional action on San Antonio Spurs.",
+        "injury_notes": "Caleb Martin (F); Kyrie Irving (G); Tobi Lawal (F); Sergio de Larrea (F)"
       },
       "live": {
         "status": "pre",
@@ -2161,22 +1657,16 @@
       },
       "news": [
         {
-          "title": "Heat hold on for harrowing 108-105 NBA Cup victory over Knicks",
-          "source": "Sun Sentinel",
-          "link": "https://www.sun-sentinel.com/2026/11/27/heat-hold-on-for-harrowing-108-105-nba-cup-victory-over-knicks/",
-          "published": "2026-11-28T02:50:00Z"
+          "title": "Luka shoved by fan after tossing wristband into stands following Lakers' loss",
+          "source": "www.espn.com - NBA",
+          "link": "https://www.espn.com/nba/story/_/id/50619658/lakers-luka-doncic-altercation-fan-loss-spurs",
+          "published": "Sun, 29 Nov 2026 00:56:03 EST"
         },
         {
-          "title": "Bulls Legend Ron Harper Mourns Death Of His Favorite Aunt As Robert Griffin III And Fans Send Prayers And Love",
-          "source": "Ibtimes.com.au",
-          "link": "https://www.ibtimes.com.au/ron-harper-mourns-favourite-aunt-thanksgiving-message-1879484",
-          "published": "2026-11-28T02:46:16Z"
-        },
-        {
-          "title": "It\u2019s time for Basketball: San Antonio Spurs vs Los Angeles Lakers",
-          "source": "Pounding The Rock ",
-          "link": "https://www.poundingtherock.com/spurs-discussion-threads/110855/its-time-for-basketball-san-antonio-spurs-vs-los-angeles-lakers",
-          "published": "2026-11-28T02:30:00Z"
+          "title": "The Lakers just got an important playoff lesson from the Spurs: Why co-stars matter",
+          "source": "www.espn.com - NBA",
+          "link": "https://www.espn.com/nba/story/_/id/50619806/lakers-spurs-luka-wemby-playoff-lesson-mvp",
+          "published": "Sun, 29 Nov 2026 01:03:54 EST"
         }
       ]
     },
@@ -2226,7 +1716,7 @@
           "old_ml": "-174",
           "new_ml": "-174"
         },
-        "snapshot_time": "November 28, 2026 at 06:41 PM UTC"
+        "snapshot_time": "November 29, 2026 at 02:51 AM UTC"
       },
       "fatigue": {
         "home": {
@@ -2255,7 +1745,7 @@
       "edge_factors": [
         "\ud83d\udcca 22.0pt probability edge"
       ],
-      "injury_notes": "No key injuries.",
+      "injury_notes": "Duncan Robinson (F); Cade Cunningham (G); Jalen Duren (C); Ebuka Okorie (G)",
       "sharp": {
         "away_t": null,
         "home_t": null,
@@ -2293,7 +1783,7 @@
         "trend": "Boston Celtics hold a 61.0% edge.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
         "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
-        "injury_notes": "No key injuries."
+        "injury_notes": "Duncan Robinson (F); Cade Cunningham (G); Jalen Duren (C); Ebuka Okorie (G)"
       },
       "live": {
         "status": "pre",
@@ -2306,22 +1796,22 @@
       },
       "news": [
         {
-          "title": "Heat hold on for harrowing 108-105 NBA Cup victory over Knicks",
-          "source": "Sun Sentinel",
-          "link": "https://www.sun-sentinel.com/2026/11/27/heat-hold-on-for-harrowing-108-105-nba-cup-victory-over-knicks/",
-          "published": "2026-11-28T02:50:00Z"
+          "title": "Warriors, Yaxel Lendeborg can't find starting burst or closing edge in loss to Portland",
+          "source": "San Francisco Chronicle",
+          "link": "https://www.sfchronicle.com/sports/warriors/article/warriors-dig-big-hole-early-fall-trail-blazers-22553290.php",
+          "published": "2026-11-28T06:28:49Z"
         },
         {
-          "title": "Bulls Legend Ron Harper Mourns Death Of His Favorite Aunt As Robert Griffin III And Fans Send Prayers And Love",
+          "title": "\u2018I ain\u2019t tampering\u2026\u2019 \u2013 Draymond Green makes Valkyries pitch to highly coveted Indiana Fever free agent",
+          "source": "HITC - Football, Gaming, Movies, TV, Music",
+          "link": "https://www.hitc.com/i-aint-tampering-draymond-green-makes-valkyries-pitch-to-highly-coveted-indiana-fever-free-agent/",
+          "published": "2026-11-28T06:27:12Z"
+        },
+        {
+          "title": "Jamal Murray Erupts For 36 As Nuggets Close On 12-0 Run To Beat Jazz, But Late Rally Can't Save NBA Cup Hopes",
           "source": "Ibtimes.com.au",
-          "link": "https://www.ibtimes.com.au/ron-harper-mourns-favourite-aunt-thanksgiving-message-1879484",
-          "published": "2026-11-28T02:46:16Z"
-        },
-        {
-          "title": "It\u2019s time for Basketball: San Antonio Spurs vs Los Angeles Lakers",
-          "source": "Pounding The Rock ",
-          "link": "https://www.poundingtherock.com/spurs-discussion-threads/110855/its-time-for-basketball-san-antonio-spurs-vs-los-angeles-lakers",
-          "published": "2026-11-28T02:30:00Z"
+          "link": "https://www.ibtimes.com.au/jamal-murray-nuggets-rally-past-jazz-nba-cup-1879521",
+          "published": "2026-11-28T06:25:58Z"
         }
       ]
     },
@@ -2331,47 +1821,47 @@
       "away_team": "Memphis Grizzlies",
       "home_abbr": "POR",
       "away_abbr": "MEM",
-      "home_ml": "-212",
-      "away_ml": "+177",
-      "home_ml_raw": -212,
-      "away_ml_raw": 177,
-      "home_prob": 65.3,
-      "away_prob": 34.7,
+      "home_ml": "-197",
+      "away_ml": "+165",
+      "home_ml_raw": -197,
+      "away_ml_raw": 165,
+      "home_prob": 63.7,
+      "away_prob": 36.3,
       "spread": "POR -5.5",
       "favorite": "Portland Trail Blazers",
       "pick": "Portland Trail Blazers",
       "pick_abbr": "POR",
-      "moneyline": "-212",
-      "win_probability": 65.3,
+      "moneyline": "-197",
+      "win_probability": 63.7,
       "confidence": "MEDIUM",
       "confidence_stars": "\u2605\u2605\u2606",
       "commence_time": "2026-12-06T03:10:00Z",
       "line_movement": {
         "home": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "No movement",
+          "direction": "longer",
+          "points_moved": 15,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM -197 \u2190 -212",
           "old_ml": "-212",
-          "new_ml": "-212"
+          "new_ml": "-197"
         },
         "away": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "No movement",
+          "direction": "shorter",
+          "points_moved": 12,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM +165 \u2190 +177",
           "old_ml": "+177",
-          "new_ml": "+177"
+          "new_ml": "+165"
         },
         "pick": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "No movement",
+          "direction": "longer",
+          "points_moved": 15,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM -197 \u2190 -212",
           "old_ml": "-212",
-          "new_ml": "-212"
+          "new_ml": "-197"
         },
-        "snapshot_time": "November 28, 2026 at 06:41 PM UTC"
+        "snapshot_time": "November 29, 2026 at 02:51 AM UTC"
       },
       "fatigue": {
         "home": {
@@ -2398,9 +1888,9 @@
         }
       },
       "edge_factors": [
-        "\ud83d\udcca 30.6pt probability edge"
+        "\ud83d\udd25 Sharp steam detected"
       ],
-      "injury_notes": "No key injuries.",
+      "injury_notes": "Ja Morant (G); Yang Hansen (C); Damian Lillard (G); Chris Youngblood (G)",
       "sharp": {
         "away_t": null,
         "home_t": null,
@@ -2435,10 +1925,10 @@
         "source": "\u2014"
       },
       "briefing": {
-        "trend": "Portland Trail Blazers hold a 65.3% edge.",
+        "trend": "Portland Trail Blazers hold a 63.7% edge.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
-        "injury_notes": "No key injuries."
+        "steam": "Line steamed from -212 to -197 (15pt move) \u2014 heavy professional action on Portland Trail Blazers.",
+        "injury_notes": "Ja Morant (G); Yang Hansen (C); Damian Lillard (G); Chris Youngblood (G)"
       },
       "live": {
         "status": "pre",
@@ -2451,22 +1941,22 @@
       },
       "news": [
         {
-          "title": "Heat hold on for harrowing 108-105 NBA Cup victory over Knicks",
-          "source": "Sun Sentinel",
-          "link": "https://www.sun-sentinel.com/2026/11/27/heat-hold-on-for-harrowing-108-105-nba-cup-victory-over-knicks/",
-          "published": "2026-11-28T02:50:00Z"
+          "title": "Warriors, Yaxel Lendeborg can't find starting burst or closing edge in loss to Portland",
+          "source": "San Francisco Chronicle",
+          "link": "https://www.sfchronicle.com/sports/warriors/article/warriors-dig-big-hole-early-fall-trail-blazers-22553290.php",
+          "published": "2026-11-28T06:28:49Z"
         },
         {
-          "title": "Bulls Legend Ron Harper Mourns Death Of His Favorite Aunt As Robert Griffin III And Fans Send Prayers And Love",
+          "title": "\u2018I ain\u2019t tampering\u2026\u2019 \u2013 Draymond Green makes Valkyries pitch to highly coveted Indiana Fever free agent",
+          "source": "HITC - Football, Gaming, Movies, TV, Music",
+          "link": "https://www.hitc.com/i-aint-tampering-draymond-green-makes-valkyries-pitch-to-highly-coveted-indiana-fever-free-agent/",
+          "published": "2026-11-28T06:27:12Z"
+        },
+        {
+          "title": "Jamal Murray Erupts For 36 As Nuggets Close On 12-0 Run To Beat Jazz, But Late Rally Can't Save NBA Cup Hopes",
           "source": "Ibtimes.com.au",
-          "link": "https://www.ibtimes.com.au/ron-harper-mourns-favourite-aunt-thanksgiving-message-1879484",
-          "published": "2026-11-28T02:46:16Z"
-        },
-        {
-          "title": "It\u2019s time for Basketball: San Antonio Spurs vs Los Angeles Lakers",
-          "source": "Pounding The Rock ",
-          "link": "https://www.poundingtherock.com/spurs-discussion-threads/110855/its-time-for-basketball-san-antonio-spurs-vs-los-angeles-lakers",
-          "published": "2026-11-28T02:30:00Z"
+          "link": "https://www.ibtimes.com.au/jamal-murray-nuggets-rally-past-jazz-nba-cup-1879521",
+          "published": "2026-11-28T06:25:58Z"
         }
       ]
     }
@@ -2481,36 +1971,36 @@
       "profit": 383.63
     },
     "HIGH": {
-      "wins": 64,
-      "losses": 14,
-      "total": 78,
-      "win_pct": 82.1,
-      "roi": -1.2,
-      "profit": -92.68
+      "wins": 65,
+      "losses": 15,
+      "total": 80,
+      "win_pct": 81.2,
+      "roi": -2.2,
+      "profit": -173.49
     },
     "LOW": {
-      "wins": 32,
+      "wins": 33,
       "losses": 24,
-      "total": 56,
-      "win_pct": 57.1,
-      "roi": 5.0,
-      "profit": 282.07
+      "total": 57,
+      "win_pct": 57.9,
+      "roi": 6.2,
+      "profit": 352.99
     },
     "overall_7d": {
       "wins": 18,
-      "losses": 12,
-      "total": 30,
-      "win_pct": 60.0,
-      "roi": -10.0,
-      "profit": -298.54
+      "losses": 13,
+      "total": 31,
+      "win_pct": 58.1,
+      "roi": -13.5,
+      "profit": -417.01
     },
     "overall_30d": {
-      "wins": 132,
-      "losses": 49,
-      "total": 181,
-      "win_pct": 72.9,
-      "roi": 5.5,
-      "profit": 994.18
+      "wins": 134,
+      "losses": 50,
+      "total": 184,
+      "win_pct": 72.8,
+      "roi": 5.3,
+      "profit": 984.29
     }
   }
 }
