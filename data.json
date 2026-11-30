@@ -1,328 +1,54 @@
 {
-  "last_updated": "November 30, 2026 at 03:09 AM UTC",
-  "total_games": 7,
+  "last_updated": "November 30, 2026 at 07:12 AM UTC",
+  "total_games": 11,
   "games": [
-    {
-      "game": "Los Angeles Clippers @ Golden State Warriors",
-      "home_team": "Golden State Warriors",
-      "away_team": "Los Angeles Clippers",
-      "home_abbr": "GSW",
-      "away_abbr": "LAC",
-      "home_ml": "-105",
-      "away_ml": "-125",
-      "home_ml_raw": -105,
-      "away_ml_raw": -125,
-      "home_prob": 48.0,
-      "away_prob": 52.0,
-      "spread": "GSW +1.5",
-      "favorite": "Los Angeles Clippers",
-      "pick": "Los Angeles Clippers",
-      "pick_abbr": "LAC",
-      "moneyline": "-125",
-      "win_probability": 52.0,
-      "confidence": "LOW",
-      "confidence_stars": "\u2605\u2606\u2606",
-      "commence_time": "2026-11-30T01:41:00Z",
-      "line_movement": {
-        "home": {
-          "direction": "longer",
-          "points_moved": 43,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -105 \u2190 -148",
-          "old_ml": "-148",
-          "new_ml": "-105"
-        },
-        "away": {
-          "direction": "shorter",
-          "points_moved": 250,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -125 \u2190 +125",
-          "old_ml": "+125",
-          "new_ml": "-125"
-        },
-        "pick": {
-          "direction": "shorter",
-          "points_moved": 250,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -125 \u2190 +125",
-          "old_ml": "+125",
-          "new_ml": "-125"
-        },
-        "snapshot_time": "November 29, 2026 at 07:00 PM UTC"
-      },
-      "fatigue": {
-        "home": {
-          "status": "B2B",
-          "label": "Back-to-Back \u26a0\ufe0f",
-          "battery": 20,
-          "last_game": "Nov 29",
-          "days_rest": 1,
-          "games_last_4d": 2,
-          "travel_miles": 537,
-          "travel_desc": "537 mi road trip",
-          "source": "ESPN Scoreboard API"
-        },
-        "away": {
-          "status": "B2B",
-          "label": "Back-to-Back \u26a0\ufe0f",
-          "battery": 20,
-          "last_game": "Nov 29",
-          "days_rest": 1,
-          "games_last_4d": 2,
-          "travel_miles": 346,
-          "travel_desc": "346 mi road trip",
-          "source": "ESPN Scoreboard API"
-        }
-      },
-      "edge_factors": [
-        "\ud83d\udd25 Sharp steam detected",
-        "\ud83d\udca4 GSW fatigued (B2B) \u2014 source: ESPN"
-      ],
-      "injury_notes": "Stephen Curry (G); Kristaps Porzingis (C); Moses Moody (G); Jimmy Butler III (F)",
-      "sharp": {
-        "away_t": null,
-        "home_t": null,
-        "source": null,
-        "sharp_signal": null,
-        "sharp_label": "Pending \u2014 check closer to tip-off",
-        "rlm": false
-      },
-      "form": {
-        "home": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        },
-        "away": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        }
-      },
-      "h2h": {
-        "total_meetings": 0,
-        "home_wins": 0,
-        "away_wins": 0,
-        "meetings": [],
-        "source": "\u2014"
-      },
-      "briefing": {
-        "trend": "GSW on Back-to-Back \u26a0\ufe0f per ESPN schedule data. LAC on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
-        "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line steamed from +125 to -125 (250pt move) \u2014 heavy professional action on Los Angeles Clippers.",
-        "injury_notes": "Stephen Curry (G); Kristaps Porzingis (C); Moses Moody (G); Jimmy Butler III (F)"
-      },
-      "live": {
-        "status": "pre",
-        "status_detail": "Upcoming",
-        "period": 0,
-        "clock": "",
-        "home_score": 0,
-        "away_score": 0,
-        "spread_alert": null
-      },
-      "news": [
-        {
-          "title": "Warriors' Curry targeting Dec. 7 return, wants oblique feeling 'bulletproof'",
-          "source": "www.espn.com - NBA",
-          "link": "https://www.espn.com/nba/story/_/id/50640635/warriors-stephen-curry-targeting-december-7-return-oblique-injury-vs-pelicans",
-          "published": "Sun, 29 Nov 2026 21:27:15 EST"
-        }
-      ]
-    },
-    {
-      "game": "Minnesota Timberwolves @ Sacramento Kings",
-      "home_team": "Sacramento Kings",
-      "away_team": "Minnesota Timberwolves",
-      "home_abbr": "SAC",
-      "away_abbr": "MIN",
-      "home_ml": "+650",
-      "away_ml": "-1100",
-      "home_ml_raw": 650,
-      "away_ml_raw": -1100,
-      "home_prob": 12.7,
-      "away_prob": 87.3,
-      "spread": "SAC +15.5",
-      "favorite": "Minnesota Timberwolves",
-      "pick": "Minnesota Timberwolves",
-      "pick_abbr": "MIN",
-      "moneyline": "-1100",
-      "win_probability": 87.3,
-      "confidence": "HIGH",
-      "confidence_stars": "\u2605\u2605\u2605",
-      "commence_time": "2026-11-30T02:11:00Z",
-      "line_movement": {
-        "home": {
-          "direction": "longer",
-          "points_moved": 364,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM +650 \u2190 +286",
-          "old_ml": "+286",
-          "new_ml": "+650"
-        },
-        "away": {
-          "direction": "shorter",
-          "points_moved": 741,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -1100 \u2190 -359",
-          "old_ml": "-359",
-          "new_ml": "-1100"
-        },
-        "pick": {
-          "direction": "shorter",
-          "points_moved": 741,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -1100 \u2190 -359",
-          "old_ml": "-359",
-          "new_ml": "-1100"
-        },
-        "snapshot_time": "November 29, 2026 at 07:00 PM UTC"
-      },
-      "fatigue": {
-        "home": {
-          "status": "B2B",
-          "label": "Back-to-Back \u26a0\ufe0f",
-          "battery": 20,
-          "last_game": "Nov 29",
-          "days_rest": 1,
-          "games_last_4d": 1,
-          "travel_miles": 0,
-          "travel_desc": "",
-          "source": "ESPN Scoreboard API"
-        },
-        "away": {
-          "status": "B2B",
-          "label": "Back-to-Back \u26a0\ufe0f",
-          "battery": 20,
-          "last_game": "Nov 29",
-          "days_rest": 1,
-          "games_last_4d": 2,
-          "travel_miles": 1511,
-          "travel_desc": "1,511 mi road trip",
-          "source": "ESPN Scoreboard API"
-        }
-      },
-      "edge_factors": [
-        "\ud83d\udd25 Sharp steam detected",
-        "\ud83d\udca4 SAC fatigued (B2B) \u2014 source: ESPN"
-      ],
-      "injury_notes": "Zach LaVine (G); Maxime Raynaud (C); Ben Simmons (G); Jaylen Clark (G)",
-      "sharp": {
-        "away_t": null,
-        "home_t": null,
-        "source": null,
-        "sharp_signal": null,
-        "sharp_label": "Pending \u2014 check closer to tip-off",
-        "rlm": false
-      },
-      "form": {
-        "home": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        },
-        "away": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        }
-      },
-      "h2h": {
-        "total_meetings": 0,
-        "home_wins": 0,
-        "away_wins": 0,
-        "meetings": [],
-        "source": "\u2014"
-      },
-      "briefing": {
-        "trend": "SAC on Back-to-Back \u26a0\ufe0f per ESPN schedule data. MIN on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
-        "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line steamed from -359 to -1100 (741pt move) \u2014 heavy professional action on Minnesota Timberwolves.",
-        "injury_notes": "Zach LaVine (G); Maxime Raynaud (C); Ben Simmons (G); Jaylen Clark (G)"
-      },
-      "live": {
-        "status": "pre",
-        "status_detail": "Upcoming",
-        "period": 0,
-        "clock": "",
-        "home_score": 0,
-        "away_score": 0,
-        "spread_alert": null
-      },
-      "news": [
-        {
-          "title": "NBA Power Rankings: One player, coach or exec for whom each team is most thankful",
-          "source": "www.espn.com - NBA",
-          "link": "https://www.espn.com/nba/story/_/id/50583781/nba-power-rankings-one-player-coach-exec-thanksgiving",
-          "published": "Sat, 28 Nov 2026 01:02:32 EST"
-        },
-        {
-          "title": "NBA Rookie Rankings: Which stars are rising early in season?",
-          "source": "www.espn.com - NBA",
-          "link": "https://www.espn.com/nba/story/_/id/50544296/nba-rookie-rankings-early-stats",
-          "published": "Sat, 28 Nov 2026 01:02:32 EST"
-        }
-      ]
-    },
     {
       "game": "Washington Wizards @ Charlotte Hornets",
       "home_team": "Charlotte Hornets",
       "away_team": "Washington Wizards",
       "home_abbr": "CHA",
       "away_abbr": "WAS",
-      "home_ml": "-141",
-      "away_ml": "+119",
-      "home_ml_raw": -141,
-      "away_ml_raw": 119,
-      "home_prob": 56.2,
-      "away_prob": 43.8,
-      "spread": "CHA -2.5",
+      "home_ml": "-155",
+      "away_ml": "+130",
+      "home_ml_raw": -155,
+      "away_ml_raw": 130,
+      "home_prob": 58.3,
+      "away_prob": 41.7,
+      "spread": "CHA -3.5",
       "favorite": "Charlotte Hornets",
       "pick": "Charlotte Hornets",
       "pick_abbr": "CHA",
-      "moneyline": "-141",
-      "win_probability": 56.2,
-      "confidence": "LOW",
-      "confidence_stars": "\u2605\u2606\u2606",
+      "moneyline": "-155",
+      "win_probability": 58.3,
+      "confidence": "MEDIUM",
+      "confidence_stars": "\u2605\u2605\u2606",
       "commence_time": "2026-12-01T00:10:00Z",
       "line_movement": {
         "home": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "direction": "shorter",
+          "points_moved": 14,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM -155 \u2190 -141",
+          "old_ml": "-141",
+          "new_ml": "-155"
         },
         "away": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "direction": "longer",
+          "points_moved": 11,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM +130 \u2190 +119",
+          "old_ml": "+119",
+          "new_ml": "+130"
         },
         "pick": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "direction": "shorter",
+          "points_moved": 14,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM -155 \u2190 -141",
+          "old_ml": "-141",
+          "new_ml": "-155"
         },
-        "snapshot_time": "\u2014"
+        "snapshot_time": "November 30, 2026 at 03:09 AM UTC"
       },
       "fatigue": {
         "home": {
@@ -349,7 +75,7 @@
         }
       },
       "edge_factors": [
-        "\ud83d\udcca 12.4pt probability edge"
+        "\ud83d\udd25 Sharp steam detected"
       ],
       "injury_notes": "Dennis Schroder (G); Kon Knueppel (G); Tristan Vukcevic (F); Reece Beekman (G)",
       "sharp": {
@@ -386,9 +112,9 @@
         "source": "\u2014"
       },
       "briefing": {
-        "trend": "Charlotte Hornets hold a 56.2% edge.",
+        "trend": "Charlotte Hornets hold a 58.3% edge.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
+        "steam": "Line steamed from -141 to -155 (14pt move) \u2014 heavy professional action on Charlotte Hornets.",
         "injury_notes": "Dennis Schroder (G); Kon Knueppel (G); Tristan Vukcevic (F); Reece Beekman (G)"
       },
       "live": {
@@ -405,13 +131,7 @@
           "title": "Wizards prez cites lack of effort, accountability as reason for coaching change",
           "source": "www.espn.com - NBA",
           "link": "https://www.espn.com/nba/story/_/id/50635048/wizards-cite-lack-effort-accountability-coaching-change",
-          "published": "Sun, 29 Nov 2026 21:27:15 EST"
-        },
-        {
-          "title": "G League bans Wizards rookie 5 games for punching ex-lottery pick Dillingham",
-          "source": "www.espn.com - NBA",
-          "link": "https://www.espn.com/nba/story/_/id/50627654/g-league-bans-wizards-rookie-felix-okpara-punching-rob-dillingham",
-          "published": "Sun, 29 Nov 2026 21:27:15 EST"
+          "published": "Mon, 30 Nov 2026 00:14:33 EST"
         },
         {
           "title": "NBA buzz: Latest news, including the Wizards firing head coach Brian Keefe",
@@ -422,26 +142,26 @@
       ]
     },
     {
-      "game": "Oklahoma City Thunder @ Brooklyn Nets",
-      "home_team": "Brooklyn Nets",
-      "away_team": "Oklahoma City Thunder",
-      "home_abbr": "BKN",
-      "away_abbr": "OKC",
-      "home_ml": "+268",
-      "away_ml": "-333",
-      "home_ml_raw": 268,
-      "away_ml_raw": -333,
-      "home_prob": 26.1,
-      "away_prob": 73.9,
-      "spread": "BKN +7.5",
-      "favorite": "Oklahoma City Thunder",
-      "pick": "Oklahoma City Thunder",
-      "pick_abbr": "OKC",
-      "moneyline": "-333",
-      "win_probability": 73.9,
-      "confidence": "HIGH",
-      "confidence_stars": "\u2605\u2605\u2605",
-      "commence_time": "2026-12-01T00:40:00Z",
+      "game": "Denver Nuggets @ Detroit Pistons",
+      "home_team": "Detroit Pistons",
+      "away_team": "Denver Nuggets",
+      "home_abbr": "DET",
+      "away_abbr": "DEN",
+      "home_ml": "-120",
+      "away_ml": "+101",
+      "home_ml_raw": -120,
+      "away_ml_raw": 101,
+      "home_prob": 52.3,
+      "away_prob": 47.7,
+      "spread": "DET -1.5",
+      "favorite": "Detroit Pistons",
+      "pick": "Detroit Pistons",
+      "pick_abbr": "DET",
+      "moneyline": "-120",
+      "win_probability": 52.3,
+      "confidence": "LOW",
+      "confidence_stars": "\u2605\u2606\u2606",
+      "commence_time": "2026-12-01T00:10:00Z",
       "line_movement": {
         "home": {
           "direction": "none",
@@ -471,6 +191,151 @@
       },
       "fatigue": {
         "home": {
+          "status": "B2B",
+          "label": "Back-to-Back \u26a0\ufe0f",
+          "battery": 20,
+          "last_game": "Nov 29",
+          "days_rest": 1,
+          "games_last_4d": 2,
+          "travel_miles": 0,
+          "travel_desc": "",
+          "source": "ESPN Scoreboard API"
+        },
+        "away": {
+          "status": "B2B",
+          "label": "Back-to-Back \u26a0\ufe0f",
+          "battery": 20,
+          "last_game": "Nov 29",
+          "days_rest": 1,
+          "games_last_4d": 2,
+          "travel_miles": 1344,
+          "travel_desc": "1,344 mi road trip",
+          "source": "ESPN Scoreboard API"
+        }
+      },
+      "edge_factors": [
+        "\ud83d\udca4 DEN fatigued (B2B) \u2014 source: ESPN"
+      ],
+      "injury_notes": "Duncan Robinson (F); Jalen Duren (C); Cade Cunningham (G); Ebuka Okorie (G)",
+      "sharp": {
+        "away_t": null,
+        "home_t": null,
+        "source": null,
+        "sharp_signal": null,
+        "sharp_label": "Pending \u2014 check closer to tip-off",
+        "rlm": false
+      },
+      "form": {
+        "home": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        },
+        "away": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        }
+      },
+      "h2h": {
+        "total_meetings": 0,
+        "home_wins": 0,
+        "away_wins": 0,
+        "meetings": [],
+        "source": "\u2014"
+      },
+      "briefing": {
+        "trend": "DET on Back-to-Back \u26a0\ufe0f per ESPN schedule data. DEN on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
+        "matchup": "Both rosters appear healthy \u2014 clean line.",
+        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
+        "injury_notes": "Duncan Robinson (F); Jalen Duren (C); Cade Cunningham (G); Ebuka Okorie (G)"
+      },
+      "live": {
+        "status": "pre",
+        "status_detail": "Upcoming",
+        "period": 0,
+        "clock": "",
+        "home_score": 0,
+        "away_score": 0,
+        "spread_alert": null
+      },
+      "news": [
+        {
+          "title": "Blazers\u2019 Deni Avdija All-NBA Snub Again? Try Finding 15 Better Players",
+          "source": "Roundtable.io",
+          "link": "https://roundtable.io/sports/nba/trailblazers/opinion/blazers-deni-avdija-all-nba-snub-again-try-finding-15-better-players",
+          "published": "2026-11-29T07:07:49Z"
+        },
+        {
+          "title": "Hornets take on the Wizards on 7-game losing streak",
+          "source": "Yahoo Entertainment",
+          "link": "https://sports.yahoo.com/nba/articles/hornets-wizards-7-game-losing-070028578.html",
+          "published": "2026-11-29T07:00:28Z"
+        },
+        {
+          "title": "Oklahoma City faces Brooklyn, aims to end 4-game skid",
+          "source": "Yahoo Entertainment",
+          "link": "https://sports.yahoo.com/nba/articles/oklahoma-city-faces-brooklyn-aims-070019825.html",
+          "published": "2026-11-29T07:00:19Z"
+        }
+      ]
+    },
+    {
+      "game": "Oklahoma City Thunder @ Brooklyn Nets",
+      "home_team": "Brooklyn Nets",
+      "away_team": "Oklahoma City Thunder",
+      "home_abbr": "BKN",
+      "away_abbr": "OKC",
+      "home_ml": "+261",
+      "away_ml": "-324",
+      "home_ml_raw": 261,
+      "away_ml_raw": -324,
+      "home_prob": 26.6,
+      "away_prob": 73.4,
+      "spread": "BKN +8.5",
+      "favorite": "Oklahoma City Thunder",
+      "pick": "Oklahoma City Thunder",
+      "pick_abbr": "OKC",
+      "moneyline": "-324",
+      "win_probability": 73.4,
+      "confidence": "HIGH",
+      "confidence_stars": "\u2605\u2605\u2605",
+      "commence_time": "2026-12-01T00:40:00Z",
+      "line_movement": {
+        "home": {
+          "direction": "shorter",
+          "points_moved": 7,
+          "steam": false,
+          "label": "\ud83d\udfe2 +261 \u2190 +268",
+          "old_ml": "+268",
+          "new_ml": "+261"
+        },
+        "away": {
+          "direction": "longer",
+          "points_moved": 9,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM -324 \u2190 -333",
+          "old_ml": "-333",
+          "new_ml": "-324"
+        },
+        "pick": {
+          "direction": "longer",
+          "points_moved": 9,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM -324 \u2190 -333",
+          "old_ml": "-333",
+          "new_ml": "-324"
+        },
+        "snapshot_time": "November 30, 2026 at 03:09 AM UTC"
+      },
+      "fatigue": {
+        "home": {
           "status": "SOME_REST",
           "label": "1 day rest",
           "battery": 68,
@@ -494,7 +359,7 @@
         }
       },
       "edge_factors": [
-        "\ud83d\udcca 47.8pt probability edge"
+        "\ud83d\udd25 Sharp steam detected"
       ],
       "injury_notes": "Moritz Wagner (C); Nolan Traore (G); Jaylin Williams (F); Aday Mara (C)",
       "sharp": {
@@ -531,9 +396,9 @@
         "source": "\u2014"
       },
       "briefing": {
-        "trend": "Oklahoma City Thunder hold a 73.9% edge.",
+        "trend": "Oklahoma City Thunder hold a 73.4% edge.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
+        "steam": "Line steamed from -333 to -324 (9pt move) \u2014 heavy professional action on Oklahoma City Thunder.",
         "injury_notes": "Moritz Wagner (C); Nolan Traore (G); Jaylin Williams (F); Aday Mara (C)"
       },
       "live": {
@@ -547,10 +412,572 @@
       },
       "news": [
         {
-          "title": "G League bans Wizards rookie 5 games for punching ex-lottery pick Dillingham",
+          "title": "Blazers\u2019 Deni Avdija All-NBA Snub Again? Try Finding 15 Better Players",
+          "source": "Roundtable.io",
+          "link": "https://roundtable.io/sports/nba/trailblazers/opinion/blazers-deni-avdija-all-nba-snub-again-try-finding-15-better-players",
+          "published": "2026-11-29T07:07:49Z"
+        },
+        {
+          "title": "Hornets take on the Wizards on 7-game losing streak",
+          "source": "Yahoo Entertainment",
+          "link": "https://sports.yahoo.com/nba/articles/hornets-wizards-7-game-losing-070028578.html",
+          "published": "2026-11-29T07:00:28Z"
+        },
+        {
+          "title": "Oklahoma City faces Brooklyn, aims to end 4-game skid",
+          "source": "Yahoo Entertainment",
+          "link": "https://sports.yahoo.com/nba/articles/oklahoma-city-faces-brooklyn-aims-070019825.html",
+          "published": "2026-11-29T07:00:19Z"
+        }
+      ]
+    },
+    {
+      "game": "Los Angeles Lakers @ Houston Rockets",
+      "home_team": "Houston Rockets",
+      "away_team": "Los Angeles Lakers",
+      "home_abbr": "HOU",
+      "away_abbr": "LAL",
+      "home_ml": "-244",
+      "away_ml": "+201",
+      "home_ml_raw": -244,
+      "away_ml_raw": 201,
+      "home_prob": 68.1,
+      "away_prob": 31.9,
+      "spread": "HOU -6.5",
+      "favorite": "Houston Rockets",
+      "pick": "Houston Rockets",
+      "pick_abbr": "HOU",
+      "moneyline": "-244",
+      "win_probability": 68.1,
+      "confidence": "MEDIUM",
+      "confidence_stars": "\u2605\u2605\u2606",
+      "commence_time": "2026-12-01T00:40:00Z",
+      "line_movement": {
+        "home": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "away": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "pick": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "snapshot_time": "\u2014"
+      },
+      "fatigue": {
+        "home": {
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
+          "last_game": "Nov 28",
+          "days_rest": 2,
+          "games_last_4d": 1,
+          "travel_miles": 0,
+          "travel_desc": "",
+          "source": "ESPN Scoreboard API"
+        },
+        "away": {
+          "status": "B2B",
+          "label": "Back-to-Back \u26a0\ufe0f",
+          "battery": 20,
+          "last_game": "Nov 29",
+          "days_rest": 1,
+          "games_last_4d": 2,
+          "travel_miles": 1601,
+          "travel_desc": "1,601 mi road trip",
+          "source": "ESPN Scoreboard API"
+        }
+      },
+      "edge_factors": [
+        "\ud83d\udca4 LAL fatigued (B2B) \u2014 source: ESPN"
+      ],
+      "injury_notes": "Steven Adams (C)",
+      "sharp": {
+        "away_t": null,
+        "home_t": null,
+        "source": null,
+        "sharp_signal": null,
+        "sharp_label": "Pending \u2014 check closer to tip-off",
+        "rlm": false
+      },
+      "form": {
+        "home": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        },
+        "away": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        }
+      },
+      "h2h": {
+        "total_meetings": 0,
+        "home_wins": 0,
+        "away_wins": 0,
+        "meetings": [],
+        "source": "\u2014"
+      },
+      "briefing": {
+        "trend": "LAL on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
+        "matchup": "Both rosters appear healthy \u2014 clean line.",
+        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
+        "injury_notes": "Steven Adams (C)"
+      },
+      "live": {
+        "status": "pre",
+        "status_detail": "Upcoming",
+        "period": 0,
+        "clock": "",
+        "home_score": 0,
+        "away_score": 0,
+        "spread_alert": null
+      },
+      "news": [
+        {
+          "title": "The Lakers just got an important playoff lesson from the Spurs: Why co-stars matter",
           "source": "www.espn.com - NBA",
-          "link": "https://www.espn.com/nba/story/_/id/50627654/g-league-bans-wizards-rookie-felix-okpara-punching-rob-dillingham",
-          "published": "Sun, 29 Nov 2026 21:27:15 EST"
+          "link": "https://www.espn.com/nba/story/_/id/50619806/lakers-spurs-luka-wemby-playoff-lesson-mvp",
+          "published": "Sun, 29 Nov 2026 22:50:36 EST"
+        }
+      ]
+    },
+    {
+      "game": "Boston Celtics @ Dallas Mavericks",
+      "home_team": "Dallas Mavericks",
+      "away_team": "Boston Celtics",
+      "home_abbr": "DAL",
+      "away_abbr": "BOS",
+      "home_ml": "+132",
+      "away_ml": "-157",
+      "home_ml_raw": 132,
+      "away_ml_raw": -157,
+      "home_prob": 41.4,
+      "away_prob": 58.6,
+      "spread": "DAL +3.5",
+      "favorite": "Boston Celtics",
+      "pick": "Boston Celtics",
+      "pick_abbr": "BOS",
+      "moneyline": "-157",
+      "win_probability": 58.6,
+      "confidence": "MEDIUM",
+      "confidence_stars": "\u2605\u2605\u2606",
+      "commence_time": "2026-12-01T01:10:00Z",
+      "line_movement": {
+        "home": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "away": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "pick": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "snapshot_time": "\u2014"
+      },
+      "fatigue": {
+        "home": {
+          "status": "RESTED",
+          "label": "2 days rest \u2705",
+          "battery": 88,
+          "last_game": "Nov 27",
+          "days_rest": 3,
+          "games_last_4d": 1,
+          "travel_miles": 884,
+          "travel_desc": "884 mi road trip",
+          "source": "ESPN Scoreboard API"
+        },
+        "away": {
+          "status": "B2B",
+          "label": "Back-to-Back \u26a0\ufe0f",
+          "battery": 20,
+          "last_game": "Nov 29",
+          "days_rest": 1,
+          "games_last_4d": 2,
+          "travel_miles": 1762,
+          "travel_desc": "1,762 mi road trip",
+          "source": "ESPN Scoreboard API"
+        }
+      },
+      "edge_factors": [
+        "\ud83d\udcca 17.2pt probability edge"
+      ],
+      "injury_notes": "Daniel Gafford (F); Caleb Martin (F); Tobi Lawal (F); Dereck Lively II (C)",
+      "sharp": {
+        "away_t": null,
+        "home_t": null,
+        "source": null,
+        "sharp_signal": null,
+        "sharp_label": "Pending \u2014 check closer to tip-off",
+        "rlm": false
+      },
+      "form": {
+        "home": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        },
+        "away": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        }
+      },
+      "h2h": {
+        "total_meetings": 0,
+        "home_wins": 0,
+        "away_wins": 0,
+        "meetings": [],
+        "source": "\u2014"
+      },
+      "briefing": {
+        "trend": "BOS on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
+        "matchup": "Both rosters appear healthy \u2014 clean line.",
+        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
+        "injury_notes": "Daniel Gafford (F); Caleb Martin (F); Tobi Lawal (F); Dereck Lively II (C)"
+      },
+      "live": {
+        "status": "pre",
+        "status_detail": "Upcoming",
+        "period": 0,
+        "clock": "",
+        "home_score": 0,
+        "away_score": 0,
+        "spread_alert": null
+      },
+      "news": [
+        {
+          "title": "Blazers\u2019 Deni Avdija All-NBA Snub Again? Try Finding 15 Better Players",
+          "source": "Roundtable.io",
+          "link": "https://roundtable.io/sports/nba/trailblazers/opinion/blazers-deni-avdija-all-nba-snub-again-try-finding-15-better-players",
+          "published": "2026-11-29T07:07:49Z"
+        },
+        {
+          "title": "Hornets take on the Wizards on 7-game losing streak",
+          "source": "Yahoo Entertainment",
+          "link": "https://sports.yahoo.com/nba/articles/hornets-wizards-7-game-losing-070028578.html",
+          "published": "2026-11-29T07:00:28Z"
+        },
+        {
+          "title": "Oklahoma City faces Brooklyn, aims to end 4-game skid",
+          "source": "Yahoo Entertainment",
+          "link": "https://sports.yahoo.com/nba/articles/oklahoma-city-faces-brooklyn-aims-070019825.html",
+          "published": "2026-11-29T07:00:19Z"
+        }
+      ]
+    },
+    {
+      "game": "San Antonio Spurs @ Milwaukee Bucks",
+      "home_team": "Milwaukee Bucks",
+      "away_team": "San Antonio Spurs",
+      "home_abbr": "MIL",
+      "away_abbr": "SAS",
+      "home_ml": "+506",
+      "away_ml": "-710",
+      "home_ml_raw": 506,
+      "away_ml_raw": -710,
+      "home_prob": 15.8,
+      "away_prob": 84.2,
+      "spread": "MIL +13.5",
+      "favorite": "San Antonio Spurs",
+      "pick": "San Antonio Spurs",
+      "pick_abbr": "SAS",
+      "moneyline": "-710",
+      "win_probability": 84.2,
+      "confidence": "HIGH",
+      "confidence_stars": "\u2605\u2605\u2605",
+      "commence_time": "2026-12-01T01:10:00Z",
+      "line_movement": {
+        "home": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "away": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "pick": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "snapshot_time": "\u2014"
+      },
+      "fatigue": {
+        "home": {
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
+          "last_game": "Nov 28",
+          "days_rest": 2,
+          "games_last_4d": 2,
+          "travel_miles": 252,
+          "travel_desc": "252 mi road trip",
+          "source": "ESPN Scoreboard API"
+        },
+        "away": {
+          "status": "B2B",
+          "label": "Back-to-Back \u26a0\ufe0f",
+          "battery": 20,
+          "last_game": "Nov 29",
+          "days_rest": 1,
+          "games_last_4d": 2,
+          "travel_miles": 0,
+          "travel_desc": "",
+          "source": "ESPN Scoreboard API"
+        }
+      },
+      "edge_factors": [
+        "\ud83d\udcca 68.4pt probability edge"
+      ],
+      "injury_notes": "Myles Turner (C); Tobias Harris (F); Jayden Quaintance (F)",
+      "sharp": {
+        "away_t": null,
+        "home_t": null,
+        "source": null,
+        "sharp_signal": null,
+        "sharp_label": "Pending \u2014 check closer to tip-off",
+        "rlm": false
+      },
+      "form": {
+        "home": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        },
+        "away": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        }
+      },
+      "h2h": {
+        "total_meetings": 0,
+        "home_wins": 0,
+        "away_wins": 0,
+        "meetings": [],
+        "source": "\u2014"
+      },
+      "briefing": {
+        "trend": "SAS on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
+        "matchup": "Both rosters appear healthy \u2014 clean line.",
+        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
+        "injury_notes": "Myles Turner (C); Tobias Harris (F); Jayden Quaintance (F)"
+      },
+      "live": {
+        "status": "pre",
+        "status_detail": "Upcoming",
+        "period": 0,
+        "clock": "",
+        "home_score": 0,
+        "away_score": 0,
+        "spread_alert": null
+      },
+      "news": [
+        {
+          "title": "The Lakers just got an important playoff lesson from the Spurs: Why co-stars matter",
+          "source": "www.espn.com - NBA",
+          "link": "https://www.espn.com/nba/story/_/id/50619806/lakers-spurs-luka-wemby-playoff-lesson-mvp",
+          "published": "Sun, 29 Nov 2026 22:50:36 EST"
+        }
+      ]
+    },
+    {
+      "game": "New Orleans Pelicans @ Sacramento Kings",
+      "home_team": "Sacramento Kings",
+      "away_team": "New Orleans Pelicans",
+      "home_abbr": "SAC",
+      "away_abbr": "NOP",
+      "home_ml": "+112",
+      "away_ml": "-133",
+      "home_ml_raw": 112,
+      "away_ml_raw": -133,
+      "home_prob": 45.2,
+      "away_prob": 54.8,
+      "spread": "SAC +2.5",
+      "favorite": "New Orleans Pelicans",
+      "pick": "New Orleans Pelicans",
+      "pick_abbr": "NOP",
+      "moneyline": "-133",
+      "win_probability": 54.8,
+      "confidence": "LOW",
+      "confidence_stars": "\u2605\u2606\u2606",
+      "commence_time": "2026-12-01T03:10:00Z",
+      "line_movement": {
+        "home": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "away": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "pick": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "snapshot_time": "\u2014"
+      },
+      "fatigue": {
+        "home": {
+          "status": "B2B",
+          "label": "Back-to-Back \u26a0\ufe0f",
+          "battery": 20,
+          "last_game": "Nov 29",
+          "days_rest": 1,
+          "games_last_4d": 1,
+          "travel_miles": 0,
+          "travel_desc": "",
+          "source": "ESPN Scoreboard API"
+        },
+        "away": {
+          "status": "B2B",
+          "label": "Back-to-Back \u26a0\ufe0f",
+          "battery": 20,
+          "last_game": "Nov 29",
+          "days_rest": 1,
+          "games_last_4d": 2,
+          "travel_miles": 2060,
+          "travel_desc": "2,060 mi road trip",
+          "source": "ESPN Scoreboard API"
+        }
+      },
+      "edge_factors": [
+        "\ud83d\udca4 SAC fatigued (B2B) \u2014 source: ESPN"
+      ],
+      "injury_notes": "Zach LaVine (G); Maxime Raynaud (C); Ben Simmons (G); Zion Williamson (F)",
+      "sharp": {
+        "away_t": null,
+        "home_t": null,
+        "source": null,
+        "sharp_signal": null,
+        "sharp_label": "Pending \u2014 check closer to tip-off",
+        "rlm": false
+      },
+      "form": {
+        "home": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        },
+        "away": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        }
+      },
+      "h2h": {
+        "total_meetings": 0,
+        "home_wins": 0,
+        "away_wins": 0,
+        "meetings": [],
+        "source": "\u2014"
+      },
+      "briefing": {
+        "trend": "SAC on Back-to-Back \u26a0\ufe0f per ESPN schedule data. NOP on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
+        "matchup": "Both rosters appear healthy \u2014 clean line.",
+        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
+        "injury_notes": "Zach LaVine (G); Maxime Raynaud (C); Ben Simmons (G); Zion Williamson (F)"
+      },
+      "live": {
+        "status": "pre",
+        "status_detail": "Upcoming",
+        "period": 0,
+        "clock": "",
+        "home_score": 0,
+        "away_score": 0,
+        "spread_alert": null
+      },
+      "news": [
+        {
+          "title": "NBA Power Rankings: One player, coach or exec for whom each team is most thankful",
+          "source": "www.espn.com - NBA",
+          "link": "https://www.espn.com/nba/story/_/id/50583781/nba-power-rankings-one-player-coach-exec-thanksgiving",
+          "published": "Sat, 28 Nov 2026 01:02:32 EST"
+        },
+        {
+          "title": "NBA Rookie Rankings: Which stars are rising early in season?",
+          "source": "www.espn.com - NBA",
+          "link": "https://www.espn.com/nba/story/_/id/50544296/nba-rookie-rankings-early-stats",
+          "published": "Sat, 28 Nov 2026 01:02:32 EST"
         }
       ]
     },
@@ -600,7 +1027,7 @@
           "old_ml": "-113",
           "new_ml": "-113"
         },
-        "snapshot_time": "November 29, 2026 at 07:00 PM UTC"
+        "snapshot_time": "November 30, 2026 at 03:09 AM UTC"
       },
       "fatigue": {
         "home": {
@@ -680,22 +1107,22 @@
       },
       "news": [
         {
-          "title": "These 3 players can fix 3 key problems the Warriors have",
-          "source": "Golden State of Mind",
-          "link": "https://www.goldenstateofmind.com/warriors-analysis/113734/these-3-players-can-fix-3-key-problems-the-golden-state-warriors-have",
-          "published": "2026-11-29T03:00:00Z"
-        },
-        {
-          "title": "Nets Rookie Brown Posts Career-High 21 Points Against Raptors",
+          "title": "Blazers\u2019 Deni Avdija All-NBA Snub Again? Try Finding 15 Better Players",
           "source": "Roundtable.io",
-          "link": "https://roundtable.io/sports/nba/nets/players/nets-rookie-brown-posts-career-high-21-points-against-raptors",
-          "published": "2026-11-29T02:54:52Z"
+          "link": "https://roundtable.io/sports/nba/trailblazers/opinion/blazers-deni-avdija-all-nba-snub-again-try-finding-15-better-players",
+          "published": "2026-11-29T07:07:49Z"
         },
         {
-          "title": "Cavs Rule Out Evan Mobley For Heat Rematch Without Star Big",
-          "source": "Sportswiremiami.com",
-          "link": "https://sportswiremiami.com/cavs-rule-out-evan-mobley-for-heat-rematch-without-star-big/",
-          "published": "2026-11-29T02:51:00Z"
+          "title": "Hornets take on the Wizards on 7-game losing streak",
+          "source": "Yahoo Entertainment",
+          "link": "https://sports.yahoo.com/nba/articles/hornets-wizards-7-game-losing-070028578.html",
+          "published": "2026-11-29T07:00:28Z"
+        },
+        {
+          "title": "Oklahoma City faces Brooklyn, aims to end 4-game skid",
+          "source": "Yahoo Entertainment",
+          "link": "https://sports.yahoo.com/nba/articles/oklahoma-city-faces-brooklyn-aims-070019825.html",
+          "published": "2026-11-29T07:00:19Z"
         }
       ]
     },
@@ -745,7 +1172,7 @@
           "old_ml": "-324",
           "new_ml": "-324"
         },
-        "snapshot_time": "November 29, 2026 at 07:00 PM UTC"
+        "snapshot_time": "November 30, 2026 at 03:09 AM UTC"
       },
       "fatigue": {
         "home": {
@@ -828,7 +1255,7 @@
           "title": "The Lakers just got an important playoff lesson from the Spurs: Why co-stars matter",
           "source": "www.espn.com - NBA",
           "link": "https://www.espn.com/nba/story/_/id/50619806/lakers-spurs-luka-wemby-playoff-lesson-mvp",
-          "published": "Sun, 29 Nov 2026 15:29:35 EST"
+          "published": "Sun, 29 Nov 2026 22:50:36 EST"
         }
       ]
     },
@@ -878,7 +1305,7 @@
           "old_ml": "-174",
           "new_ml": "-174"
         },
-        "snapshot_time": "November 29, 2026 at 07:00 PM UTC"
+        "snapshot_time": "November 30, 2026 at 03:09 AM UTC"
       },
       "fatigue": {
         "home": {
@@ -958,22 +1385,155 @@
       },
       "news": [
         {
-          "title": "These 3 players can fix 3 key problems the Warriors have",
-          "source": "Golden State of Mind",
-          "link": "https://www.goldenstateofmind.com/warriors-analysis/113734/these-3-players-can-fix-3-key-problems-the-golden-state-warriors-have",
-          "published": "2026-11-29T03:00:00Z"
-        },
-        {
-          "title": "Nets Rookie Brown Posts Career-High 21 Points Against Raptors",
+          "title": "Blazers\u2019 Deni Avdija All-NBA Snub Again? Try Finding 15 Better Players",
           "source": "Roundtable.io",
-          "link": "https://roundtable.io/sports/nba/nets/players/nets-rookie-brown-posts-career-high-21-points-against-raptors",
-          "published": "2026-11-29T02:54:52Z"
+          "link": "https://roundtable.io/sports/nba/trailblazers/opinion/blazers-deni-avdija-all-nba-snub-again-try-finding-15-better-players",
+          "published": "2026-11-29T07:07:49Z"
         },
         {
-          "title": "Cavs Rule Out Evan Mobley For Heat Rematch Without Star Big",
-          "source": "Sportswiremiami.com",
-          "link": "https://sportswiremiami.com/cavs-rule-out-evan-mobley-for-heat-rematch-without-star-big/",
-          "published": "2026-11-29T02:51:00Z"
+          "title": "Hornets take on the Wizards on 7-game losing streak",
+          "source": "Yahoo Entertainment",
+          "link": "https://sports.yahoo.com/nba/articles/hornets-wizards-7-game-losing-070028578.html",
+          "published": "2026-11-29T07:00:28Z"
+        },
+        {
+          "title": "Oklahoma City faces Brooklyn, aims to end 4-game skid",
+          "source": "Yahoo Entertainment",
+          "link": "https://sports.yahoo.com/nba/articles/oklahoma-city-faces-brooklyn-aims-070019825.html",
+          "published": "2026-11-29T07:00:19Z"
+        }
+      ]
+    },
+    {
+      "game": "Memphis Grizzlies @ Portland Trail Blazers",
+      "home_team": "Portland Trail Blazers",
+      "away_team": "Memphis Grizzlies",
+      "home_abbr": "POR",
+      "away_abbr": "MEM",
+      "home_ml": "-217",
+      "away_ml": "+180",
+      "home_ml_raw": -217,
+      "away_ml_raw": 180,
+      "home_prob": 65.7,
+      "away_prob": 34.3,
+      "spread": "POR -5.5",
+      "favorite": "Portland Trail Blazers",
+      "pick": "Portland Trail Blazers",
+      "pick_abbr": "POR",
+      "moneyline": "-217",
+      "win_probability": 65.7,
+      "confidence": "MEDIUM",
+      "confidence_stars": "\u2605\u2605\u2606",
+      "commence_time": "2026-12-06T03:10:00Z",
+      "line_movement": {
+        "home": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "away": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "pick": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "snapshot_time": "\u2014"
+      },
+      "fatigue": {
+        "home": {
+          "status": "B2B",
+          "label": "Back-to-Back \u26a0\ufe0f",
+          "battery": 20,
+          "last_game": "Nov 29",
+          "days_rest": 1,
+          "games_last_4d": 2,
+          "travel_miles": 0,
+          "travel_desc": "",
+          "source": "ESPN Scoreboard API"
+        },
+        "away": {
+          "status": "B2B",
+          "label": "Back-to-Back \u26a0\ufe0f",
+          "battery": 20,
+          "last_game": "Nov 29",
+          "days_rest": 1,
+          "games_last_4d": 2,
+          "travel_miles": 701,
+          "travel_desc": "701 mi road trip",
+          "source": "ESPN Scoreboard API"
+        }
+      },
+      "edge_factors": [
+        "\ud83d\udca4 MEM fatigued (B2B) \u2014 source: ESPN"
+      ],
+      "injury_notes": "Deni Avdija (F); Robert Williams III (C); Chris Youngblood (G); Yang Hansen (C)",
+      "sharp": {
+        "away_t": null,
+        "home_t": null,
+        "source": null,
+        "sharp_signal": null,
+        "sharp_label": "Pending \u2014 check closer to tip-off",
+        "rlm": false
+      },
+      "form": {
+        "home": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        },
+        "away": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        }
+      },
+      "h2h": {
+        "total_meetings": 0,
+        "home_wins": 0,
+        "away_wins": 0,
+        "meetings": [],
+        "source": "\u2014"
+      },
+      "briefing": {
+        "trend": "POR on Back-to-Back \u26a0\ufe0f per ESPN schedule data. MEM on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
+        "matchup": "Both rosters appear healthy \u2014 clean line.",
+        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
+        "injury_notes": "Deni Avdija (F); Robert Williams III (C); Chris Youngblood (G); Yang Hansen (C)"
+      },
+      "live": {
+        "status": "pre",
+        "status_detail": "Upcoming",
+        "period": 0,
+        "clock": "",
+        "home_score": 0,
+        "away_score": 0,
+        "spread_alert": null
+      },
+      "news": [
+        {
+          "title": "Morant returns with 24 points, 10 assists to key Blazers' rally",
+          "source": "www.espn.com - NBA",
+          "link": "https://www.espn.com/nba/story/_/id/50640607/ja-returns-24-points-10-assists-key-blazers-rally",
+          "published": "Mon, 30 Nov 2026 00:14:33 EST"
         }
       ]
     }
@@ -988,12 +1548,12 @@
       "profit": 191.35
     },
     "HIGH": {
-      "wins": 66,
+      "wins": 67,
       "losses": 15,
-      "total": 81,
-      "win_pct": 81.5,
-      "roi": -1.9,
-      "profit": -149.85
+      "total": 82,
+      "win_pct": 81.7,
+      "roi": -1.5,
+      "profit": -121.76
     },
     "LOW": {
       "wins": 33,
@@ -1004,20 +1564,20 @@
       "profit": 252.99
     },
     "overall_7d": {
-      "wins": 16,
-      "losses": 15,
+      "wins": 17,
+      "losses": 14,
       "total": 31,
-      "win_pct": 51.6,
-      "roi": -24.0,
-      "profit": -742.63
+      "win_pct": 54.8,
+      "roi": -19.8,
+      "profit": -614.54
     },
     "overall_30d": {
-      "wins": 133,
+      "wins": 132,
       "losses": 53,
-      "total": 186,
-      "win_pct": 71.5,
-      "roi": 3.3,
-      "profit": 620.7
+      "total": 185,
+      "win_pct": 71.4,
+      "roi": 2.7,
+      "profit": 506.64
     }
   }
 }
