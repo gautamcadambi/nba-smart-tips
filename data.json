@@ -1,1244 +1,84 @@
 {
-  "last_updated": "November 29, 2026 at 07:00 PM UTC",
-  "total_games": 14,
+  "last_updated": "November 30, 2026 at 03:09 AM UTC",
+  "total_games": 7,
   "games": [
-    {
-      "game": "Miami Heat @ Cleveland Cavaliers",
-      "home_team": "Cleveland Cavaliers",
-      "away_team": "Miami Heat",
-      "home_abbr": "CLE",
-      "away_abbr": "MIA",
-      "home_ml": "-117",
-      "away_ml": "-101",
-      "home_ml_raw": -117,
-      "away_ml_raw": -101,
-      "home_prob": 51.8,
-      "away_prob": 48.2,
-      "spread": "CLE -1.5",
-      "favorite": "Cleveland Cavaliers",
-      "pick": "Cleveland Cavaliers",
-      "pick_abbr": "CLE",
-      "moneyline": "-117",
-      "win_probability": 51.8,
-      "confidence": "LOW",
-      "confidence_stars": "\u2605\u2606\u2606",
-      "commence_time": "2026-11-29T20:40:00Z",
-      "line_movement": {
-        "home": {
-          "direction": "shorter",
-          "points_moved": 14,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -117 \u2190 -103",
-          "old_ml": "-103",
-          "new_ml": "-117"
-        },
-        "away": {
-          "direction": "longer",
-          "points_moved": 14,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -101 \u2190 -115",
-          "old_ml": "-115",
-          "new_ml": "-101"
-        },
-        "pick": {
-          "direction": "shorter",
-          "points_moved": 14,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -117 \u2190 -103",
-          "old_ml": "-103",
-          "new_ml": "-117"
-        },
-        "snapshot_time": "November 29, 2026 at 06:32 AM UTC"
-      },
-      "fatigue": {
-        "home": {
-          "status": "FRESH",
-          "label": "Well rested \u2705",
-          "battery": 100,
-          "last_game": "Nov 25",
-          "days_rest": 4,
-          "games_last_4d": 1,
-          "travel_miles": 404,
-          "travel_desc": "404 mi road trip",
-          "source": "ESPN Scoreboard API"
-        },
-        "away": {
-          "status": "SOME_REST",
-          "label": "1 day rest",
-          "battery": 68,
-          "last_game": "Nov 27",
-          "days_rest": 2,
-          "games_last_4d": 2,
-          "travel_miles": 1094,
-          "travel_desc": "1,094 mi road trip",
-          "source": "ESPN Scoreboard API"
-        }
-      },
-      "edge_factors": [
-        "\ud83d\udd25 Sharp steam detected"
-      ],
-      "injury_notes": "No key injuries.",
-      "sharp": {
-        "away_t": null,
-        "home_t": null,
-        "source": null,
-        "sharp_signal": null,
-        "sharp_label": "Pending \u2014 check closer to tip-off",
-        "rlm": false
-      },
-      "form": {
-        "home": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        },
-        "away": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        }
-      },
-      "h2h": {
-        "total_meetings": 0,
-        "home_wins": 0,
-        "away_wins": 0,
-        "meetings": [],
-        "source": "\u2014"
-      },
-      "briefing": {
-        "trend": "Cleveland Cavaliers hold a 51.8% edge.",
-        "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line steamed from -103 to -117 (14pt move) \u2014 heavy professional action on Cleveland Cavaliers.",
-        "injury_notes": "No key injuries."
-      },
-      "live": {
-        "status": "pre",
-        "status_detail": "Upcoming",
-        "period": 0,
-        "clock": "",
-        "home_score": 0,
-        "away_score": 0,
-        "spread_alert": null
-      },
-      "news": [
-        {
-          "title": "Knicks udpate Miles McBride\u2019s injury in concerning development",
-          "source": "Posting and Toasting",
-          "link": "https://www.postingandtoasting.com/knicks-injury-report/91728/knicks-udpate-miles-mcbrides-injury-in-concerning-development",
-          "published": "2026-11-28T18:58:45Z"
-        },
-        {
-          "title": "Are Jalen Smith, Noa Essengue playing tonight? Bulls vs. Pacers injury report",
-          "source": "ClutchPoints",
-          "link": "https://clutchpoints.com/nba/chicago-bulls/are-jalen-smith-noa-essengue-playing-tonight-bulls-vs-pacers-injury-report",
-          "published": "2026-11-28T18:55:06Z"
-        },
-        {
-          "title": "Who Phoenix Suns will play in added games from NBA Cup group results",
-          "source": "AZCentral",
-          "link": "https://www.azcentral.com/story/sports/nba/suns/2026/11/28/phoenix-suns-oklahoma-city-thunder-kevin-durant-houston-rockets-dillon-brooks-nba-cup-group-play/92692879007/",
-          "published": "2026-11-28T18:53:43Z"
-        }
-      ]
-    },
-    {
-      "game": "Boston Celtics @ San Antonio Spurs",
-      "home_team": "San Antonio Spurs",
-      "away_team": "Boston Celtics",
-      "home_abbr": "SAS",
-      "away_abbr": "BOS",
-      "home_ml": "-183",
-      "away_ml": "+154",
-      "home_ml_raw": -183,
-      "away_ml_raw": 154,
-      "home_prob": 62.2,
-      "away_prob": 37.8,
-      "spread": "SAS -4.5",
-      "favorite": "San Antonio Spurs",
-      "pick": "San Antonio Spurs",
-      "pick_abbr": "SAS",
-      "moneyline": "-183",
-      "win_probability": 62.2,
-      "confidence": "MEDIUM",
-      "confidence_stars": "\u2605\u2605\u2606",
-      "commence_time": "2026-11-29T21:10:00Z",
-      "line_movement": {
-        "home": {
-          "direction": "longer",
-          "points_moved": 8,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -183 \u2190 -191",
-          "old_ml": "-191",
-          "new_ml": "-183"
-        },
-        "away": {
-          "direction": "shorter",
-          "points_moved": 6,
-          "steam": false,
-          "label": "\ud83d\udfe2 +154 \u2190 +160",
-          "old_ml": "+160",
-          "new_ml": "+154"
-        },
-        "pick": {
-          "direction": "longer",
-          "points_moved": 8,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -183 \u2190 -191",
-          "old_ml": "-191",
-          "new_ml": "-183"
-        },
-        "snapshot_time": "November 29, 2026 at 06:32 AM UTC"
-      },
-      "fatigue": {
-        "home": {
-          "status": "SOME_REST",
-          "label": "1 day rest",
-          "battery": 68,
-          "last_game": "Nov 27",
-          "days_rest": 2,
-          "games_last_4d": 2,
-          "travel_miles": 1721,
-          "travel_desc": "1,721 mi road trip",
-          "source": "ESPN Scoreboard API"
-        },
-        "away": {
-          "status": "SOME_REST",
-          "label": "1 day rest",
-          "battery": 68,
-          "last_game": "Nov 27",
-          "days_rest": 2,
-          "games_last_4d": 1,
-          "travel_miles": 0,
-          "travel_desc": "",
-          "source": "ESPN Scoreboard API"
-        }
-      },
-      "edge_factors": [
-        "\ud83d\udd25 Sharp steam detected"
-      ],
-      "injury_notes": "No key injuries.",
-      "sharp": {
-        "away_t": null,
-        "home_t": null,
-        "source": null,
-        "sharp_signal": null,
-        "sharp_label": "Pending \u2014 check closer to tip-off",
-        "rlm": false
-      },
-      "form": {
-        "home": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        },
-        "away": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        }
-      },
-      "h2h": {
-        "total_meetings": 0,
-        "home_wins": 0,
-        "away_wins": 0,
-        "meetings": [],
-        "source": "\u2014"
-      },
-      "briefing": {
-        "trend": "San Antonio Spurs hold a 62.2% edge.",
-        "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line steamed from -191 to -183 (8pt move) \u2014 heavy professional action on San Antonio Spurs.",
-        "injury_notes": "No key injuries."
-      },
-      "live": {
-        "status": "pre",
-        "status_detail": "Upcoming",
-        "period": 0,
-        "clock": "",
-        "home_score": 0,
-        "away_score": 0,
-        "spread_alert": null
-      },
-      "news": [
-        {
-          "title": "Knicks udpate Miles McBride\u2019s injury in concerning development",
-          "source": "Posting and Toasting",
-          "link": "https://www.postingandtoasting.com/knicks-injury-report/91728/knicks-udpate-miles-mcbrides-injury-in-concerning-development",
-          "published": "2026-11-28T18:58:45Z"
-        },
-        {
-          "title": "Are Jalen Smith, Noa Essengue playing tonight? Bulls vs. Pacers injury report",
-          "source": "ClutchPoints",
-          "link": "https://clutchpoints.com/nba/chicago-bulls/are-jalen-smith-noa-essengue-playing-tonight-bulls-vs-pacers-injury-report",
-          "published": "2026-11-28T18:55:06Z"
-        },
-        {
-          "title": "Who Phoenix Suns will play in added games from NBA Cup group results",
-          "source": "AZCentral",
-          "link": "https://www.azcentral.com/story/sports/nba/suns/2026/11/28/phoenix-suns-oklahoma-city-thunder-kevin-durant-houston-rockets-dillon-brooks-nba-cup-group-play/92692879007/",
-          "published": "2026-11-28T18:53:43Z"
-        }
-      ]
-    },
-    {
-      "game": "Los Angeles Lakers @ Memphis Grizzlies",
-      "home_team": "Memphis Grizzlies",
-      "away_team": "Los Angeles Lakers",
-      "home_abbr": "MEM",
-      "away_abbr": "LAL",
-      "home_ml": "+169",
-      "away_ml": "-203",
-      "home_ml_raw": 169,
-      "away_ml_raw": -203,
-      "home_prob": 35.7,
-      "away_prob": 64.3,
-      "spread": "MEM +4.5",
-      "favorite": "Los Angeles Lakers",
-      "pick": "Los Angeles Lakers",
-      "pick_abbr": "LAL",
-      "moneyline": "-203",
-      "win_probability": 64.3,
-      "confidence": "MEDIUM",
-      "confidence_stars": "\u2605\u2605\u2606",
-      "commence_time": "2026-11-29T21:10:00Z",
-      "line_movement": {
-        "home": {
-          "direction": "longer",
-          "points_moved": 23,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM +169 \u2190 +146",
-          "old_ml": "+146",
-          "new_ml": "+169"
-        },
-        "away": {
-          "direction": "shorter",
-          "points_moved": 29,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -203 \u2190 -174",
-          "old_ml": "-174",
-          "new_ml": "-203"
-        },
-        "pick": {
-          "direction": "shorter",
-          "points_moved": 29,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -203 \u2190 -174",
-          "old_ml": "-174",
-          "new_ml": "-203"
-        },
-        "snapshot_time": "November 29, 2026 at 06:32 AM UTC"
-      },
-      "fatigue": {
-        "home": {
-          "status": "SOME_REST",
-          "label": "1 day rest",
-          "battery": 68,
-          "last_game": "Nov 27",
-          "days_rest": 2,
-          "games_last_4d": 2,
-          "travel_miles": 701,
-          "travel_desc": "701 mi road trip",
-          "source": "ESPN Scoreboard API"
-        },
-        "away": {
-          "status": "SOME_REST",
-          "label": "1 day rest",
-          "battery": 68,
-          "last_game": "Nov 27",
-          "days_rest": 2,
-          "games_last_4d": 1,
-          "travel_miles": 1206,
-          "travel_desc": "1,206 mi road trip",
-          "source": "ESPN Scoreboard API"
-        }
-      },
-      "edge_factors": [
-        "\ud83d\udd25 Sharp steam detected"
-      ],
-      "injury_notes": "No key injuries.",
-      "sharp": {
-        "away_t": null,
-        "home_t": null,
-        "source": null,
-        "sharp_signal": null,
-        "sharp_label": "Pending \u2014 check closer to tip-off",
-        "rlm": false
-      },
-      "form": {
-        "home": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        },
-        "away": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        }
-      },
-      "h2h": {
-        "total_meetings": 0,
-        "home_wins": 0,
-        "away_wins": 0,
-        "meetings": [],
-        "source": "\u2014"
-      },
-      "briefing": {
-        "trend": "Los Angeles Lakers hold a 64.3% edge.",
-        "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line steamed from -174 to -203 (29pt move) \u2014 heavy professional action on Los Angeles Lakers.",
-        "injury_notes": "No key injuries."
-      },
-      "live": {
-        "status": "pre",
-        "status_detail": "Upcoming",
-        "period": 0,
-        "clock": "",
-        "home_score": 0,
-        "away_score": 0,
-        "spread_alert": null
-      },
-      "news": [
-        {
-          "title": "Knicks udpate Miles McBride\u2019s injury in concerning development",
-          "source": "Posting and Toasting",
-          "link": "https://www.postingandtoasting.com/knicks-injury-report/91728/knicks-udpate-miles-mcbrides-injury-in-concerning-development",
-          "published": "2026-11-28T18:58:45Z"
-        },
-        {
-          "title": "Are Jalen Smith, Noa Essengue playing tonight? Bulls vs. Pacers injury report",
-          "source": "ClutchPoints",
-          "link": "https://clutchpoints.com/nba/chicago-bulls/are-jalen-smith-noa-essengue-playing-tonight-bulls-vs-pacers-injury-report",
-          "published": "2026-11-28T18:55:06Z"
-        },
-        {
-          "title": "Who Phoenix Suns will play in added games from NBA Cup group results",
-          "source": "AZCentral",
-          "link": "https://www.azcentral.com/story/sports/nba/suns/2026/11/28/phoenix-suns-oklahoma-city-thunder-kevin-durant-houston-rockets-dillon-brooks-nba-cup-group-play/92692879007/",
-          "published": "2026-11-28T18:53:43Z"
-        }
-      ]
-    },
-    {
-      "game": "Phoenix Suns @ Utah Jazz",
-      "home_team": "Utah Jazz",
-      "away_team": "Phoenix Suns",
-      "home_abbr": "UTA",
-      "away_abbr": "PHX",
-      "home_ml": "+155",
-      "away_ml": "-185",
-      "home_ml_raw": 155,
-      "away_ml_raw": -185,
-      "home_prob": 37.7,
-      "away_prob": 62.3,
-      "spread": "UTA +4.5",
-      "favorite": "Phoenix Suns",
-      "pick": "Phoenix Suns",
-      "pick_abbr": "PHX",
-      "moneyline": "-185",
-      "win_probability": 62.3,
-      "confidence": "MEDIUM",
-      "confidence_stars": "\u2605\u2605\u2606",
-      "commence_time": "2026-11-29T22:10:00Z",
-      "line_movement": {
-        "home": {
-          "direction": "shorter",
-          "points_moved": 16,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM +155 \u2190 +171",
-          "old_ml": "+171",
-          "new_ml": "+155"
-        },
-        "away": {
-          "direction": "longer",
-          "points_moved": 20,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -185 \u2190 -205",
-          "old_ml": "-205",
-          "new_ml": "-185"
-        },
-        "pick": {
-          "direction": "longer",
-          "points_moved": 20,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -185 \u2190 -205",
-          "old_ml": "-205",
-          "new_ml": "-185"
-        },
-        "snapshot_time": "November 29, 2026 at 06:32 AM UTC"
-      },
-      "fatigue": {
-        "home": {
-          "status": "FRESH",
-          "label": "Well rested \u2705",
-          "battery": 100,
-          "last_game": "\u2014",
-          "days_rest": 99,
-          "games_last_4d": 0,
-          "travel_miles": 0,
-          "travel_desc": "",
-          "source": "ESPN Scoreboard API"
-        },
-        "away": {
-          "status": "SOME_REST",
-          "label": "1 day rest",
-          "battery": 68,
-          "last_game": "Nov 27",
-          "days_rest": 2,
-          "games_last_4d": 2,
-          "travel_miles": 1015,
-          "travel_desc": "1,015 mi road trip",
-          "source": "ESPN Scoreboard API"
-        }
-      },
-      "edge_factors": [
-        "\ud83d\udd25 Sharp steam detected"
-      ],
-      "injury_notes": "No key injuries.",
-      "sharp": {
-        "away_t": null,
-        "home_t": null,
-        "source": null,
-        "sharp_signal": null,
-        "sharp_label": "Pending \u2014 check closer to tip-off",
-        "rlm": false
-      },
-      "form": {
-        "home": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        },
-        "away": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        }
-      },
-      "h2h": {
-        "total_meetings": 0,
-        "home_wins": 0,
-        "away_wins": 0,
-        "meetings": [],
-        "source": "\u2014"
-      },
-      "briefing": {
-        "trend": "Phoenix Suns hold a 62.3% edge.",
-        "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line steamed from -205 to -185 (20pt move) \u2014 heavy professional action on Phoenix Suns.",
-        "injury_notes": "No key injuries."
-      },
-      "live": {
-        "status": "pre",
-        "status_detail": "Upcoming",
-        "period": 0,
-        "clock": "",
-        "home_score": 0,
-        "away_score": 0,
-        "spread_alert": null
-      },
-      "news": [
-        {
-          "title": "Knicks udpate Miles McBride\u2019s injury in concerning development",
-          "source": "Posting and Toasting",
-          "link": "https://www.postingandtoasting.com/knicks-injury-report/91728/knicks-udpate-miles-mcbrides-injury-in-concerning-development",
-          "published": "2026-11-28T18:58:45Z"
-        },
-        {
-          "title": "Are Jalen Smith, Noa Essengue playing tonight? Bulls vs. Pacers injury report",
-          "source": "ClutchPoints",
-          "link": "https://clutchpoints.com/nba/chicago-bulls/are-jalen-smith-noa-essengue-playing-tonight-bulls-vs-pacers-injury-report",
-          "published": "2026-11-28T18:55:06Z"
-        },
-        {
-          "title": "Who Phoenix Suns will play in added games from NBA Cup group results",
-          "source": "AZCentral",
-          "link": "https://www.azcentral.com/story/sports/nba/suns/2026/11/28/phoenix-suns-oklahoma-city-thunder-kevin-durant-houston-rockets-dillon-brooks-nba-cup-group-play/92692879007/",
-          "published": "2026-11-28T18:53:43Z"
-        }
-      ]
-    },
-    {
-      "game": "Atlanta Hawks @ New York Knicks",
-      "home_team": "New York Knicks",
-      "away_team": "Atlanta Hawks",
-      "home_abbr": "NYK",
-      "away_abbr": "ATL",
-      "home_ml": "-204",
-      "away_ml": "+170",
-      "home_ml_raw": -204,
-      "away_ml_raw": 170,
-      "home_prob": 64.4,
-      "away_prob": 35.6,
-      "spread": "NYK -5.5",
-      "favorite": "New York Knicks",
-      "pick": "New York Knicks",
-      "pick_abbr": "NYK",
-      "moneyline": "-204",
-      "win_probability": 64.4,
-      "confidence": "MEDIUM",
-      "confidence_stars": "\u2605\u2605\u2606",
-      "commence_time": "2026-11-29T23:10:00Z",
-      "line_movement": {
-        "home": {
-          "direction": "longer",
-          "points_moved": 42,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -204 \u2190 -246",
-          "old_ml": "-246",
-          "new_ml": "-204"
-        },
-        "away": {
-          "direction": "shorter",
-          "points_moved": 33,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM +170 \u2190 +203",
-          "old_ml": "+203",
-          "new_ml": "+170"
-        },
-        "pick": {
-          "direction": "longer",
-          "points_moved": 42,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -204 \u2190 -246",
-          "old_ml": "-246",
-          "new_ml": "-204"
-        },
-        "snapshot_time": "November 29, 2026 at 06:32 AM UTC"
-      },
-      "fatigue": {
-        "home": {
-          "status": "SOME_REST",
-          "label": "1 day rest",
-          "battery": 68,
-          "last_game": "Nov 27",
-          "days_rest": 2,
-          "games_last_4d": 2,
-          "travel_miles": 0,
-          "travel_desc": "",
-          "source": "ESPN Scoreboard API"
-        },
-        "away": {
-          "status": "SOME_REST",
-          "label": "1 day rest",
-          "battery": 68,
-          "last_game": "Nov 27",
-          "days_rest": 2,
-          "games_last_4d": 1,
-          "travel_miles": 936,
-          "travel_desc": "936 mi road trip",
-          "source": "ESPN Scoreboard API"
-        }
-      },
-      "edge_factors": [
-        "\ud83d\udd25 Sharp steam detected"
-      ],
-      "injury_notes": "No key injuries.",
-      "sharp": {
-        "away_t": null,
-        "home_t": null,
-        "source": null,
-        "sharp_signal": null,
-        "sharp_label": "Pending \u2014 check closer to tip-off",
-        "rlm": false
-      },
-      "form": {
-        "home": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        },
-        "away": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        }
-      },
-      "h2h": {
-        "total_meetings": 0,
-        "home_wins": 0,
-        "away_wins": 0,
-        "meetings": [],
-        "source": "\u2014"
-      },
-      "briefing": {
-        "trend": "New York Knicks hold a 64.4% edge.",
-        "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line steamed from -246 to -204 (42pt move) \u2014 heavy professional action on New York Knicks.",
-        "injury_notes": "No key injuries."
-      },
-      "live": {
-        "status": "pre",
-        "status_detail": "Upcoming",
-        "period": 0,
-        "clock": "",
-        "home_score": 0,
-        "away_score": 0,
-        "spread_alert": null
-      },
-      "news": [
-        {
-          "title": "Knicks udpate Miles McBride\u2019s injury in concerning development",
-          "source": "Posting and Toasting",
-          "link": "https://www.postingandtoasting.com/knicks-injury-report/91728/knicks-udpate-miles-mcbrides-injury-in-concerning-development",
-          "published": "2026-11-28T18:58:45Z"
-        },
-        {
-          "title": "Are Jalen Smith, Noa Essengue playing tonight? Bulls vs. Pacers injury report",
-          "source": "ClutchPoints",
-          "link": "https://clutchpoints.com/nba/chicago-bulls/are-jalen-smith-noa-essengue-playing-tonight-bulls-vs-pacers-injury-report",
-          "published": "2026-11-28T18:55:06Z"
-        },
-        {
-          "title": "Who Phoenix Suns will play in added games from NBA Cup group results",
-          "source": "AZCentral",
-          "link": "https://www.azcentral.com/story/sports/nba/suns/2026/11/28/phoenix-suns-oklahoma-city-thunder-kevin-durant-houston-rockets-dillon-brooks-nba-cup-group-play/92692879007/",
-          "published": "2026-11-28T18:53:43Z"
-        }
-      ]
-    },
-    {
-      "game": "Denver Nuggets @ Toronto Raptors",
-      "home_team": "Toronto Raptors",
-      "away_team": "Denver Nuggets",
-      "home_abbr": "TOR",
-      "away_abbr": "DEN",
-      "home_ml": "+125",
-      "away_ml": "-148",
-      "home_ml_raw": 125,
-      "away_ml_raw": -148,
-      "home_prob": 42.7,
-      "away_prob": 57.3,
-      "spread": "TOR +2.5",
-      "favorite": "Denver Nuggets",
-      "pick": "Denver Nuggets",
-      "pick_abbr": "DEN",
-      "moneyline": "-148",
-      "win_probability": 57.3,
-      "confidence": "LOW",
-      "confidence_stars": "\u2605\u2606\u2606",
-      "commence_time": "2026-11-29T23:10:00Z",
-      "line_movement": {
-        "home": {
-          "direction": "shorter",
-          "points_moved": 17,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM +125 \u2190 +142",
-          "old_ml": "+142",
-          "new_ml": "+125"
-        },
-        "away": {
-          "direction": "longer",
-          "points_moved": 21,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -148 \u2190 -169",
-          "old_ml": "-169",
-          "new_ml": "-148"
-        },
-        "pick": {
-          "direction": "longer",
-          "points_moved": 21,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -148 \u2190 -169",
-          "old_ml": "-169",
-          "new_ml": "-148"
-        },
-        "snapshot_time": "November 29, 2026 at 06:32 AM UTC"
-      },
-      "fatigue": {
-        "home": {
-          "status": "SOME_REST",
-          "label": "1 day rest",
-          "battery": 68,
-          "last_game": "Nov 27",
-          "days_rest": 2,
-          "games_last_4d": 1,
-          "travel_miles": 0,
-          "travel_desc": "",
-          "source": "ESPN Scoreboard API"
-        },
-        "away": {
-          "status": "SOME_REST",
-          "label": "1 day rest",
-          "battery": 68,
-          "last_game": "Nov 27",
-          "days_rest": 2,
-          "games_last_4d": 1,
-          "travel_miles": 0,
-          "travel_desc": "",
-          "source": "ESPN Scoreboard API"
-        }
-      },
-      "edge_factors": [
-        "\ud83d\udd25 Sharp steam detected"
-      ],
-      "injury_notes": "No key injuries.",
-      "sharp": {
-        "away_t": null,
-        "home_t": null,
-        "source": null,
-        "sharp_signal": null,
-        "sharp_label": "Pending \u2014 check closer to tip-off",
-        "rlm": false
-      },
-      "form": {
-        "home": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        },
-        "away": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        }
-      },
-      "h2h": {
-        "total_meetings": 0,
-        "home_wins": 0,
-        "away_wins": 0,
-        "meetings": [],
-        "source": "\u2014"
-      },
-      "briefing": {
-        "trend": "Denver Nuggets hold a 57.3% edge.",
-        "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line steamed from -169 to -148 (21pt move) \u2014 heavy professional action on Denver Nuggets.",
-        "injury_notes": "No key injuries."
-      },
-      "live": {
-        "status": "pre",
-        "status_detail": "Upcoming",
-        "period": 0,
-        "clock": "",
-        "home_score": 0,
-        "away_score": 0,
-        "spread_alert": null
-      },
-      "news": [
-        {
-          "title": "Knicks udpate Miles McBride\u2019s injury in concerning development",
-          "source": "Posting and Toasting",
-          "link": "https://www.postingandtoasting.com/knicks-injury-report/91728/knicks-udpate-miles-mcbrides-injury-in-concerning-development",
-          "published": "2026-11-28T18:58:45Z"
-        },
-        {
-          "title": "Are Jalen Smith, Noa Essengue playing tonight? Bulls vs. Pacers injury report",
-          "source": "ClutchPoints",
-          "link": "https://clutchpoints.com/nba/chicago-bulls/are-jalen-smith-noa-essengue-playing-tonight-bulls-vs-pacers-injury-report",
-          "published": "2026-11-28T18:55:06Z"
-        },
-        {
-          "title": "Who Phoenix Suns will play in added games from NBA Cup group results",
-          "source": "AZCentral",
-          "link": "https://www.azcentral.com/story/sports/nba/suns/2026/11/28/phoenix-suns-oklahoma-city-thunder-kevin-durant-houston-rockets-dillon-brooks-nba-cup-group-play/92692879007/",
-          "published": "2026-11-28T18:53:43Z"
-        }
-      ]
-    },
-    {
-      "game": "Orlando Magic @ Detroit Pistons",
-      "home_team": "Detroit Pistons",
-      "away_team": "Orlando Magic",
-      "home_abbr": "DET",
-      "away_abbr": "ORL",
-      "home_ml": "-185",
-      "away_ml": "+155",
-      "home_ml_raw": -185,
-      "away_ml_raw": 155,
-      "home_prob": 62.3,
-      "away_prob": 37.7,
-      "spread": "DET -4.5",
-      "favorite": "Detroit Pistons",
-      "pick": "Detroit Pistons",
-      "pick_abbr": "DET",
-      "moneyline": "-185",
-      "win_probability": 62.3,
-      "confidence": "MEDIUM",
-      "confidence_stars": "\u2605\u2605\u2606",
-      "commence_time": "2026-11-29T23:10:00Z",
-      "line_movement": {
-        "home": {
-          "direction": "longer",
-          "points_moved": 12,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -185 \u2190 -197",
-          "old_ml": "-197",
-          "new_ml": "-185"
-        },
-        "away": {
-          "direction": "shorter",
-          "points_moved": 9,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM +155 \u2190 +164",
-          "old_ml": "+164",
-          "new_ml": "+155"
-        },
-        "pick": {
-          "direction": "longer",
-          "points_moved": 12,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -185 \u2190 -197",
-          "old_ml": "-197",
-          "new_ml": "-185"
-        },
-        "snapshot_time": "November 29, 2026 at 06:32 AM UTC"
-      },
-      "fatigue": {
-        "home": {
-          "status": "SOME_REST",
-          "label": "1 day rest",
-          "battery": 68,
-          "last_game": "Nov 27",
-          "days_rest": 2,
-          "games_last_4d": 1,
-          "travel_miles": 0,
-          "travel_desc": "",
-          "source": "ESPN Scoreboard API"
-        },
-        "away": {
-          "status": "B2B",
-          "label": "Back-to-Back \u26a0\ufe0f",
-          "battery": 20,
-          "last_game": "Nov 28",
-          "days_rest": 1,
-          "games_last_4d": 1,
-          "travel_miles": 758,
-          "travel_desc": "758 mi road trip",
-          "source": "ESPN Scoreboard API"
-        }
-      },
-      "edge_factors": [
-        "\ud83d\udd25 Sharp steam detected",
-        "\ud83d\udca4 ORL fatigued (B2B) \u2014 source: ESPN"
-      ],
-      "injury_notes": "No key injuries.",
-      "sharp": {
-        "away_t": null,
-        "home_t": null,
-        "source": null,
-        "sharp_signal": null,
-        "sharp_label": "Pending \u2014 check closer to tip-off",
-        "rlm": false
-      },
-      "form": {
-        "home": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        },
-        "away": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        }
-      },
-      "h2h": {
-        "total_meetings": 0,
-        "home_wins": 0,
-        "away_wins": 0,
-        "meetings": [],
-        "source": "\u2014"
-      },
-      "briefing": {
-        "trend": "ORL on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
-        "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line steamed from -197 to -185 (12pt move) \u2014 heavy professional action on Detroit Pistons.",
-        "injury_notes": "No key injuries."
-      },
-      "live": {
-        "status": "pre",
-        "status_detail": "Upcoming",
-        "period": 0,
-        "clock": "",
-        "home_score": 0,
-        "away_score": 0,
-        "spread_alert": null
-      },
-      "news": [
-        {
-          "title": "Knicks udpate Miles McBride\u2019s injury in concerning development",
-          "source": "Posting and Toasting",
-          "link": "https://www.postingandtoasting.com/knicks-injury-report/91728/knicks-udpate-miles-mcbrides-injury-in-concerning-development",
-          "published": "2026-11-28T18:58:45Z"
-        },
-        {
-          "title": "Are Jalen Smith, Noa Essengue playing tonight? Bulls vs. Pacers injury report",
-          "source": "ClutchPoints",
-          "link": "https://clutchpoints.com/nba/chicago-bulls/are-jalen-smith-noa-essengue-playing-tonight-bulls-vs-pacers-injury-report",
-          "published": "2026-11-28T18:55:06Z"
-        },
-        {
-          "title": "Who Phoenix Suns will play in added games from NBA Cup group results",
-          "source": "AZCentral",
-          "link": "https://www.azcentral.com/story/sports/nba/suns/2026/11/28/phoenix-suns-oklahoma-city-thunder-kevin-durant-houston-rockets-dillon-brooks-nba-cup-group-play/92692879007/",
-          "published": "2026-11-28T18:53:43Z"
-        }
-      ]
-    },
-    {
-      "game": "New Orleans Pelicans @ Portland Trail Blazers",
-      "home_team": "Portland Trail Blazers",
-      "away_team": "New Orleans Pelicans",
-      "home_abbr": "POR",
-      "away_abbr": "NOP",
-      "home_ml": "-423",
-      "away_ml": "+331",
-      "home_ml_raw": -423,
-      "away_ml_raw": 331,
-      "home_prob": 77.7,
-      "away_prob": 22.3,
-      "spread": "POR -10.5",
-      "favorite": "Portland Trail Blazers",
-      "pick": "Portland Trail Blazers",
-      "pick_abbr": "POR",
-      "moneyline": "-423",
-      "win_probability": 77.7,
-      "confidence": "HIGH",
-      "confidence_stars": "\u2605\u2605\u2605",
-      "commence_time": "2026-11-29T23:10:00Z",
-      "line_movement": {
-        "home": {
-          "direction": "longer",
-          "points_moved": 29,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -423 \u2190 -452",
-          "old_ml": "-452",
-          "new_ml": "-423"
-        },
-        "away": {
-          "direction": "shorter",
-          "points_moved": 20,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM +331 \u2190 +351",
-          "old_ml": "+351",
-          "new_ml": "+331"
-        },
-        "pick": {
-          "direction": "longer",
-          "points_moved": 29,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -423 \u2190 -452",
-          "old_ml": "-452",
-          "new_ml": "-423"
-        },
-        "snapshot_time": "November 29, 2026 at 06:32 AM UTC"
-      },
-      "fatigue": {
-        "home": {
-          "status": "SOME_REST",
-          "label": "1 day rest",
-          "battery": 68,
-          "last_game": "Nov 27",
-          "days_rest": 2,
-          "games_last_4d": 2,
-          "travel_miles": 0,
-          "travel_desc": "",
-          "source": "ESPN Scoreboard API"
-        },
-        "away": {
-          "status": "SOME_REST",
-          "label": "1 day rest",
-          "battery": 68,
-          "last_game": "Nov 27",
-          "days_rest": 2,
-          "games_last_4d": 1,
-          "travel_miles": 1670,
-          "travel_desc": "1,670 mi road trip",
-          "source": "ESPN Scoreboard API"
-        }
-      },
-      "edge_factors": [
-        "\ud83d\udd25 Sharp steam detected"
-      ],
-      "injury_notes": "No key injuries.",
-      "sharp": {
-        "away_t": null,
-        "home_t": null,
-        "source": null,
-        "sharp_signal": null,
-        "sharp_label": "Pending \u2014 check closer to tip-off",
-        "rlm": false
-      },
-      "form": {
-        "home": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        },
-        "away": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        }
-      },
-      "h2h": {
-        "total_meetings": 0,
-        "home_wins": 0,
-        "away_wins": 0,
-        "meetings": [],
-        "source": "\u2014"
-      },
-      "briefing": {
-        "trend": "Portland Trail Blazers hold a 77.7% edge.",
-        "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line steamed from -452 to -423 (29pt move) \u2014 heavy professional action on Portland Trail Blazers.",
-        "injury_notes": "No key injuries."
-      },
-      "live": {
-        "status": "pre",
-        "status_detail": "Upcoming",
-        "period": 0,
-        "clock": "",
-        "home_score": 0,
-        "away_score": 0,
-        "spread_alert": null
-      },
-      "news": [
-        {
-          "title": "Knicks udpate Miles McBride\u2019s injury in concerning development",
-          "source": "Posting and Toasting",
-          "link": "https://www.postingandtoasting.com/knicks-injury-report/91728/knicks-udpate-miles-mcbrides-injury-in-concerning-development",
-          "published": "2026-11-28T18:58:45Z"
-        },
-        {
-          "title": "Are Jalen Smith, Noa Essengue playing tonight? Bulls vs. Pacers injury report",
-          "source": "ClutchPoints",
-          "link": "https://clutchpoints.com/nba/chicago-bulls/are-jalen-smith-noa-essengue-playing-tonight-bulls-vs-pacers-injury-report",
-          "published": "2026-11-28T18:55:06Z"
-        },
-        {
-          "title": "Who Phoenix Suns will play in added games from NBA Cup group results",
-          "source": "AZCentral",
-          "link": "https://www.azcentral.com/story/sports/nba/suns/2026/11/28/phoenix-suns-oklahoma-city-thunder-kevin-durant-houston-rockets-dillon-brooks-nba-cup-group-play/92692879007/",
-          "published": "2026-11-28T18:53:43Z"
-        }
-      ]
-    },
     {
       "game": "Los Angeles Clippers @ Golden State Warriors",
       "home_team": "Golden State Warriors",
       "away_team": "Los Angeles Clippers",
       "home_abbr": "GSW",
       "away_abbr": "LAC",
-      "home_ml": "-148",
-      "away_ml": "+125",
-      "home_ml_raw": -148,
-      "away_ml_raw": 125,
-      "home_prob": 57.3,
-      "away_prob": 42.7,
-      "spread": "GSW -2.5",
-      "favorite": "Golden State Warriors",
-      "pick": "Golden State Warriors",
-      "pick_abbr": "GSW",
-      "moneyline": "-148",
-      "win_probability": 57.3,
+      "home_ml": "-105",
+      "away_ml": "-125",
+      "home_ml_raw": -105,
+      "away_ml_raw": -125,
+      "home_prob": 48.0,
+      "away_prob": 52.0,
+      "spread": "GSW +1.5",
+      "favorite": "Los Angeles Clippers",
+      "pick": "Los Angeles Clippers",
+      "pick_abbr": "LAC",
+      "moneyline": "-125",
+      "win_probability": 52.0,
       "confidence": "LOW",
       "confidence_stars": "\u2605\u2606\u2606",
-      "commence_time": "2026-11-30T01:40:00Z",
+      "commence_time": "2026-11-30T01:41:00Z",
       "line_movement": {
         "home": {
           "direction": "longer",
-          "points_moved": 7,
-          "steam": false,
-          "label": "\ud83d\udd34 -148 \u2190 -155",
-          "old_ml": "-155",
-          "new_ml": "-148"
+          "points_moved": 43,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM -105 \u2190 -148",
+          "old_ml": "-148",
+          "new_ml": "-105"
         },
         "away": {
           "direction": "shorter",
-          "points_moved": 5,
-          "steam": false,
-          "label": "\ud83d\udfe2 +125 \u2190 +130",
-          "old_ml": "+130",
-          "new_ml": "+125"
+          "points_moved": 250,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM -125 \u2190 +125",
+          "old_ml": "+125",
+          "new_ml": "-125"
         },
         "pick": {
-          "direction": "longer",
-          "points_moved": 7,
-          "steam": false,
-          "label": "\ud83d\udd34 -148 \u2190 -155",
-          "old_ml": "-155",
-          "new_ml": "-148"
+          "direction": "shorter",
+          "points_moved": 250,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM -125 \u2190 +125",
+          "old_ml": "+125",
+          "new_ml": "-125"
         },
-        "snapshot_time": "November 29, 2026 at 06:32 AM UTC"
+        "snapshot_time": "November 29, 2026 at 07:00 PM UTC"
       },
       "fatigue": {
         "home": {
-          "status": "SOME_REST",
-          "label": "1 day rest",
-          "battery": 68,
-          "last_game": "Nov 27",
-          "days_rest": 2,
+          "status": "B2B",
+          "label": "Back-to-Back \u26a0\ufe0f",
+          "battery": 20,
+          "last_game": "Nov 29",
+          "days_rest": 1,
           "games_last_4d": 2,
           "travel_miles": 537,
           "travel_desc": "537 mi road trip",
           "source": "ESPN Scoreboard API"
         },
         "away": {
-          "status": "SOME_REST",
-          "label": "1 day rest",
-          "battery": 68,
-          "last_game": "Nov 27",
-          "days_rest": 2,
+          "status": "B2B",
+          "label": "Back-to-Back \u26a0\ufe0f",
+          "battery": 20,
+          "last_game": "Nov 29",
+          "days_rest": 1,
           "games_last_4d": 2,
-          "travel_miles": 1601,
-          "travel_desc": "1,601 mi road trip",
+          "travel_miles": 346,
+          "travel_desc": "346 mi road trip",
           "source": "ESPN Scoreboard API"
         }
       },
       "edge_factors": [
-        "\ud83d\udcca 14.6pt probability edge"
+        "\ud83d\udd25 Sharp steam detected",
+        "\ud83d\udca4 GSW fatigued (B2B) \u2014 source: ESPN"
       ],
-      "injury_notes": "No key injuries.",
+      "injury_notes": "Stephen Curry (G); Kristaps Porzingis (C); Moses Moody (G); Jimmy Butler III (F)",
       "sharp": {
         "away_t": null,
         "home_t": null,
@@ -1273,10 +113,10 @@
         "source": "\u2014"
       },
       "briefing": {
-        "trend": "Golden State Warriors hold a 57.3% edge.",
+        "trend": "GSW on Back-to-Back \u26a0\ufe0f per ESPN schedule data. LAC on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line moved -155\u2192-148 (7pts). Pending \u2014 check closer to tip-off",
-        "injury_notes": "No key injuries."
+        "steam": "Line steamed from +125 to -125 (250pt move) \u2014 heavy professional action on Los Angeles Clippers.",
+        "injury_notes": "Stephen Curry (G); Kristaps Porzingis (C); Moses Moody (G); Jimmy Butler III (F)"
       },
       "live": {
         "status": "pre",
@@ -1289,22 +129,10 @@
       },
       "news": [
         {
-          "title": "Knicks udpate Miles McBride\u2019s injury in concerning development",
-          "source": "Posting and Toasting",
-          "link": "https://www.postingandtoasting.com/knicks-injury-report/91728/knicks-udpate-miles-mcbrides-injury-in-concerning-development",
-          "published": "2026-11-28T18:58:45Z"
-        },
-        {
-          "title": "Are Jalen Smith, Noa Essengue playing tonight? Bulls vs. Pacers injury report",
-          "source": "ClutchPoints",
-          "link": "https://clutchpoints.com/nba/chicago-bulls/are-jalen-smith-noa-essengue-playing-tonight-bulls-vs-pacers-injury-report",
-          "published": "2026-11-28T18:55:06Z"
-        },
-        {
-          "title": "Who Phoenix Suns will play in added games from NBA Cup group results",
-          "source": "AZCentral",
-          "link": "https://www.azcentral.com/story/sports/nba/suns/2026/11/28/phoenix-suns-oklahoma-city-thunder-kevin-durant-houston-rockets-dillon-brooks-nba-cup-group-play/92692879007/",
-          "published": "2026-11-28T18:53:43Z"
+          "title": "Warriors' Curry targeting Dec. 7 return, wants oblique feeling 'bulletproof'",
+          "source": "www.espn.com - NBA",
+          "link": "https://www.espn.com/nba/story/_/id/50640635/warriors-stephen-curry-targeting-december-7-return-oblique-injury-vs-pelicans",
+          "published": "Sun, 29 Nov 2026 21:27:15 EST"
         }
       ]
     },
@@ -1314,76 +142,77 @@
       "away_team": "Minnesota Timberwolves",
       "home_abbr": "SAC",
       "away_abbr": "MIN",
-      "home_ml": "+286",
-      "away_ml": "-359",
-      "home_ml_raw": 286,
-      "away_ml_raw": -359,
-      "home_prob": 24.9,
-      "away_prob": 75.1,
-      "spread": "SAC +8.5",
+      "home_ml": "+650",
+      "away_ml": "-1100",
+      "home_ml_raw": 650,
+      "away_ml_raw": -1100,
+      "home_prob": 12.7,
+      "away_prob": 87.3,
+      "spread": "SAC +15.5",
       "favorite": "Minnesota Timberwolves",
       "pick": "Minnesota Timberwolves",
       "pick_abbr": "MIN",
-      "moneyline": "-359",
-      "win_probability": 75.1,
+      "moneyline": "-1100",
+      "win_probability": 87.3,
       "confidence": "HIGH",
       "confidence_stars": "\u2605\u2605\u2605",
-      "commence_time": "2026-11-30T02:10:00Z",
+      "commence_time": "2026-11-30T02:11:00Z",
       "line_movement": {
         "home": {
           "direction": "longer",
-          "points_moved": 25,
+          "points_moved": 364,
           "steam": true,
-          "label": "\ud83d\udd25 STEAM +286 \u2190 +261",
-          "old_ml": "+261",
-          "new_ml": "+286"
+          "label": "\ud83d\udd25 STEAM +650 \u2190 +286",
+          "old_ml": "+286",
+          "new_ml": "+650"
         },
         "away": {
           "direction": "shorter",
-          "points_moved": 35,
+          "points_moved": 741,
           "steam": true,
-          "label": "\ud83d\udd25 STEAM -359 \u2190 -324",
-          "old_ml": "-324",
-          "new_ml": "-359"
+          "label": "\ud83d\udd25 STEAM -1100 \u2190 -359",
+          "old_ml": "-359",
+          "new_ml": "-1100"
         },
         "pick": {
           "direction": "shorter",
-          "points_moved": 35,
+          "points_moved": 741,
           "steam": true,
-          "label": "\ud83d\udd25 STEAM -359 \u2190 -324",
-          "old_ml": "-324",
-          "new_ml": "-359"
+          "label": "\ud83d\udd25 STEAM -1100 \u2190 -359",
+          "old_ml": "-359",
+          "new_ml": "-1100"
         },
-        "snapshot_time": "November 29, 2026 at 06:32 AM UTC"
+        "snapshot_time": "November 29, 2026 at 07:00 PM UTC"
       },
       "fatigue": {
         "home": {
-          "status": "FRESH",
-          "label": "Well rested \u2705",
-          "battery": 100,
-          "last_game": "Nov 25",
-          "days_rest": 4,
+          "status": "B2B",
+          "label": "Back-to-Back \u26a0\ufe0f",
+          "battery": 20,
+          "last_game": "Nov 29",
+          "days_rest": 1,
           "games_last_4d": 1,
-          "travel_miles": 74,
-          "travel_desc": "74 mi road trip",
+          "travel_miles": 0,
+          "travel_desc": "",
           "source": "ESPN Scoreboard API"
         },
         "away": {
-          "status": "SOME_REST",
-          "label": "1 day rest",
-          "battery": 68,
-          "last_game": "Nov 27",
-          "days_rest": 2,
+          "status": "B2B",
+          "label": "Back-to-Back \u26a0\ufe0f",
+          "battery": 20,
+          "last_game": "Nov 29",
+          "days_rest": 1,
           "games_last_4d": 2,
-          "travel_miles": 694,
-          "travel_desc": "694 mi road trip",
+          "travel_miles": 1511,
+          "travel_desc": "1,511 mi road trip",
           "source": "ESPN Scoreboard API"
         }
       },
       "edge_factors": [
-        "\ud83d\udd25 Sharp steam detected"
+        "\ud83d\udd25 Sharp steam detected",
+        "\ud83d\udca4 SAC fatigued (B2B) \u2014 source: ESPN"
       ],
-      "injury_notes": "No key injuries.",
+      "injury_notes": "Zach LaVine (G); Maxime Raynaud (C); Ben Simmons (G); Jaylen Clark (G)",
       "sharp": {
         "away_t": null,
         "home_t": null,
@@ -1418,10 +247,10 @@
         "source": "\u2014"
       },
       "briefing": {
-        "trend": "Minnesota Timberwolves hold a 75.1% edge.",
+        "trend": "SAC on Back-to-Back \u26a0\ufe0f per ESPN schedule data. MIN on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line steamed from -324 to -359 (35pt move) \u2014 heavy professional action on Minnesota Timberwolves.",
-        "injury_notes": "No key injuries."
+        "steam": "Line steamed from -359 to -1100 (741pt move) \u2014 heavy professional action on Minnesota Timberwolves.",
+        "injury_notes": "Zach LaVine (G); Maxime Raynaud (C); Ben Simmons (G); Jaylen Clark (G)"
       },
       "live": {
         "status": "pre",
@@ -1434,22 +263,294 @@
       },
       "news": [
         {
-          "title": "Knicks udpate Miles McBride\u2019s injury in concerning development",
-          "source": "Posting and Toasting",
-          "link": "https://www.postingandtoasting.com/knicks-injury-report/91728/knicks-udpate-miles-mcbrides-injury-in-concerning-development",
-          "published": "2026-11-28T18:58:45Z"
+          "title": "NBA Power Rankings: One player, coach or exec for whom each team is most thankful",
+          "source": "www.espn.com - NBA",
+          "link": "https://www.espn.com/nba/story/_/id/50583781/nba-power-rankings-one-player-coach-exec-thanksgiving",
+          "published": "Sat, 28 Nov 2026 01:02:32 EST"
         },
         {
-          "title": "Are Jalen Smith, Noa Essengue playing tonight? Bulls vs. Pacers injury report",
-          "source": "ClutchPoints",
-          "link": "https://clutchpoints.com/nba/chicago-bulls/are-jalen-smith-noa-essengue-playing-tonight-bulls-vs-pacers-injury-report",
-          "published": "2026-11-28T18:55:06Z"
+          "title": "NBA Rookie Rankings: Which stars are rising early in season?",
+          "source": "www.espn.com - NBA",
+          "link": "https://www.espn.com/nba/story/_/id/50544296/nba-rookie-rankings-early-stats",
+          "published": "Sat, 28 Nov 2026 01:02:32 EST"
+        }
+      ]
+    },
+    {
+      "game": "Washington Wizards @ Charlotte Hornets",
+      "home_team": "Charlotte Hornets",
+      "away_team": "Washington Wizards",
+      "home_abbr": "CHA",
+      "away_abbr": "WAS",
+      "home_ml": "-141",
+      "away_ml": "+119",
+      "home_ml_raw": -141,
+      "away_ml_raw": 119,
+      "home_prob": 56.2,
+      "away_prob": 43.8,
+      "spread": "CHA -2.5",
+      "favorite": "Charlotte Hornets",
+      "pick": "Charlotte Hornets",
+      "pick_abbr": "CHA",
+      "moneyline": "-141",
+      "win_probability": 56.2,
+      "confidence": "LOW",
+      "confidence_stars": "\u2605\u2606\u2606",
+      "commence_time": "2026-12-01T00:10:00Z",
+      "line_movement": {
+        "home": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "away": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "pick": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "snapshot_time": "\u2014"
+      },
+      "fatigue": {
+        "home": {
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
+          "last_game": "Nov 28",
+          "days_rest": 2,
+          "games_last_4d": 1,
+          "travel_miles": 0,
+          "travel_desc": "",
+          "source": "ESPN Scoreboard API"
+        },
+        "away": {
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
+          "last_game": "Nov 28",
+          "days_rest": 2,
+          "games_last_4d": 1,
+          "travel_miles": 0,
+          "travel_desc": "",
+          "source": "ESPN Scoreboard API"
+        }
+      },
+      "edge_factors": [
+        "\ud83d\udcca 12.4pt probability edge"
+      ],
+      "injury_notes": "Dennis Schroder (G); Kon Knueppel (G); Tristan Vukcevic (F); Reece Beekman (G)",
+      "sharp": {
+        "away_t": null,
+        "home_t": null,
+        "source": null,
+        "sharp_signal": null,
+        "sharp_label": "Pending \u2014 check closer to tip-off",
+        "rlm": false
+      },
+      "form": {
+        "home": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        },
+        "away": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        }
+      },
+      "h2h": {
+        "total_meetings": 0,
+        "home_wins": 0,
+        "away_wins": 0,
+        "meetings": [],
+        "source": "\u2014"
+      },
+      "briefing": {
+        "trend": "Charlotte Hornets hold a 56.2% edge.",
+        "matchup": "Both rosters appear healthy \u2014 clean line.",
+        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
+        "injury_notes": "Dennis Schroder (G); Kon Knueppel (G); Tristan Vukcevic (F); Reece Beekman (G)"
+      },
+      "live": {
+        "status": "pre",
+        "status_detail": "Upcoming",
+        "period": 0,
+        "clock": "",
+        "home_score": 0,
+        "away_score": 0,
+        "spread_alert": null
+      },
+      "news": [
+        {
+          "title": "Wizards prez cites lack of effort, accountability as reason for coaching change",
+          "source": "www.espn.com - NBA",
+          "link": "https://www.espn.com/nba/story/_/id/50635048/wizards-cite-lack-effort-accountability-coaching-change",
+          "published": "Sun, 29 Nov 2026 21:27:15 EST"
         },
         {
-          "title": "Who Phoenix Suns will play in added games from NBA Cup group results",
-          "source": "AZCentral",
-          "link": "https://www.azcentral.com/story/sports/nba/suns/2026/11/28/phoenix-suns-oklahoma-city-thunder-kevin-durant-houston-rockets-dillon-brooks-nba-cup-group-play/92692879007/",
-          "published": "2026-11-28T18:53:43Z"
+          "title": "G League bans Wizards rookie 5 games for punching ex-lottery pick Dillingham",
+          "source": "www.espn.com - NBA",
+          "link": "https://www.espn.com/nba/story/_/id/50627654/g-league-bans-wizards-rookie-felix-okpara-punching-rob-dillingham",
+          "published": "Sun, 29 Nov 2026 21:27:15 EST"
+        },
+        {
+          "title": "NBA buzz: Latest news, including the Wizards firing head coach Brian Keefe",
+          "source": "www.espn.com - NBA",
+          "link": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals",
+          "published": "Sun, 29 Nov 2026 00:11:33 EST"
+        }
+      ]
+    },
+    {
+      "game": "Oklahoma City Thunder @ Brooklyn Nets",
+      "home_team": "Brooklyn Nets",
+      "away_team": "Oklahoma City Thunder",
+      "home_abbr": "BKN",
+      "away_abbr": "OKC",
+      "home_ml": "+268",
+      "away_ml": "-333",
+      "home_ml_raw": 268,
+      "away_ml_raw": -333,
+      "home_prob": 26.1,
+      "away_prob": 73.9,
+      "spread": "BKN +7.5",
+      "favorite": "Oklahoma City Thunder",
+      "pick": "Oklahoma City Thunder",
+      "pick_abbr": "OKC",
+      "moneyline": "-333",
+      "win_probability": 73.9,
+      "confidence": "HIGH",
+      "confidence_stars": "\u2605\u2605\u2605",
+      "commence_time": "2026-12-01T00:40:00Z",
+      "line_movement": {
+        "home": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "away": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "pick": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "snapshot_time": "\u2014"
+      },
+      "fatigue": {
+        "home": {
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
+          "last_game": "Nov 28",
+          "days_rest": 2,
+          "games_last_4d": 2,
+          "travel_miles": 531,
+          "travel_desc": "531 mi road trip",
+          "source": "ESPN Scoreboard API"
+        },
+        "away": {
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
+          "last_game": "Nov 28",
+          "days_rest": 2,
+          "games_last_4d": 1,
+          "travel_miles": 733,
+          "travel_desc": "733 mi road trip",
+          "source": "ESPN Scoreboard API"
+        }
+      },
+      "edge_factors": [
+        "\ud83d\udcca 47.8pt probability edge"
+      ],
+      "injury_notes": "Moritz Wagner (C); Nolan Traore (G); Jaylin Williams (F); Aday Mara (C)",
+      "sharp": {
+        "away_t": null,
+        "home_t": null,
+        "source": null,
+        "sharp_signal": null,
+        "sharp_label": "Pending \u2014 check closer to tip-off",
+        "rlm": false
+      },
+      "form": {
+        "home": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        },
+        "away": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        }
+      },
+      "h2h": {
+        "total_meetings": 0,
+        "home_wins": 0,
+        "away_wins": 0,
+        "meetings": [],
+        "source": "\u2014"
+      },
+      "briefing": {
+        "trend": "Oklahoma City Thunder hold a 73.9% edge.",
+        "matchup": "Both rosters appear healthy \u2014 clean line.",
+        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
+        "injury_notes": "Moritz Wagner (C); Nolan Traore (G); Jaylin Williams (F); Aday Mara (C)"
+      },
+      "live": {
+        "status": "pre",
+        "status_detail": "Upcoming",
+        "period": 0,
+        "clock": "",
+        "home_score": 0,
+        "away_score": 0,
+        "spread_alert": null
+      },
+      "news": [
+        {
+          "title": "G League bans Wizards rookie 5 games for punching ex-lottery pick Dillingham",
+          "source": "www.espn.com - NBA",
+          "link": "https://www.espn.com/nba/story/_/id/50627654/g-league-bans-wizards-rookie-felix-okpara-punching-rob-dillingham",
+          "published": "Sun, 29 Nov 2026 21:27:15 EST"
         }
       ]
     },
@@ -1499,36 +600,36 @@
           "old_ml": "-113",
           "new_ml": "-113"
         },
-        "snapshot_time": "November 29, 2026 at 06:32 AM UTC"
+        "snapshot_time": "November 29, 2026 at 07:00 PM UTC"
       },
       "fatigue": {
         "home": {
-          "status": "SOME_REST",
-          "label": "1 day rest",
-          "battery": 68,
-          "last_game": "Nov 27",
-          "days_rest": 2,
-          "games_last_4d": 1,
-          "travel_miles": 936,
-          "travel_desc": "936 mi road trip",
-          "source": "ESPN Scoreboard API"
-        },
-        "away": {
           "status": "B2B",
           "label": "Back-to-Back \u26a0\ufe0f",
           "battery": 20,
-          "last_game": "Nov 28",
+          "last_game": "Nov 29",
           "days_rest": 1,
-          "games_last_4d": 3,
+          "games_last_4d": 2,
+          "travel_miles": 748,
+          "travel_desc": "748 mi road trip",
+          "source": "ESPN Scoreboard API"
+        },
+        "away": {
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
+          "last_game": "Nov 28",
+          "days_rest": 2,
+          "games_last_4d": 2,
           "travel_miles": 1338,
           "travel_desc": "1,338 mi road trip",
           "source": "ESPN Scoreboard API"
         }
       },
       "edge_factors": [
-        "\ud83d\udcca 1.8pt probability edge"
+        "\ud83d\udca4 ATL fatigued (B2B) \u2014 source: ESPN"
       ],
-      "injury_notes": "No key injuries.",
+      "injury_notes": "Jock Landale (C); Asa Newell (F); CJ McCollum (G); Mouhamed Gueye (F)",
       "sharp": {
         "away_t": null,
         "home_t": null,
@@ -1563,10 +664,10 @@
         "source": "\u2014"
       },
       "briefing": {
-        "trend": "PHI on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
+        "trend": "ATL on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
         "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
-        "injury_notes": "No key injuries."
+        "injury_notes": "Jock Landale (C); Asa Newell (F); CJ McCollum (G); Mouhamed Gueye (F)"
       },
       "live": {
         "status": "pre",
@@ -1579,22 +680,22 @@
       },
       "news": [
         {
-          "title": "Knicks udpate Miles McBride\u2019s injury in concerning development",
-          "source": "Posting and Toasting",
-          "link": "https://www.postingandtoasting.com/knicks-injury-report/91728/knicks-udpate-miles-mcbrides-injury-in-concerning-development",
-          "published": "2026-11-28T18:58:45Z"
+          "title": "These 3 players can fix 3 key problems the Warriors have",
+          "source": "Golden State of Mind",
+          "link": "https://www.goldenstateofmind.com/warriors-analysis/113734/these-3-players-can-fix-3-key-problems-the-golden-state-warriors-have",
+          "published": "2026-11-29T03:00:00Z"
         },
         {
-          "title": "Are Jalen Smith, Noa Essengue playing tonight? Bulls vs. Pacers injury report",
-          "source": "ClutchPoints",
-          "link": "https://clutchpoints.com/nba/chicago-bulls/are-jalen-smith-noa-essengue-playing-tonight-bulls-vs-pacers-injury-report",
-          "published": "2026-11-28T18:55:06Z"
+          "title": "Nets Rookie Brown Posts Career-High 21 Points Against Raptors",
+          "source": "Roundtable.io",
+          "link": "https://roundtable.io/sports/nba/nets/players/nets-rookie-brown-posts-career-high-21-points-against-raptors",
+          "published": "2026-11-29T02:54:52Z"
         },
         {
-          "title": "Who Phoenix Suns will play in added games from NBA Cup group results",
-          "source": "AZCentral",
-          "link": "https://www.azcentral.com/story/sports/nba/suns/2026/11/28/phoenix-suns-oklahoma-city-thunder-kevin-durant-houston-rockets-dillon-brooks-nba-cup-group-play/92692879007/",
-          "published": "2026-11-28T18:53:43Z"
+          "title": "Cavs Rule Out Evan Mobley For Heat Rematch Without Star Big",
+          "source": "Sportswiremiami.com",
+          "link": "https://sportswiremiami.com/cavs-rule-out-evan-mobley-for-heat-rematch-without-star-big/",
+          "published": "2026-11-29T02:51:00Z"
         }
       ]
     },
@@ -1644,36 +745,36 @@
           "old_ml": "-324",
           "new_ml": "-324"
         },
-        "snapshot_time": "November 29, 2026 at 06:32 AM UTC"
+        "snapshot_time": "November 29, 2026 at 07:00 PM UTC"
       },
       "fatigue": {
         "home": {
-          "status": "SOME_REST",
-          "label": "1 day rest",
-          "battery": 68,
+          "status": "RESTED",
+          "label": "2 days rest \u2705",
+          "battery": 88,
           "last_game": "Nov 27",
-          "days_rest": 2,
+          "days_rest": 3,
           "games_last_4d": 1,
           "travel_miles": 884,
           "travel_desc": "884 mi road trip",
           "source": "ESPN Scoreboard API"
         },
         "away": {
-          "status": "SOME_REST",
-          "label": "1 day rest",
-          "battery": 68,
-          "last_game": "Nov 27",
-          "days_rest": 2,
+          "status": "B2B",
+          "label": "Back-to-Back \u26a0\ufe0f",
+          "battery": 20,
+          "last_game": "Nov 29",
+          "days_rest": 1,
           "games_last_4d": 2,
-          "travel_miles": 1721,
-          "travel_desc": "1,721 mi road trip",
+          "travel_miles": 0,
+          "travel_desc": "",
           "source": "ESPN Scoreboard API"
         }
       },
       "edge_factors": [
         "\ud83d\udcca 46.8pt probability edge"
       ],
-      "injury_notes": "No key injuries.",
+      "injury_notes": "Daniel Gafford (F); Caleb Martin (F); Tobi Lawal (F); Dereck Lively II (C)",
       "sharp": {
         "away_t": null,
         "home_t": null,
@@ -1708,10 +809,10 @@
         "source": "\u2014"
       },
       "briefing": {
-        "trend": "San Antonio Spurs hold a 73.4% edge.",
+        "trend": "SAS on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
         "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
-        "injury_notes": "No key injuries."
+        "injury_notes": "Daniel Gafford (F); Caleb Martin (F); Tobi Lawal (F); Dereck Lively II (C)"
       },
       "live": {
         "status": "pre",
@@ -1724,22 +825,10 @@
       },
       "news": [
         {
-          "title": "Knicks udpate Miles McBride\u2019s injury in concerning development",
-          "source": "Posting and Toasting",
-          "link": "https://www.postingandtoasting.com/knicks-injury-report/91728/knicks-udpate-miles-mcbrides-injury-in-concerning-development",
-          "published": "2026-11-28T18:58:45Z"
-        },
-        {
-          "title": "Are Jalen Smith, Noa Essengue playing tonight? Bulls vs. Pacers injury report",
-          "source": "ClutchPoints",
-          "link": "https://clutchpoints.com/nba/chicago-bulls/are-jalen-smith-noa-essengue-playing-tonight-bulls-vs-pacers-injury-report",
-          "published": "2026-11-28T18:55:06Z"
-        },
-        {
-          "title": "Who Phoenix Suns will play in added games from NBA Cup group results",
-          "source": "AZCentral",
-          "link": "https://www.azcentral.com/story/sports/nba/suns/2026/11/28/phoenix-suns-oklahoma-city-thunder-kevin-durant-houston-rockets-dillon-brooks-nba-cup-group-play/92692879007/",
-          "published": "2026-11-28T18:53:43Z"
+          "title": "The Lakers just got an important playoff lesson from the Spurs: Why co-stars matter",
+          "source": "www.espn.com - NBA",
+          "link": "https://www.espn.com/nba/story/_/id/50619806/lakers-spurs-luka-wemby-playoff-lesson-mvp",
+          "published": "Sun, 29 Nov 2026 15:29:35 EST"
         }
       ]
     },
@@ -1789,36 +878,36 @@
           "old_ml": "-174",
           "new_ml": "-174"
         },
-        "snapshot_time": "November 29, 2026 at 06:32 AM UTC"
+        "snapshot_time": "November 29, 2026 at 07:00 PM UTC"
       },
       "fatigue": {
         "home": {
-          "status": "SOME_REST",
-          "label": "1 day rest",
-          "battery": 68,
-          "last_game": "Nov 27",
-          "days_rest": 2,
-          "games_last_4d": 1,
+          "status": "B2B",
+          "label": "Back-to-Back \u26a0\ufe0f",
+          "battery": 20,
+          "last_game": "Nov 29",
+          "days_rest": 1,
+          "games_last_4d": 2,
           "travel_miles": 0,
           "travel_desc": "",
           "source": "ESPN Scoreboard API"
         },
         "away": {
-          "status": "SOME_REST",
-          "label": "1 day rest",
-          "battery": 68,
-          "last_game": "Nov 27",
-          "days_rest": 2,
-          "games_last_4d": 1,
-          "travel_miles": 0,
-          "travel_desc": "",
+          "status": "B2B",
+          "label": "Back-to-Back \u26a0\ufe0f",
+          "battery": 20,
+          "last_game": "Nov 29",
+          "days_rest": 1,
+          "games_last_4d": 2,
+          "travel_miles": 1762,
+          "travel_desc": "1,762 mi road trip",
           "source": "ESPN Scoreboard API"
         }
       },
       "edge_factors": [
-        "\ud83d\udcca 22.0pt probability edge"
+        "\ud83d\udca4 DET fatigued (B2B) \u2014 source: ESPN"
       ],
-      "injury_notes": "No key injuries.",
+      "injury_notes": "Duncan Robinson (F); Jalen Duren (C); Cade Cunningham (G); Ebuka Okorie (G)",
       "sharp": {
         "away_t": null,
         "home_t": null,
@@ -1853,10 +942,10 @@
         "source": "\u2014"
       },
       "briefing": {
-        "trend": "Boston Celtics hold a 61.0% edge.",
+        "trend": "DET on Back-to-Back \u26a0\ufe0f per ESPN schedule data. BOS on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
         "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
-        "injury_notes": "No key injuries."
+        "injury_notes": "Duncan Robinson (F); Jalen Duren (C); Cade Cunningham (G); Ebuka Okorie (G)"
       },
       "live": {
         "status": "pre",
@@ -1869,211 +958,66 @@
       },
       "news": [
         {
-          "title": "Knicks udpate Miles McBride\u2019s injury in concerning development",
-          "source": "Posting and Toasting",
-          "link": "https://www.postingandtoasting.com/knicks-injury-report/91728/knicks-udpate-miles-mcbrides-injury-in-concerning-development",
-          "published": "2026-11-28T18:58:45Z"
+          "title": "These 3 players can fix 3 key problems the Warriors have",
+          "source": "Golden State of Mind",
+          "link": "https://www.goldenstateofmind.com/warriors-analysis/113734/these-3-players-can-fix-3-key-problems-the-golden-state-warriors-have",
+          "published": "2026-11-29T03:00:00Z"
         },
         {
-          "title": "Are Jalen Smith, Noa Essengue playing tonight? Bulls vs. Pacers injury report",
-          "source": "ClutchPoints",
-          "link": "https://clutchpoints.com/nba/chicago-bulls/are-jalen-smith-noa-essengue-playing-tonight-bulls-vs-pacers-injury-report",
-          "published": "2026-11-28T18:55:06Z"
+          "title": "Nets Rookie Brown Posts Career-High 21 Points Against Raptors",
+          "source": "Roundtable.io",
+          "link": "https://roundtable.io/sports/nba/nets/players/nets-rookie-brown-posts-career-high-21-points-against-raptors",
+          "published": "2026-11-29T02:54:52Z"
         },
         {
-          "title": "Who Phoenix Suns will play in added games from NBA Cup group results",
-          "source": "AZCentral",
-          "link": "https://www.azcentral.com/story/sports/nba/suns/2026/11/28/phoenix-suns-oklahoma-city-thunder-kevin-durant-houston-rockets-dillon-brooks-nba-cup-group-play/92692879007/",
-          "published": "2026-11-28T18:53:43Z"
-        }
-      ]
-    },
-    {
-      "game": "Memphis Grizzlies @ Portland Trail Blazers",
-      "home_team": "Portland Trail Blazers",
-      "away_team": "Memphis Grizzlies",
-      "home_abbr": "POR",
-      "away_abbr": "MEM",
-      "home_ml": "-224",
-      "away_ml": "+186",
-      "home_ml_raw": -224,
-      "away_ml_raw": 186,
-      "home_prob": 66.4,
-      "away_prob": 33.6,
-      "spread": "POR -5.5",
-      "favorite": "Portland Trail Blazers",
-      "pick": "Portland Trail Blazers",
-      "pick_abbr": "POR",
-      "moneyline": "-224",
-      "win_probability": 66.4,
-      "confidence": "MEDIUM",
-      "confidence_stars": "\u2605\u2605\u2606",
-      "commence_time": "2026-12-06T03:10:00Z",
-      "line_movement": {
-        "home": {
-          "direction": "shorter",
-          "points_moved": 27,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -224 \u2190 -197",
-          "old_ml": "-197",
-          "new_ml": "-224"
-        },
-        "away": {
-          "direction": "longer",
-          "points_moved": 21,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM +186 \u2190 +165",
-          "old_ml": "+165",
-          "new_ml": "+186"
-        },
-        "pick": {
-          "direction": "shorter",
-          "points_moved": 27,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -224 \u2190 -197",
-          "old_ml": "-197",
-          "new_ml": "-224"
-        },
-        "snapshot_time": "November 29, 2026 at 06:32 AM UTC"
-      },
-      "fatigue": {
-        "home": {
-          "status": "SOME_REST",
-          "label": "1 day rest",
-          "battery": 68,
-          "last_game": "Nov 27",
-          "days_rest": 2,
-          "games_last_4d": 2,
-          "travel_miles": 0,
-          "travel_desc": "",
-          "source": "ESPN Scoreboard API"
-        },
-        "away": {
-          "status": "SOME_REST",
-          "label": "1 day rest",
-          "battery": 68,
-          "last_game": "Nov 27",
-          "days_rest": 2,
-          "games_last_4d": 2,
-          "travel_miles": 701,
-          "travel_desc": "701 mi road trip",
-          "source": "ESPN Scoreboard API"
-        }
-      },
-      "edge_factors": [
-        "\ud83d\udd25 Sharp steam detected"
-      ],
-      "injury_notes": "No key injuries.",
-      "sharp": {
-        "away_t": null,
-        "home_t": null,
-        "source": null,
-        "sharp_signal": null,
-        "sharp_label": "Pending \u2014 check closer to tip-off",
-        "rlm": false
-      },
-      "form": {
-        "home": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        },
-        "away": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        }
-      },
-      "h2h": {
-        "total_meetings": 0,
-        "home_wins": 0,
-        "away_wins": 0,
-        "meetings": [],
-        "source": "\u2014"
-      },
-      "briefing": {
-        "trend": "Portland Trail Blazers hold a 66.4% edge.",
-        "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line steamed from -197 to -224 (27pt move) \u2014 heavy professional action on Portland Trail Blazers.",
-        "injury_notes": "No key injuries."
-      },
-      "live": {
-        "status": "pre",
-        "status_detail": "Upcoming",
-        "period": 0,
-        "clock": "",
-        "home_score": 0,
-        "away_score": 0,
-        "spread_alert": null
-      },
-      "news": [
-        {
-          "title": "Knicks udpate Miles McBride\u2019s injury in concerning development",
-          "source": "Posting and Toasting",
-          "link": "https://www.postingandtoasting.com/knicks-injury-report/91728/knicks-udpate-miles-mcbrides-injury-in-concerning-development",
-          "published": "2026-11-28T18:58:45Z"
-        },
-        {
-          "title": "Are Jalen Smith, Noa Essengue playing tonight? Bulls vs. Pacers injury report",
-          "source": "ClutchPoints",
-          "link": "https://clutchpoints.com/nba/chicago-bulls/are-jalen-smith-noa-essengue-playing-tonight-bulls-vs-pacers-injury-report",
-          "published": "2026-11-28T18:55:06Z"
-        },
-        {
-          "title": "Who Phoenix Suns will play in added games from NBA Cup group results",
-          "source": "AZCentral",
-          "link": "https://www.azcentral.com/story/sports/nba/suns/2026/11/28/phoenix-suns-oklahoma-city-thunder-kevin-durant-houston-rockets-dillon-brooks-nba-cup-group-play/92692879007/",
-          "published": "2026-11-28T18:53:43Z"
+          "title": "Cavs Rule Out Evan Mobley For Heat Rematch Without Star Big",
+          "source": "Sportswiremiami.com",
+          "link": "https://sportswiremiami.com/cavs-rule-out-evan-mobley-for-heat-rematch-without-star-big/",
+          "published": "2026-11-29T02:51:00Z"
         }
       ]
     }
   ],
   "track_record": {
     "MEDIUM": {
-      "wins": 71,
-      "losses": 31,
-      "total": 102,
-      "win_pct": 69.6,
-      "roi": 3.8,
-      "profit": 383.63
+      "wins": 73,
+      "losses": 34,
+      "total": 107,
+      "win_pct": 68.2,
+      "roi": 1.8,
+      "profit": 191.35
     },
     "HIGH": {
-      "wins": 65,
+      "wins": 66,
       "losses": 15,
-      "total": 80,
-      "win_pct": 81.2,
-      "roi": -2.2,
-      "profit": -173.49
+      "total": 81,
+      "win_pct": 81.5,
+      "roi": -1.9,
+      "profit": -149.85
     },
     "LOW": {
       "wins": 33,
-      "losses": 24,
-      "total": 57,
-      "win_pct": 57.9,
-      "roi": 6.2,
-      "profit": 352.99
+      "losses": 25,
+      "total": 58,
+      "win_pct": 56.9,
+      "roi": 4.4,
+      "profit": 252.99
     },
     "overall_7d": {
-      "wins": 18,
-      "losses": 13,
+      "wins": 16,
+      "losses": 15,
       "total": 31,
-      "win_pct": 58.1,
-      "roi": -13.5,
-      "profit": -417.01
+      "win_pct": 51.6,
+      "roi": -24.0,
+      "profit": -742.63
     },
     "overall_30d": {
-      "wins": 134,
-      "losses": 50,
-      "total": 184,
-      "win_pct": 72.8,
-      "roi": 5.3,
-      "profit": 984.29
+      "wins": 133,
+      "losses": 53,
+      "total": 186,
+      "win_pct": 71.5,
+      "roi": 3.3,
+      "profit": 620.7
     }
   }
 }
