@@ -1,519 +1,81 @@
 {
-  "last_updated": "December 02, 2026 at 08:51 PM UTC",
-  "total_games": 15,
+  "last_updated": "December 03, 2026 at 01:07 PM UTC",
+  "total_games": 7,
   "games": [
     {
-      "game": "Denver Nuggets @ Philadelphia 76ers",
-      "home_team": "Philadelphia 76ers",
-      "away_team": "Denver Nuggets",
-      "home_abbr": "PHI",
-      "away_abbr": "DEN",
-      "home_ml": "+235",
-      "away_ml": "-289",
-      "home_ml_raw": 235,
-      "away_ml_raw": -289,
-      "home_prob": 28.7,
-      "away_prob": 71.3,
-      "spread": "PHI +8.5",
-      "favorite": "Denver Nuggets",
-      "pick": "Denver Nuggets",
-      "pick_abbr": "DEN",
-      "moneyline": "-289",
-      "win_probability": 71.3,
-      "confidence": "MEDIUM",
-      "confidence_stars": "\u2605\u2605\u2606",
-      "commence_time": "2026-12-03T00:10:00Z",
-      "line_movement": {
-        "home": {
-          "direction": "longer",
-          "points_moved": 39,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM +235 \u2190 +196",
-          "old_ml": "+196",
-          "new_ml": "+235"
-        },
-        "away": {
-          "direction": "shorter",
-          "points_moved": 52,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -289 \u2190 -237",
-          "old_ml": "-237",
-          "new_ml": "-289"
-        },
-        "pick": {
-          "direction": "shorter",
-          "points_moved": 52,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -289 \u2190 -237",
-          "old_ml": "-237",
-          "new_ml": "-289"
-        },
-        "snapshot_time": "December 02, 2026 at 05:16 PM UTC"
-      },
-      "fatigue": {
-        "home": {
-          "status": "B2B",
-          "label": "Back-to-Back \u26a0\ufe0f",
-          "battery": 20,
-          "last_game": "Dec 01",
-          "days_rest": 1,
-          "games_last_4d": 2,
-          "travel_miles": 1338,
-          "travel_desc": "1,338 mi road trip",
-          "source": "ESPN Scoreboard API"
-        },
-        "away": {
-          "status": "SOME_REST",
-          "label": "1 day rest",
-          "battery": 68,
-          "last_game": "Nov 30",
-          "days_rest": 2,
-          "games_last_4d": 2,
-          "travel_miles": 1155,
-          "travel_desc": "1,155 mi road trip",
-          "source": "ESPN Scoreboard API"
-        }
-      },
-      "edge_factors": [
-        "\ud83d\udd25 Sharp steam detected",
-        "\ud83d\udca4 PHI fatigued (B2B) \u2014 source: ESPN"
-      ],
-      "injury_notes": "No key injuries.",
-      "sharp": {
-        "away_t": null,
-        "home_t": null,
-        "source": null,
-        "sharp_signal": null,
-        "sharp_label": "Pending \u2014 check closer to tip-off",
-        "rlm": false
-      },
-      "form": {
-        "home": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        },
-        "away": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        }
-      },
-      "h2h": {
-        "total_meetings": 0,
-        "home_wins": 0,
-        "away_wins": 0,
-        "meetings": [],
-        "source": "\u2014"
-      },
-      "briefing": {
-        "trend": "PHI on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
-        "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line steamed from -237 to -289 (52pt move) \u2014 heavy professional action on Denver Nuggets.",
-        "injury_notes": "No key injuries."
-      },
-      "live": {
-        "status": "pre",
-        "status_detail": "Upcoming",
-        "period": 0,
-        "clock": "",
-        "home_score": 0,
-        "away_score": 0,
-        "spread_alert": null
-      },
-      "news": [
-        {
-          "title": "Laura Rutledge goes on wild double-entendre run, Adam Silver gets scared by pyro, background Christmas movies",
-          "source": "Fox News",
-          "link": "https://www.foxnews.com/outkick-sports/laura-rutledge-wild-double-entendre-run-adam-silver-scared-pyro-background-christmas-movies",
-          "published": "2026-12-01T20:48:30Z"
-        },
-        {
-          "title": "Simon Nuamah to be honored as a 2027 Navy All-American",
-          "source": "NBCSports.com",
-          "link": "https://www.nbcsports.com/college-football/navy-all-american-bowl/news/simon-nuamah-to-be-honored-as-a-2027-navy-all-american",
-          "published": "2026-12-01T20:45:34Z"
-        },
-        {
-          "title": "Hawks get troublesome Nickeil Alexander-Walker update for Heat clash",
-          "source": "ClutchPoints",
-          "link": "https://clutchpoints.com/nba/atlanta-hawks/hawks-news-atlanta-troublesome-nickeil-alexander-walker-update-heat-clash",
-          "published": "2026-12-01T20:44:41Z"
-        }
-      ]
-    },
-    {
-      "game": "Memphis Grizzlies @ Detroit Pistons",
-      "home_team": "Detroit Pistons",
-      "away_team": "Memphis Grizzlies",
-      "home_abbr": "DET",
-      "away_abbr": "MEM",
-      "home_ml": "-168",
-      "away_ml": "+141",
-      "home_ml_raw": -168,
-      "away_ml_raw": 141,
-      "home_prob": 60.2,
-      "away_prob": 39.8,
-      "spread": "DET -3.5",
-      "favorite": "Detroit Pistons",
-      "pick": "Detroit Pistons",
-      "pick_abbr": "DET",
-      "moneyline": "-168",
-      "win_probability": 60.2,
-      "confidence": "MEDIUM",
-      "confidence_stars": "\u2605\u2605\u2606",
-      "commence_time": "2026-12-03T00:10:00Z",
-      "line_movement": {
-        "home": {
-          "direction": "longer",
-          "points_moved": 74,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -168 \u2190 -242",
-          "old_ml": "-242",
-          "new_ml": "-168"
-        },
-        "away": {
-          "direction": "shorter",
-          "points_moved": 59,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM +141 \u2190 +200",
-          "old_ml": "+200",
-          "new_ml": "+141"
-        },
-        "pick": {
-          "direction": "longer",
-          "points_moved": 74,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -168 \u2190 -242",
-          "old_ml": "-242",
-          "new_ml": "-168"
-        },
-        "snapshot_time": "December 02, 2026 at 05:16 PM UTC"
-      },
-      "fatigue": {
-        "home": {
-          "status": "SOME_REST",
-          "label": "1 day rest",
-          "battery": 68,
-          "last_game": "Nov 30",
-          "days_rest": 2,
-          "games_last_4d": 2,
-          "travel_miles": 0,
-          "travel_desc": "",
-          "source": "ESPN Scoreboard API"
-        },
-        "away": {
-          "status": "B2B",
-          "label": "Back-to-Back \u26a0\ufe0f",
-          "battery": 20,
-          "last_game": "Dec 01",
-          "days_rest": 1,
-          "games_last_4d": 2,
-          "travel_miles": 878,
-          "travel_desc": "878 mi road trip",
-          "source": "ESPN Scoreboard API"
-        }
-      },
-      "edge_factors": [
-        "\ud83d\udd25 Sharp steam detected",
-        "\ud83d\udca4 MEM fatigued (B2B) \u2014 source: ESPN"
-      ],
-      "injury_notes": "No key injuries.",
-      "sharp": {
-        "away_t": null,
-        "home_t": null,
-        "source": null,
-        "sharp_signal": null,
-        "sharp_label": "Pending \u2014 check closer to tip-off",
-        "rlm": false
-      },
-      "form": {
-        "home": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        },
-        "away": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        }
-      },
-      "h2h": {
-        "total_meetings": 0,
-        "home_wins": 0,
-        "away_wins": 0,
-        "meetings": [],
-        "source": "\u2014"
-      },
-      "briefing": {
-        "trend": "MEM on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
-        "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line steamed from -242 to -168 (74pt move) \u2014 heavy professional action on Detroit Pistons.",
-        "injury_notes": "No key injuries."
-      },
-      "live": {
-        "status": "pre",
-        "status_detail": "Upcoming",
-        "period": 0,
-        "clock": "",
-        "home_score": 0,
-        "away_score": 0,
-        "spread_alert": null
-      },
-      "news": [
-        {
-          "title": "Laura Rutledge goes on wild double-entendre run, Adam Silver gets scared by pyro, background Christmas movies",
-          "source": "Fox News",
-          "link": "https://www.foxnews.com/outkick-sports/laura-rutledge-wild-double-entendre-run-adam-silver-scared-pyro-background-christmas-movies",
-          "published": "2026-12-01T20:48:30Z"
-        },
-        {
-          "title": "Simon Nuamah to be honored as a 2027 Navy All-American",
-          "source": "NBCSports.com",
-          "link": "https://www.nbcsports.com/college-football/navy-all-american-bowl/news/simon-nuamah-to-be-honored-as-a-2027-navy-all-american",
-          "published": "2026-12-01T20:45:34Z"
-        },
-        {
-          "title": "Hawks get troublesome Nickeil Alexander-Walker update for Heat clash",
-          "source": "ClutchPoints",
-          "link": "https://clutchpoints.com/nba/atlanta-hawks/hawks-news-atlanta-troublesome-nickeil-alexander-walker-update-heat-clash",
-          "published": "2026-12-01T20:44:41Z"
-        }
-      ]
-    },
-    {
-      "game": "Charlotte Hornets @ Boston Celtics",
-      "home_team": "Boston Celtics",
-      "away_team": "Charlotte Hornets",
-      "home_abbr": "BOS",
-      "away_abbr": "CHA",
-      "home_ml": "-598",
-      "away_ml": "+443",
-      "home_ml_raw": -598,
-      "away_ml_raw": 443,
-      "home_prob": 82.3,
-      "away_prob": 17.7,
-      "spread": "BOS -12.5",
-      "favorite": "Boston Celtics",
-      "pick": "Boston Celtics",
-      "pick_abbr": "BOS",
-      "moneyline": "-598",
-      "win_probability": 82.3,
+      "game": "Washington Wizards @ Miami Heat",
+      "home_team": "Miami Heat",
+      "away_team": "Washington Wizards",
+      "home_abbr": "MIA",
+      "away_abbr": "WAS",
+      "home_ml": "-468",
+      "away_ml": "+361",
+      "home_ml_raw": -468,
+      "away_ml_raw": 361,
+      "home_prob": 79.2,
+      "away_prob": 20.8,
+      "spread": "MIA -10.5",
+      "favorite": "Miami Heat",
+      "pick": "Miami Heat",
+      "pick_abbr": "MIA",
+      "moneyline": "-468",
+      "win_probability": 79.2,
       "confidence": "HIGH",
       "confidence_stars": "\u2605\u2605\u2605",
-      "commence_time": "2026-12-03T00:40:00Z",
+      "commence_time": "2026-12-04T00:40:00Z",
       "line_movement": {
         "home": {
-          "direction": "longer",
-          "points_moved": 12,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -598 \u2190 -610",
-          "old_ml": "-610",
-          "new_ml": "-598"
-        },
-        "away": {
-          "direction": "shorter",
-          "points_moved": 5,
+          "direction": "none",
+          "points_moved": 0,
           "steam": false,
-          "label": "\ud83d\udfe2 +443 \u2190 +448",
-          "old_ml": "+448",
-          "new_ml": "+443"
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "away": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
         },
         "pick": {
-          "direction": "longer",
-          "points_moved": 12,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -598 \u2190 -610",
-          "old_ml": "-610",
-          "new_ml": "-598"
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
         },
-        "snapshot_time": "December 02, 2026 at 05:16 PM UTC"
+        "snapshot_time": "\u2014"
       },
       "fatigue": {
         "home": {
           "status": "SOME_REST",
           "label": "1 day rest",
           "battery": 68,
-          "last_game": "Nov 30",
-          "days_rest": 2,
-          "games_last_4d": 2,
-          "travel_miles": 1549,
-          "travel_desc": "1,549 mi road trip",
-          "source": "ESPN Scoreboard API"
-        },
-        "away": {
-          "status": "SOME_REST",
-          "label": "1 day rest",
-          "battery": 68,
-          "last_game": "Nov 30",
-          "days_rest": 2,
-          "games_last_4d": 2,
-          "travel_miles": 0,
-          "travel_desc": "",
-          "source": "ESPN Scoreboard API"
-        }
-      },
-      "edge_factors": [
-        "\ud83d\udd25 Sharp steam detected"
-      ],
-      "injury_notes": "No key injuries.",
-      "sharp": {
-        "away_t": null,
-        "home_t": null,
-        "source": null,
-        "sharp_signal": null,
-        "sharp_label": "Pending \u2014 check closer to tip-off",
-        "rlm": false
-      },
-      "form": {
-        "home": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        },
-        "away": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        }
-      },
-      "h2h": {
-        "total_meetings": 0,
-        "home_wins": 0,
-        "away_wins": 0,
-        "meetings": [],
-        "source": "\u2014"
-      },
-      "briefing": {
-        "trend": "Boston Celtics hold a 82.3% edge.",
-        "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line steamed from -610 to -598 (12pt move) \u2014 heavy professional action on Boston Celtics.",
-        "injury_notes": "No key injuries."
-      },
-      "live": {
-        "status": "pre",
-        "status_detail": "Upcoming",
-        "period": 0,
-        "clock": "",
-        "home_score": 0,
-        "away_score": 0,
-        "spread_alert": null
-      },
-      "news": [
-        {
-          "title": "Laura Rutledge goes on wild double-entendre run, Adam Silver gets scared by pyro, background Christmas movies",
-          "source": "Fox News",
-          "link": "https://www.foxnews.com/outkick-sports/laura-rutledge-wild-double-entendre-run-adam-silver-scared-pyro-background-christmas-movies",
-          "published": "2026-12-01T20:48:30Z"
-        },
-        {
-          "title": "Simon Nuamah to be honored as a 2027 Navy All-American",
-          "source": "NBCSports.com",
-          "link": "https://www.nbcsports.com/college-football/navy-all-american-bowl/news/simon-nuamah-to-be-honored-as-a-2027-navy-all-american",
-          "published": "2026-12-01T20:45:34Z"
-        },
-        {
-          "title": "Hawks get troublesome Nickeil Alexander-Walker update for Heat clash",
-          "source": "ClutchPoints",
-          "link": "https://clutchpoints.com/nba/atlanta-hawks/hawks-news-atlanta-troublesome-nickeil-alexander-walker-update-heat-clash",
-          "published": "2026-12-01T20:44:41Z"
-        }
-      ]
-    },
-    {
-      "game": "Indiana Pacers @ Atlanta Hawks",
-      "home_team": "Atlanta Hawks",
-      "away_team": "Indiana Pacers",
-      "home_abbr": "ATL",
-      "away_abbr": "IND",
-      "home_ml": "-237",
-      "away_ml": "+196",
-      "home_ml_raw": -237,
-      "away_ml_raw": 196,
-      "home_prob": 67.5,
-      "away_prob": 32.5,
-      "spread": "ATL -6.5",
-      "favorite": "Atlanta Hawks",
-      "pick": "Atlanta Hawks",
-      "pick_abbr": "ATL",
-      "moneyline": "-237",
-      "win_probability": 67.5,
-      "confidence": "MEDIUM",
-      "confidence_stars": "\u2605\u2605\u2606",
-      "commence_time": "2026-12-03T01:10:00Z",
-      "line_movement": {
-        "home": {
-          "direction": "shorter",
-          "points_moved": 20,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -237 \u2190 -217",
-          "old_ml": "-217",
-          "new_ml": "-237"
-        },
-        "away": {
-          "direction": "longer",
-          "points_moved": 16,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM +196 \u2190 +180",
-          "old_ml": "+180",
-          "new_ml": "+196"
-        },
-        "pick": {
-          "direction": "shorter",
-          "points_moved": 20,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -237 \u2190 -217",
-          "old_ml": "-217",
-          "new_ml": "-237"
-        },
-        "snapshot_time": "December 02, 2026 at 05:16 PM UTC"
-      },
-      "fatigue": {
-        "home": {
-          "status": "B2B",
-          "label": "Back-to-Back \u26a0\ufe0f",
-          "battery": 20,
           "last_game": "Dec 01",
-          "days_rest": 1,
+          "days_rest": 2,
           "games_last_4d": 2,
-          "travel_miles": 606,
-          "travel_desc": "606 mi road trip",
+          "travel_miles": 1089,
+          "travel_desc": "1,089 mi road trip",
           "source": "ESPN Scoreboard API"
         },
         "away": {
-          "status": "B2B",
-          "label": "Back-to-Back \u26a0\ufe0f",
-          "battery": 20,
-          "last_game": "Dec 01",
-          "days_rest": 1,
-          "games_last_4d": 2,
-          "travel_miles": 263,
-          "travel_desc": "263 mi road trip",
+          "status": "RESTED",
+          "label": "2 days rest \u2705",
+          "battery": 88,
+          "last_game": "Nov 30",
+          "days_rest": 3,
+          "games_last_4d": 1,
+          "travel_miles": 330,
+          "travel_desc": "330 mi road trip",
           "source": "ESPN Scoreboard API"
         }
       },
       "edge_factors": [
-        "\ud83d\udd25 Sharp steam detected",
-        "\ud83d\udca4 IND fatigued (B2B) \u2014 source: ESPN"
+        "\ud83d\udcca 58.4pt probability edge"
       ],
       "injury_notes": "No key injuries.",
       "sharp": {
@@ -550,152 +112,7 @@
         "source": "\u2014"
       },
       "briefing": {
-        "trend": "ATL on Back-to-Back \u26a0\ufe0f per ESPN schedule data. IND on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
-        "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line steamed from -217 to -237 (20pt move) \u2014 heavy professional action on Atlanta Hawks.",
-        "injury_notes": "No key injuries."
-      },
-      "live": {
-        "status": "pre",
-        "status_detail": "Upcoming",
-        "period": 0,
-        "clock": "",
-        "home_score": 0,
-        "away_score": 0,
-        "spread_alert": null
-      },
-      "news": [
-        {
-          "title": "Laura Rutledge goes on wild double-entendre run, Adam Silver gets scared by pyro, background Christmas movies",
-          "source": "Fox News",
-          "link": "https://www.foxnews.com/outkick-sports/laura-rutledge-wild-double-entendre-run-adam-silver-scared-pyro-background-christmas-movies",
-          "published": "2026-12-01T20:48:30Z"
-        },
-        {
-          "title": "Simon Nuamah to be honored as a 2027 Navy All-American",
-          "source": "NBCSports.com",
-          "link": "https://www.nbcsports.com/college-football/navy-all-american-bowl/news/simon-nuamah-to-be-honored-as-a-2027-navy-all-american",
-          "published": "2026-12-01T20:45:34Z"
-        },
-        {
-          "title": "Hawks get troublesome Nickeil Alexander-Walker update for Heat clash",
-          "source": "ClutchPoints",
-          "link": "https://clutchpoints.com/nba/atlanta-hawks/hawks-news-atlanta-troublesome-nickeil-alexander-walker-update-heat-clash",
-          "published": "2026-12-01T20:44:41Z"
-        }
-      ]
-    },
-    {
-      "game": "Brooklyn Nets @ Oklahoma City Thunder",
-      "home_team": "Oklahoma City Thunder",
-      "away_team": "Brooklyn Nets",
-      "home_abbr": "OKC",
-      "away_abbr": "BKN",
-      "home_ml": "-570",
-      "away_ml": "+427",
-      "home_ml_raw": -570,
-      "away_ml_raw": 427,
-      "home_prob": 81.8,
-      "away_prob": 18.2,
-      "spread": "OKC -12.5",
-      "favorite": "Oklahoma City Thunder",
-      "pick": "Oklahoma City Thunder",
-      "pick_abbr": "OKC",
-      "moneyline": "-570",
-      "win_probability": 81.8,
-      "confidence": "HIGH",
-      "confidence_stars": "\u2605\u2605\u2605",
-      "commence_time": "2026-12-03T01:10:00Z",
-      "line_movement": {
-        "home": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "No movement",
-          "old_ml": "-570",
-          "new_ml": "-570"
-        },
-        "away": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "No movement",
-          "old_ml": "+427",
-          "new_ml": "+427"
-        },
-        "pick": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "No movement",
-          "old_ml": "-570",
-          "new_ml": "-570"
-        },
-        "snapshot_time": "December 02, 2026 at 05:16 PM UTC"
-      },
-      "fatigue": {
-        "home": {
-          "status": "SOME_REST",
-          "label": "1 day rest",
-          "battery": 68,
-          "last_game": "Nov 30",
-          "days_rest": 2,
-          "games_last_4d": 2,
-          "travel_miles": 1326,
-          "travel_desc": "1,326 mi road trip",
-          "source": "ESPN Scoreboard API"
-        },
-        "away": {
-          "status": "SOME_REST",
-          "label": "1 day rest",
-          "battery": 68,
-          "last_game": "Nov 30",
-          "days_rest": 2,
-          "games_last_4d": 2,
-          "travel_miles": 531,
-          "travel_desc": "531 mi road trip",
-          "source": "ESPN Scoreboard API"
-        }
-      },
-      "edge_factors": [
-        "\ud83d\udcca 63.6pt probability edge"
-      ],
-      "injury_notes": "No key injuries.",
-      "sharp": {
-        "away_t": null,
-        "home_t": null,
-        "source": null,
-        "sharp_signal": null,
-        "sharp_label": "Pending \u2014 check closer to tip-off",
-        "rlm": false
-      },
-      "form": {
-        "home": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        },
-        "away": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        }
-      },
-      "h2h": {
-        "total_meetings": 0,
-        "home_wins": 0,
-        "away_wins": 0,
-        "meetings": [],
-        "source": "\u2014"
-      },
-      "briefing": {
-        "trend": "Oklahoma City Thunder hold a 81.8% edge.",
+        "trend": "Miami Heat hold a 79.2% edge.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
         "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
         "injury_notes": "No key injuries."
@@ -711,79 +128,79 @@
       },
       "news": [
         {
-          "title": "Laura Rutledge goes on wild double-entendre run, Adam Silver gets scared by pyro, background Christmas movies",
-          "source": "Fox News",
-          "link": "https://www.foxnews.com/outkick-sports/laura-rutledge-wild-double-entendre-run-adam-silver-scared-pyro-background-christmas-movies",
-          "published": "2026-12-01T20:48:30Z"
+          "title": "Where to watch Barcelona vs. Atletico Madrid live stream, TV channel, start time for La Liga match",
+          "source": "Sporting News",
+          "link": "https://www.sportingnews.com/us/soccer/news/watch-barcelona-vs-atletico-madrid-live-stream-tv-channel-time/b973c9aa8638b35d7eae9828",
+          "published": "2026-12-02T13:00:01Z"
         },
         {
-          "title": "Simon Nuamah to be honored as a 2027 Navy All-American",
-          "source": "NBCSports.com",
-          "link": "https://www.nbcsports.com/college-football/navy-all-american-bowl/news/simon-nuamah-to-be-honored-as-a-2027-navy-all-american",
-          "published": "2026-12-01T20:45:34Z"
+          "title": "Houston Rockets are NBA's best team a quarter into the season. Here's how they got there.",
+          "source": "Houston Chronicle",
+          "link": "https://www.houstonchronicle.com/sports/rockets/article/houston-nba-best-team-quarter-point-22558243.php",
+          "published": "2026-12-02T13:00:00Z"
         },
         {
-          "title": "Hawks get troublesome Nickeil Alexander-Walker update for Heat clash",
-          "source": "ClutchPoints",
-          "link": "https://clutchpoints.com/nba/atlanta-hawks/hawks-news-atlanta-troublesome-nickeil-alexander-walker-update-heat-clash",
-          "published": "2026-12-01T20:44:41Z"
+          "title": "Milwaukee Bucks vs. New York Knicks Preview & Game Thread: Protect home court",
+          "source": "Brewhoop.com",
+          "link": "https://www.brewhoop.com/bucks-game-previews/83139/milwaukee-vs-new-york-knicks-game-preview-discussion-start-time-tv-schedule-injury-report",
+          "published": "2026-12-02T13:00:00Z"
         }
       ]
     },
     {
-      "game": "Orlando Magic @ Dallas Mavericks",
-      "home_team": "Dallas Mavericks",
-      "away_team": "Orlando Magic",
-      "home_abbr": "DAL",
-      "away_abbr": "ORL",
-      "home_ml": "-120",
-      "away_ml": "+101",
-      "home_ml_raw": -120,
-      "away_ml_raw": 101,
-      "home_prob": 52.3,
-      "away_prob": 47.7,
-      "spread": "DAL -1.5",
-      "favorite": "Dallas Mavericks",
-      "pick": "Dallas Mavericks",
-      "pick_abbr": "DAL",
-      "moneyline": "-120",
-      "win_probability": 52.3,
-      "confidence": "LOW",
-      "confidence_stars": "\u2605\u2606\u2606",
-      "commence_time": "2026-12-03T01:10:00Z",
+      "game": "Cleveland Cavaliers @ Chicago Bulls",
+      "home_team": "Chicago Bulls",
+      "away_team": "Cleveland Cavaliers",
+      "home_abbr": "CHI",
+      "away_abbr": "CLE",
+      "home_ml": "+136",
+      "away_ml": "-161",
+      "home_ml_raw": 136,
+      "away_ml_raw": -161,
+      "home_prob": 40.7,
+      "away_prob": 59.3,
+      "spread": "CHI +3.5",
+      "favorite": "Cleveland Cavaliers",
+      "pick": "Cleveland Cavaliers",
+      "pick_abbr": "CLE",
+      "moneyline": "-161",
+      "win_probability": 59.3,
+      "confidence": "MEDIUM",
+      "confidence_stars": "\u2605\u2605\u2606",
+      "commence_time": "2026-12-04T01:10:00Z",
       "line_movement": {
         "home": {
           "direction": "none",
           "points_moved": 0,
           "steam": false,
-          "label": "No movement",
-          "old_ml": "-120",
-          "new_ml": "-120"
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
         },
         "away": {
           "direction": "none",
           "points_moved": 0,
           "steam": false,
-          "label": "No movement",
-          "old_ml": "+101",
-          "new_ml": "+101"
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
         },
         "pick": {
           "direction": "none",
           "points_moved": 0,
           "steam": false,
-          "label": "No movement",
-          "old_ml": "-120",
-          "new_ml": "-120"
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
         },
-        "snapshot_time": "December 02, 2026 at 05:16 PM UTC"
+        "snapshot_time": "\u2014"
       },
       "fatigue": {
         "home": {
           "status": "SOME_REST",
           "label": "1 day rest",
           "battery": 68,
-          "last_game": "Nov 30",
+          "last_game": "Dec 01",
           "days_rest": 2,
           "games_last_4d": 1,
           "travel_miles": 0,
@@ -791,19 +208,19 @@
           "source": "ESPN Scoreboard API"
         },
         "away": {
-          "status": "RESTED",
-          "label": "2 days rest \u2705",
-          "battery": 88,
-          "last_game": "Nov 29",
-          "days_rest": 3,
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
+          "last_game": "Dec 01",
+          "days_rest": 2,
           "games_last_4d": 2,
-          "travel_miles": 958,
-          "travel_desc": "958 mi road trip",
+          "travel_miles": 0,
+          "travel_desc": "",
           "source": "ESPN Scoreboard API"
         }
       },
       "edge_factors": [
-        "\ud83d\udcca 4.6pt probability edge"
+        "\ud83d\udcca 18.6pt probability edge"
       ],
       "injury_notes": "No key injuries.",
       "sharp": {
@@ -840,7 +257,7 @@
         "source": "\u2014"
       },
       "briefing": {
-        "trend": "Dallas Mavericks hold a 52.3% edge.",
+        "trend": "Cleveland Cavaliers hold a 59.3% edge.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
         "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
         "injury_notes": "No key injuries."
@@ -856,225 +273,79 @@
       },
       "news": [
         {
-          "title": "Laura Rutledge goes on wild double-entendre run, Adam Silver gets scared by pyro, background Christmas movies",
-          "source": "Fox News",
-          "link": "https://www.foxnews.com/outkick-sports/laura-rutledge-wild-double-entendre-run-adam-silver-scared-pyro-background-christmas-movies",
-          "published": "2026-12-01T20:48:30Z"
+          "title": "Where to watch Barcelona vs. Atletico Madrid live stream, TV channel, start time for La Liga match",
+          "source": "Sporting News",
+          "link": "https://www.sportingnews.com/us/soccer/news/watch-barcelona-vs-atletico-madrid-live-stream-tv-channel-time/b973c9aa8638b35d7eae9828",
+          "published": "2026-12-02T13:00:01Z"
         },
         {
-          "title": "Simon Nuamah to be honored as a 2027 Navy All-American",
-          "source": "NBCSports.com",
-          "link": "https://www.nbcsports.com/college-football/navy-all-american-bowl/news/simon-nuamah-to-be-honored-as-a-2027-navy-all-american",
-          "published": "2026-12-01T20:45:34Z"
+          "title": "Milwaukee Bucks vs. New York Knicks Preview & Game Thread: Protect home court",
+          "source": "Brewhoop.com",
+          "link": "https://www.brewhoop.com/bucks-game-previews/83139/milwaukee-vs-new-york-knicks-game-preview-discussion-start-time-tv-schedule-injury-report",
+          "published": "2026-12-02T13:00:00Z"
         },
         {
-          "title": "Hawks get troublesome Nickeil Alexander-Walker update for Heat clash",
-          "source": "ClutchPoints",
-          "link": "https://clutchpoints.com/nba/atlanta-hawks/hawks-news-atlanta-troublesome-nickeil-alexander-walker-update-heat-clash",
-          "published": "2026-12-01T20:44:41Z"
+          "title": "Houston Rockets are NBA's best team a quarter into the season. Here's how they got there.",
+          "source": "Houston Chronicle",
+          "link": "https://www.houstonchronicle.com/sports/rockets/article/houston-nba-best-team-quarter-point-22558243.php",
+          "published": "2026-12-02T13:00:00Z"
         }
       ]
     },
     {
-      "game": "Los Angeles Lakers @ New Orleans Pelicans",
-      "home_team": "New Orleans Pelicans",
-      "away_team": "Los Angeles Lakers",
-      "home_abbr": "NOP",
-      "away_abbr": "LAL",
-      "home_ml": "+262",
-      "away_ml": "-326",
-      "home_ml_raw": 262,
-      "away_ml_raw": -326,
-      "home_prob": 26.5,
-      "away_prob": 73.5,
-      "spread": "NOP +8.5",
-      "favorite": "Los Angeles Lakers",
-      "pick": "Los Angeles Lakers",
-      "pick_abbr": "LAL",
-      "moneyline": "-326",
-      "win_probability": 73.5,
+      "game": "Utah Jazz @ Portland Trail Blazers",
+      "home_team": "Portland Trail Blazers",
+      "away_team": "Utah Jazz",
+      "home_abbr": "POR",
+      "away_abbr": "UTA",
+      "home_ml": "-406",
+      "away_ml": "+319",
+      "home_ml_raw": -406,
+      "away_ml_raw": 319,
+      "home_prob": 77.1,
+      "away_prob": 22.9,
+      "spread": "POR -10.5",
+      "favorite": "Portland Trail Blazers",
+      "pick": "Portland Trail Blazers",
+      "pick_abbr": "POR",
+      "moneyline": "-406",
+      "win_probability": 77.1,
       "confidence": "HIGH",
       "confidence_stars": "\u2605\u2605\u2605",
-      "commence_time": "2026-12-03T01:10:00Z",
-      "line_movement": {
-        "home": {
-          "direction": "shorter",
-          "points_moved": 24,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM +262 \u2190 +286",
-          "old_ml": "+286",
-          "new_ml": "+262"
-        },
-        "away": {
-          "direction": "longer",
-          "points_moved": 33,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -326 \u2190 -359",
-          "old_ml": "-359",
-          "new_ml": "-326"
-        },
-        "pick": {
-          "direction": "longer",
-          "points_moved": 33,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -326 \u2190 -359",
-          "old_ml": "-359",
-          "new_ml": "-326"
-        },
-        "snapshot_time": "December 02, 2026 at 05:16 PM UTC"
-      },
-      "fatigue": {
-        "home": {
-          "status": "TRAVEL",
-          "label": "Cross-country travel \ud83d\udfe3",
-          "battery": 50,
-          "last_game": "Nov 30",
-          "days_rest": 2,
-          "games_last_4d": 2,
-          "travel_miles": 1880,
-          "travel_desc": "1,880 mi road trip",
-          "source": "ESPN Scoreboard API"
-        },
-        "away": {
-          "status": "SOME_REST",
-          "label": "1 day rest",
-          "battery": 68,
-          "last_game": "Nov 30",
-          "days_rest": 2,
-          "games_last_4d": 2,
-          "travel_miles": 1373,
-          "travel_desc": "1,373 mi road trip",
-          "source": "ESPN Scoreboard API"
-        }
-      },
-      "edge_factors": [
-        "\ud83d\udd25 Sharp steam detected",
-        "\u2708\ufe0f NOP traveled 1,880 mi"
-      ],
-      "injury_notes": "No key injuries.",
-      "sharp": {
-        "away_t": null,
-        "home_t": null,
-        "source": null,
-        "sharp_signal": null,
-        "sharp_label": "Pending \u2014 check closer to tip-off",
-        "rlm": false
-      },
-      "form": {
-        "home": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        },
-        "away": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        }
-      },
-      "h2h": {
-        "total_meetings": 0,
-        "home_wins": 0,
-        "away_wins": 0,
-        "meetings": [],
-        "source": "\u2014"
-      },
-      "briefing": {
-        "trend": "Los Angeles Lakers hold a 73.5% edge.",
-        "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line steamed from -359 to -326 (33pt move) \u2014 heavy professional action on Los Angeles Lakers.",
-        "injury_notes": "No key injuries."
-      },
-      "live": {
-        "status": "pre",
-        "status_detail": "Upcoming",
-        "period": 0,
-        "clock": "",
-        "home_score": 0,
-        "away_score": 0,
-        "spread_alert": null
-      },
-      "news": [
-        {
-          "title": "Laura Rutledge goes on wild double-entendre run, Adam Silver gets scared by pyro, background Christmas movies",
-          "source": "Fox News",
-          "link": "https://www.foxnews.com/outkick-sports/laura-rutledge-wild-double-entendre-run-adam-silver-scared-pyro-background-christmas-movies",
-          "published": "2026-12-01T20:48:30Z"
-        },
-        {
-          "title": "Simon Nuamah to be honored as a 2027 Navy All-American",
-          "source": "NBCSports.com",
-          "link": "https://www.nbcsports.com/college-football/navy-all-american-bowl/news/simon-nuamah-to-be-honored-as-a-2027-navy-all-american",
-          "published": "2026-12-01T20:45:34Z"
-        },
-        {
-          "title": "Hawks get troublesome Nickeil Alexander-Walker update for Heat clash",
-          "source": "ClutchPoints",
-          "link": "https://clutchpoints.com/nba/atlanta-hawks/hawks-news-atlanta-troublesome-nickeil-alexander-walker-update-heat-clash",
-          "published": "2026-12-01T20:44:41Z"
-        }
-      ]
-    },
-    {
-      "game": "New York Knicks @ Milwaukee Bucks",
-      "home_team": "Milwaukee Bucks",
-      "away_team": "New York Knicks",
-      "home_abbr": "MIL",
-      "away_abbr": "NYK",
-      "home_ml": "+231",
-      "away_ml": "-284",
-      "home_ml_raw": 231,
-      "away_ml_raw": -284,
-      "home_prob": 29.0,
-      "away_prob": 71.0,
-      "spread": "MIL +7.5",
-      "favorite": "New York Knicks",
-      "pick": "New York Knicks",
-      "pick_abbr": "NYK",
-      "moneyline": "-284",
-      "win_probability": 71.0,
-      "confidence": "MEDIUM",
-      "confidence_stars": "\u2605\u2605\u2606",
-      "commence_time": "2026-12-03T01:10:00Z",
+      "commence_time": "2026-12-04T03:10:00Z",
       "line_movement": {
         "home": {
           "direction": "none",
           "points_moved": 0,
           "steam": false,
-          "label": "No movement",
-          "old_ml": "+231",
-          "new_ml": "+231"
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
         },
         "away": {
           "direction": "none",
           "points_moved": 0,
           "steam": false,
-          "label": "No movement",
-          "old_ml": "-284",
-          "new_ml": "-284"
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
         },
         "pick": {
           "direction": "none",
           "points_moved": 0,
           "steam": false,
-          "label": "No movement",
-          "old_ml": "-284",
-          "new_ml": "-284"
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
         },
-        "snapshot_time": "December 02, 2026 at 05:16 PM UTC"
+        "snapshot_time": "\u2014"
       },
       "fatigue": {
         "home": {
           "status": "SOME_REST",
           "label": "1 day rest",
           "battery": 68,
-          "last_game": "Nov 30",
+          "last_game": "Dec 01",
           "days_rest": 2,
           "games_last_4d": 2,
           "travel_miles": 0,
@@ -1082,19 +353,19 @@
           "source": "ESPN Scoreboard API"
         },
         "away": {
-          "status": "B2B",
-          "label": "Back-to-Back \u26a0\ufe0f",
-          "battery": 20,
-          "last_game": "Dec 01",
-          "days_rest": 1,
-          "games_last_4d": 2,
-          "travel_miles": 713,
-          "travel_desc": "713 mi road trip",
+          "status": "FRESH",
+          "label": "Well rested \u2705",
+          "battery": 100,
+          "last_game": "\u2014",
+          "days_rest": 99,
+          "games_last_4d": 0,
+          "travel_miles": 0,
+          "travel_desc": "",
           "source": "ESPN Scoreboard API"
         }
       },
       "edge_factors": [
-        "\ud83d\udcca 42.0pt probability edge"
+        "\ud83d\udcca 54.2pt probability edge"
       ],
       "injury_notes": "No key injuries.",
       "sharp": {
@@ -1131,7 +402,7 @@
         "source": "\u2014"
       },
       "briefing": {
-        "trend": "NYK on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
+        "trend": "Portland Trail Blazers hold a 77.1% edge.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
         "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
         "injury_notes": "No key injuries."
@@ -1147,458 +418,22 @@
       },
       "news": [
         {
-          "title": "Laura Rutledge goes on wild double-entendre run, Adam Silver gets scared by pyro, background Christmas movies",
-          "source": "Fox News",
-          "link": "https://www.foxnews.com/outkick-sports/laura-rutledge-wild-double-entendre-run-adam-silver-scared-pyro-background-christmas-movies",
-          "published": "2026-12-01T20:48:30Z"
+          "title": "Where to watch Barcelona vs. Atletico Madrid live stream, TV channel, start time for La Liga match",
+          "source": "Sporting News",
+          "link": "https://www.sportingnews.com/us/soccer/news/watch-barcelona-vs-atletico-madrid-live-stream-tv-channel-time/b973c9aa8638b35d7eae9828",
+          "published": "2026-12-02T13:00:01Z"
         },
         {
-          "title": "Simon Nuamah to be honored as a 2027 Navy All-American",
-          "source": "NBCSports.com",
-          "link": "https://www.nbcsports.com/college-football/navy-all-american-bowl/news/simon-nuamah-to-be-honored-as-a-2027-navy-all-american",
-          "published": "2026-12-01T20:45:34Z"
+          "title": "Milwaukee Bucks vs. New York Knicks Preview & Game Thread: Protect home court",
+          "source": "Brewhoop.com",
+          "link": "https://www.brewhoop.com/bucks-game-previews/83139/milwaukee-vs-new-york-knicks-game-preview-discussion-start-time-tv-schedule-injury-report",
+          "published": "2026-12-02T13:00:00Z"
         },
         {
-          "title": "Hawks get troublesome Nickeil Alexander-Walker update for Heat clash",
-          "source": "ClutchPoints",
-          "link": "https://clutchpoints.com/nba/atlanta-hawks/hawks-news-atlanta-troublesome-nickeil-alexander-walker-update-heat-clash",
-          "published": "2026-12-01T20:44:41Z"
-        }
-      ]
-    },
-    {
-      "game": "Toronto Raptors @ San Antonio Spurs",
-      "home_team": "San Antonio Spurs",
-      "away_team": "Toronto Raptors",
-      "home_abbr": "SAS",
-      "away_abbr": "TOR",
-      "home_ml": "-840",
-      "away_ml": "+580",
-      "home_ml_raw": -840,
-      "away_ml_raw": 580,
-      "home_prob": 85.9,
-      "away_prob": 14.1,
-      "spread": "SAS -14.5",
-      "favorite": "San Antonio Spurs",
-      "pick": "San Antonio Spurs",
-      "pick_abbr": "SAS",
-      "moneyline": "-840",
-      "win_probability": 85.9,
-      "confidence": "HIGH",
-      "confidence_stars": "\u2605\u2605\u2605",
-      "commence_time": "2026-12-03T01:10:00Z",
-      "line_movement": {
-        "home": {
-          "direction": "shorter",
-          "points_moved": 140,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -840 \u2190 -700",
-          "old_ml": "-700",
-          "new_ml": "-840"
-        },
-        "away": {
-          "direction": "longer",
-          "points_moved": 75,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM +580 \u2190 +505",
-          "old_ml": "+505",
-          "new_ml": "+580"
-        },
-        "pick": {
-          "direction": "shorter",
-          "points_moved": 140,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -840 \u2190 -700",
-          "old_ml": "-700",
-          "new_ml": "-840"
-        },
-        "snapshot_time": "December 02, 2026 at 05:16 PM UTC"
-      },
-      "fatigue": {
-        "home": {
-          "status": "SOME_REST",
-          "label": "1 day rest",
-          "battery": 68,
-          "last_game": "Nov 30",
-          "days_rest": 2,
-          "games_last_4d": 2,
-          "travel_miles": 1107,
-          "travel_desc": "1,107 mi road trip",
-          "source": "ESPN Scoreboard API"
-        },
-        "away": {
-          "status": "B2B",
-          "label": "Back-to-Back \u26a0\ufe0f",
-          "battery": 20,
-          "last_game": "Dec 01",
-          "days_rest": 1,
-          "games_last_4d": 2,
-          "travel_miles": 1301,
-          "travel_desc": "1,301 mi road trip",
-          "source": "ESPN Scoreboard API"
-        }
-      },
-      "edge_factors": [
-        "\ud83d\udd25 Sharp steam detected",
-        "\ud83d\udca4 TOR fatigued (B2B) \u2014 source: ESPN"
-      ],
-      "injury_notes": "No key injuries.",
-      "sharp": {
-        "away_t": null,
-        "home_t": null,
-        "source": null,
-        "sharp_signal": null,
-        "sharp_label": "Pending \u2014 check closer to tip-off",
-        "rlm": false
-      },
-      "form": {
-        "home": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        },
-        "away": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        }
-      },
-      "h2h": {
-        "total_meetings": 0,
-        "home_wins": 0,
-        "away_wins": 0,
-        "meetings": [],
-        "source": "\u2014"
-      },
-      "briefing": {
-        "trend": "TOR on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
-        "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line steamed from -700 to -840 (140pt move) \u2014 heavy professional action on San Antonio Spurs.",
-        "injury_notes": "No key injuries."
-      },
-      "live": {
-        "status": "pre",
-        "status_detail": "Upcoming",
-        "period": 0,
-        "clock": "",
-        "home_score": 0,
-        "away_score": 0,
-        "spread_alert": null
-      },
-      "news": [
-        {
-          "title": "Laura Rutledge goes on wild double-entendre run, Adam Silver gets scared by pyro, background Christmas movies",
-          "source": "Fox News",
-          "link": "https://www.foxnews.com/outkick-sports/laura-rutledge-wild-double-entendre-run-adam-silver-scared-pyro-background-christmas-movies",
-          "published": "2026-12-01T20:48:30Z"
-        },
-        {
-          "title": "Simon Nuamah to be honored as a 2027 Navy All-American",
-          "source": "NBCSports.com",
-          "link": "https://www.nbcsports.com/college-football/navy-all-american-bowl/news/simon-nuamah-to-be-honored-as-a-2027-navy-all-american",
-          "published": "2026-12-01T20:45:34Z"
-        },
-        {
-          "title": "Hawks get troublesome Nickeil Alexander-Walker update for Heat clash",
-          "source": "ClutchPoints",
-          "link": "https://clutchpoints.com/nba/atlanta-hawks/hawks-news-atlanta-troublesome-nickeil-alexander-walker-update-heat-clash",
-          "published": "2026-12-01T20:44:41Z"
-        }
-      ]
-    },
-    {
-      "game": "Sacramento Kings @ Phoenix Suns",
-      "home_team": "Phoenix Suns",
-      "away_team": "Sacramento Kings",
-      "home_abbr": "PHX",
-      "away_abbr": "SAC",
-      "home_ml": "-352",
-      "away_ml": "+282",
-      "home_ml_raw": -352,
-      "away_ml_raw": 282,
-      "home_prob": 74.8,
-      "away_prob": 25.2,
-      "spread": "PHX -9.5",
-      "favorite": "Phoenix Suns",
-      "pick": "Phoenix Suns",
-      "pick_abbr": "PHX",
-      "moneyline": "-352",
-      "win_probability": 74.8,
-      "confidence": "HIGH",
-      "confidence_stars": "\u2605\u2605\u2605",
-      "commence_time": "2026-12-03T02:10:00Z",
-      "line_movement": {
-        "home": {
-          "direction": "longer",
-          "points_moved": 56,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -352 \u2190 -408",
-          "old_ml": "-408",
-          "new_ml": "-352"
-        },
-        "away": {
-          "direction": "shorter",
-          "points_moved": 38,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM +282 \u2190 +320",
-          "old_ml": "+320",
-          "new_ml": "+282"
-        },
-        "pick": {
-          "direction": "longer",
-          "points_moved": 56,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -352 \u2190 -408",
-          "old_ml": "-408",
-          "new_ml": "-352"
-        },
-        "snapshot_time": "December 02, 2026 at 05:16 PM UTC"
-      },
-      "fatigue": {
-        "home": {
-          "status": "B2B",
-          "label": "Back-to-Back \u26a0\ufe0f",
-          "battery": 20,
-          "last_game": "Dec 01",
-          "days_rest": 1,
-          "games_last_4d": 2,
-          "travel_miles": 0,
-          "travel_desc": "",
-          "source": "ESPN Scoreboard API"
-        },
-        "away": {
-          "status": "SOME_REST",
-          "label": "1 day rest",
-          "battery": 68,
-          "last_game": "Nov 30",
-          "days_rest": 2,
-          "games_last_4d": 2,
-          "travel_miles": 0,
-          "travel_desc": "",
-          "source": "ESPN Scoreboard API"
-        }
-      },
-      "edge_factors": [
-        "\ud83d\udd25 Sharp steam detected"
-      ],
-      "injury_notes": "No key injuries.",
-      "sharp": {
-        "away_t": null,
-        "home_t": null,
-        "source": null,
-        "sharp_signal": null,
-        "sharp_label": "Pending \u2014 check closer to tip-off",
-        "rlm": false
-      },
-      "form": {
-        "home": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        },
-        "away": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        }
-      },
-      "h2h": {
-        "total_meetings": 0,
-        "home_wins": 0,
-        "away_wins": 0,
-        "meetings": [],
-        "source": "\u2014"
-      },
-      "briefing": {
-        "trend": "PHX on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
-        "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line steamed from -408 to -352 (56pt move) \u2014 heavy professional action on Phoenix Suns.",
-        "injury_notes": "No key injuries."
-      },
-      "live": {
-        "status": "pre",
-        "status_detail": "Upcoming",
-        "period": 0,
-        "clock": "",
-        "home_score": 0,
-        "away_score": 0,
-        "spread_alert": null
-      },
-      "news": [
-        {
-          "title": "Laura Rutledge goes on wild double-entendre run, Adam Silver gets scared by pyro, background Christmas movies",
-          "source": "Fox News",
-          "link": "https://www.foxnews.com/outkick-sports/laura-rutledge-wild-double-entendre-run-adam-silver-scared-pyro-background-christmas-movies",
-          "published": "2026-12-01T20:48:30Z"
-        },
-        {
-          "title": "Simon Nuamah to be honored as a 2027 Navy All-American",
-          "source": "NBCSports.com",
-          "link": "https://www.nbcsports.com/college-football/navy-all-american-bowl/news/simon-nuamah-to-be-honored-as-a-2027-navy-all-american",
-          "published": "2026-12-01T20:45:34Z"
-        },
-        {
-          "title": "Hawks get troublesome Nickeil Alexander-Walker update for Heat clash",
-          "source": "ClutchPoints",
-          "link": "https://clutchpoints.com/nba/atlanta-hawks/hawks-news-atlanta-troublesome-nickeil-alexander-walker-update-heat-clash",
-          "published": "2026-12-01T20:44:41Z"
-        }
-      ]
-    },
-    {
-      "game": "Minnesota Timberwolves @ Los Angeles Clippers",
-      "home_team": "Los Angeles Clippers",
-      "away_team": "Minnesota Timberwolves",
-      "home_abbr": "LAC",
-      "away_abbr": "MIN",
-      "home_ml": "+180",
-      "away_ml": "-217",
-      "home_ml_raw": 180,
-      "away_ml_raw": -217,
-      "home_prob": 34.3,
-      "away_prob": 65.7,
-      "spread": "LAC +5.5",
-      "favorite": "Minnesota Timberwolves",
-      "pick": "Minnesota Timberwolves",
-      "pick_abbr": "MIN",
-      "moneyline": "-217",
-      "win_probability": 65.7,
-      "confidence": "MEDIUM",
-      "confidence_stars": "\u2605\u2605\u2606",
-      "commence_time": "2026-12-03T03:40:00Z",
-      "line_movement": {
-        "home": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "No movement",
-          "old_ml": "+180",
-          "new_ml": "+180"
-        },
-        "away": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "No movement",
-          "old_ml": "-217",
-          "new_ml": "-217"
-        },
-        "pick": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "No movement",
-          "old_ml": "-217",
-          "new_ml": "-217"
-        },
-        "snapshot_time": "December 02, 2026 at 05:16 PM UTC"
-      },
-      "fatigue": {
-        "home": {
-          "status": "B2B",
-          "label": "Back-to-Back \u26a0\ufe0f",
-          "battery": 20,
-          "last_game": "Dec 01",
-          "days_rest": 1,
-          "games_last_4d": 2,
-          "travel_miles": 358,
-          "travel_desc": "358 mi road trip",
-          "source": "ESPN Scoreboard API"
-        },
-        "away": {
-          "status": "B2B",
-          "label": "Back-to-Back \u26a0\ufe0f",
-          "battery": 20,
-          "last_game": "Dec 01",
-          "days_rest": 1,
-          "games_last_4d": 2,
-          "travel_miles": 1422,
-          "travel_desc": "1,422 mi road trip",
-          "source": "ESPN Scoreboard API"
-        }
-      },
-      "edge_factors": [
-        "\ud83d\udca4 LAC fatigued (B2B) \u2014 source: ESPN"
-      ],
-      "injury_notes": "No key injuries.",
-      "sharp": {
-        "away_t": null,
-        "home_t": null,
-        "source": null,
-        "sharp_signal": null,
-        "sharp_label": "Pending \u2014 check closer to tip-off",
-        "rlm": false
-      },
-      "form": {
-        "home": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        },
-        "away": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        }
-      },
-      "h2h": {
-        "total_meetings": 0,
-        "home_wins": 0,
-        "away_wins": 0,
-        "meetings": [],
-        "source": "\u2014"
-      },
-      "briefing": {
-        "trend": "LAC on Back-to-Back \u26a0\ufe0f per ESPN schedule data. MIN on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
-        "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
-        "injury_notes": "No key injuries."
-      },
-      "live": {
-        "status": "pre",
-        "status_detail": "Upcoming",
-        "period": 0,
-        "clock": "",
-        "home_score": 0,
-        "away_score": 0,
-        "spread_alert": null
-      },
-      "news": [
-        {
-          "title": "Laura Rutledge goes on wild double-entendre run, Adam Silver gets scared by pyro, background Christmas movies",
-          "source": "Fox News",
-          "link": "https://www.foxnews.com/outkick-sports/laura-rutledge-wild-double-entendre-run-adam-silver-scared-pyro-background-christmas-movies",
-          "published": "2026-12-01T20:48:30Z"
-        },
-        {
-          "title": "Simon Nuamah to be honored as a 2027 Navy All-American",
-          "source": "NBCSports.com",
-          "link": "https://www.nbcsports.com/college-football/navy-all-american-bowl/news/simon-nuamah-to-be-honored-as-a-2027-navy-all-american",
-          "published": "2026-12-01T20:45:34Z"
-        },
-        {
-          "title": "Hawks get troublesome Nickeil Alexander-Walker update for Heat clash",
-          "source": "ClutchPoints",
-          "link": "https://clutchpoints.com/nba/atlanta-hawks/hawks-news-atlanta-troublesome-nickeil-alexander-walker-update-heat-clash",
-          "published": "2026-12-01T20:44:41Z"
+          "title": "Houston Rockets are NBA's best team a quarter into the season. Here's how they got there.",
+          "source": "Houston Chronicle",
+          "link": "https://www.houstonchronicle.com/sports/rockets/article/houston-nba-best-team-quarter-point-22558243.php",
+          "published": "2026-12-02T13:00:00Z"
         }
       ]
     },
@@ -1608,56 +443,56 @@
       "away_team": "Philadelphia 76ers",
       "home_abbr": "ATL",
       "away_abbr": "PHI",
-      "home_ml": "-104",
-      "away_ml": "-114",
-      "home_ml_raw": -104,
-      "away_ml_raw": -114,
-      "home_prob": 48.9,
-      "away_prob": 51.1,
-      "spread": "ATL +1.5",
+      "home_ml": "+105",
+      "away_ml": "-125",
+      "home_ml_raw": 105,
+      "away_ml_raw": -125,
+      "home_prob": 46.8,
+      "away_prob": 53.2,
+      "spread": "ATL +2.5",
       "favorite": "Philadelphia 76ers",
       "pick": "Philadelphia 76ers",
       "pick_abbr": "PHI",
-      "moneyline": "-114",
-      "win_probability": 51.1,
+      "moneyline": "-125",
+      "win_probability": 53.2,
       "confidence": "LOW",
       "confidence_stars": "\u2605\u2606\u2606",
       "commence_time": "2026-12-05T00:10:00Z",
       "line_movement": {
         "home": {
-          "direction": "shorter",
+          "direction": "longer",
           "points_moved": 209,
           "steam": true,
-          "label": "\ud83d\udd25 STEAM -104 \u2190 +105",
-          "old_ml": "+105",
-          "new_ml": "-104"
+          "label": "\ud83d\udd25 STEAM +105 \u2190 -104",
+          "old_ml": "-104",
+          "new_ml": "+105"
         },
         "away": {
-          "direction": "longer",
-          "points_moved": 10,
+          "direction": "shorter",
+          "points_moved": 11,
           "steam": true,
-          "label": "\ud83d\udd25 STEAM -114 \u2190 -124",
-          "old_ml": "-124",
-          "new_ml": "-114"
+          "label": "\ud83d\udd25 STEAM -125 \u2190 -114",
+          "old_ml": "-114",
+          "new_ml": "-125"
         },
         "pick": {
-          "direction": "longer",
-          "points_moved": 10,
+          "direction": "shorter",
+          "points_moved": 11,
           "steam": true,
-          "label": "\ud83d\udd25 STEAM -114 \u2190 -124",
-          "old_ml": "-124",
-          "new_ml": "-114"
+          "label": "\ud83d\udd25 STEAM -125 \u2190 -114",
+          "old_ml": "-114",
+          "new_ml": "-125"
         },
-        "snapshot_time": "December 02, 2026 at 05:16 PM UTC"
+        "snapshot_time": "December 02, 2026 at 08:51 PM UTC"
       },
       "fatigue": {
         "home": {
           "status": "B2B",
           "label": "Back-to-Back \u26a0\ufe0f",
           "battery": 20,
-          "last_game": "Dec 01",
+          "last_game": "Dec 02",
           "days_rest": 1,
-          "games_last_4d": 2,
+          "games_last_4d": 3,
           "travel_miles": 606,
           "travel_desc": "606 mi road trip",
           "source": "ESPN Scoreboard API"
@@ -1666,11 +501,11 @@
           "status": "B2B",
           "label": "Back-to-Back \u26a0\ufe0f",
           "battery": 20,
-          "last_game": "Dec 01",
+          "last_game": "Dec 02",
           "days_rest": 1,
           "games_last_4d": 2,
-          "travel_miles": 1338,
-          "travel_desc": "1,338 mi road trip",
+          "travel_miles": 0,
+          "travel_desc": "",
           "source": "ESPN Scoreboard API"
         }
       },
@@ -1715,7 +550,7 @@
       "briefing": {
         "trend": "ATL on Back-to-Back \u26a0\ufe0f per ESPN schedule data. PHI on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line steamed from -124 to -114 (10pt move) \u2014 heavy professional action on Philadelphia 76ers.",
+        "steam": "Line steamed from -114 to -125 (11pt move) \u2014 heavy professional action on Philadelphia 76ers.",
         "injury_notes": "No key injuries."
       },
       "live": {
@@ -1729,22 +564,22 @@
       },
       "news": [
         {
-          "title": "Laura Rutledge goes on wild double-entendre run, Adam Silver gets scared by pyro, background Christmas movies",
-          "source": "Fox News",
-          "link": "https://www.foxnews.com/outkick-sports/laura-rutledge-wild-double-entendre-run-adam-silver-scared-pyro-background-christmas-movies",
-          "published": "2026-12-01T20:48:30Z"
+          "title": "Where to watch Barcelona vs. Atletico Madrid live stream, TV channel, start time for La Liga match",
+          "source": "Sporting News",
+          "link": "https://www.sportingnews.com/us/soccer/news/watch-barcelona-vs-atletico-madrid-live-stream-tv-channel-time/b973c9aa8638b35d7eae9828",
+          "published": "2026-12-02T13:00:01Z"
         },
         {
-          "title": "Simon Nuamah to be honored as a 2027 Navy All-American",
-          "source": "NBCSports.com",
-          "link": "https://www.nbcsports.com/college-football/navy-all-american-bowl/news/simon-nuamah-to-be-honored-as-a-2027-navy-all-american",
-          "published": "2026-12-01T20:45:34Z"
+          "title": "Houston Rockets are NBA's best team a quarter into the season. Here's how they got there.",
+          "source": "Houston Chronicle",
+          "link": "https://www.houstonchronicle.com/sports/rockets/article/houston-nba-best-team-quarter-point-22558243.php",
+          "published": "2026-12-02T13:00:00Z"
         },
         {
-          "title": "Hawks get troublesome Nickeil Alexander-Walker update for Heat clash",
-          "source": "ClutchPoints",
-          "link": "https://clutchpoints.com/nba/atlanta-hawks/hawks-news-atlanta-troublesome-nickeil-alexander-walker-update-heat-clash",
-          "published": "2026-12-01T20:44:41Z"
+          "title": "Milwaukee Bucks vs. New York Knicks Preview & Game Thread: Protect home court",
+          "source": "Brewhoop.com",
+          "link": "https://www.brewhoop.com/bucks-game-previews/83139/milwaukee-vs-new-york-knicks-game-preview-discussion-start-time-tv-schedule-injury-report",
+          "published": "2026-12-02T13:00:00Z"
         }
       ]
     },
@@ -1760,7 +595,7 @@
       "away_ml_raw": -310,
       "home_prob": 27.4,
       "away_prob": 72.6,
-      "spread": "DAL +8.5",
+      "spread": "DAL +9.5",
       "favorite": "San Antonio Spurs",
       "pick": "San Antonio Spurs",
       "pick_abbr": "SAS",
@@ -1794,34 +629,34 @@
           "old_ml": "-310",
           "new_ml": "-310"
         },
-        "snapshot_time": "December 02, 2026 at 05:16 PM UTC"
+        "snapshot_time": "December 02, 2026 at 08:51 PM UTC"
       },
       "fatigue": {
         "home": {
-          "status": "SOME_REST",
-          "label": "1 day rest",
-          "battery": 68,
-          "last_game": "Nov 30",
-          "days_rest": 2,
-          "games_last_4d": 1,
+          "status": "B2B",
+          "label": "Back-to-Back \u26a0\ufe0f",
+          "battery": 20,
+          "last_game": "Dec 02",
+          "days_rest": 1,
+          "games_last_4d": 2,
           "travel_miles": 0,
           "travel_desc": "",
           "source": "ESPN Scoreboard API"
         },
         "away": {
-          "status": "SOME_REST",
-          "label": "1 day rest",
-          "battery": 68,
-          "last_game": "Nov 30",
-          "days_rest": 2,
-          "games_last_4d": 2,
+          "status": "B2B",
+          "label": "Back-to-Back \u26a0\ufe0f",
+          "battery": 20,
+          "last_game": "Dec 02",
+          "days_rest": 1,
+          "games_last_4d": 3,
           "travel_miles": 1107,
           "travel_desc": "1,107 mi road trip",
           "source": "ESPN Scoreboard API"
         }
       },
       "edge_factors": [
-        "\ud83d\udcca 45.2pt probability edge"
+        "\ud83d\udca4 DAL fatigued (B2B) \u2014 source: ESPN"
       ],
       "injury_notes": "No key injuries.",
       "sharp": {
@@ -1858,7 +693,7 @@
         "source": "\u2014"
       },
       "briefing": {
-        "trend": "San Antonio Spurs hold a 72.6% edge.",
+        "trend": "DAL on Back-to-Back \u26a0\ufe0f per ESPN schedule data. SAS on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
         "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
         "injury_notes": "No key injuries."
@@ -1874,22 +709,22 @@
       },
       "news": [
         {
-          "title": "Laura Rutledge goes on wild double-entendre run, Adam Silver gets scared by pyro, background Christmas movies",
-          "source": "Fox News",
-          "link": "https://www.foxnews.com/outkick-sports/laura-rutledge-wild-double-entendre-run-adam-silver-scared-pyro-background-christmas-movies",
-          "published": "2026-12-01T20:48:30Z"
+          "title": "Where to watch Barcelona vs. Atletico Madrid live stream, TV channel, start time for La Liga match",
+          "source": "Sporting News",
+          "link": "https://www.sportingnews.com/us/soccer/news/watch-barcelona-vs-atletico-madrid-live-stream-tv-channel-time/b973c9aa8638b35d7eae9828",
+          "published": "2026-12-02T13:00:01Z"
         },
         {
-          "title": "Simon Nuamah to be honored as a 2027 Navy All-American",
-          "source": "NBCSports.com",
-          "link": "https://www.nbcsports.com/college-football/navy-all-american-bowl/news/simon-nuamah-to-be-honored-as-a-2027-navy-all-american",
-          "published": "2026-12-01T20:45:34Z"
+          "title": "Houston Rockets are NBA's best team a quarter into the season. Here's how they got there.",
+          "source": "Houston Chronicle",
+          "link": "https://www.houstonchronicle.com/sports/rockets/article/houston-nba-best-team-quarter-point-22558243.php",
+          "published": "2026-12-02T13:00:00Z"
         },
         {
-          "title": "Hawks get troublesome Nickeil Alexander-Walker update for Heat clash",
-          "source": "ClutchPoints",
-          "link": "https://clutchpoints.com/nba/atlanta-hawks/hawks-news-atlanta-troublesome-nickeil-alexander-walker-update-heat-clash",
-          "published": "2026-12-01T20:44:41Z"
+          "title": "Milwaukee Bucks vs. New York Knicks Preview & Game Thread: Protect home court",
+          "source": "Brewhoop.com",
+          "link": "https://www.brewhoop.com/bucks-game-previews/83139/milwaukee-vs-new-york-knicks-game-preview-discussion-start-time-tv-schedule-injury-report",
+          "published": "2026-12-02T13:00:00Z"
         }
       ]
     },
@@ -1899,74 +734,75 @@
       "away_team": "Boston Celtics",
       "home_abbr": "DET",
       "away_abbr": "BOS",
-      "home_ml": "+114",
-      "away_ml": "-135",
-      "home_ml_raw": 114,
-      "away_ml_raw": -135,
-      "home_prob": 44.9,
-      "away_prob": 55.1,
-      "spread": "DET +2.5",
+      "home_ml": "+130",
+      "away_ml": "-155",
+      "home_ml_raw": 130,
+      "away_ml_raw": -155,
+      "home_prob": 41.7,
+      "away_prob": 58.3,
+      "spread": "DET +3.5",
       "favorite": "Boston Celtics",
       "pick": "Boston Celtics",
       "pick_abbr": "BOS",
-      "moneyline": "-135",
-      "win_probability": 55.1,
-      "confidence": "LOW",
-      "confidence_stars": "\u2605\u2606\u2606",
+      "moneyline": "-155",
+      "win_probability": 58.3,
+      "confidence": "MEDIUM",
+      "confidence_stars": "\u2605\u2605\u2606",
       "commence_time": "2026-12-06T00:40:00Z",
       "line_movement": {
         "home": {
           "direction": "longer",
-          "points_moved": 8,
+          "points_moved": 16,
           "steam": true,
-          "label": "\ud83d\udd25 STEAM +114 \u2190 +106",
-          "old_ml": "+106",
-          "new_ml": "+114"
+          "label": "\ud83d\udd25 STEAM +130 \u2190 +114",
+          "old_ml": "+114",
+          "new_ml": "+130"
         },
         "away": {
           "direction": "shorter",
-          "points_moved": 9,
+          "points_moved": 20,
           "steam": true,
-          "label": "\ud83d\udd25 STEAM -135 \u2190 -126",
-          "old_ml": "-126",
-          "new_ml": "-135"
+          "label": "\ud83d\udd25 STEAM -155 \u2190 -135",
+          "old_ml": "-135",
+          "new_ml": "-155"
         },
         "pick": {
           "direction": "shorter",
-          "points_moved": 9,
+          "points_moved": 20,
           "steam": true,
-          "label": "\ud83d\udd25 STEAM -135 \u2190 -126",
-          "old_ml": "-126",
-          "new_ml": "-135"
+          "label": "\ud83d\udd25 STEAM -155 \u2190 -135",
+          "old_ml": "-135",
+          "new_ml": "-155"
         },
-        "snapshot_time": "December 02, 2026 at 05:16 PM UTC"
+        "snapshot_time": "December 02, 2026 at 08:51 PM UTC"
       },
       "fatigue": {
         "home": {
-          "status": "SOME_REST",
-          "label": "1 day rest",
-          "battery": 68,
-          "last_game": "Nov 30",
-          "days_rest": 2,
-          "games_last_4d": 2,
+          "status": "B2B",
+          "label": "Back-to-Back \u26a0\ufe0f",
+          "battery": 20,
+          "last_game": "Dec 02",
+          "days_rest": 1,
+          "games_last_4d": 3,
           "travel_miles": 0,
           "travel_desc": "",
           "source": "ESPN Scoreboard API"
         },
         "away": {
-          "status": "SOME_REST",
-          "label": "1 day rest",
-          "battery": 68,
-          "last_game": "Nov 30",
-          "days_rest": 2,
-          "games_last_4d": 2,
+          "status": "B2B",
+          "label": "Back-to-Back \u26a0\ufe0f",
+          "battery": 20,
+          "last_game": "Dec 02",
+          "days_rest": 1,
+          "games_last_4d": 3,
           "travel_miles": 1549,
           "travel_desc": "1,549 mi road trip",
           "source": "ESPN Scoreboard API"
         }
       },
       "edge_factors": [
-        "\ud83d\udd25 Sharp steam detected"
+        "\ud83d\udd25 Sharp steam detected",
+        "\ud83d\udca4 DET fatigued (B2B) \u2014 source: ESPN"
       ],
       "injury_notes": "No key injuries.",
       "sharp": {
@@ -2003,9 +839,9 @@
         "source": "\u2014"
       },
       "briefing": {
-        "trend": "Boston Celtics hold a 55.1% edge.",
+        "trend": "DET on Back-to-Back \u26a0\ufe0f per ESPN schedule data. BOS on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line steamed from -126 to -135 (9pt move) \u2014 heavy professional action on Boston Celtics.",
+        "steam": "Line steamed from -135 to -155 (20pt move) \u2014 heavy professional action on Boston Celtics.",
         "injury_notes": "No key injuries."
       },
       "live": {
@@ -2019,22 +855,22 @@
       },
       "news": [
         {
-          "title": "Laura Rutledge goes on wild double-entendre run, Adam Silver gets scared by pyro, background Christmas movies",
-          "source": "Fox News",
-          "link": "https://www.foxnews.com/outkick-sports/laura-rutledge-wild-double-entendre-run-adam-silver-scared-pyro-background-christmas-movies",
-          "published": "2026-12-01T20:48:30Z"
+          "title": "Where to watch Barcelona vs. Atletico Madrid live stream, TV channel, start time for La Liga match",
+          "source": "Sporting News",
+          "link": "https://www.sportingnews.com/us/soccer/news/watch-barcelona-vs-atletico-madrid-live-stream-tv-channel-time/b973c9aa8638b35d7eae9828",
+          "published": "2026-12-02T13:00:01Z"
         },
         {
-          "title": "Simon Nuamah to be honored as a 2027 Navy All-American",
-          "source": "NBCSports.com",
-          "link": "https://www.nbcsports.com/college-football/navy-all-american-bowl/news/simon-nuamah-to-be-honored-as-a-2027-navy-all-american",
-          "published": "2026-12-01T20:45:34Z"
+          "title": "Milwaukee Bucks vs. New York Knicks Preview & Game Thread: Protect home court",
+          "source": "Brewhoop.com",
+          "link": "https://www.brewhoop.com/bucks-game-previews/83139/milwaukee-vs-new-york-knicks-game-preview-discussion-start-time-tv-schedule-injury-report",
+          "published": "2026-12-02T13:00:00Z"
         },
         {
-          "title": "Hawks get troublesome Nickeil Alexander-Walker update for Heat clash",
-          "source": "ClutchPoints",
-          "link": "https://clutchpoints.com/nba/atlanta-hawks/hawks-news-atlanta-troublesome-nickeil-alexander-walker-update-heat-clash",
-          "published": "2026-12-01T20:44:41Z"
+          "title": "Houston Rockets are NBA's best team a quarter into the season. Here's how they got there.",
+          "source": "Houston Chronicle",
+          "link": "https://www.houstonchronicle.com/sports/rockets/article/houston-nba-best-team-quarter-point-22558243.php",
+          "published": "2026-12-02T13:00:00Z"
         }
       ]
     },
@@ -2044,55 +880,55 @@
       "away_team": "Memphis Grizzlies",
       "home_abbr": "POR",
       "away_abbr": "MEM",
-      "home_ml": "-217",
-      "away_ml": "+180",
-      "home_ml_raw": -217,
-      "away_ml_raw": 180,
-      "home_prob": 65.7,
-      "away_prob": 34.3,
-      "spread": "POR -5.5",
+      "home_ml": "-205",
+      "away_ml": "+171",
+      "home_ml_raw": -205,
+      "away_ml_raw": 171,
+      "home_prob": 64.6,
+      "away_prob": 35.4,
+      "spread": "POR -4.5",
       "favorite": "Portland Trail Blazers",
       "pick": "Portland Trail Blazers",
       "pick_abbr": "POR",
-      "moneyline": "-217",
-      "win_probability": 65.7,
+      "moneyline": "-205",
+      "win_probability": 64.6,
       "confidence": "MEDIUM",
       "confidence_stars": "\u2605\u2605\u2606",
       "commence_time": "2026-12-06T03:10:00Z",
       "line_movement": {
         "home": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "No movement",
+          "direction": "longer",
+          "points_moved": 12,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM -205 \u2190 -217",
           "old_ml": "-217",
-          "new_ml": "-217"
+          "new_ml": "-205"
         },
         "away": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "No movement",
+          "direction": "shorter",
+          "points_moved": 9,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM +171 \u2190 +180",
           "old_ml": "+180",
-          "new_ml": "+180"
+          "new_ml": "+171"
         },
         "pick": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "No movement",
+          "direction": "longer",
+          "points_moved": 12,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM -205 \u2190 -217",
           "old_ml": "-217",
-          "new_ml": "-217"
+          "new_ml": "-205"
         },
-        "snapshot_time": "December 02, 2026 at 05:16 PM UTC"
+        "snapshot_time": "December 02, 2026 at 08:51 PM UTC"
       },
       "fatigue": {
         "home": {
-          "status": "B2B",
-          "label": "Back-to-Back \u26a0\ufe0f",
-          "battery": 20,
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
           "last_game": "Dec 01",
-          "days_rest": 1,
+          "days_rest": 2,
           "games_last_4d": 2,
           "travel_miles": 0,
           "travel_desc": "",
@@ -2102,15 +938,16 @@
           "status": "B2B",
           "label": "Back-to-Back \u26a0\ufe0f",
           "battery": 20,
-          "last_game": "Dec 01",
+          "last_game": "Dec 02",
           "days_rest": 1,
-          "games_last_4d": 2,
-          "travel_miles": 878,
-          "travel_desc": "878 mi road trip",
+          "games_last_4d": 3,
+          "travel_miles": 624,
+          "travel_desc": "624 mi road trip",
           "source": "ESPN Scoreboard API"
         }
       },
       "edge_factors": [
+        "\ud83d\udd25 Sharp steam detected",
         "\ud83d\udca4 MEM fatigued (B2B) \u2014 source: ESPN"
       ],
       "injury_notes": "No key injuries.",
@@ -2148,9 +985,9 @@
         "source": "\u2014"
       },
       "briefing": {
-        "trend": "POR on Back-to-Back \u26a0\ufe0f per ESPN schedule data. MEM on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
+        "trend": "MEM on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
+        "steam": "Line steamed from -217 to -205 (12pt move) \u2014 heavy professional action on Portland Trail Blazers.",
         "injury_notes": "No key injuries."
       },
       "live": {
@@ -2164,66 +1001,66 @@
       },
       "news": [
         {
-          "title": "Laura Rutledge goes on wild double-entendre run, Adam Silver gets scared by pyro, background Christmas movies",
-          "source": "Fox News",
-          "link": "https://www.foxnews.com/outkick-sports/laura-rutledge-wild-double-entendre-run-adam-silver-scared-pyro-background-christmas-movies",
-          "published": "2026-12-01T20:48:30Z"
+          "title": "Where to watch Barcelona vs. Atletico Madrid live stream, TV channel, start time for La Liga match",
+          "source": "Sporting News",
+          "link": "https://www.sportingnews.com/us/soccer/news/watch-barcelona-vs-atletico-madrid-live-stream-tv-channel-time/b973c9aa8638b35d7eae9828",
+          "published": "2026-12-02T13:00:01Z"
         },
         {
-          "title": "Simon Nuamah to be honored as a 2027 Navy All-American",
-          "source": "NBCSports.com",
-          "link": "https://www.nbcsports.com/college-football/navy-all-american-bowl/news/simon-nuamah-to-be-honored-as-a-2027-navy-all-american",
-          "published": "2026-12-01T20:45:34Z"
+          "title": "Milwaukee Bucks vs. New York Knicks Preview & Game Thread: Protect home court",
+          "source": "Brewhoop.com",
+          "link": "https://www.brewhoop.com/bucks-game-previews/83139/milwaukee-vs-new-york-knicks-game-preview-discussion-start-time-tv-schedule-injury-report",
+          "published": "2026-12-02T13:00:00Z"
         },
         {
-          "title": "Hawks get troublesome Nickeil Alexander-Walker update for Heat clash",
-          "source": "ClutchPoints",
-          "link": "https://clutchpoints.com/nba/atlanta-hawks/hawks-news-atlanta-troublesome-nickeil-alexander-walker-update-heat-clash",
-          "published": "2026-12-01T20:44:41Z"
+          "title": "Houston Rockets are NBA's best team a quarter into the season. Here's how they got there.",
+          "source": "Houston Chronicle",
+          "link": "https://www.houstonchronicle.com/sports/rockets/article/houston-nba-best-team-quarter-point-22558243.php",
+          "published": "2026-12-02T13:00:00Z"
         }
       ]
     }
   ],
   "track_record": {
     "MEDIUM": {
-      "wins": 77,
-      "losses": 35,
-      "total": 112,
-      "win_pct": 68.8,
-      "roi": 2.6,
-      "profit": 287.15
+      "wins": 79,
+      "losses": 37,
+      "total": 116,
+      "win_pct": 68.1,
+      "roi": 1.5,
+      "profit": 175.17
     },
     "HIGH": {
-      "wins": 68,
-      "losses": 16,
-      "total": 84,
-      "win_pct": 81.0,
-      "roi": -2.3,
-      "profit": -191.73
+      "wins": 72,
+      "losses": 18,
+      "total": 90,
+      "win_pct": 80.0,
+      "roi": -3.4,
+      "profit": -308.5
     },
     "LOW": {
       "wins": 36,
-      "losses": 26,
-      "total": 62,
-      "win_pct": 58.1,
-      "roi": 6.2,
-      "profit": 385.58
+      "losses": 27,
+      "total": 63,
+      "win_pct": 57.1,
+      "roi": 4.5,
+      "profit": 285.58
     },
     "overall_7d": {
-      "wins": 19,
-      "losses": 12,
-      "total": 31,
-      "win_pct": 61.3,
-      "roi": -10.8,
-      "profit": -334.49
+      "wins": 23,
+      "losses": 15,
+      "total": 38,
+      "win_pct": 60.5,
+      "roi": -14.2,
+      "profit": -541.01
     },
     "overall_30d": {
-      "wins": 127,
-      "losses": 50,
-      "total": 177,
-      "win_pct": 71.8,
-      "roi": 3.9,
-      "profit": 694.73
+      "wins": 132,
+      "losses": 53,
+      "total": 185,
+      "win_pct": 71.4,
+      "roi": 3.0,
+      "profit": 551.69
     }
   }
 }
