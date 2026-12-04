@@ -1,442 +1,7 @@
 {
-  "last_updated": "December 04, 2026 at 12:30 AM UTC",
-  "total_games": 7,
+  "last_updated": "December 04, 2026 at 08:19 AM UTC",
+  "total_games": 4,
   "games": [
-    {
-      "game": "Washington Wizards @ Miami Heat",
-      "home_team": "Miami Heat",
-      "away_team": "Washington Wizards",
-      "home_abbr": "MIA",
-      "away_abbr": "WAS",
-      "home_ml": "-423",
-      "away_ml": "+331",
-      "home_ml_raw": -423,
-      "away_ml_raw": 331,
-      "home_prob": 77.7,
-      "away_prob": 22.3,
-      "spread": "MIA -10.5",
-      "favorite": "Miami Heat",
-      "pick": "Miami Heat",
-      "pick_abbr": "MIA",
-      "moneyline": "-423",
-      "win_probability": 77.7,
-      "confidence": "HIGH",
-      "confidence_stars": "\u2605\u2605\u2605",
-      "commence_time": "2026-12-04T00:40:00Z",
-      "line_movement": {
-        "home": {
-          "direction": "longer",
-          "points_moved": 26,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -423 \u2190 -449",
-          "old_ml": "-449",
-          "new_ml": "-423"
-        },
-        "away": {
-          "direction": "shorter",
-          "points_moved": 17,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM +331 \u2190 +348",
-          "old_ml": "+348",
-          "new_ml": "+331"
-        },
-        "pick": {
-          "direction": "longer",
-          "points_moved": 26,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -423 \u2190 -449",
-          "old_ml": "-449",
-          "new_ml": "-423"
-        },
-        "snapshot_time": "December 03, 2026 at 09:21 PM UTC"
-      },
-      "fatigue": {
-        "home": {
-          "status": "RESTED",
-          "label": "2 days rest \u2705",
-          "battery": 88,
-          "last_game": "Dec 01",
-          "days_rest": 3,
-          "games_last_4d": 1,
-          "travel_miles": 0,
-          "travel_desc": "",
-          "source": "ESPN Scoreboard API"
-        },
-        "away": {
-          "status": "FRESH",
-          "label": "Well rested \u2705",
-          "battery": 100,
-          "last_game": "Nov 30",
-          "days_rest": 4,
-          "games_last_4d": 1,
-          "travel_miles": 330,
-          "travel_desc": "330 mi road trip",
-          "source": "ESPN Scoreboard API"
-        }
-      },
-      "edge_factors": [
-        "\ud83d\udd25 Sharp steam detected"
-      ],
-      "injury_notes": "No key injuries.",
-      "sharp": {
-        "away_t": null,
-        "home_t": null,
-        "source": null,
-        "sharp_signal": null,
-        "sharp_label": "Pending \u2014 check closer to tip-off",
-        "rlm": false
-      },
-      "form": {
-        "home": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        },
-        "away": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        }
-      },
-      "h2h": {
-        "total_meetings": 0,
-        "home_wins": 0,
-        "away_wins": 0,
-        "meetings": [],
-        "source": "\u2014"
-      },
-      "briefing": {
-        "trend": "Miami Heat hold a 77.7% edge.",
-        "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line steamed from -449 to -423 (26pt move) \u2014 heavy professional action on Miami Heat.",
-        "injury_notes": "No key injuries."
-      },
-      "live": {
-        "status": "pre",
-        "status_detail": "Upcoming",
-        "period": 0,
-        "clock": "",
-        "home_score": 0,
-        "away_score": 0,
-        "spread_alert": null
-      },
-      "news": [
-        {
-          "title": "Fanatics Sportsbook Promo Code: Bet $20 On Utah vs. Winnipeg, Get $350 In FanCash",
-          "source": "Yahoo Entertainment",
-          "link": "https://sports.yahoo.com/betting/promos/article/fanatics-sportsbook-promo-code-bet-20-on-utah-vs-winnipeg-get-350-in-fancash-003000719.html",
-          "published": "2026-12-03T00:30:00Z"
-        },
-        {
-          "title": "It\u2019s time for Basketball: San Antonio Spurs vs Toronto Raptors",
-          "source": "Pounding The Rock ",
-          "link": "https://www.poundingtherock.com/spurs-discussion-threads/111269/its-time-for-basketball-san-antonio-spurs-vs-toronto-raptors",
-          "published": "2026-12-03T00:30:00Z"
-        },
-        {
-          "title": "Why Adam Silver\u2019s 40-minute NBA games could leave stars playing just as much",
-          "source": "Yahoo Entertainment",
-          "link": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_39538e20-144f-435a-89c2-a28294b18988",
-          "published": "2026-12-03T00:24:40Z"
-        }
-      ]
-    },
-    {
-      "game": "Cleveland Cavaliers @ Chicago Bulls",
-      "home_team": "Chicago Bulls",
-      "away_team": "Cleveland Cavaliers",
-      "home_abbr": "CHI",
-      "away_abbr": "CLE",
-      "home_ml": "+161",
-      "away_ml": "-193",
-      "home_ml_raw": 161,
-      "away_ml_raw": -193,
-      "home_prob": 36.8,
-      "away_prob": 63.2,
-      "spread": "CHI +5.5",
-      "favorite": "Cleveland Cavaliers",
-      "pick": "Cleveland Cavaliers",
-      "pick_abbr": "CLE",
-      "moneyline": "-193",
-      "win_probability": 63.2,
-      "confidence": "MEDIUM",
-      "confidence_stars": "\u2605\u2605\u2606",
-      "commence_time": "2026-12-04T01:10:00Z",
-      "line_movement": {
-        "home": {
-          "direction": "longer",
-          "points_moved": 11,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM +161 \u2190 +150",
-          "old_ml": "+150",
-          "new_ml": "+161"
-        },
-        "away": {
-          "direction": "shorter",
-          "points_moved": 14,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -193 \u2190 -179",
-          "old_ml": "-179",
-          "new_ml": "-193"
-        },
-        "pick": {
-          "direction": "shorter",
-          "points_moved": 14,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -193 \u2190 -179",
-          "old_ml": "-179",
-          "new_ml": "-193"
-        },
-        "snapshot_time": "December 03, 2026 at 09:21 PM UTC"
-      },
-      "fatigue": {
-        "home": {
-          "status": "RESTED",
-          "label": "2 days rest \u2705",
-          "battery": 88,
-          "last_game": "Dec 01",
-          "days_rest": 3,
-          "games_last_4d": 1,
-          "travel_miles": 0,
-          "travel_desc": "",
-          "source": "ESPN Scoreboard API"
-        },
-        "away": {
-          "status": "RESTED",
-          "label": "2 days rest \u2705",
-          "battery": 88,
-          "last_game": "Dec 01",
-          "days_rest": 3,
-          "games_last_4d": 1,
-          "travel_miles": 0,
-          "travel_desc": "",
-          "source": "ESPN Scoreboard API"
-        }
-      },
-      "edge_factors": [
-        "\ud83d\udd25 Sharp steam detected"
-      ],
-      "injury_notes": "No key injuries.",
-      "sharp": {
-        "away_t": null,
-        "home_t": null,
-        "source": null,
-        "sharp_signal": null,
-        "sharp_label": "Pending \u2014 check closer to tip-off",
-        "rlm": false
-      },
-      "form": {
-        "home": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        },
-        "away": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        }
-      },
-      "h2h": {
-        "total_meetings": 0,
-        "home_wins": 0,
-        "away_wins": 0,
-        "meetings": [],
-        "source": "\u2014"
-      },
-      "briefing": {
-        "trend": "Cleveland Cavaliers hold a 63.2% edge.",
-        "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line steamed from -179 to -193 (14pt move) \u2014 heavy professional action on Cleveland Cavaliers.",
-        "injury_notes": "No key injuries."
-      },
-      "live": {
-        "status": "pre",
-        "status_detail": "Upcoming",
-        "period": 0,
-        "clock": "",
-        "home_score": 0,
-        "away_score": 0,
-        "spread_alert": null
-      },
-      "news": [
-        {
-          "title": "Fanatics Sportsbook Promo Code: Bet $20 On Utah vs. Winnipeg, Get $350 In FanCash",
-          "source": "Yahoo Entertainment",
-          "link": "https://sports.yahoo.com/betting/promos/article/fanatics-sportsbook-promo-code-bet-20-on-utah-vs-winnipeg-get-350-in-fancash-003000719.html",
-          "published": "2026-12-03T00:30:00Z"
-        },
-        {
-          "title": "It\u2019s time for Basketball: San Antonio Spurs vs Toronto Raptors",
-          "source": "Pounding The Rock ",
-          "link": "https://www.poundingtherock.com/spurs-discussion-threads/111269/its-time-for-basketball-san-antonio-spurs-vs-toronto-raptors",
-          "published": "2026-12-03T00:30:00Z"
-        },
-        {
-          "title": "Why Adam Silver\u2019s 40-minute NBA games could leave stars playing just as much",
-          "source": "Yahoo Entertainment",
-          "link": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_39538e20-144f-435a-89c2-a28294b18988",
-          "published": "2026-12-03T00:24:40Z"
-        }
-      ]
-    },
-    {
-      "game": "Utah Jazz @ Portland Trail Blazers",
-      "home_team": "Portland Trail Blazers",
-      "away_team": "Utah Jazz",
-      "home_abbr": "POR",
-      "away_abbr": "UTA",
-      "home_ml": "-423",
-      "away_ml": "+331",
-      "home_ml_raw": -423,
-      "away_ml_raw": 331,
-      "home_prob": 77.7,
-      "away_prob": 22.3,
-      "spread": "POR -10.5",
-      "favorite": "Portland Trail Blazers",
-      "pick": "Portland Trail Blazers",
-      "pick_abbr": "POR",
-      "moneyline": "-423",
-      "win_probability": 77.7,
-      "confidence": "HIGH",
-      "confidence_stars": "\u2605\u2605\u2605",
-      "commence_time": "2026-12-04T03:10:00Z",
-      "line_movement": {
-        "home": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "No movement",
-          "old_ml": "-423",
-          "new_ml": "-423"
-        },
-        "away": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "No movement",
-          "old_ml": "+331",
-          "new_ml": "+331"
-        },
-        "pick": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "No movement",
-          "old_ml": "-423",
-          "new_ml": "-423"
-        },
-        "snapshot_time": "December 03, 2026 at 09:21 PM UTC"
-      },
-      "fatigue": {
-        "home": {
-          "status": "RESTED",
-          "label": "2 days rest \u2705",
-          "battery": 88,
-          "last_game": "Dec 01",
-          "days_rest": 3,
-          "games_last_4d": 1,
-          "travel_miles": 0,
-          "travel_desc": "",
-          "source": "ESPN Scoreboard API"
-        },
-        "away": {
-          "status": "FRESH",
-          "label": "Well rested \u2705",
-          "battery": 100,
-          "last_game": "\u2014",
-          "days_rest": 99,
-          "games_last_4d": 0,
-          "travel_miles": 0,
-          "travel_desc": "",
-          "source": "ESPN Scoreboard API"
-        }
-      },
-      "edge_factors": [
-        "\ud83d\udcca 55.4pt probability edge"
-      ],
-      "injury_notes": "No key injuries.",
-      "sharp": {
-        "away_t": null,
-        "home_t": null,
-        "source": null,
-        "sharp_signal": null,
-        "sharp_label": "Pending \u2014 check closer to tip-off",
-        "rlm": false
-      },
-      "form": {
-        "home": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        },
-        "away": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        }
-      },
-      "h2h": {
-        "total_meetings": 0,
-        "home_wins": 0,
-        "away_wins": 0,
-        "meetings": [],
-        "source": "\u2014"
-      },
-      "briefing": {
-        "trend": "Portland Trail Blazers hold a 77.7% edge.",
-        "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
-        "injury_notes": "No key injuries."
-      },
-      "live": {
-        "status": "pre",
-        "status_detail": "Upcoming",
-        "period": 0,
-        "clock": "",
-        "home_score": 0,
-        "away_score": 0,
-        "spread_alert": null
-      },
-      "news": [
-        {
-          "title": "Fanatics Sportsbook Promo Code: Bet $20 On Utah vs. Winnipeg, Get $350 In FanCash",
-          "source": "Yahoo Entertainment",
-          "link": "https://sports.yahoo.com/betting/promos/article/fanatics-sportsbook-promo-code-bet-20-on-utah-vs-winnipeg-get-350-in-fancash-003000719.html",
-          "published": "2026-12-03T00:30:00Z"
-        },
-        {
-          "title": "It\u2019s time for Basketball: San Antonio Spurs vs Toronto Raptors",
-          "source": "Pounding The Rock ",
-          "link": "https://www.poundingtherock.com/spurs-discussion-threads/111269/its-time-for-basketball-san-antonio-spurs-vs-toronto-raptors",
-          "published": "2026-12-03T00:30:00Z"
-        },
-        {
-          "title": "Why Adam Silver\u2019s 40-minute NBA games could leave stars playing just as much",
-          "source": "Yahoo Entertainment",
-          "link": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_39538e20-144f-435a-89c2-a28294b18988",
-          "published": "2026-12-03T00:24:40Z"
-        }
-      ]
-    },
     {
       "game": "Philadelphia 76ers @ Atlanta Hawks",
       "home_team": "Atlanta Hawks",
@@ -460,30 +25,30 @@
       "commence_time": "2026-12-05T00:10:00Z",
       "line_movement": {
         "home": {
-          "direction": "shorter",
-          "points_moved": 206,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -101 \u2190 +105",
-          "old_ml": "+105",
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "No movement",
+          "old_ml": "-101",
           "new_ml": "-101"
         },
         "away": {
-          "direction": "longer",
-          "points_moved": 8,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -117 \u2190 -125",
-          "old_ml": "-125",
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "No movement",
+          "old_ml": "-117",
           "new_ml": "-117"
         },
         "pick": {
-          "direction": "longer",
-          "points_moved": 8,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -117 \u2190 -125",
-          "old_ml": "-125",
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "No movement",
+          "old_ml": "-117",
           "new_ml": "-117"
         },
-        "snapshot_time": "December 03, 2026 at 09:21 PM UTC"
+        "snapshot_time": "December 04, 2026 at 12:30 AM UTC"
       },
       "fatigue": {
         "home": {
@@ -510,7 +75,7 @@
         }
       },
       "edge_factors": [
-        "\ud83d\udd25 Sharp steam detected"
+        "\ud83d\udcca 3.6pt probability edge"
       ],
       "injury_notes": "No key injuries.",
       "sharp": {
@@ -549,7 +114,7 @@
       "briefing": {
         "trend": "Philadelphia 76ers hold a 51.8% edge.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line steamed from -125 to -117 (8pt move) \u2014 heavy professional action on Philadelphia 76ers.",
+        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
         "injury_notes": "No key injuries."
       },
       "live": {
@@ -563,22 +128,22 @@
       },
       "news": [
         {
-          "title": "Fanatics Sportsbook Promo Code: Bet $20 On Utah vs. Winnipeg, Get $350 In FanCash",
-          "source": "Yahoo Entertainment",
-          "link": "https://sports.yahoo.com/betting/promos/article/fanatics-sportsbook-promo-code-bet-20-on-utah-vs-winnipeg-get-350-in-fancash-003000719.html",
-          "published": "2026-12-03T00:30:00Z"
+          "title": "Lakers star Luka Doncic\u2019s 40-point triple-double puts him in prime James Harden company",
+          "source": "ClutchPoints",
+          "link": "https://clutchpoints.com/nba/los-angeles-lakers/lakers-news-luka-doncics-40-point-triple-double-puts-him-in-prime-james-harden-company",
+          "published": "2026-12-03T08:14:03Z"
         },
         {
-          "title": "It\u2019s time for Basketball: San Antonio Spurs vs Toronto Raptors",
-          "source": "Pounding The Rock ",
-          "link": "https://www.poundingtherock.com/spurs-discussion-threads/111269/its-time-for-basketball-san-antonio-spurs-vs-toronto-raptors",
-          "published": "2026-12-03T00:30:00Z"
+          "title": "Suns and Pelicans Reportedly Getting Close to a Trade that Benefits Neither",
+          "source": "Heavy.com",
+          "link": "https://heavy.com/sports/nba/suns-pelicans-reportedly-getting-close-trade-benefits-neither/",
+          "published": "2026-12-03T08:12:57Z"
         },
         {
-          "title": "Why Adam Silver\u2019s 40-minute NBA games could leave stars playing just as much",
-          "source": "Yahoo Entertainment",
-          "link": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_39538e20-144f-435a-89c2-a28294b18988",
-          "published": "2026-12-03T00:24:40Z"
+          "title": "Chi McBride and Beloved Black Stars We Lost in 2026",
+          "source": "The Root",
+          "link": "https://www.theroot.com/chi-mcbride-and-beloved-black-stars-we-lost-in-2026-2000083991",
+          "published": "2026-12-03T08:11:55Z"
         }
       ]
     },
@@ -613,22 +178,22 @@
           "new_ml": "+276"
         },
         "away": {
-          "direction": "shorter",
-          "points_moved": 1,
+          "direction": "none",
+          "points_moved": 0,
           "steam": false,
-          "label": "\ud83d\udfe2 -345 \u2190 -344",
-          "old_ml": "-344",
+          "label": "No movement",
+          "old_ml": "-345",
           "new_ml": "-345"
         },
         "pick": {
-          "direction": "shorter",
-          "points_moved": 1,
+          "direction": "none",
+          "points_moved": 0,
           "steam": false,
-          "label": "\ud83d\udfe2 -345 \u2190 -344",
-          "old_ml": "-344",
+          "label": "No movement",
+          "old_ml": "-345",
           "new_ml": "-345"
         },
-        "snapshot_time": "December 03, 2026 at 09:21 PM UTC"
+        "snapshot_time": "December 04, 2026 at 12:30 AM UTC"
       },
       "fatigue": {
         "home": {
@@ -694,7 +259,7 @@
       "briefing": {
         "trend": "San Antonio Spurs hold a 74.5% edge.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line moved -344\u2192-345 (1pts). Pending \u2014 check closer to tip-off",
+        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
         "injury_notes": "No key injuries."
       },
       "live": {
@@ -708,22 +273,22 @@
       },
       "news": [
         {
-          "title": "Fanatics Sportsbook Promo Code: Bet $20 On Utah vs. Winnipeg, Get $350 In FanCash",
-          "source": "Yahoo Entertainment",
-          "link": "https://sports.yahoo.com/betting/promos/article/fanatics-sportsbook-promo-code-bet-20-on-utah-vs-winnipeg-get-350-in-fancash-003000719.html",
-          "published": "2026-12-03T00:30:00Z"
+          "title": "Lakers star Luka Doncic\u2019s 40-point triple-double puts him in prime James Harden company",
+          "source": "ClutchPoints",
+          "link": "https://clutchpoints.com/nba/los-angeles-lakers/lakers-news-luka-doncics-40-point-triple-double-puts-him-in-prime-james-harden-company",
+          "published": "2026-12-03T08:14:03Z"
         },
         {
-          "title": "It\u2019s time for Basketball: San Antonio Spurs vs Toronto Raptors",
-          "source": "Pounding The Rock ",
-          "link": "https://www.poundingtherock.com/spurs-discussion-threads/111269/its-time-for-basketball-san-antonio-spurs-vs-toronto-raptors",
-          "published": "2026-12-03T00:30:00Z"
+          "title": "Suns and Pelicans Reportedly Getting Close to a Trade that Benefits Neither",
+          "source": "Heavy.com",
+          "link": "https://heavy.com/sports/nba/suns-pelicans-reportedly-getting-close-trade-benefits-neither/",
+          "published": "2026-12-03T08:12:57Z"
         },
         {
-          "title": "Why Adam Silver\u2019s 40-minute NBA games could leave stars playing just as much",
-          "source": "Yahoo Entertainment",
-          "link": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_39538e20-144f-435a-89c2-a28294b18988",
-          "published": "2026-12-03T00:24:40Z"
+          "title": "Chi McBride and Beloved Black Stars We Lost in 2026",
+          "source": "The Root",
+          "link": "https://www.theroot.com/chi-mcbride-and-beloved-black-stars-we-lost-in-2026-2000083991",
+          "published": "2026-12-03T08:11:55Z"
         }
       ]
     },
@@ -773,7 +338,7 @@
           "old_ml": "-148",
           "new_ml": "-148"
         },
-        "snapshot_time": "December 03, 2026 at 09:21 PM UTC"
+        "snapshot_time": "December 04, 2026 at 12:30 AM UTC"
       },
       "fatigue": {
         "home": {
@@ -853,22 +418,22 @@
       },
       "news": [
         {
-          "title": "Fanatics Sportsbook Promo Code: Bet $20 On Utah vs. Winnipeg, Get $350 In FanCash",
-          "source": "Yahoo Entertainment",
-          "link": "https://sports.yahoo.com/betting/promos/article/fanatics-sportsbook-promo-code-bet-20-on-utah-vs-winnipeg-get-350-in-fancash-003000719.html",
-          "published": "2026-12-03T00:30:00Z"
+          "title": "Lakers star Luka Doncic\u2019s 40-point triple-double puts him in prime James Harden company",
+          "source": "ClutchPoints",
+          "link": "https://clutchpoints.com/nba/los-angeles-lakers/lakers-news-luka-doncics-40-point-triple-double-puts-him-in-prime-james-harden-company",
+          "published": "2026-12-03T08:14:03Z"
         },
         {
-          "title": "It\u2019s time for Basketball: San Antonio Spurs vs Toronto Raptors",
-          "source": "Pounding The Rock ",
-          "link": "https://www.poundingtherock.com/spurs-discussion-threads/111269/its-time-for-basketball-san-antonio-spurs-vs-toronto-raptors",
-          "published": "2026-12-03T00:30:00Z"
+          "title": "Suns and Pelicans Reportedly Getting Close to a Trade that Benefits Neither",
+          "source": "Heavy.com",
+          "link": "https://heavy.com/sports/nba/suns-pelicans-reportedly-getting-close-trade-benefits-neither/",
+          "published": "2026-12-03T08:12:57Z"
         },
         {
-          "title": "Why Adam Silver\u2019s 40-minute NBA games could leave stars playing just as much",
-          "source": "Yahoo Entertainment",
-          "link": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_39538e20-144f-435a-89c2-a28294b18988",
-          "published": "2026-12-03T00:24:40Z"
+          "title": "Chi McBride and Beloved Black Stars We Lost in 2026",
+          "source": "The Root",
+          "link": "https://www.theroot.com/chi-mcbride-and-beloved-black-stars-we-lost-in-2026-2000083991",
+          "published": "2026-12-03T08:11:55Z"
         }
       ]
     },
@@ -918,16 +483,16 @@
           "old_ml": "-205",
           "new_ml": "-205"
         },
-        "snapshot_time": "December 03, 2026 at 09:21 PM UTC"
+        "snapshot_time": "December 04, 2026 at 12:30 AM UTC"
       },
       "fatigue": {
         "home": {
-          "status": "RESTED",
-          "label": "2 days rest \u2705",
-          "battery": 88,
-          "last_game": "Dec 01",
-          "days_rest": 3,
-          "games_last_4d": 1,
+          "status": "B2B",
+          "label": "Back-to-Back \u26a0\ufe0f",
+          "battery": 20,
+          "last_game": "Dec 03",
+          "days_rest": 1,
+          "games_last_4d": 2,
           "travel_miles": 0,
           "travel_desc": "",
           "source": "ESPN Scoreboard API"
@@ -982,7 +547,7 @@
         "source": "\u2014"
       },
       "briefing": {
-        "trend": "Portland Trail Blazers hold a 64.6% edge.",
+        "trend": "POR on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
         "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
         "injury_notes": "No key injuries."
@@ -998,22 +563,22 @@
       },
       "news": [
         {
-          "title": "Fanatics Sportsbook Promo Code: Bet $20 On Utah vs. Winnipeg, Get $350 In FanCash",
-          "source": "Yahoo Entertainment",
-          "link": "https://sports.yahoo.com/betting/promos/article/fanatics-sportsbook-promo-code-bet-20-on-utah-vs-winnipeg-get-350-in-fancash-003000719.html",
-          "published": "2026-12-03T00:30:00Z"
+          "title": "Lakers star Luka Doncic\u2019s 40-point triple-double puts him in prime James Harden company",
+          "source": "ClutchPoints",
+          "link": "https://clutchpoints.com/nba/los-angeles-lakers/lakers-news-luka-doncics-40-point-triple-double-puts-him-in-prime-james-harden-company",
+          "published": "2026-12-03T08:14:03Z"
         },
         {
-          "title": "It\u2019s time for Basketball: San Antonio Spurs vs Toronto Raptors",
-          "source": "Pounding The Rock ",
-          "link": "https://www.poundingtherock.com/spurs-discussion-threads/111269/its-time-for-basketball-san-antonio-spurs-vs-toronto-raptors",
-          "published": "2026-12-03T00:30:00Z"
+          "title": "Suns and Pelicans Reportedly Getting Close to a Trade that Benefits Neither",
+          "source": "Heavy.com",
+          "link": "https://heavy.com/sports/nba/suns-pelicans-reportedly-getting-close-trade-benefits-neither/",
+          "published": "2026-12-03T08:12:57Z"
         },
         {
-          "title": "Why Adam Silver\u2019s 40-minute NBA games could leave stars playing just as much",
-          "source": "Yahoo Entertainment",
-          "link": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_39538e20-144f-435a-89c2-a28294b18988",
-          "published": "2026-12-03T00:24:40Z"
+          "title": "Chi McBride and Beloved Black Stars We Lost in 2026",
+          "source": "The Root",
+          "link": "https://www.theroot.com/chi-mcbride-and-beloved-black-stars-we-lost-in-2026-2000083991",
+          "published": "2026-12-03T08:11:55Z"
         }
       ]
     }
@@ -1028,12 +593,12 @@
       "profit": 175.17
     },
     "HIGH": {
-      "wins": 72,
+      "wins": 74,
       "losses": 18,
-      "total": 90,
-      "win_pct": 80.0,
-      "roi": -3.4,
-      "profit": -308.5
+      "total": 92,
+      "win_pct": 80.4,
+      "roi": -2.9,
+      "profit": -262.5
     },
     "LOW": {
       "wins": 36,
@@ -1044,20 +609,20 @@
       "profit": 285.58
     },
     "overall_7d": {
-      "wins": 23,
-      "losses": 15,
-      "total": 38,
-      "win_pct": 60.5,
-      "roi": -14.2,
-      "profit": -541.01
+      "wins": 22,
+      "losses": 14,
+      "total": 36,
+      "win_pct": 61.1,
+      "roi": -13.2,
+      "profit": -474.77
     },
     "overall_30d": {
-      "wins": 132,
-      "losses": 53,
-      "total": 185,
-      "win_pct": 71.4,
-      "roi": 3.0,
-      "profit": 551.69
+      "wins": 125,
+      "losses": 52,
+      "total": 177,
+      "win_pct": 70.6,
+      "roi": 1.6,
+      "profit": 282.31
     }
   }
 }
