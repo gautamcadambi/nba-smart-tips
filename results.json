@@ -3860,9 +3860,11 @@
       "win_probability": 58.8,
       "commence_time": "2026-12-05T02:10:00Z",
       "date": "2026-11-28T03:44:40.172323+00:00",
-      "graded": false,
-      "result": null,
-      "profit": null
+      "graded": true,
+      "result": "LOSS",
+      "profit": -100,
+      "home_score": 107,
+      "away_score": 98
     },
     {
       "game": "Boston Celtics @ Detroit Pistons",
@@ -4405,16 +4407,44 @@
       "profit": 24.63,
       "home_score": 118,
       "away_score": 109
+    },
+    {
+      "game": "Orlando Magic @ Cleveland Cavaliers",
+      "pick": "Cleveland Cavaliers",
+      "pick_abbr": "CLE",
+      "moneyline": "-148",
+      "moneyline_raw": -148,
+      "confidence": "LOW",
+      "win_probability": 57.3,
+      "commence_time": "2026-12-06T23:10:00Z",
+      "date": "2026-12-05T03:22:36.851343+00:00",
+      "graded": false,
+      "result": null,
+      "profit": null
+    },
+    {
+      "game": "Los Angeles Lakers @ Oklahoma City Thunder",
+      "pick": "Los Angeles Lakers",
+      "pick_abbr": "LAL",
+      "moneyline": "-136",
+      "moneyline_raw": -136,
+      "confidence": "LOW",
+      "win_probability": 55.3,
+      "commence_time": "2026-12-07T00:10:00Z",
+      "date": "2026-12-05T03:22:36.851343+00:00",
+      "graded": false,
+      "result": null,
+      "profit": null
     }
   ],
   "summary": {
     "MEDIUM": {
       "wins": 79,
-      "losses": 37,
-      "total": 116,
-      "win_pct": 68.1,
-      "roi": 1.5,
-      "profit": 175.17
+      "losses": 38,
+      "total": 117,
+      "win_pct": 67.5,
+      "roi": 0.6,
+      "profit": 75.17
     },
     "HIGH": {
       "wins": 74,
@@ -4434,20 +4464,20 @@
     },
     "overall_7d": {
       "wins": 22,
-      "losses": 14,
-      "total": 36,
-      "win_pct": 61.1,
-      "roi": -13.2,
-      "profit": -474.77
+      "losses": 15,
+      "total": 37,
+      "win_pct": 59.5,
+      "roi": -15.5,
+      "profit": -574.77
     },
     "overall_30d": {
       "wins": 125,
-      "losses": 52,
-      "total": 177,
-      "win_pct": 70.6,
-      "roi": 1.6,
-      "profit": 282.31
+      "losses": 53,
+      "total": 178,
+      "win_pct": 70.2,
+      "roi": 1.0,
+      "profit": 182.31
     }
   },
-  "last_graded": "2026-12-04T08:18:46.156917+00:00"
+  "last_graded": "2026-12-05T03:21:51.158575+00:00"
 }
