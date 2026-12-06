@@ -1,297 +1,7 @@
 {
-  "last_updated": "December 06, 2026 at 03:00 AM UTC",
+  "last_updated": "December 06, 2026 at 06:40 AM UTC",
   "total_games": 9,
   "games": [
-    {
-      "game": "Boston Celtics @ Detroit Pistons",
-      "home_team": "Detroit Pistons",
-      "away_team": "Boston Celtics",
-      "home_abbr": "DET",
-      "away_abbr": "BOS",
-      "home_ml": "N/A",
-      "away_ml": "N/A",
-      "home_ml_raw": null,
-      "away_ml_raw": null,
-      "home_prob": 50.0,
-      "away_prob": 50.0,
-      "spread": "DET +10.5",
-      "favorite": "Detroit Pistons",
-      "pick": "Detroit Pistons",
-      "pick_abbr": "DET",
-      "moneyline": "N/A",
-      "win_probability": 50.0,
-      "confidence": "LOW",
-      "confidence_stars": "\u2605\u2606\u2606",
-      "commence_time": "2026-12-06T00:44:00Z",
-      "line_movement": {
-        "home": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
-        },
-        "away": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
-        },
-        "pick": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
-        },
-        "snapshot_time": "December 05, 2026 at 07:06 PM UTC"
-      },
-      "fatigue": {
-        "home": {
-          "status": "B2B",
-          "label": "Back-to-Back \u26a0\ufe0f",
-          "battery": 20,
-          "last_game": "Dec 05",
-          "days_rest": 1,
-          "games_last_4d": 2,
-          "travel_miles": 0,
-          "travel_desc": "",
-          "source": "ESPN Scoreboard API"
-        },
-        "away": {
-          "status": "B2B",
-          "label": "Back-to-Back \u26a0\ufe0f",
-          "battery": 20,
-          "last_game": "Dec 05",
-          "days_rest": 1,
-          "games_last_4d": 2,
-          "travel_miles": 612,
-          "travel_desc": "612 mi road trip",
-          "source": "ESPN Scoreboard API"
-        }
-      },
-      "edge_factors": [
-        "\ud83d\udca4 BOS fatigued (B2B) \u2014 source: ESPN"
-      ],
-      "injury_notes": "No key injuries.",
-      "sharp": {
-        "away_t": null,
-        "home_t": null,
-        "source": null,
-        "sharp_signal": null,
-        "sharp_label": "Pending \u2014 check closer to tip-off",
-        "rlm": false
-      },
-      "form": {
-        "home": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        },
-        "away": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        }
-      },
-      "h2h": {
-        "total_meetings": 0,
-        "home_wins": 0,
-        "away_wins": 0,
-        "meetings": [],
-        "source": "\u2014"
-      },
-      "briefing": {
-        "trend": "DET on Back-to-Back \u26a0\ufe0f per ESPN schedule data. BOS on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
-        "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
-        "injury_notes": "No key injuries."
-      },
-      "live": {
-        "status": "pre",
-        "status_detail": "Upcoming",
-        "period": 0,
-        "clock": "",
-        "home_score": 0,
-        "away_score": 0,
-        "spread_alert": null
-      },
-      "news": [
-        {
-          "title": "Knicks' Josh Hart issues apology after \"my life is harder\" marriage joke about his black wife triggers criticism",
-          "source": "The Times of India",
-          "link": "https://timesofindia.indiatimes.com/sports/nba/top-stories/knicks-josh-hart-issues-apology-after-my-life-is-harder-marriage-joke-about-his-black-wife-triggers-criticism/articleshow/136469482.cms",
-          "published": "2026-12-05T02:59:42Z"
-        },
-        {
-          "title": "Wiggins scores 18 in fourth quarter, spoils LeBron's 28 as Hawks beat 76ers 107-98 in NBA Cup",
-          "source": "Yahoo Entertainment",
-          "link": "https://sports.yahoo.com/nba/articles/wiggins-scores-18-fourth-quarter-025934719.html",
-          "published": "2026-12-05T02:59:34Z"
-        },
-        {
-          "title": "Hawks advance to NBA Cup semifinals after defeating 76ers 107-98",
-          "source": "Yahoo Entertainment",
-          "link": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_eb74e01e-7c93-4318-a067-2a256deb794d",
-          "published": "2026-12-05T02:59:05Z"
-        }
-      ]
-    },
-    {
-      "game": "Memphis Grizzlies @ Portland Trail Blazers",
-      "home_team": "Portland Trail Blazers",
-      "away_team": "Memphis Grizzlies",
-      "home_abbr": "POR",
-      "away_abbr": "MEM",
-      "home_ml": "-170",
-      "away_ml": "+142",
-      "home_ml_raw": -170,
-      "away_ml_raw": 142,
-      "home_prob": 60.4,
-      "away_prob": 39.6,
-      "spread": "POR -3.5",
-      "favorite": "Portland Trail Blazers",
-      "pick": "Portland Trail Blazers",
-      "pick_abbr": "POR",
-      "moneyline": "-170",
-      "win_probability": 60.4,
-      "confidence": "MEDIUM",
-      "confidence_stars": "\u2605\u2605\u2606",
-      "commence_time": "2026-12-06T03:10:00Z",
-      "line_movement": {
-        "home": {
-          "direction": "longer",
-          "points_moved": 22,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -170 \u2190 -192",
-          "old_ml": "-192",
-          "new_ml": "-170"
-        },
-        "away": {
-          "direction": "shorter",
-          "points_moved": 18,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM +142 \u2190 +160",
-          "old_ml": "+160",
-          "new_ml": "+142"
-        },
-        "pick": {
-          "direction": "longer",
-          "points_moved": 22,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -170 \u2190 -192",
-          "old_ml": "-192",
-          "new_ml": "-170"
-        },
-        "snapshot_time": "December 05, 2026 at 07:06 PM UTC"
-      },
-      "fatigue": {
-        "home": {
-          "status": "RESTED",
-          "label": "2 days rest \u2705",
-          "battery": 88,
-          "last_game": "Dec 03",
-          "days_rest": 3,
-          "games_last_4d": 1,
-          "travel_miles": 0,
-          "travel_desc": "",
-          "source": "ESPN Scoreboard API"
-        },
-        "away": {
-          "status": "FRESH",
-          "label": "Well rested \u2705",
-          "battery": 100,
-          "last_game": "Dec 02",
-          "days_rest": 4,
-          "games_last_4d": 1,
-          "travel_miles": 624,
-          "travel_desc": "624 mi road trip",
-          "source": "ESPN Scoreboard API"
-        }
-      },
-      "edge_factors": [
-        "\ud83d\udd25 Sharp steam detected"
-      ],
-      "injury_notes": "No key injuries.",
-      "sharp": {
-        "away_t": null,
-        "home_t": null,
-        "source": null,
-        "sharp_signal": null,
-        "sharp_label": "Pending \u2014 check closer to tip-off",
-        "rlm": false
-      },
-      "form": {
-        "home": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        },
-        "away": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        }
-      },
-      "h2h": {
-        "total_meetings": 0,
-        "home_wins": 0,
-        "away_wins": 0,
-        "meetings": [],
-        "source": "\u2014"
-      },
-      "briefing": {
-        "trend": "Portland Trail Blazers hold a 60.4% edge.",
-        "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line steamed from -192 to -170 (22pt move) \u2014 heavy professional action on Portland Trail Blazers.",
-        "injury_notes": "No key injuries."
-      },
-      "live": {
-        "status": "pre",
-        "status_detail": "Upcoming",
-        "period": 0,
-        "clock": "",
-        "home_score": 0,
-        "away_score": 0,
-        "spread_alert": null
-      },
-      "news": [
-        {
-          "title": "Knicks' Josh Hart issues apology after \"my life is harder\" marriage joke about his black wife triggers criticism",
-          "source": "The Times of India",
-          "link": "https://timesofindia.indiatimes.com/sports/nba/top-stories/knicks-josh-hart-issues-apology-after-my-life-is-harder-marriage-joke-about-his-black-wife-triggers-criticism/articleshow/136469482.cms",
-          "published": "2026-12-05T02:59:42Z"
-        },
-        {
-          "title": "Wiggins scores 18 in fourth quarter, spoils LeBron's 28 as Hawks beat 76ers 107-98 in NBA Cup",
-          "source": "Yahoo Entertainment",
-          "link": "https://sports.yahoo.com/nba/articles/wiggins-scores-18-fourth-quarter-025934719.html",
-          "published": "2026-12-05T02:59:34Z"
-        },
-        {
-          "title": "Hawks advance to NBA Cup semifinals after defeating 76ers 107-98",
-          "source": "Yahoo Entertainment",
-          "link": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_eb74e01e-7c93-4318-a067-2a256deb794d",
-          "published": "2026-12-05T02:59:05Z"
-        }
-      ]
-    },
     {
       "game": "Phoenix Suns @ Houston Rockets",
       "home_team": "Houston Rockets",
@@ -315,30 +25,30 @@
       "commence_time": "2026-12-06T20:40:00Z",
       "line_movement": {
         "home": {
-          "direction": "shorter",
-          "points_moved": 43,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -438 \u2190 -395",
-          "old_ml": "-395",
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "No movement",
+          "old_ml": "-438",
           "new_ml": "-438"
         },
         "away": {
-          "direction": "longer",
-          "points_moved": 29,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM +341 \u2190 +312",
-          "old_ml": "+312",
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "No movement",
+          "old_ml": "+341",
           "new_ml": "+341"
         },
         "pick": {
-          "direction": "shorter",
-          "points_moved": 43,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -438 \u2190 -395",
-          "old_ml": "-395",
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "No movement",
+          "old_ml": "-438",
           "new_ml": "-438"
         },
-        "snapshot_time": "December 05, 2026 at 07:06 PM UTC"
+        "snapshot_time": "December 06, 2026 at 03:00 AM UTC"
       },
       "fatigue": {
         "home": {
@@ -365,7 +75,7 @@
         }
       },
       "edge_factors": [
-        "\ud83d\udd25 Sharp steam detected"
+        "\ud83d\udcca 56.4pt probability edge"
       ],
       "injury_notes": "No key injuries.",
       "sharp": {
@@ -404,7 +114,7 @@
       "briefing": {
         "trend": "Houston Rockets hold a 78.2% edge.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line steamed from -395 to -438 (43pt move) \u2014 heavy professional action on Houston Rockets.",
+        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
         "injury_notes": "No key injuries."
       },
       "live": {
@@ -418,22 +128,22 @@
       },
       "news": [
         {
-          "title": "Knicks' Josh Hart issues apology after \"my life is harder\" marriage joke about his black wife triggers criticism",
-          "source": "The Times of India",
-          "link": "https://timesofindia.indiatimes.com/sports/nba/top-stories/knicks-josh-hart-issues-apology-after-my-life-is-harder-marriage-joke-about-his-black-wife-triggers-criticism/articleshow/136469482.cms",
-          "published": "2026-12-05T02:59:42Z"
+          "title": "Spurs advance to NBA Cup Semifinals with thrilling win over Mavericks",
+          "source": "Pounding The Rock ",
+          "link": "https://www.poundingtherock.com/game-recaps/111398/spurs-advance-to-nba-cup-semifinals-with-thrilling-win-over-mavericks",
+          "published": "2026-12-05T06:38:08Z"
         },
         {
-          "title": "Wiggins scores 18 in fourth quarter, spoils LeBron's 28 as Hawks beat 76ers 107-98 in NBA Cup",
-          "source": "Yahoo Entertainment",
-          "link": "https://sports.yahoo.com/nba/articles/wiggins-scores-18-fourth-quarter-025934719.html",
-          "published": "2026-12-05T02:59:34Z"
+          "title": "Mitch Johnson defends De'Aaron Fox from the disrespect by calling him a stabilizing force",
+          "source": "Sporting News",
+          "link": "https://www.sportingnews.com/us/nba/san-antonio-spurs/news/mitch-johnson-defends-fox-disrespect-stabilizing-force/2189f1ad2cee0e0e3b6fe375",
+          "published": "2026-12-05T06:35:44Z"
         },
         {
-          "title": "Hawks advance to NBA Cup semifinals after defeating 76ers 107-98",
-          "source": "Yahoo Entertainment",
-          "link": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_eb74e01e-7c93-4318-a067-2a256deb794d",
-          "published": "2026-12-05T02:59:05Z"
+          "title": "Spurs punch ticket to NBA Cup Semifinals with commanding win over Mavericks",
+          "source": "ClutchPoints",
+          "link": "https://clutchpoints.com/nba/san-antonio-spurs/spurs-news-san-antonio-punches-ticket-nba-cup-semifinals-commanding-win-mavericks",
+          "published": "2026-12-05T06:35:18Z"
         }
       ]
     },
@@ -443,47 +153,47 @@
       "away_team": "Milwaukee Bucks",
       "home_abbr": "UTA",
       "away_abbr": "MIL",
-      "home_ml": "-162",
-      "away_ml": "+136",
-      "home_ml_raw": -162,
-      "away_ml_raw": 136,
-      "home_prob": 59.3,
-      "away_prob": 40.7,
+      "home_ml": "-155",
+      "away_ml": "+130",
+      "home_ml_raw": -155,
+      "away_ml_raw": 130,
+      "home_prob": 58.3,
+      "away_prob": 41.7,
       "spread": "UTA -3.5",
       "favorite": "Utah Jazz",
       "pick": "Utah Jazz",
       "pick_abbr": "UTA",
-      "moneyline": "-162",
-      "win_probability": 59.3,
+      "moneyline": "-155",
+      "win_probability": 58.3,
       "confidence": "MEDIUM",
       "confidence_stars": "\u2605\u2605\u2606",
       "commence_time": "2026-12-06T22:10:00Z",
       "line_movement": {
         "home": {
-          "direction": "none",
-          "points_moved": 0,
+          "direction": "longer",
+          "points_moved": 7,
           "steam": false,
-          "label": "No movement",
+          "label": "\ud83d\udd34 -155 \u2190 -162",
           "old_ml": "-162",
-          "new_ml": "-162"
+          "new_ml": "-155"
         },
         "away": {
-          "direction": "none",
-          "points_moved": 0,
+          "direction": "shorter",
+          "points_moved": 6,
           "steam": false,
-          "label": "No movement",
+          "label": "\ud83d\udfe2 +130 \u2190 +136",
           "old_ml": "+136",
-          "new_ml": "+136"
+          "new_ml": "+130"
         },
         "pick": {
-          "direction": "none",
-          "points_moved": 0,
+          "direction": "longer",
+          "points_moved": 7,
           "steam": false,
-          "label": "No movement",
+          "label": "\ud83d\udd34 -155 \u2190 -162",
           "old_ml": "-162",
-          "new_ml": "-162"
+          "new_ml": "-155"
         },
-        "snapshot_time": "December 05, 2026 at 07:06 PM UTC"
+        "snapshot_time": "December 06, 2026 at 03:00 AM UTC"
       },
       "fatigue": {
         "home": {
@@ -510,7 +220,7 @@
         }
       },
       "edge_factors": [
-        "\ud83d\udcca 18.6pt probability edge"
+        "\ud83d\udcca 16.6pt probability edge"
       ],
       "injury_notes": "No key injuries.",
       "sharp": {
@@ -547,9 +257,9 @@
         "source": "\u2014"
       },
       "briefing": {
-        "trend": "Utah Jazz hold a 59.3% edge.",
+        "trend": "Utah Jazz hold a 58.3% edge.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
+        "steam": "Line moved -162\u2192-155 (7pts). Pending \u2014 check closer to tip-off",
         "injury_notes": "No key injuries."
       },
       "live": {
@@ -563,22 +273,22 @@
       },
       "news": [
         {
-          "title": "Knicks' Josh Hart issues apology after \"my life is harder\" marriage joke about his black wife triggers criticism",
-          "source": "The Times of India",
-          "link": "https://timesofindia.indiatimes.com/sports/nba/top-stories/knicks-josh-hart-issues-apology-after-my-life-is-harder-marriage-joke-about-his-black-wife-triggers-criticism/articleshow/136469482.cms",
-          "published": "2026-12-05T02:59:42Z"
+          "title": "Spurs advance to NBA Cup Semifinals with thrilling win over Mavericks",
+          "source": "Pounding The Rock ",
+          "link": "https://www.poundingtherock.com/game-recaps/111398/spurs-advance-to-nba-cup-semifinals-with-thrilling-win-over-mavericks",
+          "published": "2026-12-05T06:38:08Z"
         },
         {
-          "title": "Wiggins scores 18 in fourth quarter, spoils LeBron's 28 as Hawks beat 76ers 107-98 in NBA Cup",
-          "source": "Yahoo Entertainment",
-          "link": "https://sports.yahoo.com/nba/articles/wiggins-scores-18-fourth-quarter-025934719.html",
-          "published": "2026-12-05T02:59:34Z"
+          "title": "Mitch Johnson defends De'Aaron Fox from the disrespect by calling him a stabilizing force",
+          "source": "Sporting News",
+          "link": "https://www.sportingnews.com/us/nba/san-antonio-spurs/news/mitch-johnson-defends-fox-disrespect-stabilizing-force/2189f1ad2cee0e0e3b6fe375",
+          "published": "2026-12-05T06:35:44Z"
         },
         {
-          "title": "Hawks advance to NBA Cup semifinals after defeating 76ers 107-98",
-          "source": "Yahoo Entertainment",
-          "link": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_eb74e01e-7c93-4318-a067-2a256deb794d",
-          "published": "2026-12-05T02:59:05Z"
+          "title": "Spurs punch ticket to NBA Cup Semifinals with commanding win over Mavericks",
+          "source": "ClutchPoints",
+          "link": "https://clutchpoints.com/nba/san-antonio-spurs/spurs-news-san-antonio-punches-ticket-nba-cup-semifinals-commanding-win-mavericks",
+          "published": "2026-12-05T06:35:18Z"
         }
       ]
     },
@@ -628,7 +338,7 @@
           "old_ml": "-134",
           "new_ml": "-134"
         },
-        "snapshot_time": "December 05, 2026 at 07:06 PM UTC"
+        "snapshot_time": "December 06, 2026 at 03:00 AM UTC"
       },
       "fatigue": {
         "home": {
@@ -708,22 +418,22 @@
       },
       "news": [
         {
-          "title": "Knicks' Josh Hart issues apology after \"my life is harder\" marriage joke about his black wife triggers criticism",
-          "source": "The Times of India",
-          "link": "https://timesofindia.indiatimes.com/sports/nba/top-stories/knicks-josh-hart-issues-apology-after-my-life-is-harder-marriage-joke-about-his-black-wife-triggers-criticism/articleshow/136469482.cms",
-          "published": "2026-12-05T02:59:42Z"
+          "title": "Spurs advance to NBA Cup Semifinals with thrilling win over Mavericks",
+          "source": "Pounding The Rock ",
+          "link": "https://www.poundingtherock.com/game-recaps/111398/spurs-advance-to-nba-cup-semifinals-with-thrilling-win-over-mavericks",
+          "published": "2026-12-05T06:38:08Z"
         },
         {
-          "title": "Wiggins scores 18 in fourth quarter, spoils LeBron's 28 as Hawks beat 76ers 107-98 in NBA Cup",
-          "source": "Yahoo Entertainment",
-          "link": "https://sports.yahoo.com/nba/articles/wiggins-scores-18-fourth-quarter-025934719.html",
-          "published": "2026-12-05T02:59:34Z"
+          "title": "Mitch Johnson defends De'Aaron Fox from the disrespect by calling him a stabilizing force",
+          "source": "Sporting News",
+          "link": "https://www.sportingnews.com/us/nba/san-antonio-spurs/news/mitch-johnson-defends-fox-disrespect-stabilizing-force/2189f1ad2cee0e0e3b6fe375",
+          "published": "2026-12-05T06:35:44Z"
         },
         {
-          "title": "Hawks advance to NBA Cup semifinals after defeating 76ers 107-98",
-          "source": "Yahoo Entertainment",
-          "link": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_eb74e01e-7c93-4318-a067-2a256deb794d",
-          "published": "2026-12-05T02:59:05Z"
+          "title": "Spurs punch ticket to NBA Cup Semifinals with commanding win over Mavericks",
+          "source": "ClutchPoints",
+          "link": "https://clutchpoints.com/nba/san-antonio-spurs/spurs-news-san-antonio-punches-ticket-nba-cup-semifinals-commanding-win-mavericks",
+          "published": "2026-12-05T06:35:18Z"
         }
       ]
     },
@@ -750,30 +460,30 @@
       "commence_time": "2026-12-06T23:10:00Z",
       "line_movement": {
         "home": {
-          "direction": "shorter",
-          "points_moved": 31,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -515 \u2190 -484",
-          "old_ml": "-484",
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "No movement",
+          "old_ml": "-515",
           "new_ml": "-515"
         },
         "away": {
-          "direction": "longer",
-          "points_moved": 21,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM +392 \u2190 +371",
-          "old_ml": "+371",
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "No movement",
+          "old_ml": "+392",
           "new_ml": "+392"
         },
         "pick": {
-          "direction": "shorter",
-          "points_moved": 31,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -515 \u2190 -484",
-          "old_ml": "-484",
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "No movement",
+          "old_ml": "-515",
           "new_ml": "-515"
         },
-        "snapshot_time": "December 05, 2026 at 07:06 PM UTC"
+        "snapshot_time": "December 06, 2026 at 03:00 AM UTC"
       },
       "fatigue": {
         "home": {
@@ -800,7 +510,7 @@
         }
       },
       "edge_factors": [
-        "\ud83d\udd25 Sharp steam detected"
+        "\ud83d\udcca 61.0pt probability edge"
       ],
       "injury_notes": "No key injuries.",
       "sharp": {
@@ -839,7 +549,7 @@
       "briefing": {
         "trend": "New York Knicks hold a 80.5% edge.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line steamed from -484 to -515 (31pt move) \u2014 heavy professional action on New York Knicks.",
+        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
         "injury_notes": "No key injuries."
       },
       "live": {
@@ -853,22 +563,22 @@
       },
       "news": [
         {
-          "title": "Knicks' Josh Hart issues apology after \"my life is harder\" marriage joke about his black wife triggers criticism",
-          "source": "The Times of India",
-          "link": "https://timesofindia.indiatimes.com/sports/nba/top-stories/knicks-josh-hart-issues-apology-after-my-life-is-harder-marriage-joke-about-his-black-wife-triggers-criticism/articleshow/136469482.cms",
-          "published": "2026-12-05T02:59:42Z"
+          "title": "Spurs advance to NBA Cup Semifinals with thrilling win over Mavericks",
+          "source": "Pounding The Rock ",
+          "link": "https://www.poundingtherock.com/game-recaps/111398/spurs-advance-to-nba-cup-semifinals-with-thrilling-win-over-mavericks",
+          "published": "2026-12-05T06:38:08Z"
         },
         {
-          "title": "Wiggins scores 18 in fourth quarter, spoils LeBron's 28 as Hawks beat 76ers 107-98 in NBA Cup",
-          "source": "Yahoo Entertainment",
-          "link": "https://sports.yahoo.com/nba/articles/wiggins-scores-18-fourth-quarter-025934719.html",
-          "published": "2026-12-05T02:59:34Z"
+          "title": "Mitch Johnson defends De'Aaron Fox from the disrespect by calling him a stabilizing force",
+          "source": "Sporting News",
+          "link": "https://www.sportingnews.com/us/nba/san-antonio-spurs/news/mitch-johnson-defends-fox-disrespect-stabilizing-force/2189f1ad2cee0e0e3b6fe375",
+          "published": "2026-12-05T06:35:44Z"
         },
         {
-          "title": "Hawks advance to NBA Cup semifinals after defeating 76ers 107-98",
-          "source": "Yahoo Entertainment",
-          "link": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_eb74e01e-7c93-4318-a067-2a256deb794d",
-          "published": "2026-12-05T02:59:05Z"
+          "title": "Spurs punch ticket to NBA Cup Semifinals with commanding win over Mavericks",
+          "source": "ClutchPoints",
+          "link": "https://clutchpoints.com/nba/san-antonio-spurs/spurs-news-san-antonio-punches-ticket-nba-cup-semifinals-commanding-win-mavericks",
+          "published": "2026-12-05T06:35:18Z"
         }
       ]
     },
@@ -895,30 +605,30 @@
       "commence_time": "2026-12-07T00:10:00Z",
       "line_movement": {
         "home": {
-          "direction": "shorter",
-          "points_moved": 8,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -296 \u2190 -288",
-          "old_ml": "-288",
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "No movement",
+          "old_ml": "-296",
           "new_ml": "-296"
         },
         "away": {
-          "direction": "longer",
-          "points_moved": 7,
+          "direction": "none",
+          "points_moved": 0,
           "steam": false,
-          "label": "\ud83d\udd34 +241 \u2190 +234",
-          "old_ml": "+234",
+          "label": "No movement",
+          "old_ml": "+241",
           "new_ml": "+241"
         },
         "pick": {
-          "direction": "shorter",
-          "points_moved": 8,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -296 \u2190 -288",
-          "old_ml": "-288",
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "No movement",
+          "old_ml": "-296",
           "new_ml": "-296"
         },
-        "snapshot_time": "December 05, 2026 at 07:06 PM UTC"
+        "snapshot_time": "December 06, 2026 at 03:00 AM UTC"
       },
       "fatigue": {
         "home": {
@@ -945,7 +655,7 @@
         }
       },
       "edge_factors": [
-        "\ud83d\udd25 Sharp steam detected"
+        "\ud83d\udcca 43.6pt probability edge"
       ],
       "injury_notes": "No key injuries.",
       "sharp": {
@@ -984,7 +694,7 @@
       "briefing": {
         "trend": "Minnesota Timberwolves hold a 71.8% edge.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line steamed from -288 to -296 (8pt move) \u2014 heavy professional action on Minnesota Timberwolves.",
+        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
         "injury_notes": "No key injuries."
       },
       "live": {
@@ -998,22 +708,22 @@
       },
       "news": [
         {
-          "title": "Knicks' Josh Hart issues apology after \"my life is harder\" marriage joke about his black wife triggers criticism",
-          "source": "The Times of India",
-          "link": "https://timesofindia.indiatimes.com/sports/nba/top-stories/knicks-josh-hart-issues-apology-after-my-life-is-harder-marriage-joke-about-his-black-wife-triggers-criticism/articleshow/136469482.cms",
-          "published": "2026-12-05T02:59:42Z"
+          "title": "Spurs advance to NBA Cup Semifinals with thrilling win over Mavericks",
+          "source": "Pounding The Rock ",
+          "link": "https://www.poundingtherock.com/game-recaps/111398/spurs-advance-to-nba-cup-semifinals-with-thrilling-win-over-mavericks",
+          "published": "2026-12-05T06:38:08Z"
         },
         {
-          "title": "Wiggins scores 18 in fourth quarter, spoils LeBron's 28 as Hawks beat 76ers 107-98 in NBA Cup",
-          "source": "Yahoo Entertainment",
-          "link": "https://sports.yahoo.com/nba/articles/wiggins-scores-18-fourth-quarter-025934719.html",
-          "published": "2026-12-05T02:59:34Z"
+          "title": "Mitch Johnson defends De'Aaron Fox from the disrespect by calling him a stabilizing force",
+          "source": "Sporting News",
+          "link": "https://www.sportingnews.com/us/nba/san-antonio-spurs/news/mitch-johnson-defends-fox-disrespect-stabilizing-force/2189f1ad2cee0e0e3b6fe375",
+          "published": "2026-12-05T06:35:44Z"
         },
         {
-          "title": "Hawks advance to NBA Cup semifinals after defeating 76ers 107-98",
-          "source": "Yahoo Entertainment",
-          "link": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_eb74e01e-7c93-4318-a067-2a256deb794d",
-          "published": "2026-12-05T02:59:05Z"
+          "title": "Spurs punch ticket to NBA Cup Semifinals with commanding win over Mavericks",
+          "source": "ClutchPoints",
+          "link": "https://clutchpoints.com/nba/san-antonio-spurs/spurs-news-san-antonio-punches-ticket-nba-cup-semifinals-commanding-win-mavericks",
+          "published": "2026-12-05T06:35:18Z"
         }
       ]
     },
@@ -1023,47 +733,47 @@
       "away_team": "Los Angeles Lakers",
       "home_abbr": "OKC",
       "away_abbr": "LAL",
-      "home_ml": "+120",
-      "away_ml": "-142",
-      "home_ml_raw": 120,
-      "away_ml_raw": -142,
-      "home_prob": 43.7,
-      "away_prob": 56.3,
+      "home_ml": "+114",
+      "away_ml": "-135",
+      "home_ml_raw": 114,
+      "away_ml_raw": -135,
+      "home_prob": 44.9,
+      "away_prob": 55.1,
       "spread": "OKC +2.5",
       "favorite": "Los Angeles Lakers",
       "pick": "Los Angeles Lakers",
       "pick_abbr": "LAL",
-      "moneyline": "-142",
-      "win_probability": 56.3,
+      "moneyline": "-135",
+      "win_probability": 55.1,
       "confidence": "LOW",
       "confidence_stars": "\u2605\u2606\u2606",
       "commence_time": "2026-12-07T00:10:00Z",
       "line_movement": {
         "home": {
-          "direction": "longer",
-          "points_moved": 5,
+          "direction": "shorter",
+          "points_moved": 6,
           "steam": false,
-          "label": "\ud83d\udd34 +120 \u2190 +115",
-          "old_ml": "+115",
-          "new_ml": "+120"
+          "label": "\ud83d\udfe2 +114 \u2190 +120",
+          "old_ml": "+120",
+          "new_ml": "+114"
         },
         "away": {
-          "direction": "shorter",
-          "points_moved": 6,
+          "direction": "longer",
+          "points_moved": 7,
           "steam": false,
-          "label": "\ud83d\udfe2 -142 \u2190 -136",
-          "old_ml": "-136",
-          "new_ml": "-142"
+          "label": "\ud83d\udd34 -135 \u2190 -142",
+          "old_ml": "-142",
+          "new_ml": "-135"
         },
         "pick": {
-          "direction": "shorter",
-          "points_moved": 6,
+          "direction": "longer",
+          "points_moved": 7,
           "steam": false,
-          "label": "\ud83d\udfe2 -142 \u2190 -136",
-          "old_ml": "-136",
-          "new_ml": "-142"
+          "label": "\ud83d\udd34 -135 \u2190 -142",
+          "old_ml": "-142",
+          "new_ml": "-135"
         },
-        "snapshot_time": "December 05, 2026 at 07:06 PM UTC"
+        "snapshot_time": "December 06, 2026 at 03:00 AM UTC"
       },
       "fatigue": {
         "home": {
@@ -1090,7 +800,7 @@
         }
       },
       "edge_factors": [
-        "\ud83d\udcca 12.6pt probability edge"
+        "\ud83d\udcca 10.2pt probability edge"
       ],
       "injury_notes": "No key injuries.",
       "sharp": {
@@ -1127,9 +837,9 @@
         "source": "\u2014"
       },
       "briefing": {
-        "trend": "Los Angeles Lakers hold a 56.3% edge.",
+        "trend": "Los Angeles Lakers hold a 55.1% edge.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line moved -136\u2192-142 (6pts). Pending \u2014 check closer to tip-off",
+        "steam": "Line moved -142\u2192-135 (7pts). Pending \u2014 check closer to tip-off",
         "injury_notes": "No key injuries."
       },
       "live": {
@@ -1143,22 +853,22 @@
       },
       "news": [
         {
-          "title": "Knicks' Josh Hart issues apology after \"my life is harder\" marriage joke about his black wife triggers criticism",
-          "source": "The Times of India",
-          "link": "https://timesofindia.indiatimes.com/sports/nba/top-stories/knicks-josh-hart-issues-apology-after-my-life-is-harder-marriage-joke-about-his-black-wife-triggers-criticism/articleshow/136469482.cms",
-          "published": "2026-12-05T02:59:42Z"
+          "title": "Spurs advance to NBA Cup Semifinals with thrilling win over Mavericks",
+          "source": "Pounding The Rock ",
+          "link": "https://www.poundingtherock.com/game-recaps/111398/spurs-advance-to-nba-cup-semifinals-with-thrilling-win-over-mavericks",
+          "published": "2026-12-05T06:38:08Z"
         },
         {
-          "title": "Wiggins scores 18 in fourth quarter, spoils LeBron's 28 as Hawks beat 76ers 107-98 in NBA Cup",
-          "source": "Yahoo Entertainment",
-          "link": "https://sports.yahoo.com/nba/articles/wiggins-scores-18-fourth-quarter-025934719.html",
-          "published": "2026-12-05T02:59:34Z"
+          "title": "Mitch Johnson defends De'Aaron Fox from the disrespect by calling him a stabilizing force",
+          "source": "Sporting News",
+          "link": "https://www.sportingnews.com/us/nba/san-antonio-spurs/news/mitch-johnson-defends-fox-disrespect-stabilizing-force/2189f1ad2cee0e0e3b6fe375",
+          "published": "2026-12-05T06:35:44Z"
         },
         {
-          "title": "Hawks advance to NBA Cup semifinals after defeating 76ers 107-98",
-          "source": "Yahoo Entertainment",
-          "link": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_eb74e01e-7c93-4318-a067-2a256deb794d",
-          "published": "2026-12-05T02:59:05Z"
+          "title": "Spurs punch ticket to NBA Cup Semifinals with commanding win over Mavericks",
+          "source": "ClutchPoints",
+          "link": "https://clutchpoints.com/nba/san-antonio-spurs/spurs-news-san-antonio-punches-ticket-nba-cup-semifinals-commanding-win-mavericks",
+          "published": "2026-12-05T06:35:18Z"
         }
       ]
     },
@@ -1168,47 +878,47 @@
       "away_team": "Sacramento Kings",
       "home_abbr": "DEN",
       "away_abbr": "SAC",
-      "home_ml": "-940",
-      "away_ml": "+630",
-      "home_ml_raw": -940,
-      "away_ml_raw": 630,
-      "home_prob": 86.8,
-      "away_prob": 13.2,
-      "spread": "DEN -14.5",
+      "home_ml": "-980",
+      "away_ml": "+650",
+      "home_ml_raw": -980,
+      "away_ml_raw": 650,
+      "home_prob": 87.2,
+      "away_prob": 12.8,
+      "spread": "DEN -13.5",
       "favorite": "Denver Nuggets",
       "pick": "Denver Nuggets",
       "pick_abbr": "DEN",
-      "moneyline": "-940",
-      "win_probability": 86.8,
+      "moneyline": "-980",
+      "win_probability": 87.2,
       "confidence": "HIGH",
       "confidence_stars": "\u2605\u2605\u2605",
       "commence_time": "2026-12-07T02:10:00Z",
       "line_movement": {
         "home": {
           "direction": "shorter",
-          "points_moved": 150,
+          "points_moved": 40,
           "steam": true,
-          "label": "\ud83d\udd25 STEAM -940 \u2190 -790",
-          "old_ml": "-790",
-          "new_ml": "-940"
+          "label": "\ud83d\udd25 STEAM -980 \u2190 -940",
+          "old_ml": "-940",
+          "new_ml": "-980"
         },
         "away": {
           "direction": "longer",
-          "points_moved": 76,
+          "points_moved": 20,
           "steam": true,
-          "label": "\ud83d\udd25 STEAM +630 \u2190 +554",
-          "old_ml": "+554",
-          "new_ml": "+630"
+          "label": "\ud83d\udd25 STEAM +650 \u2190 +630",
+          "old_ml": "+630",
+          "new_ml": "+650"
         },
         "pick": {
           "direction": "shorter",
-          "points_moved": 150,
+          "points_moved": 40,
           "steam": true,
-          "label": "\ud83d\udd25 STEAM -940 \u2190 -790",
-          "old_ml": "-790",
-          "new_ml": "-940"
+          "label": "\ud83d\udd25 STEAM -980 \u2190 -940",
+          "old_ml": "-940",
+          "new_ml": "-980"
         },
-        "snapshot_time": "December 05, 2026 at 07:06 PM UTC"
+        "snapshot_time": "December 06, 2026 at 03:00 AM UTC"
       },
       "fatigue": {
         "home": {
@@ -1272,9 +982,9 @@
         "source": "\u2014"
       },
       "briefing": {
-        "trend": "Denver Nuggets hold a 86.8% edge.",
+        "trend": "Denver Nuggets hold a 87.2% edge.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line steamed from -790 to -940 (150pt move) \u2014 heavy professional action on Denver Nuggets.",
+        "steam": "Line steamed from -940 to -980 (40pt move) \u2014 heavy professional action on Denver Nuggets.",
         "injury_notes": "No key injuries."
       },
       "live": {
@@ -1288,22 +998,313 @@
       },
       "news": [
         {
-          "title": "Knicks' Josh Hart issues apology after \"my life is harder\" marriage joke about his black wife triggers criticism",
-          "source": "The Times of India",
-          "link": "https://timesofindia.indiatimes.com/sports/nba/top-stories/knicks-josh-hart-issues-apology-after-my-life-is-harder-marriage-joke-about-his-black-wife-triggers-criticism/articleshow/136469482.cms",
-          "published": "2026-12-05T02:59:42Z"
+          "title": "Spurs advance to NBA Cup Semifinals with thrilling win over Mavericks",
+          "source": "Pounding The Rock ",
+          "link": "https://www.poundingtherock.com/game-recaps/111398/spurs-advance-to-nba-cup-semifinals-with-thrilling-win-over-mavericks",
+          "published": "2026-12-05T06:38:08Z"
         },
         {
-          "title": "Wiggins scores 18 in fourth quarter, spoils LeBron's 28 as Hawks beat 76ers 107-98 in NBA Cup",
-          "source": "Yahoo Entertainment",
-          "link": "https://sports.yahoo.com/nba/articles/wiggins-scores-18-fourth-quarter-025934719.html",
-          "published": "2026-12-05T02:59:34Z"
+          "title": "Mitch Johnson defends De'Aaron Fox from the disrespect by calling him a stabilizing force",
+          "source": "Sporting News",
+          "link": "https://www.sportingnews.com/us/nba/san-antonio-spurs/news/mitch-johnson-defends-fox-disrespect-stabilizing-force/2189f1ad2cee0e0e3b6fe375",
+          "published": "2026-12-05T06:35:44Z"
         },
         {
-          "title": "Hawks advance to NBA Cup semifinals after defeating 76ers 107-98",
-          "source": "Yahoo Entertainment",
-          "link": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_eb74e01e-7c93-4318-a067-2a256deb794d",
-          "published": "2026-12-05T02:59:05Z"
+          "title": "Spurs punch ticket to NBA Cup Semifinals with commanding win over Mavericks",
+          "source": "ClutchPoints",
+          "link": "https://clutchpoints.com/nba/san-antonio-spurs/spurs-news-san-antonio-punches-ticket-nba-cup-semifinals-commanding-win-mavericks",
+          "published": "2026-12-05T06:35:18Z"
+        }
+      ]
+    },
+    {
+      "game": "Boston Celtics @ Atlanta Hawks",
+      "home_team": "Atlanta Hawks",
+      "away_team": "Boston Celtics",
+      "home_abbr": "ATL",
+      "away_abbr": "BOS",
+      "home_ml": "+130",
+      "away_ml": "-155",
+      "home_ml_raw": 130,
+      "away_ml_raw": -155,
+      "home_prob": 41.7,
+      "away_prob": 58.3,
+      "spread": "ATL +3.5",
+      "favorite": "Boston Celtics",
+      "pick": "Boston Celtics",
+      "pick_abbr": "BOS",
+      "moneyline": "-155",
+      "win_probability": 58.3,
+      "confidence": "MEDIUM",
+      "confidence_stars": "\u2605\u2605\u2606",
+      "commence_time": "2026-12-09T00:10:00Z",
+      "line_movement": {
+        "home": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "away": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "pick": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "snapshot_time": "\u2014"
+      },
+      "fatigue": {
+        "home": {
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
+          "last_game": "Dec 04",
+          "days_rest": 2,
+          "games_last_4d": 2,
+          "travel_miles": 0,
+          "travel_desc": "",
+          "source": "ESPN Scoreboard API"
+        },
+        "away": {
+          "status": "B2B",
+          "label": "Back-to-Back \u26a0\ufe0f",
+          "battery": 20,
+          "last_game": "Dec 05",
+          "days_rest": 1,
+          "games_last_4d": 2,
+          "travel_miles": 612,
+          "travel_desc": "612 mi road trip",
+          "source": "ESPN Scoreboard API"
+        }
+      },
+      "edge_factors": [
+        "\ud83d\udcca 16.6pt probability edge"
+      ],
+      "injury_notes": "No key injuries.",
+      "sharp": {
+        "away_t": null,
+        "home_t": null,
+        "source": null,
+        "sharp_signal": null,
+        "sharp_label": "Pending \u2014 check closer to tip-off",
+        "rlm": false
+      },
+      "form": {
+        "home": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        },
+        "away": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        }
+      },
+      "h2h": {
+        "total_meetings": 0,
+        "home_wins": 0,
+        "away_wins": 0,
+        "meetings": [],
+        "source": "\u2014"
+      },
+      "briefing": {
+        "trend": "BOS on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
+        "matchup": "Both rosters appear healthy \u2014 clean line.",
+        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
+        "injury_notes": "No key injuries."
+      },
+      "live": {
+        "status": "pre",
+        "status_detail": "Upcoming",
+        "period": 0,
+        "clock": "",
+        "home_score": 0,
+        "away_score": 0,
+        "spread_alert": null
+      },
+      "news": [
+        {
+          "title": "Spurs advance to NBA Cup Semifinals with thrilling win over Mavericks",
+          "source": "Pounding The Rock ",
+          "link": "https://www.poundingtherock.com/game-recaps/111398/spurs-advance-to-nba-cup-semifinals-with-thrilling-win-over-mavericks",
+          "published": "2026-12-05T06:38:08Z"
+        },
+        {
+          "title": "Mitch Johnson defends De'Aaron Fox from the disrespect by calling him a stabilizing force",
+          "source": "Sporting News",
+          "link": "https://www.sportingnews.com/us/nba/san-antonio-spurs/news/mitch-johnson-defends-fox-disrespect-stabilizing-force/2189f1ad2cee0e0e3b6fe375",
+          "published": "2026-12-05T06:35:44Z"
+        },
+        {
+          "title": "Spurs punch ticket to NBA Cup Semifinals with commanding win over Mavericks",
+          "source": "ClutchPoints",
+          "link": "https://clutchpoints.com/nba/san-antonio-spurs/spurs-news-san-antonio-punches-ticket-nba-cup-semifinals-commanding-win-mavericks",
+          "published": "2026-12-05T06:35:18Z"
+        }
+      ]
+    },
+    {
+      "game": "San Antonio Spurs @ Memphis Grizzlies",
+      "home_team": "Memphis Grizzlies",
+      "away_team": "San Antonio Spurs",
+      "home_abbr": "MEM",
+      "away_abbr": "SAS",
+      "home_ml": "+234",
+      "away_ml": "-287",
+      "home_ml_raw": 234,
+      "away_ml_raw": -287,
+      "home_prob": 28.8,
+      "away_prob": 71.2,
+      "spread": "MEM +7.5",
+      "favorite": "San Antonio Spurs",
+      "pick": "San Antonio Spurs",
+      "pick_abbr": "SAS",
+      "moneyline": "-287",
+      "win_probability": 71.2,
+      "confidence": "MEDIUM",
+      "confidence_stars": "\u2605\u2605\u2606",
+      "commence_time": "2026-12-09T02:40:00Z",
+      "line_movement": {
+        "home": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "away": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "pick": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "snapshot_time": "\u2014"
+      },
+      "fatigue": {
+        "home": {
+          "status": "B2B",
+          "label": "Back-to-Back \u26a0\ufe0f",
+          "battery": 20,
+          "last_game": "Dec 05",
+          "days_rest": 1,
+          "games_last_4d": 2,
+          "travel_miles": 1846,
+          "travel_desc": "1,846 mi road trip",
+          "source": "ESPN Scoreboard API"
+        },
+        "away": {
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
+          "last_game": "Dec 04",
+          "days_rest": 2,
+          "games_last_4d": 2,
+          "travel_miles": 252,
+          "travel_desc": "252 mi road trip",
+          "source": "ESPN Scoreboard API"
+        }
+      },
+      "edge_factors": [
+        "\ud83d\udca4 MEM fatigued (B2B) \u2014 source: ESPN",
+        "\u2708\ufe0f MEM traveled 1,846 mi"
+      ],
+      "injury_notes": "No key injuries.",
+      "sharp": {
+        "away_t": null,
+        "home_t": null,
+        "source": null,
+        "sharp_signal": null,
+        "sharp_label": "Pending \u2014 check closer to tip-off",
+        "rlm": false
+      },
+      "form": {
+        "home": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        },
+        "away": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        }
+      },
+      "h2h": {
+        "total_meetings": 0,
+        "home_wins": 0,
+        "away_wins": 0,
+        "meetings": [],
+        "source": "\u2014"
+      },
+      "briefing": {
+        "trend": "MEM on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
+        "matchup": "Both rosters appear healthy \u2014 clean line.",
+        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
+        "injury_notes": "No key injuries."
+      },
+      "live": {
+        "status": "pre",
+        "status_detail": "Upcoming",
+        "period": 0,
+        "clock": "",
+        "home_score": 0,
+        "away_score": 0,
+        "spread_alert": null
+      },
+      "news": [
+        {
+          "title": "Spurs advance to NBA Cup Semifinals with thrilling win over Mavericks",
+          "source": "Pounding The Rock ",
+          "link": "https://www.poundingtherock.com/game-recaps/111398/spurs-advance-to-nba-cup-semifinals-with-thrilling-win-over-mavericks",
+          "published": "2026-12-05T06:38:08Z"
+        },
+        {
+          "title": "Mitch Johnson defends De'Aaron Fox from the disrespect by calling him a stabilizing force",
+          "source": "Sporting News",
+          "link": "https://www.sportingnews.com/us/nba/san-antonio-spurs/news/mitch-johnson-defends-fox-disrespect-stabilizing-force/2189f1ad2cee0e0e3b6fe375",
+          "published": "2026-12-05T06:35:44Z"
+        },
+        {
+          "title": "Spurs punch ticket to NBA Cup Semifinals with commanding win over Mavericks",
+          "source": "ClutchPoints",
+          "link": "https://clutchpoints.com/nba/san-antonio-spurs/spurs-news-san-antonio-punches-ticket-nba-cup-semifinals-commanding-win-mavericks",
+          "published": "2026-12-05T06:35:18Z"
         }
       ]
     }
@@ -1326,28 +1327,28 @@
       "profit": -262.5
     },
     "LOW": {
-      "wins": 36,
+      "wins": 37,
       "losses": 27,
-      "total": 63,
-      "win_pct": 57.1,
-      "roi": 4.5,
-      "profit": 285.58
+      "total": 64,
+      "win_pct": 57.8,
+      "roi": 5.8,
+      "profit": 368.91
     },
     "overall_7d": {
-      "wins": 22,
-      "losses": 15,
-      "total": 37,
-      "win_pct": 59.5,
-      "roi": -15.5,
-      "profit": -574.77
+      "wins": 16,
+      "losses": 8,
+      "total": 24,
+      "win_pct": 66.7,
+      "roi": -5.2,
+      "profit": -124.33
     },
     "overall_30d": {
-      "wins": 125,
+      "wins": 117,
       "losses": 53,
-      "total": 178,
-      "win_pct": 70.2,
-      "roi": 1.0,
-      "profit": 182.31
+      "total": 170,
+      "win_pct": 68.8,
+      "roi": -0.9,
+      "profit": -152.61
     }
   }
 }
