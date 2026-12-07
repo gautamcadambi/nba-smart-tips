@@ -1,951 +1,81 @@
 {
-  "last_updated": "December 06, 2026 at 07:03 PM UTC",
-  "total_games": 9,
+  "last_updated": "December 07, 2026 at 03:01 AM UTC",
+  "total_games": 7,
   "games": [
-    {
-      "game": "Phoenix Suns @ Houston Rockets",
-      "home_team": "Houston Rockets",
-      "away_team": "Phoenix Suns",
-      "home_abbr": "HOU",
-      "away_abbr": "PHX",
-      "home_ml": "-421",
-      "away_ml": "+330",
-      "home_ml_raw": -421,
-      "away_ml_raw": 330,
-      "home_prob": 77.7,
-      "away_prob": 22.3,
-      "spread": "HOU -9.5",
-      "favorite": "Houston Rockets",
-      "pick": "Houston Rockets",
-      "pick_abbr": "HOU",
-      "moneyline": "-421",
-      "win_probability": 77.7,
-      "confidence": "HIGH",
-      "confidence_stars": "\u2605\u2605\u2605",
-      "commence_time": "2026-12-06T20:40:00Z",
-      "line_movement": {
-        "home": {
-          "direction": "longer",
-          "points_moved": 17,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -421 \u2190 -438",
-          "old_ml": "-438",
-          "new_ml": "-421"
-        },
-        "away": {
-          "direction": "shorter",
-          "points_moved": 11,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM +330 \u2190 +341",
-          "old_ml": "+341",
-          "new_ml": "+330"
-        },
-        "pick": {
-          "direction": "longer",
-          "points_moved": 17,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -421 \u2190 -438",
-          "old_ml": "-438",
-          "new_ml": "-421"
-        },
-        "snapshot_time": "December 06, 2026 at 06:40 AM UTC"
-      },
-      "fatigue": {
-        "home": {
-          "status": "FRESH",
-          "label": "Well rested \u2705",
-          "battery": 100,
-          "last_game": "\u2014",
-          "days_rest": 99,
-          "games_last_4d": 0,
-          "travel_miles": 0,
-          "travel_desc": "",
-          "source": "ESPN Scoreboard API"
-        },
-        "away": {
-          "status": "FRESH",
-          "label": "Well rested \u2705",
-          "battery": 100,
-          "last_game": "Dec 02",
-          "days_rest": 4,
-          "games_last_4d": 1,
-          "travel_miles": 0,
-          "travel_desc": "",
-          "source": "ESPN Scoreboard API"
-        }
-      },
-      "edge_factors": [
-        "\ud83d\udd25 Sharp steam detected"
-      ],
-      "injury_notes": "No key injuries.",
-      "sharp": {
-        "away_t": null,
-        "home_t": null,
-        "source": null,
-        "sharp_signal": null,
-        "sharp_label": "Pending \u2014 check closer to tip-off",
-        "rlm": false
-      },
-      "form": {
-        "home": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        },
-        "away": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        }
-      },
-      "h2h": {
-        "total_meetings": 0,
-        "home_wins": 0,
-        "away_wins": 0,
-        "meetings": [],
-        "source": "\u2014"
-      },
-      "briefing": {
-        "trend": "Houston Rockets hold a 77.7% edge.",
-        "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line steamed from -438 to -421 (17pt move) \u2014 heavy professional action on Houston Rockets.",
-        "injury_notes": "No key injuries."
-      },
-      "live": {
-        "status": "pre",
-        "status_detail": "Upcoming",
-        "period": 0,
-        "clock": "",
-        "home_score": 0,
-        "away_score": 0,
-        "spread_alert": null
-      },
-      "news": [
-        {
-          "title": "FanDuel Promo: Get Up to $250 in Bonus Bets Starting With Georgia vs. Texas",
-          "source": "Yahoo Entertainment",
-          "link": "https://sports.yahoo.com/betting/promos/article/fanduel-promo-get-up-to-250-in-bonus-bets-starting-with-georgia-vs-texas-190000161.html",
-          "published": "2026-12-05T19:00:00Z"
-        },
-        {
-          "title": "Inside the Suns: The Green/Murray trade, Jordan Ott, the Suns\u2019 three-point reliance",
-          "source": "Bright Side of the Sun",
-          "link": "https://www.brightsideofthesun.com/suns-fantables/115116/inside-the-suns-the-green-murray-trade-jordan-ott-the-suns-three-point-reliance",
-          "published": "2026-12-05T19:00:00Z"
-        },
-        {
-          "title": "De\u2019Aaron Fox Reacts After Triple-Double for Spurs in NBA Cup",
-          "source": "Yahoo Entertainment",
-          "link": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_c1b52ada-49ec-4837-82d2-ff468b73d695",
-          "published": "2026-12-05T18:55:53Z"
-        }
-      ]
-    },
-    {
-      "game": "Milwaukee Bucks @ Utah Jazz",
-      "home_team": "Utah Jazz",
-      "away_team": "Milwaukee Bucks",
-      "home_abbr": "UTA",
-      "away_abbr": "MIL",
-      "home_ml": "-148",
-      "away_ml": "+125",
-      "home_ml_raw": -148,
-      "away_ml_raw": 125,
-      "home_prob": 57.3,
-      "away_prob": 42.7,
-      "spread": "UTA -2.5",
-      "favorite": "Utah Jazz",
-      "pick": "Utah Jazz",
-      "pick_abbr": "UTA",
-      "moneyline": "-148",
-      "win_probability": 57.3,
-      "confidence": "LOW",
-      "confidence_stars": "\u2605\u2606\u2606",
-      "commence_time": "2026-12-06T22:10:00Z",
-      "line_movement": {
-        "home": {
-          "direction": "longer",
-          "points_moved": 7,
-          "steam": false,
-          "label": "\ud83d\udd34 -148 \u2190 -155",
-          "old_ml": "-155",
-          "new_ml": "-148"
-        },
-        "away": {
-          "direction": "shorter",
-          "points_moved": 5,
-          "steam": false,
-          "label": "\ud83d\udfe2 +125 \u2190 +130",
-          "old_ml": "+130",
-          "new_ml": "+125"
-        },
-        "pick": {
-          "direction": "longer",
-          "points_moved": 7,
-          "steam": false,
-          "label": "\ud83d\udd34 -148 \u2190 -155",
-          "old_ml": "-155",
-          "new_ml": "-148"
-        },
-        "snapshot_time": "December 06, 2026 at 06:40 AM UTC"
-      },
-      "fatigue": {
-        "home": {
-          "status": "FRESH",
-          "label": "Well rested \u2705",
-          "battery": 100,
-          "last_game": "\u2014",
-          "days_rest": 99,
-          "games_last_4d": 0,
-          "travel_miles": 0,
-          "travel_desc": "",
-          "source": "ESPN Scoreboard API"
-        },
-        "away": {
-          "status": "FRESH",
-          "label": "Well rested \u2705",
-          "battery": 100,
-          "last_game": "Dec 02",
-          "days_rest": 4,
-          "games_last_4d": 1,
-          "travel_miles": 0,
-          "travel_desc": "",
-          "source": "ESPN Scoreboard API"
-        }
-      },
-      "edge_factors": [
-        "\ud83d\udcca 14.6pt probability edge"
-      ],
-      "injury_notes": "No key injuries.",
-      "sharp": {
-        "away_t": null,
-        "home_t": null,
-        "source": null,
-        "sharp_signal": null,
-        "sharp_label": "Pending \u2014 check closer to tip-off",
-        "rlm": false
-      },
-      "form": {
-        "home": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        },
-        "away": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        }
-      },
-      "h2h": {
-        "total_meetings": 0,
-        "home_wins": 0,
-        "away_wins": 0,
-        "meetings": [],
-        "source": "\u2014"
-      },
-      "briefing": {
-        "trend": "Utah Jazz hold a 57.3% edge.",
-        "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line moved -155\u2192-148 (7pts). Pending \u2014 check closer to tip-off",
-        "injury_notes": "No key injuries."
-      },
-      "live": {
-        "status": "pre",
-        "status_detail": "Upcoming",
-        "period": 0,
-        "clock": "",
-        "home_score": 0,
-        "away_score": 0,
-        "spread_alert": null
-      },
-      "news": [
-        {
-          "title": "FanDuel Promo: Get Up to $250 in Bonus Bets Starting With Georgia vs. Texas",
-          "source": "Yahoo Entertainment",
-          "link": "https://sports.yahoo.com/betting/promos/article/fanduel-promo-get-up-to-250-in-bonus-bets-starting-with-georgia-vs-texas-190000161.html",
-          "published": "2026-12-05T19:00:00Z"
-        },
-        {
-          "title": "Inside the Suns: The Green/Murray trade, Jordan Ott, the Suns\u2019 three-point reliance",
-          "source": "Bright Side of the Sun",
-          "link": "https://www.brightsideofthesun.com/suns-fantables/115116/inside-the-suns-the-green-murray-trade-jordan-ott-the-suns-three-point-reliance",
-          "published": "2026-12-05T19:00:00Z"
-        },
-        {
-          "title": "De\u2019Aaron Fox Reacts After Triple-Double for Spurs in NBA Cup",
-          "source": "Yahoo Entertainment",
-          "link": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_c1b52ada-49ec-4837-82d2-ff468b73d695",
-          "published": "2026-12-05T18:55:53Z"
-        }
-      ]
-    },
-    {
-      "game": "Orlando Magic @ Cleveland Cavaliers",
-      "home_team": "Cleveland Cavaliers",
-      "away_team": "Orlando Magic",
-      "home_abbr": "CLE",
-      "away_abbr": "ORL",
-      "home_ml": "-109",
-      "away_ml": "-109",
-      "home_ml_raw": -109,
-      "away_ml_raw": -109,
-      "home_prob": 50.0,
-      "away_prob": 50.0,
-      "spread": "CLE -1.5",
-      "favorite": "Cleveland Cavaliers",
-      "pick": "Cleveland Cavaliers",
-      "pick_abbr": "CLE",
-      "moneyline": "-109",
-      "win_probability": 50.0,
-      "confidence": "LOW",
-      "confidence_stars": "\u2605\u2606\u2606",
-      "commence_time": "2026-12-06T23:10:00Z",
-      "line_movement": {
-        "home": {
-          "direction": "longer",
-          "points_moved": 25,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -109 \u2190 -134",
-          "old_ml": "-134",
-          "new_ml": "-109"
-        },
-        "away": {
-          "direction": "shorter",
-          "points_moved": 222,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -109 \u2190 +113",
-          "old_ml": "+113",
-          "new_ml": "-109"
-        },
-        "pick": {
-          "direction": "longer",
-          "points_moved": 25,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -109 \u2190 -134",
-          "old_ml": "-134",
-          "new_ml": "-109"
-        },
-        "snapshot_time": "December 06, 2026 at 06:40 AM UTC"
-      },
-      "fatigue": {
-        "home": {
-          "status": "RESTED",
-          "label": "2 days rest \u2705",
-          "battery": 88,
-          "last_game": "Dec 03",
-          "days_rest": 3,
-          "games_last_4d": 1,
-          "travel_miles": 310,
-          "travel_desc": "310 mi road trip",
-          "source": "ESPN Scoreboard API"
-        },
-        "away": {
-          "status": "FRESH",
-          "label": "Well rested \u2705",
-          "battery": 100,
-          "last_game": "Dec 02",
-          "days_rest": 4,
-          "games_last_4d": 1,
-          "travel_miles": 962,
-          "travel_desc": "962 mi road trip",
-          "source": "ESPN Scoreboard API"
-        }
-      },
-      "edge_factors": [
-        "\ud83d\udd25 Sharp steam detected"
-      ],
-      "injury_notes": "No key injuries.",
-      "sharp": {
-        "away_t": null,
-        "home_t": null,
-        "source": null,
-        "sharp_signal": null,
-        "sharp_label": "Pending \u2014 check closer to tip-off",
-        "rlm": false
-      },
-      "form": {
-        "home": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        },
-        "away": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        }
-      },
-      "h2h": {
-        "total_meetings": 0,
-        "home_wins": 0,
-        "away_wins": 0,
-        "meetings": [],
-        "source": "\u2014"
-      },
-      "briefing": {
-        "trend": "Cleveland Cavaliers hold a 50.0% edge.",
-        "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line steamed from -134 to -109 (25pt move) \u2014 heavy professional action on Cleveland Cavaliers.",
-        "injury_notes": "No key injuries."
-      },
-      "live": {
-        "status": "pre",
-        "status_detail": "Upcoming",
-        "period": 0,
-        "clock": "",
-        "home_score": 0,
-        "away_score": 0,
-        "spread_alert": null
-      },
-      "news": [
-        {
-          "title": "FanDuel Promo: Get Up to $250 in Bonus Bets Starting With Georgia vs. Texas",
-          "source": "Yahoo Entertainment",
-          "link": "https://sports.yahoo.com/betting/promos/article/fanduel-promo-get-up-to-250-in-bonus-bets-starting-with-georgia-vs-texas-190000161.html",
-          "published": "2026-12-05T19:00:00Z"
-        },
-        {
-          "title": "Inside the Suns: The Green/Murray trade, Jordan Ott, the Suns\u2019 three-point reliance",
-          "source": "Bright Side of the Sun",
-          "link": "https://www.brightsideofthesun.com/suns-fantables/115116/inside-the-suns-the-green-murray-trade-jordan-ott-the-suns-three-point-reliance",
-          "published": "2026-12-05T19:00:00Z"
-        },
-        {
-          "title": "De\u2019Aaron Fox Reacts After Triple-Double for Spurs in NBA Cup",
-          "source": "Yahoo Entertainment",
-          "link": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_c1b52ada-49ec-4837-82d2-ff468b73d695",
-          "published": "2026-12-05T18:55:53Z"
-        }
-      ]
-    },
-    {
-      "game": "Washington Wizards @ New York Knicks",
-      "home_team": "New York Knicks",
-      "away_team": "Washington Wizards",
-      "home_abbr": "NYK",
-      "away_abbr": "WAS",
-      "home_ml": "-468",
-      "away_ml": "+361",
-      "home_ml_raw": -468,
-      "away_ml_raw": 361,
-      "home_prob": 79.2,
-      "away_prob": 20.8,
-      "spread": "NYK -10.5",
-      "favorite": "New York Knicks",
-      "pick": "New York Knicks",
-      "pick_abbr": "NYK",
-      "moneyline": "-468",
-      "win_probability": 79.2,
-      "confidence": "HIGH",
-      "confidence_stars": "\u2605\u2605\u2605",
-      "commence_time": "2026-12-06T23:10:00Z",
-      "line_movement": {
-        "home": {
-          "direction": "longer",
-          "points_moved": 47,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -468 \u2190 -515",
-          "old_ml": "-515",
-          "new_ml": "-468"
-        },
-        "away": {
-          "direction": "shorter",
-          "points_moved": 31,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM +361 \u2190 +392",
-          "old_ml": "+392",
-          "new_ml": "+361"
-        },
-        "pick": {
-          "direction": "longer",
-          "points_moved": 47,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -468 \u2190 -515",
-          "old_ml": "-515",
-          "new_ml": "-468"
-        },
-        "snapshot_time": "December 06, 2026 at 06:40 AM UTC"
-      },
-      "fatigue": {
-        "home": {
-          "status": "FRESH",
-          "label": "Well rested \u2705",
-          "battery": 100,
-          "last_game": "Dec 02",
-          "days_rest": 4,
-          "games_last_4d": 1,
-          "travel_miles": 732,
-          "travel_desc": "732 mi road trip",
-          "source": "ESPN Scoreboard API"
-        },
-        "away": {
-          "status": "RESTED",
-          "label": "2 days rest \u2705",
-          "battery": 88,
-          "last_game": "Dec 03",
-          "days_rest": 3,
-          "games_last_4d": 1,
-          "travel_miles": 925,
-          "travel_desc": "925 mi road trip",
-          "source": "ESPN Scoreboard API"
-        }
-      },
-      "edge_factors": [
-        "\ud83d\udd25 Sharp steam detected"
-      ],
-      "injury_notes": "No key injuries.",
-      "sharp": {
-        "away_t": null,
-        "home_t": null,
-        "source": null,
-        "sharp_signal": null,
-        "sharp_label": "Pending \u2014 check closer to tip-off",
-        "rlm": false
-      },
-      "form": {
-        "home": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        },
-        "away": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        }
-      },
-      "h2h": {
-        "total_meetings": 0,
-        "home_wins": 0,
-        "away_wins": 0,
-        "meetings": [],
-        "source": "\u2014"
-      },
-      "briefing": {
-        "trend": "New York Knicks hold a 79.2% edge.",
-        "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line steamed from -515 to -468 (47pt move) \u2014 heavy professional action on New York Knicks.",
-        "injury_notes": "No key injuries."
-      },
-      "live": {
-        "status": "pre",
-        "status_detail": "Upcoming",
-        "period": 0,
-        "clock": "",
-        "home_score": 0,
-        "away_score": 0,
-        "spread_alert": null
-      },
-      "news": [
-        {
-          "title": "FanDuel Promo: Get Up to $250 in Bonus Bets Starting With Georgia vs. Texas",
-          "source": "Yahoo Entertainment",
-          "link": "https://sports.yahoo.com/betting/promos/article/fanduel-promo-get-up-to-250-in-bonus-bets-starting-with-georgia-vs-texas-190000161.html",
-          "published": "2026-12-05T19:00:00Z"
-        },
-        {
-          "title": "Inside the Suns: The Green/Murray trade, Jordan Ott, the Suns\u2019 three-point reliance",
-          "source": "Bright Side of the Sun",
-          "link": "https://www.brightsideofthesun.com/suns-fantables/115116/inside-the-suns-the-green-murray-trade-jordan-ott-the-suns-three-point-reliance",
-          "published": "2026-12-05T19:00:00Z"
-        },
-        {
-          "title": "De\u2019Aaron Fox Reacts After Triple-Double for Spurs in NBA Cup",
-          "source": "Yahoo Entertainment",
-          "link": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_c1b52ada-49ec-4837-82d2-ff468b73d695",
-          "published": "2026-12-05T18:55:53Z"
-        }
-      ]
-    },
-    {
-      "game": "Los Angeles Clippers @ Minnesota Timberwolves",
-      "home_team": "Minnesota Timberwolves",
-      "away_team": "Los Angeles Clippers",
-      "home_abbr": "MIN",
-      "away_abbr": "LAC",
-      "home_ml": "-337",
-      "away_ml": "+271",
-      "home_ml_raw": -337,
-      "away_ml_raw": 271,
-      "home_prob": 74.1,
-      "away_prob": 25.9,
-      "spread": "MIN -8.5",
-      "favorite": "Minnesota Timberwolves",
-      "pick": "Minnesota Timberwolves",
-      "pick_abbr": "MIN",
-      "moneyline": "-337",
-      "win_probability": 74.1,
-      "confidence": "HIGH",
-      "confidence_stars": "\u2605\u2605\u2605",
-      "commence_time": "2026-12-07T00:10:00Z",
-      "line_movement": {
-        "home": {
-          "direction": "shorter",
-          "points_moved": 41,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -337 \u2190 -296",
-          "old_ml": "-296",
-          "new_ml": "-337"
-        },
-        "away": {
-          "direction": "longer",
-          "points_moved": 30,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM +271 \u2190 +241",
-          "old_ml": "+241",
-          "new_ml": "+271"
-        },
-        "pick": {
-          "direction": "shorter",
-          "points_moved": 41,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -337 \u2190 -296",
-          "old_ml": "-296",
-          "new_ml": "-337"
-        },
-        "snapshot_time": "December 06, 2026 at 06:40 AM UTC"
-      },
-      "fatigue": {
-        "home": {
-          "status": "FRESH",
-          "label": "Well rested \u2705",
-          "battery": 100,
-          "last_game": "Dec 02",
-          "days_rest": 4,
-          "games_last_4d": 1,
-          "travel_miles": 1522,
-          "travel_desc": "1,522 mi road trip",
-          "source": "ESPN Scoreboard API"
-        },
-        "away": {
-          "status": "FRESH",
-          "label": "Well rested \u2705",
-          "battery": 100,
-          "last_game": "Dec 02",
-          "days_rest": 4,
-          "games_last_4d": 1,
-          "travel_miles": 0,
-          "travel_desc": "",
-          "source": "ESPN Scoreboard API"
-        }
-      },
-      "edge_factors": [
-        "\ud83d\udd25 Sharp steam detected"
-      ],
-      "injury_notes": "No key injuries.",
-      "sharp": {
-        "away_t": null,
-        "home_t": null,
-        "source": null,
-        "sharp_signal": null,
-        "sharp_label": "Pending \u2014 check closer to tip-off",
-        "rlm": false
-      },
-      "form": {
-        "home": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        },
-        "away": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        }
-      },
-      "h2h": {
-        "total_meetings": 0,
-        "home_wins": 0,
-        "away_wins": 0,
-        "meetings": [],
-        "source": "\u2014"
-      },
-      "briefing": {
-        "trend": "Minnesota Timberwolves hold a 74.1% edge.",
-        "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line steamed from -296 to -337 (41pt move) \u2014 heavy professional action on Minnesota Timberwolves.",
-        "injury_notes": "No key injuries."
-      },
-      "live": {
-        "status": "pre",
-        "status_detail": "Upcoming",
-        "period": 0,
-        "clock": "",
-        "home_score": 0,
-        "away_score": 0,
-        "spread_alert": null
-      },
-      "news": [
-        {
-          "title": "FanDuel Promo: Get Up to $250 in Bonus Bets Starting With Georgia vs. Texas",
-          "source": "Yahoo Entertainment",
-          "link": "https://sports.yahoo.com/betting/promos/article/fanduel-promo-get-up-to-250-in-bonus-bets-starting-with-georgia-vs-texas-190000161.html",
-          "published": "2026-12-05T19:00:00Z"
-        },
-        {
-          "title": "Inside the Suns: The Green/Murray trade, Jordan Ott, the Suns\u2019 three-point reliance",
-          "source": "Bright Side of the Sun",
-          "link": "https://www.brightsideofthesun.com/suns-fantables/115116/inside-the-suns-the-green-murray-trade-jordan-ott-the-suns-three-point-reliance",
-          "published": "2026-12-05T19:00:00Z"
-        },
-        {
-          "title": "De\u2019Aaron Fox Reacts After Triple-Double for Spurs in NBA Cup",
-          "source": "Yahoo Entertainment",
-          "link": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_c1b52ada-49ec-4837-82d2-ff468b73d695",
-          "published": "2026-12-05T18:55:53Z"
-        }
-      ]
-    },
-    {
-      "game": "Los Angeles Lakers @ Oklahoma City Thunder",
-      "home_team": "Oklahoma City Thunder",
-      "away_team": "Los Angeles Lakers",
-      "home_abbr": "OKC",
-      "away_abbr": "LAL",
-      "home_ml": "-121",
-      "away_ml": "+103",
-      "home_ml_raw": -121,
-      "away_ml_raw": 103,
-      "home_prob": 52.6,
-      "away_prob": 47.4,
-      "spread": "OKC -1.5",
-      "favorite": "Oklahoma City Thunder",
-      "pick": "Oklahoma City Thunder",
-      "pick_abbr": "OKC",
-      "moneyline": "-121",
-      "win_probability": 52.6,
-      "confidence": "LOW",
-      "confidence_stars": "\u2605\u2606\u2606",
-      "commence_time": "2026-12-07T00:10:00Z",
-      "line_movement": {
-        "home": {
-          "direction": "shorter",
-          "points_moved": 235,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -121 \u2190 +114",
-          "old_ml": "+114",
-          "new_ml": "-121"
-        },
-        "away": {
-          "direction": "longer",
-          "points_moved": 238,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM +103 \u2190 -135",
-          "old_ml": "-135",
-          "new_ml": "+103"
-        },
-        "pick": {
-          "direction": "shorter",
-          "points_moved": 235,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -121 \u2190 +114",
-          "old_ml": "+114",
-          "new_ml": "-121"
-        },
-        "snapshot_time": "December 06, 2026 at 06:40 AM UTC"
-      },
-      "fatigue": {
-        "home": {
-          "status": "FRESH",
-          "label": "Well rested \u2705",
-          "battery": 100,
-          "last_game": "Dec 02",
-          "days_rest": 4,
-          "games_last_4d": 1,
-          "travel_miles": 0,
-          "travel_desc": "",
-          "source": "ESPN Scoreboard API"
-        },
-        "away": {
-          "status": "FRESH",
-          "label": "Well rested \u2705",
-          "battery": 100,
-          "last_game": "Dec 02",
-          "days_rest": 4,
-          "games_last_4d": 1,
-          "travel_miles": 1670,
-          "travel_desc": "1,670 mi road trip",
-          "source": "ESPN Scoreboard API"
-        }
-      },
-      "edge_factors": [
-        "\ud83d\udd25 Sharp steam detected"
-      ],
-      "injury_notes": "No key injuries.",
-      "sharp": {
-        "away_t": null,
-        "home_t": null,
-        "source": null,
-        "sharp_signal": null,
-        "sharp_label": "Pending \u2014 check closer to tip-off",
-        "rlm": false
-      },
-      "form": {
-        "home": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        },
-        "away": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        }
-      },
-      "h2h": {
-        "total_meetings": 0,
-        "home_wins": 0,
-        "away_wins": 0,
-        "meetings": [],
-        "source": "\u2014"
-      },
-      "briefing": {
-        "trend": "Oklahoma City Thunder hold a 52.6% edge.",
-        "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line steamed from +114 to -121 (235pt move) \u2014 heavy professional action on Oklahoma City Thunder.",
-        "injury_notes": "No key injuries."
-      },
-      "live": {
-        "status": "pre",
-        "status_detail": "Upcoming",
-        "period": 0,
-        "clock": "",
-        "home_score": 0,
-        "away_score": 0,
-        "spread_alert": null
-      },
-      "news": [
-        {
-          "title": "FanDuel Promo: Get Up to $250 in Bonus Bets Starting With Georgia vs. Texas",
-          "source": "Yahoo Entertainment",
-          "link": "https://sports.yahoo.com/betting/promos/article/fanduel-promo-get-up-to-250-in-bonus-bets-starting-with-georgia-vs-texas-190000161.html",
-          "published": "2026-12-05T19:00:00Z"
-        },
-        {
-          "title": "Inside the Suns: The Green/Murray trade, Jordan Ott, the Suns\u2019 three-point reliance",
-          "source": "Bright Side of the Sun",
-          "link": "https://www.brightsideofthesun.com/suns-fantables/115116/inside-the-suns-the-green-murray-trade-jordan-ott-the-suns-three-point-reliance",
-          "published": "2026-12-05T19:00:00Z"
-        },
-        {
-          "title": "De\u2019Aaron Fox Reacts After Triple-Double for Spurs in NBA Cup",
-          "source": "Yahoo Entertainment",
-          "link": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_c1b52ada-49ec-4837-82d2-ff468b73d695",
-          "published": "2026-12-05T18:55:53Z"
-        }
-      ]
-    },
     {
       "game": "Sacramento Kings @ Denver Nuggets",
       "home_team": "Denver Nuggets",
       "away_team": "Sacramento Kings",
       "home_abbr": "DEN",
       "away_abbr": "SAC",
-      "home_ml": "-890",
-      "away_ml": "+600",
-      "home_ml_raw": -890,
-      "away_ml_raw": 600,
-      "home_prob": 86.3,
-      "away_prob": 13.7,
-      "spread": "DEN -14.5",
+      "home_ml": "N/A",
+      "away_ml": "N/A",
+      "home_ml_raw": null,
+      "away_ml_raw": null,
+      "home_prob": 50.0,
+      "away_prob": 50.0,
+      "spread": "DEN -21.5",
       "favorite": "Denver Nuggets",
       "pick": "Denver Nuggets",
       "pick_abbr": "DEN",
-      "moneyline": "-890",
-      "win_probability": 86.3,
-      "confidence": "HIGH",
-      "confidence_stars": "\u2605\u2605\u2605",
-      "commence_time": "2026-12-07T02:10:00Z",
+      "moneyline": "N/A",
+      "win_probability": 50.0,
+      "confidence": "LOW",
+      "confidence_stars": "\u2605\u2606\u2606",
+      "commence_time": "2026-12-07T02:11:00Z",
       "line_movement": {
         "home": {
-          "direction": "longer",
-          "points_moved": 90,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -890 \u2190 -980",
-          "old_ml": "-980",
-          "new_ml": "-890"
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
         },
         "away": {
-          "direction": "shorter",
-          "points_moved": 50,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM +600 \u2190 +650",
-          "old_ml": "+650",
-          "new_ml": "+600"
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
         },
         "pick": {
-          "direction": "longer",
-          "points_moved": 90,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -890 \u2190 -980",
-          "old_ml": "-980",
-          "new_ml": "-890"
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
         },
-        "snapshot_time": "December 06, 2026 at 06:40 AM UTC"
+        "snapshot_time": "December 06, 2026 at 07:03 PM UTC"
       },
       "fatigue": {
         "home": {
-          "status": "FRESH",
-          "label": "Well rested \u2705",
-          "battery": 100,
-          "last_game": "Dec 02",
-          "days_rest": 4,
+          "status": "B2B",
+          "label": "Back-to-Back \u26a0\ufe0f",
+          "battery": 20,
+          "last_game": "Dec 06",
+          "days_rest": 1,
           "games_last_4d": 1,
-          "travel_miles": 1576,
-          "travel_desc": "1,576 mi road trip",
+          "travel_miles": 0,
+          "travel_desc": "",
           "source": "ESPN Scoreboard API"
         },
         "away": {
-          "status": "FRESH",
-          "label": "Well rested \u2705",
-          "battery": 100,
-          "last_game": "Dec 02",
-          "days_rest": 4,
+          "status": "B2B",
+          "label": "Back-to-Back \u26a0\ufe0f",
+          "battery": 20,
+          "last_game": "Dec 06",
+          "days_rest": 1,
           "games_last_4d": 1,
-          "travel_miles": 635,
-          "travel_desc": "635 mi road trip",
+          "travel_miles": 886,
+          "travel_desc": "886 mi road trip",
           "source": "ESPN Scoreboard API"
         }
       },
       "edge_factors": [
-        "\ud83d\udd25 Sharp steam detected"
+        "\ud83d\udca4 SAC fatigued (B2B) \u2014 source: ESPN"
       ],
       "injury_notes": "No key injuries.",
       "sharp": {
@@ -982,9 +112,9 @@
         "source": "\u2014"
       },
       "briefing": {
-        "trend": "Denver Nuggets hold a 86.3% edge.",
+        "trend": "DEN on Back-to-Back \u26a0\ufe0f per ESPN schedule data. SAC on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line steamed from -980 to -890 (90pt move) \u2014 heavy professional action on Denver Nuggets.",
+        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
         "injury_notes": "No key injuries."
       },
       "live": {
@@ -998,22 +128,602 @@
       },
       "news": [
         {
-          "title": "FanDuel Promo: Get Up to $250 in Bonus Bets Starting With Georgia vs. Texas",
+          "title": "Paul George gets into altercation with fan during Celtics vs. Pistons NBA Cup game",
           "source": "Yahoo Entertainment",
-          "link": "https://sports.yahoo.com/betting/promos/article/fanduel-promo-get-up-to-250-in-bonus-bets-starting-with-georgia-vs-texas-190000161.html",
-          "published": "2026-12-05T19:00:00Z"
+          "link": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_298bb00d-2a7a-4196-9f2a-12689f7cf45d",
+          "published": "2026-12-06T02:58:49Z"
         },
         {
-          "title": "Inside the Suns: The Green/Murray trade, Jordan Ott, the Suns\u2019 three-point reliance",
-          "source": "Bright Side of the Sun",
-          "link": "https://www.brightsideofthesun.com/suns-fantables/115116/inside-the-suns-the-green-murray-trade-jordan-ott-the-suns-three-point-reliance",
-          "published": "2026-12-05T19:00:00Z"
+          "title": "Pistons fan escorted from NBA Cup quarterfinal after confrontation with Celtics' Paul George: 'Watch your mouth'",
+          "source": "Yahoo Entertainment",
+          "link": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_1c9fefd2-8ed4-449a-9263-c8f2c5d11a3d",
+          "published": "2026-12-06T02:51:37Z"
         },
         {
-          "title": "De\u2019Aaron Fox Reacts After Triple-Double for Spurs in NBA Cup",
+          "title": "Pistons fan temporarily escorted from NBA Cup quarterfinal after confrontation with Celtics' Paul George: 'Watch your mouth'",
           "source": "Yahoo Entertainment",
-          "link": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_c1b52ada-49ec-4837-82d2-ff468b73d695",
-          "published": "2026-12-05T18:55:53Z"
+          "link": "https://sports.yahoo.com/nba/breaking-news/article/pistons-fan-temporarily-escorted-from-nba-cup-quarterfinal-after-confrontation-with-celtics-paul-george-watch-your-mouth-030847871.html",
+          "published": "2026-12-06T02:51:37Z"
+        }
+      ]
+    },
+    {
+      "game": "Miami Heat @ Indiana Pacers",
+      "home_team": "Indiana Pacers",
+      "away_team": "Miami Heat",
+      "home_abbr": "IND",
+      "away_abbr": "MIA",
+      "home_ml": "-114",
+      "away_ml": "-103",
+      "home_ml_raw": -114,
+      "away_ml_raw": -103,
+      "home_prob": 51.2,
+      "away_prob": 48.8,
+      "spread": "IND -1.5",
+      "favorite": "Indiana Pacers",
+      "pick": "Indiana Pacers",
+      "pick_abbr": "IND",
+      "moneyline": "-114",
+      "win_probability": 51.2,
+      "confidence": "LOW",
+      "confidence_stars": "\u2605\u2606\u2606",
+      "commence_time": "2026-12-08T00:10:00Z",
+      "line_movement": {
+        "home": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "away": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "pick": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "snapshot_time": "\u2014"
+      },
+      "fatigue": {
+        "home": {
+          "status": "FRESH",
+          "label": "Well rested \u2705",
+          "battery": 100,
+          "last_game": "\u2014",
+          "days_rest": 99,
+          "games_last_4d": 0,
+          "travel_miles": 0,
+          "travel_desc": "",
+          "source": "ESPN Scoreboard API"
+        },
+        "away": {
+          "status": "FRESH",
+          "label": "Well rested \u2705",
+          "battery": 100,
+          "last_game": "Dec 03",
+          "days_rest": 4,
+          "games_last_4d": 1,
+          "travel_miles": 0,
+          "travel_desc": "",
+          "source": "ESPN Scoreboard API"
+        }
+      },
+      "edge_factors": [
+        "\ud83d\udcca 2.4pt probability edge"
+      ],
+      "injury_notes": "No key injuries.",
+      "sharp": {
+        "away_t": null,
+        "home_t": null,
+        "source": null,
+        "sharp_signal": null,
+        "sharp_label": "Pending \u2014 check closer to tip-off",
+        "rlm": false
+      },
+      "form": {
+        "home": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        },
+        "away": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        }
+      },
+      "h2h": {
+        "total_meetings": 0,
+        "home_wins": 0,
+        "away_wins": 0,
+        "meetings": [],
+        "source": "\u2014"
+      },
+      "briefing": {
+        "trend": "Indiana Pacers hold a 51.2% edge.",
+        "matchup": "Both rosters appear healthy \u2014 clean line.",
+        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
+        "injury_notes": "No key injuries."
+      },
+      "live": {
+        "status": "pre",
+        "status_detail": "Upcoming",
+        "period": 0,
+        "clock": "",
+        "home_score": 0,
+        "away_score": 0,
+        "spread_alert": null
+      },
+      "news": [
+        {
+          "title": "Paul George gets into altercation with fan during Celtics vs. Pistons NBA Cup game",
+          "source": "Yahoo Entertainment",
+          "link": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_298bb00d-2a7a-4196-9f2a-12689f7cf45d",
+          "published": "2026-12-06T02:58:49Z"
+        },
+        {
+          "title": "Pistons fan escorted from NBA Cup quarterfinal after confrontation with Celtics' Paul George: 'Watch your mouth'",
+          "source": "Yahoo Entertainment",
+          "link": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_1c9fefd2-8ed4-449a-9263-c8f2c5d11a3d",
+          "published": "2026-12-06T02:51:37Z"
+        },
+        {
+          "title": "Pistons fan temporarily escorted from NBA Cup quarterfinal after confrontation with Celtics' Paul George: 'Watch your mouth'",
+          "source": "Yahoo Entertainment",
+          "link": "https://sports.yahoo.com/nba/breaking-news/article/pistons-fan-temporarily-escorted-from-nba-cup-quarterfinal-after-confrontation-with-celtics-paul-george-watch-your-mouth-030847871.html",
+          "published": "2026-12-06T02:51:37Z"
+        }
+      ]
+    },
+    {
+      "game": "Charlotte Hornets @ Toronto Raptors",
+      "home_team": "Toronto Raptors",
+      "away_team": "Charlotte Hornets",
+      "home_abbr": "TOR",
+      "away_abbr": "CHA",
+      "home_ml": "-215",
+      "away_ml": "+179",
+      "home_ml_raw": -215,
+      "away_ml_raw": 179,
+      "home_prob": 65.6,
+      "away_prob": 34.4,
+      "spread": "TOR -6.5",
+      "favorite": "Toronto Raptors",
+      "pick": "Toronto Raptors",
+      "pick_abbr": "TOR",
+      "moneyline": "-215",
+      "win_probability": 65.6,
+      "confidence": "MEDIUM",
+      "confidence_stars": "\u2605\u2605\u2606",
+      "commence_time": "2026-12-08T00:40:00Z",
+      "line_movement": {
+        "home": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "away": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "pick": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "snapshot_time": "\u2014"
+      },
+      "fatigue": {
+        "home": {
+          "status": "FRESH",
+          "label": "Well rested \u2705",
+          "battery": 100,
+          "last_game": "\u2014",
+          "days_rest": 99,
+          "games_last_4d": 0,
+          "travel_miles": 0,
+          "travel_desc": "",
+          "source": "ESPN Scoreboard API"
+        },
+        "away": {
+          "status": "FRESH",
+          "label": "Well rested \u2705",
+          "battery": 100,
+          "last_game": "\u2014",
+          "days_rest": 99,
+          "games_last_4d": 0,
+          "travel_miles": 0,
+          "travel_desc": "",
+          "source": "ESPN Scoreboard API"
+        }
+      },
+      "edge_factors": [
+        "\ud83d\udcca 31.2pt probability edge"
+      ],
+      "injury_notes": "No key injuries.",
+      "sharp": {
+        "away_t": null,
+        "home_t": null,
+        "source": null,
+        "sharp_signal": null,
+        "sharp_label": "Pending \u2014 check closer to tip-off",
+        "rlm": false
+      },
+      "form": {
+        "home": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        },
+        "away": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        }
+      },
+      "h2h": {
+        "total_meetings": 0,
+        "home_wins": 0,
+        "away_wins": 0,
+        "meetings": [],
+        "source": "\u2014"
+      },
+      "briefing": {
+        "trend": "Toronto Raptors hold a 65.6% edge.",
+        "matchup": "Both rosters appear healthy \u2014 clean line.",
+        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
+        "injury_notes": "No key injuries."
+      },
+      "live": {
+        "status": "pre",
+        "status_detail": "Upcoming",
+        "period": 0,
+        "clock": "",
+        "home_score": 0,
+        "away_score": 0,
+        "spread_alert": null
+      },
+      "news": [
+        {
+          "title": "Paul George gets into altercation with fan during Celtics vs. Pistons NBA Cup game",
+          "source": "Yahoo Entertainment",
+          "link": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_298bb00d-2a7a-4196-9f2a-12689f7cf45d",
+          "published": "2026-12-06T02:58:49Z"
+        },
+        {
+          "title": "Pistons fan temporarily escorted from NBA Cup quarterfinal after confrontation with Celtics' Paul George: 'Watch your mouth'",
+          "source": "Yahoo Entertainment",
+          "link": "https://sports.yahoo.com/nba/breaking-news/article/pistons-fan-temporarily-escorted-from-nba-cup-quarterfinal-after-confrontation-with-celtics-paul-george-watch-your-mouth-030847871.html",
+          "published": "2026-12-06T02:51:37Z"
+        },
+        {
+          "title": "Pistons fan escorted from NBA Cup quarterfinal after confrontation with Celtics' Paul George: 'Watch your mouth'",
+          "source": "Yahoo Entertainment",
+          "link": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_1c9fefd2-8ed4-449a-9263-c8f2c5d11a3d",
+          "published": "2026-12-06T02:51:37Z"
+        }
+      ]
+    },
+    {
+      "game": "Brooklyn Nets @ Chicago Bulls",
+      "home_team": "Chicago Bulls",
+      "away_team": "Brooklyn Nets",
+      "home_abbr": "CHI",
+      "away_abbr": "BKN",
+      "home_ml": "-144",
+      "away_ml": "+122",
+      "home_ml_raw": -144,
+      "away_ml_raw": 122,
+      "home_prob": 56.7,
+      "away_prob": 43.3,
+      "spread": "CHI -3.5",
+      "favorite": "Chicago Bulls",
+      "pick": "Chicago Bulls",
+      "pick_abbr": "CHI",
+      "moneyline": "-144",
+      "win_probability": 56.7,
+      "confidence": "LOW",
+      "confidence_stars": "\u2605\u2606\u2606",
+      "commence_time": "2026-12-08T01:10:00Z",
+      "line_movement": {
+        "home": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "away": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "pick": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "snapshot_time": "\u2014"
+      },
+      "fatigue": {
+        "home": {
+          "status": "FRESH",
+          "label": "Well rested \u2705",
+          "battery": 100,
+          "last_game": "Dec 03",
+          "days_rest": 4,
+          "games_last_4d": 1,
+          "travel_miles": 0,
+          "travel_desc": "",
+          "source": "ESPN Scoreboard API"
+        },
+        "away": {
+          "status": "FRESH",
+          "label": "Well rested \u2705",
+          "battery": 100,
+          "last_game": "\u2014",
+          "days_rest": 99,
+          "games_last_4d": 0,
+          "travel_miles": 0,
+          "travel_desc": "",
+          "source": "ESPN Scoreboard API"
+        }
+      },
+      "edge_factors": [
+        "\ud83d\udcca 13.4pt probability edge"
+      ],
+      "injury_notes": "No key injuries.",
+      "sharp": {
+        "away_t": null,
+        "home_t": null,
+        "source": null,
+        "sharp_signal": null,
+        "sharp_label": "Pending \u2014 check closer to tip-off",
+        "rlm": false
+      },
+      "form": {
+        "home": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        },
+        "away": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        }
+      },
+      "h2h": {
+        "total_meetings": 0,
+        "home_wins": 0,
+        "away_wins": 0,
+        "meetings": [],
+        "source": "\u2014"
+      },
+      "briefing": {
+        "trend": "Chicago Bulls hold a 56.7% edge.",
+        "matchup": "Both rosters appear healthy \u2014 clean line.",
+        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
+        "injury_notes": "No key injuries."
+      },
+      "live": {
+        "status": "pre",
+        "status_detail": "Upcoming",
+        "period": 0,
+        "clock": "",
+        "home_score": 0,
+        "away_score": 0,
+        "spread_alert": null
+      },
+      "news": [
+        {
+          "title": "Paul George gets into altercation with fan during Celtics vs. Pistons NBA Cup game",
+          "source": "Yahoo Entertainment",
+          "link": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_298bb00d-2a7a-4196-9f2a-12689f7cf45d",
+          "published": "2026-12-06T02:58:49Z"
+        },
+        {
+          "title": "Pistons fan escorted from NBA Cup quarterfinal after confrontation with Celtics' Paul George: 'Watch your mouth'",
+          "source": "Yahoo Entertainment",
+          "link": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_1c9fefd2-8ed4-449a-9263-c8f2c5d11a3d",
+          "published": "2026-12-06T02:51:37Z"
+        },
+        {
+          "title": "Pistons fan temporarily escorted from NBA Cup quarterfinal after confrontation with Celtics' Paul George: 'Watch your mouth'",
+          "source": "Yahoo Entertainment",
+          "link": "https://sports.yahoo.com/nba/breaking-news/article/pistons-fan-temporarily-escorted-from-nba-cup-quarterfinal-after-confrontation-with-celtics-paul-george-watch-your-mouth-030847871.html",
+          "published": "2026-12-06T02:51:37Z"
+        }
+      ]
+    },
+    {
+      "game": "Golden State Warriors @ New Orleans Pelicans",
+      "home_team": "New Orleans Pelicans",
+      "away_team": "Golden State Warriors",
+      "home_abbr": "NOP",
+      "away_abbr": "GSW",
+      "home_ml": "+127",
+      "away_ml": "-150",
+      "home_ml_raw": 127,
+      "away_ml_raw": -150,
+      "home_prob": 42.3,
+      "away_prob": 57.7,
+      "spread": "NOP +3.5",
+      "favorite": "Golden State Warriors",
+      "pick": "Golden State Warriors",
+      "pick_abbr": "GSW",
+      "moneyline": "-150",
+      "win_probability": 57.7,
+      "confidence": "LOW",
+      "confidence_stars": "\u2605\u2606\u2606",
+      "commence_time": "2026-12-08T01:10:00Z",
+      "line_movement": {
+        "home": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "away": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "pick": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "snapshot_time": "\u2014"
+      },
+      "fatigue": {
+        "home": {
+          "status": "FRESH",
+          "label": "Well rested \u2705",
+          "battery": 100,
+          "last_game": "\u2014",
+          "days_rest": 99,
+          "games_last_4d": 0,
+          "travel_miles": 0,
+          "travel_desc": "",
+          "source": "ESPN Scoreboard API"
+        },
+        "away": {
+          "status": "FRESH",
+          "label": "Well rested \u2705",
+          "battery": 100,
+          "last_game": "\u2014",
+          "days_rest": 99,
+          "games_last_4d": 0,
+          "travel_miles": 0,
+          "travel_desc": "",
+          "source": "ESPN Scoreboard API"
+        }
+      },
+      "edge_factors": [
+        "\ud83d\udcca 15.4pt probability edge"
+      ],
+      "injury_notes": "No key injuries.",
+      "sharp": {
+        "away_t": null,
+        "home_t": null,
+        "source": null,
+        "sharp_signal": null,
+        "sharp_label": "Pending \u2014 check closer to tip-off",
+        "rlm": false
+      },
+      "form": {
+        "home": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        },
+        "away": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        }
+      },
+      "h2h": {
+        "total_meetings": 0,
+        "home_wins": 0,
+        "away_wins": 0,
+        "meetings": [],
+        "source": "\u2014"
+      },
+      "briefing": {
+        "trend": "Golden State Warriors hold a 57.7% edge.",
+        "matchup": "Both rosters appear healthy \u2014 clean line.",
+        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
+        "injury_notes": "No key injuries."
+      },
+      "live": {
+        "status": "pre",
+        "status_detail": "Upcoming",
+        "period": 0,
+        "clock": "",
+        "home_score": 0,
+        "away_score": 0,
+        "spread_alert": null
+      },
+      "news": [
+        {
+          "title": "Paul George gets into altercation with fan during Celtics vs. Pistons NBA Cup game",
+          "source": "Yahoo Entertainment",
+          "link": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_298bb00d-2a7a-4196-9f2a-12689f7cf45d",
+          "published": "2026-12-06T02:58:49Z"
+        },
+        {
+          "title": "Pistons fan escorted from NBA Cup quarterfinal after confrontation with Celtics' Paul George: 'Watch your mouth'",
+          "source": "Yahoo Entertainment",
+          "link": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_1c9fefd2-8ed4-449a-9263-c8f2c5d11a3d",
+          "published": "2026-12-06T02:51:37Z"
+        },
+        {
+          "title": "Pistons fan temporarily escorted from NBA Cup quarterfinal after confrontation with Celtics' Paul George: 'Watch your mouth'",
+          "source": "Yahoo Entertainment",
+          "link": "https://sports.yahoo.com/nba/breaking-news/article/pistons-fan-temporarily-escorted-from-nba-cup-quarterfinal-after-confrontation-with-celtics-paul-george-watch-your-mouth-030847871.html",
+          "published": "2026-12-06T02:51:37Z"
         }
       ]
     },
@@ -1023,67 +733,67 @@
       "away_team": "Boston Celtics",
       "home_abbr": "ATL",
       "away_abbr": "BOS",
-      "home_ml": "+124",
-      "away_ml": "-147",
-      "home_ml_raw": 124,
-      "away_ml_raw": -147,
-      "home_prob": 42.9,
-      "away_prob": 57.1,
+      "home_ml": "+139",
+      "away_ml": "-166",
+      "home_ml_raw": 139,
+      "away_ml_raw": -166,
+      "home_prob": 40.1,
+      "away_prob": 59.9,
       "spread": "ATL +3.5",
       "favorite": "Boston Celtics",
       "pick": "Boston Celtics",
       "pick_abbr": "BOS",
-      "moneyline": "-147",
-      "win_probability": 57.1,
-      "confidence": "LOW",
-      "confidence_stars": "\u2605\u2606\u2606",
+      "moneyline": "-166",
+      "win_probability": 59.9,
+      "confidence": "MEDIUM",
+      "confidence_stars": "\u2605\u2605\u2606",
       "commence_time": "2026-12-09T00:10:00Z",
       "line_movement": {
         "home": {
-          "direction": "shorter",
-          "points_moved": 6,
-          "steam": false,
-          "label": "\ud83d\udfe2 +124 \u2190 +130",
-          "old_ml": "+130",
-          "new_ml": "+124"
+          "direction": "longer",
+          "points_moved": 15,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM +139 \u2190 +124",
+          "old_ml": "+124",
+          "new_ml": "+139"
         },
         "away": {
-          "direction": "longer",
-          "points_moved": 8,
+          "direction": "shorter",
+          "points_moved": 19,
           "steam": true,
-          "label": "\ud83d\udd25 STEAM -147 \u2190 -155",
-          "old_ml": "-155",
-          "new_ml": "-147"
+          "label": "\ud83d\udd25 STEAM -166 \u2190 -147",
+          "old_ml": "-147",
+          "new_ml": "-166"
         },
         "pick": {
-          "direction": "longer",
-          "points_moved": 8,
+          "direction": "shorter",
+          "points_moved": 19,
           "steam": true,
-          "label": "\ud83d\udd25 STEAM -147 \u2190 -155",
-          "old_ml": "-155",
-          "new_ml": "-147"
+          "label": "\ud83d\udd25 STEAM -166 \u2190 -147",
+          "old_ml": "-147",
+          "new_ml": "-166"
         },
-        "snapshot_time": "December 06, 2026 at 06:40 AM UTC"
+        "snapshot_time": "December 06, 2026 at 07:03 PM UTC"
       },
       "fatigue": {
         "home": {
-          "status": "SOME_REST",
-          "label": "1 day rest",
-          "battery": 68,
+          "status": "RESTED",
+          "label": "2 days rest \u2705",
+          "battery": 88,
           "last_game": "Dec 04",
-          "days_rest": 2,
-          "games_last_4d": 2,
+          "days_rest": 3,
+          "games_last_4d": 1,
           "travel_miles": 0,
           "travel_desc": "",
           "source": "ESPN Scoreboard API"
         },
         "away": {
-          "status": "B2B",
-          "label": "Back-to-Back \u26a0\ufe0f",
-          "battery": 20,
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
           "last_game": "Dec 05",
-          "days_rest": 1,
-          "games_last_4d": 2,
+          "days_rest": 2,
+          "games_last_4d": 1,
           "travel_miles": 612,
           "travel_desc": "612 mi road trip",
           "source": "ESPN Scoreboard API"
@@ -1127,9 +837,9 @@
         "source": "\u2014"
       },
       "briefing": {
-        "trend": "BOS on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
+        "trend": "Boston Celtics hold a 59.9% edge.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line steamed from -155 to -147 (8pt move) \u2014 heavy professional action on Boston Celtics.",
+        "steam": "Line steamed from -147 to -166 (19pt move) \u2014 heavy professional action on Boston Celtics.",
         "injury_notes": "No key injuries."
       },
       "live": {
@@ -1143,22 +853,22 @@
       },
       "news": [
         {
-          "title": "FanDuel Promo: Get Up to $250 in Bonus Bets Starting With Georgia vs. Texas",
+          "title": "Paul George gets into altercation with fan during Celtics vs. Pistons NBA Cup game",
           "source": "Yahoo Entertainment",
-          "link": "https://sports.yahoo.com/betting/promos/article/fanduel-promo-get-up-to-250-in-bonus-bets-starting-with-georgia-vs-texas-190000161.html",
-          "published": "2026-12-05T19:00:00Z"
+          "link": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_298bb00d-2a7a-4196-9f2a-12689f7cf45d",
+          "published": "2026-12-06T02:58:49Z"
         },
         {
-          "title": "Inside the Suns: The Green/Murray trade, Jordan Ott, the Suns\u2019 three-point reliance",
-          "source": "Bright Side of the Sun",
-          "link": "https://www.brightsideofthesun.com/suns-fantables/115116/inside-the-suns-the-green-murray-trade-jordan-ott-the-suns-three-point-reliance",
-          "published": "2026-12-05T19:00:00Z"
+          "title": "Pistons fan temporarily escorted from NBA Cup quarterfinal after confrontation with Celtics' Paul George: 'Watch your mouth'",
+          "source": "Yahoo Entertainment",
+          "link": "https://sports.yahoo.com/nba/breaking-news/article/pistons-fan-temporarily-escorted-from-nba-cup-quarterfinal-after-confrontation-with-celtics-paul-george-watch-your-mouth-030847871.html",
+          "published": "2026-12-06T02:51:37Z"
         },
         {
-          "title": "De\u2019Aaron Fox Reacts After Triple-Double for Spurs in NBA Cup",
+          "title": "Pistons fan escorted from NBA Cup quarterfinal after confrontation with Celtics' Paul George: 'Watch your mouth'",
           "source": "Yahoo Entertainment",
-          "link": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_c1b52ada-49ec-4837-82d2-ff468b73d695",
-          "published": "2026-12-05T18:55:53Z"
+          "link": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_1c9fefd2-8ed4-449a-9263-c8f2c5d11a3d",
+          "published": "2026-12-06T02:51:37Z"
         }
       ]
     },
@@ -1208,34 +918,33 @@
           "old_ml": "-287",
           "new_ml": "-287"
         },
-        "snapshot_time": "December 06, 2026 at 06:40 AM UTC"
+        "snapshot_time": "December 06, 2026 at 07:03 PM UTC"
       },
       "fatigue": {
         "home": {
-          "status": "B2B",
-          "label": "Back-to-Back \u26a0\ufe0f",
-          "battery": 20,
+          "status": "TRAVEL",
+          "label": "Cross-country travel \ud83d\udfe3",
+          "battery": 50,
           "last_game": "Dec 05",
-          "days_rest": 1,
-          "games_last_4d": 2,
+          "days_rest": 2,
+          "games_last_4d": 1,
           "travel_miles": 1846,
           "travel_desc": "1,846 mi road trip",
           "source": "ESPN Scoreboard API"
         },
         "away": {
-          "status": "SOME_REST",
-          "label": "1 day rest",
-          "battery": 68,
+          "status": "RESTED",
+          "label": "2 days rest \u2705",
+          "battery": 88,
           "last_game": "Dec 04",
-          "days_rest": 2,
-          "games_last_4d": 2,
+          "days_rest": 3,
+          "games_last_4d": 1,
           "travel_miles": 252,
           "travel_desc": "252 mi road trip",
           "source": "ESPN Scoreboard API"
         }
       },
       "edge_factors": [
-        "\ud83d\udca4 MEM fatigued (B2B) \u2014 source: ESPN",
         "\u2708\ufe0f MEM traveled 1,846 mi"
       ],
       "injury_notes": "No key injuries.",
@@ -1273,7 +982,7 @@
         "source": "\u2014"
       },
       "briefing": {
-        "trend": "MEM on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
+        "trend": "San Antonio Spurs hold a 71.2% edge.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
         "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
         "injury_notes": "No key injuries."
@@ -1289,22 +998,22 @@
       },
       "news": [
         {
-          "title": "FanDuel Promo: Get Up to $250 in Bonus Bets Starting With Georgia vs. Texas",
+          "title": "Paul George gets into altercation with fan during Celtics vs. Pistons NBA Cup game",
           "source": "Yahoo Entertainment",
-          "link": "https://sports.yahoo.com/betting/promos/article/fanduel-promo-get-up-to-250-in-bonus-bets-starting-with-georgia-vs-texas-190000161.html",
-          "published": "2026-12-05T19:00:00Z"
+          "link": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_298bb00d-2a7a-4196-9f2a-12689f7cf45d",
+          "published": "2026-12-06T02:58:49Z"
         },
         {
-          "title": "Inside the Suns: The Green/Murray trade, Jordan Ott, the Suns\u2019 three-point reliance",
-          "source": "Bright Side of the Sun",
-          "link": "https://www.brightsideofthesun.com/suns-fantables/115116/inside-the-suns-the-green-murray-trade-jordan-ott-the-suns-three-point-reliance",
-          "published": "2026-12-05T19:00:00Z"
+          "title": "Pistons fan escorted from NBA Cup quarterfinal after confrontation with Celtics' Paul George: 'Watch your mouth'",
+          "source": "Yahoo Entertainment",
+          "link": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_1c9fefd2-8ed4-449a-9263-c8f2c5d11a3d",
+          "published": "2026-12-06T02:51:37Z"
         },
         {
-          "title": "De\u2019Aaron Fox Reacts After Triple-Double for Spurs in NBA Cup",
+          "title": "Pistons fan temporarily escorted from NBA Cup quarterfinal after confrontation with Celtics' Paul George: 'Watch your mouth'",
           "source": "Yahoo Entertainment",
-          "link": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_c1b52ada-49ec-4837-82d2-ff468b73d695",
-          "published": "2026-12-05T18:55:53Z"
+          "link": "https://sports.yahoo.com/nba/breaking-news/article/pistons-fan-temporarily-escorted-from-nba-cup-quarterfinal-after-confrontation-with-celtics-paul-george-watch-your-mouth-030847871.html",
+          "published": "2026-12-06T02:51:37Z"
         }
       ]
     }
@@ -1320,35 +1029,35 @@
     },
     "HIGH": {
       "wins": 74,
-      "losses": 18,
-      "total": 92,
-      "win_pct": 80.4,
-      "roi": -2.9,
-      "profit": -262.5
+      "losses": 19,
+      "total": 93,
+      "win_pct": 79.6,
+      "roi": -3.9,
+      "profit": -362.5
     },
     "LOW": {
-      "wins": 37,
-      "losses": 27,
-      "total": 64,
-      "win_pct": 57.8,
-      "roi": 5.8,
-      "profit": 368.91
+      "wins": 39,
+      "losses": 28,
+      "total": 67,
+      "win_pct": 58.2,
+      "roi": 6.2,
+      "profit": 412.86
     },
     "overall_7d": {
-      "wins": 16,
-      "losses": 8,
-      "total": 24,
-      "win_pct": 66.7,
-      "roi": -5.2,
-      "profit": -124.33
+      "wins": 18,
+      "losses": 10,
+      "total": 28,
+      "win_pct": 64.3,
+      "roi": -6.4,
+      "profit": -180.38
     },
     "overall_30d": {
-      "wins": 117,
-      "losses": 53,
-      "total": 170,
-      "win_pct": 68.8,
-      "roi": -0.9,
-      "profit": -152.61
+      "wins": 116,
+      "losses": 55,
+      "total": 171,
+      "win_pct": 67.8,
+      "roi": -2.6,
+      "profit": -450.85
     }
   }
 }
