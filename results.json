@@ -4500,9 +4500,11 @@
       "win_probability": 58.3,
       "commence_time": "2026-12-09T00:10:00Z",
       "date": "2026-12-06T06:40:39.727418+00:00",
-      "graded": false,
-      "result": null,
-      "profit": null
+      "graded": true,
+      "result": "WIN",
+      "profit": 64.52,
+      "home_score": 97,
+      "away_score": 111
     },
     {
       "game": "San Antonio Spurs @ Memphis Grizzlies",
@@ -4514,9 +4516,11 @@
       "win_probability": 71.2,
       "commence_time": "2026-12-09T02:40:00Z",
       "date": "2026-12-06T06:40:39.727418+00:00",
-      "graded": false,
-      "result": null,
-      "profit": null
+      "graded": true,
+      "result": "WIN",
+      "profit": 34.84,
+      "home_score": 91,
+      "away_score": 109
     },
     {
       "game": "Miami Heat @ Indiana Pacers",
@@ -4565,16 +4569,86 @@
       "profit": -100,
       "home_score": 91,
       "away_score": 118
+    },
+    {
+      "game": "New York Knicks @ Charlotte Hornets",
+      "pick": "Charlotte Hornets",
+      "pick_abbr": "CHA",
+      "moneyline": "N/A",
+      "moneyline_raw": null,
+      "confidence": "LOW",
+      "win_probability": 50.0,
+      "commence_time": "2026-12-11T00:10:00Z",
+      "date": "2026-12-09T06:29:20.295029+00:00",
+      "graded": false,
+      "result": null,
+      "profit": null
+    },
+    {
+      "game": "Indiana Pacers @ Washington Wizards",
+      "pick": "Washington Wizards",
+      "pick_abbr": "WAS",
+      "moneyline": "N/A",
+      "moneyline_raw": null,
+      "confidence": "LOW",
+      "win_probability": 50.0,
+      "commence_time": "2026-12-11T00:10:00Z",
+      "date": "2026-12-09T06:29:20.295029+00:00",
+      "graded": false,
+      "result": null,
+      "profit": null
+    },
+    {
+      "game": "Oklahoma City Thunder @ Phoenix Suns",
+      "pick": "Phoenix Suns",
+      "pick_abbr": "PHX",
+      "moneyline": "N/A",
+      "moneyline_raw": null,
+      "confidence": "LOW",
+      "win_probability": 50.0,
+      "commence_time": "2026-12-11T02:10:00Z",
+      "date": "2026-12-09T06:29:20.295029+00:00",
+      "graded": false,
+      "result": null,
+      "profit": null
+    },
+    {
+      "game": "Houston Rockets @ Los Angeles Clippers",
+      "pick": "Los Angeles Clippers",
+      "pick_abbr": "LAC",
+      "moneyline": "N/A",
+      "moneyline_raw": null,
+      "confidence": "LOW",
+      "win_probability": 50.0,
+      "commence_time": "2026-12-11T03:40:00Z",
+      "date": "2026-12-09T06:29:20.295029+00:00",
+      "graded": false,
+      "result": null,
+      "profit": null
+    },
+    {
+      "game": "San Antonio Spurs @ Boston Celtics",
+      "pick": "San Antonio Spurs",
+      "pick_abbr": "SAS",
+      "moneyline": "-148",
+      "moneyline_raw": -148,
+      "confidence": "LOW",
+      "win_probability": 57.3,
+      "commence_time": "2026-12-12T01:10:00Z",
+      "date": "2026-12-09T06:29:20.295029+00:00",
+      "graded": false,
+      "result": null,
+      "profit": null
     }
   ],
   "summary": {
     "MEDIUM": {
-      "wins": 80,
+      "wins": 82,
       "losses": 38,
-      "total": 118,
-      "win_pct": 67.8,
-      "roi": 1.0,
-      "profit": 121.68
+      "total": 120,
+      "win_pct": 68.3,
+      "roi": 1.8,
+      "profit": 221.04
     },
     "HIGH": {
       "wins": 75,
@@ -4593,21 +4667,21 @@
       "profit": 400.58
     },
     "overall_7d": {
-      "wins": 16,
-      "losses": 10,
-      "total": 26,
-      "win_pct": 61.5,
-      "roi": -12.6,
-      "profit": -326.71
+      "wins": 15,
+      "losses": 8,
+      "total": 23,
+      "win_pct": 65.2,
+      "roi": -8.4,
+      "profit": -192.55
     },
     "overall_30d": {
-      "wins": 111,
-      "losses": 54,
-      "total": 165,
-      "win_pct": 67.3,
-      "roi": -2.7,
-      "profit": -438.7
+      "wins": 107,
+      "losses": 51,
+      "total": 158,
+      "win_pct": 67.7,
+      "roi": -1.8,
+      "profit": -288.75
     }
   },
-  "last_graded": "2026-12-08T07:25:47.854080+00:00"
+  "last_graded": "2026-12-09T06:28:33.940696+00:00"
 }

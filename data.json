@@ -1,81 +1,81 @@
 {
-  "last_updated": "December 08, 2026 at 10:13 PM UTC",
-  "total_games": 2,
+  "last_updated": "December 09, 2026 at 06:29 AM UTC",
+  "total_games": 5,
   "games": [
     {
-      "game": "Boston Celtics @ Atlanta Hawks",
-      "home_team": "Atlanta Hawks",
-      "away_team": "Boston Celtics",
-      "home_abbr": "ATL",
-      "away_abbr": "BOS",
-      "home_ml": "+165",
-      "away_ml": "-198",
-      "home_ml_raw": 165,
-      "away_ml_raw": -198,
-      "home_prob": 36.2,
-      "away_prob": 63.8,
-      "spread": "ATL +5.5",
-      "favorite": "Boston Celtics",
-      "pick": "Boston Celtics",
-      "pick_abbr": "BOS",
-      "moneyline": "-198",
-      "win_probability": 63.8,
-      "confidence": "MEDIUM",
-      "confidence_stars": "\u2605\u2605\u2606",
-      "commence_time": "2026-12-09T00:10:00Z",
+      "game": "New York Knicks @ Charlotte Hornets",
+      "home_team": "Charlotte Hornets",
+      "away_team": "New York Knicks",
+      "home_abbr": "CHA",
+      "away_abbr": "NYK",
+      "home_ml": "N/A",
+      "away_ml": "N/A",
+      "home_ml_raw": null,
+      "away_ml_raw": null,
+      "home_prob": 50.0,
+      "away_prob": 50.0,
+      "spread": "N/A",
+      "favorite": "Charlotte Hornets",
+      "pick": "Charlotte Hornets",
+      "pick_abbr": "CHA",
+      "moneyline": "N/A",
+      "win_probability": 50.0,
+      "confidence": "LOW",
+      "confidence_stars": "\u2605\u2606\u2606",
+      "commence_time": "2026-12-11T00:10:00Z",
       "line_movement": {
         "home": {
-          "direction": "shorter",
-          "points_moved": 6,
+          "direction": "none",
+          "points_moved": 0,
           "steam": false,
-          "label": "\ud83d\udfe2 +165 \u2190 +171",
-          "old_ml": "+171",
-          "new_ml": "+165"
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
         },
         "away": {
-          "direction": "longer",
-          "points_moved": 7,
+          "direction": "none",
+          "points_moved": 0,
           "steam": false,
-          "label": "\ud83d\udd34 -198 \u2190 -205",
-          "old_ml": "-205",
-          "new_ml": "-198"
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
         },
         "pick": {
-          "direction": "longer",
-          "points_moved": 7,
+          "direction": "none",
+          "points_moved": 0,
           "steam": false,
-          "label": "\ud83d\udd34 -198 \u2190 -205",
-          "old_ml": "-205",
-          "new_ml": "-198"
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
         },
-        "snapshot_time": "December 08, 2026 at 10:25 AM UTC"
+        "snapshot_time": "\u2014"
       },
       "fatigue": {
         "home": {
-          "status": "FRESH",
-          "label": "Well rested \u2705",
-          "battery": 100,
-          "last_game": "Dec 04",
-          "days_rest": 4,
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
+          "last_game": "Dec 07",
+          "days_rest": 2,
+          "games_last_4d": 1,
+          "travel_miles": 587,
+          "travel_desc": "587 mi road trip",
+          "source": "ESPN Scoreboard API"
+        },
+        "away": {
+          "status": "RESTED",
+          "label": "2 days rest \u2705",
+          "battery": 88,
+          "last_game": "Dec 06",
+          "days_rest": 3,
           "games_last_4d": 1,
           "travel_miles": 0,
           "travel_desc": "",
           "source": "ESPN Scoreboard API"
-        },
-        "away": {
-          "status": "RESTED",
-          "label": "2 days rest \u2705",
-          "battery": 88,
-          "last_game": "Dec 05",
-          "days_rest": 3,
-          "games_last_4d": 1,
-          "travel_miles": 612,
-          "travel_desc": "612 mi road trip",
-          "source": "ESPN Scoreboard API"
         }
       },
       "edge_factors": [
-        "\ud83d\udcca 27.6pt probability edge"
+        "\ud83d\udcca 0.0pt probability edge"
       ],
       "injury_notes": "No key injuries.",
       "sharp": {
@@ -112,9 +112,9 @@
         "source": "\u2014"
       },
       "briefing": {
-        "trend": "Boston Celtics hold a 63.8% edge.",
+        "trend": "Charlotte Hornets hold a 50.0% edge.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line moved -205\u2192-198 (7pts). Pending \u2014 check closer to tip-off",
+        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
         "injury_notes": "No key injuries."
       },
       "live": {
@@ -128,100 +128,99 @@
       },
       "news": [
         {
-          "title": "\u201cI don\u2019t know what would have happened\u201d: LeBron James\u2019 marriage to Savannah James might have had a different fate if not for the 2004 NBA Draft",
-          "source": "The Times of India",
-          "link": "https://timesofindia.indiatimes.com/sports/nba/top-stories/i-dont-know-what-would-have-happened-lebron-james-marriage-to-savannah-james-might-have-had-a-different-fate-if-not-for-the-2004-nba-draft/articleshow/136539197.cms",
-          "published": "2026-12-07T22:09:14Z"
+          "title": "\u201cCC adding jellies to her game\u201d \u2013 WNBA Fans Left Buzzing As Caitlin Clark Rocks Caitlin 1s \u2018Christmas\u2019 Sneakers During Offseason Practice",
+          "source": "Collegefootballnetwork.com",
+          "link": "https://collegefootballnetwork.com/wnba/cc-adding-jellies-to-her-game-wnba-fans-left-buzzing-as-caitlin-clark-rocks-caitlin-1s-christmas-sneakers-during-offseason-practice/",
+          "published": "2026-12-08T06:19:14Z"
         },
         {
-          "title": "\u2018(Luka Don\u010di\u0107) Has Bought Into That\u2019 \u2013 Draymond Green Explains Why Lakers Superstar Is His Early-Season MVP Pick Over Victor Wembanyama",
-          "source": "Pro Football Network",
-          "link": "https://www.profootballnetwork.com/nba/luka-doncic-has-bought-into-that-draymond-green-explains-why-lakers-superstar-is-his-early-season-mvp-pick-over-victor-wembanyama/",
-          "published": "2026-12-07T22:06:29Z"
+          "title": "Scottie Barnes Drops 54 Points, Has Legacy Game for Raptors",
+          "source": "Heavy.com",
+          "link": "https://heavy.com/sports/nba/toronto-raptors/scottie-barnes-drops-54-points-has-legacy-game-for-raptors/",
+          "published": "2026-12-08T06:18:48Z"
         },
         {
-          "title": "Knicks present an NBA championship ring and jersey to President Donald Trump - AP News",
-          "source": "Google News",
-          "link": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMilAFBVV95cUxPd3htbnNiR0lVVVZuSUFKZmZ6YnZtVlBHOFM2TFEwcjdpRjFGdHp2YTRHUTdZVWlOMXBTTklBbHU0bUlOaVBBejJqUTNCVXJobC1Mc28tN29kb0ZNTnE3VURGNzMyRlpwNDdCTnBkeUcwN2ZYMGwwcWdhWGJUWHpHaG1pdXN4SGZGc1Z6cHJ3eFRzdUhw?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jBNCa0XqRs8sgLBhv1T-RGX-HDGnEfKZ9sSa_imPxFhBPmBxNHUyuNdrulCFzzPjiaVFnggwexIkHYyJltYn0fy7geULqaO",
-          "published": "2026-12-07T22:03:00Z"
+          "title": "Navy All-American Bowl\u2019s Road to the Dome digital series to be released December 9",
+          "source": "NBCSports.com",
+          "link": "https://www.nbcsports.com/college-football/navy-all-american-bowl/news/navy-all-american-bowls-road-to-the-dome-digital-series-to-be-released-december-9",
+          "published": "2026-12-08T06:18:27Z"
         }
       ]
     },
     {
-      "game": "San Antonio Spurs @ Memphis Grizzlies",
-      "home_team": "Memphis Grizzlies",
-      "away_team": "San Antonio Spurs",
-      "home_abbr": "MEM",
-      "away_abbr": "SAS",
-      "home_ml": "+312",
-      "away_ml": "-395",
-      "home_ml_raw": 312,
-      "away_ml_raw": -395,
-      "home_prob": 23.3,
-      "away_prob": 76.7,
-      "spread": "MEM +9.5",
-      "favorite": "San Antonio Spurs",
-      "pick": "San Antonio Spurs",
-      "pick_abbr": "SAS",
-      "moneyline": "-395",
-      "win_probability": 76.7,
-      "confidence": "HIGH",
-      "confidence_stars": "\u2605\u2605\u2605",
-      "commence_time": "2026-12-09T02:40:00Z",
+      "game": "Indiana Pacers @ Washington Wizards",
+      "home_team": "Washington Wizards",
+      "away_team": "Indiana Pacers",
+      "home_abbr": "WAS",
+      "away_abbr": "IND",
+      "home_ml": "N/A",
+      "away_ml": "N/A",
+      "home_ml_raw": null,
+      "away_ml_raw": null,
+      "home_prob": 50.0,
+      "away_prob": 50.0,
+      "spread": "N/A",
+      "favorite": "Washington Wizards",
+      "pick": "Washington Wizards",
+      "pick_abbr": "WAS",
+      "moneyline": "N/A",
+      "win_probability": 50.0,
+      "confidence": "LOW",
+      "confidence_stars": "\u2605\u2606\u2606",
+      "commence_time": "2026-12-11T00:10:00Z",
       "line_movement": {
         "home": {
-          "direction": "longer",
-          "points_moved": 29,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM +312 \u2190 +283",
-          "old_ml": "+283",
-          "new_ml": "+312"
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
         },
         "away": {
-          "direction": "shorter",
-          "points_moved": 41,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -395 \u2190 -354",
-          "old_ml": "-354",
-          "new_ml": "-395"
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
         },
         "pick": {
-          "direction": "shorter",
-          "points_moved": 41,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -395 \u2190 -354",
-          "old_ml": "-354",
-          "new_ml": "-395"
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
         },
-        "snapshot_time": "December 08, 2026 at 10:25 AM UTC"
+        "snapshot_time": "\u2014"
       },
       "fatigue": {
         "home": {
           "status": "RESTED",
           "label": "2 days rest \u2705",
           "battery": 88,
-          "last_game": "Dec 05",
+          "last_game": "Dec 06",
           "days_rest": 3,
           "games_last_4d": 1,
-          "travel_miles": 1846,
-          "travel_desc": "1,846 mi road trip",
+          "travel_miles": 205,
+          "travel_desc": "205 mi road trip",
           "source": "ESPN Scoreboard API"
         },
         "away": {
-          "status": "FRESH",
-          "label": "Well rested \u2705",
-          "battery": 100,
-          "last_game": "Dec 04",
-          "days_rest": 4,
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
+          "last_game": "Dec 07",
+          "days_rest": 2,
           "games_last_4d": 1,
-          "travel_miles": 252,
-          "travel_desc": "252 mi road trip",
+          "travel_miles": 0,
+          "travel_desc": "",
           "source": "ESPN Scoreboard API"
         }
       },
       "edge_factors": [
-        "\ud83d\udd25 Sharp steam detected",
-        "\u2708\ufe0f MEM traveled 1,846 mi"
+        "\ud83d\udcca 0.0pt probability edge"
       ],
       "injury_notes": "No key injuries.",
       "sharp": {
@@ -258,9 +257,9 @@
         "source": "\u2014"
       },
       "briefing": {
-        "trend": "San Antonio Spurs hold a 76.7% edge.",
+        "trend": "Washington Wizards hold a 50.0% edge.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line steamed from -354 to -395 (41pt move) \u2014 heavy professional action on San Antonio Spurs.",
+        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
         "injury_notes": "No key injuries."
       },
       "live": {
@@ -274,34 +273,469 @@
       },
       "news": [
         {
-          "title": "\u201cI don\u2019t know what would have happened\u201d: LeBron James\u2019 marriage to Savannah James might have had a different fate if not for the 2004 NBA Draft",
-          "source": "The Times of India",
-          "link": "https://timesofindia.indiatimes.com/sports/nba/top-stories/i-dont-know-what-would-have-happened-lebron-james-marriage-to-savannah-james-might-have-had-a-different-fate-if-not-for-the-2004-nba-draft/articleshow/136539197.cms",
-          "published": "2026-12-07T22:09:14Z"
+          "title": "\u201cCC adding jellies to her game\u201d \u2013 WNBA Fans Left Buzzing As Caitlin Clark Rocks Caitlin 1s \u2018Christmas\u2019 Sneakers During Offseason Practice",
+          "source": "Collegefootballnetwork.com",
+          "link": "https://collegefootballnetwork.com/wnba/cc-adding-jellies-to-her-game-wnba-fans-left-buzzing-as-caitlin-clark-rocks-caitlin-1s-christmas-sneakers-during-offseason-practice/",
+          "published": "2026-12-08T06:19:14Z"
         },
         {
-          "title": "\u2018(Luka Don\u010di\u0107) Has Bought Into That\u2019 \u2013 Draymond Green Explains Why Lakers Superstar Is His Early-Season MVP Pick Over Victor Wembanyama",
-          "source": "Pro Football Network",
-          "link": "https://www.profootballnetwork.com/nba/luka-doncic-has-bought-into-that-draymond-green-explains-why-lakers-superstar-is-his-early-season-mvp-pick-over-victor-wembanyama/",
-          "published": "2026-12-07T22:06:29Z"
+          "title": "Scottie Barnes Drops 54 Points, Has Legacy Game for Raptors",
+          "source": "Heavy.com",
+          "link": "https://heavy.com/sports/nba/toronto-raptors/scottie-barnes-drops-54-points-has-legacy-game-for-raptors/",
+          "published": "2026-12-08T06:18:48Z"
         },
         {
-          "title": "Knicks present an NBA championship ring and jersey to President Donald Trump - AP News",
-          "source": "Google News",
-          "link": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMilAFBVV95cUxPd3htbnNiR0lVVVZuSUFKZmZ6YnZtVlBHOFM2TFEwcjdpRjFGdHp2YTRHUTdZVWlOMXBTTklBbHU0bUlOaVBBejJqUTNCVXJobC1Mc28tN29kb0ZNTnE3VURGNzMyRlpwNDdCTnBkeUcwN2ZYMGwwcWdhWGJUWHpHaG1pdXN4SGZGc1Z6cHJ3eFRzdUhw?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jBNCa0XqRs8sgLBhv1T-RGX-HDGnEfKZ9sSa_imPxFhBPmBxNHUyuNdrulCFzzPjiaVFnggwexIkHYyJltYn0fy7geULqaO",
-          "published": "2026-12-07T22:03:00Z"
+          "title": "Navy All-American Bowl\u2019s Road to the Dome digital series to be released December 9",
+          "source": "NBCSports.com",
+          "link": "https://www.nbcsports.com/college-football/navy-all-american-bowl/news/navy-all-american-bowls-road-to-the-dome-digital-series-to-be-released-december-9",
+          "published": "2026-12-08T06:18:27Z"
+        }
+      ]
+    },
+    {
+      "game": "Oklahoma City Thunder @ Phoenix Suns",
+      "home_team": "Phoenix Suns",
+      "away_team": "Oklahoma City Thunder",
+      "home_abbr": "PHX",
+      "away_abbr": "OKC",
+      "home_ml": "N/A",
+      "away_ml": "N/A",
+      "home_ml_raw": null,
+      "away_ml_raw": null,
+      "home_prob": 50.0,
+      "away_prob": 50.0,
+      "spread": "N/A",
+      "favorite": "Phoenix Suns",
+      "pick": "Phoenix Suns",
+      "pick_abbr": "PHX",
+      "moneyline": "N/A",
+      "win_probability": 50.0,
+      "confidence": "LOW",
+      "confidence_stars": "\u2605\u2606\u2606",
+      "commence_time": "2026-12-11T02:10:00Z",
+      "line_movement": {
+        "home": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "away": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "pick": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "snapshot_time": "\u2014"
+      },
+      "fatigue": {
+        "home": {
+          "status": "RESTED",
+          "label": "2 days rest \u2705",
+          "battery": 88,
+          "last_game": "Dec 06",
+          "days_rest": 3,
+          "games_last_4d": 1,
+          "travel_miles": 1015,
+          "travel_desc": "1,015 mi road trip",
+          "source": "ESPN Scoreboard API"
+        },
+        "away": {
+          "status": "RESTED",
+          "label": "2 days rest \u2705",
+          "battery": 88,
+          "last_game": "Dec 06",
+          "days_rest": 3,
+          "games_last_4d": 1,
+          "travel_miles": 0,
+          "travel_desc": "",
+          "source": "ESPN Scoreboard API"
+        }
+      },
+      "edge_factors": [
+        "\ud83d\udcca 0.0pt probability edge"
+      ],
+      "injury_notes": "No key injuries.",
+      "sharp": {
+        "away_t": null,
+        "home_t": null,
+        "source": null,
+        "sharp_signal": null,
+        "sharp_label": "Pending \u2014 check closer to tip-off",
+        "rlm": false
+      },
+      "form": {
+        "home": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        },
+        "away": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        }
+      },
+      "h2h": {
+        "total_meetings": 0,
+        "home_wins": 0,
+        "away_wins": 0,
+        "meetings": [],
+        "source": "\u2014"
+      },
+      "briefing": {
+        "trend": "Phoenix Suns hold a 50.0% edge.",
+        "matchup": "Both rosters appear healthy \u2014 clean line.",
+        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
+        "injury_notes": "No key injuries."
+      },
+      "live": {
+        "status": "pre",
+        "status_detail": "Upcoming",
+        "period": 0,
+        "clock": "",
+        "home_score": 0,
+        "away_score": 0,
+        "spread_alert": null
+      },
+      "news": [
+        {
+          "title": "\u201cCC adding jellies to her game\u201d \u2013 WNBA Fans Left Buzzing As Caitlin Clark Rocks Caitlin 1s \u2018Christmas\u2019 Sneakers During Offseason Practice",
+          "source": "Collegefootballnetwork.com",
+          "link": "https://collegefootballnetwork.com/wnba/cc-adding-jellies-to-her-game-wnba-fans-left-buzzing-as-caitlin-clark-rocks-caitlin-1s-christmas-sneakers-during-offseason-practice/",
+          "published": "2026-12-08T06:19:14Z"
+        },
+        {
+          "title": "Scottie Barnes Drops 54 Points, Has Legacy Game for Raptors",
+          "source": "Heavy.com",
+          "link": "https://heavy.com/sports/nba/toronto-raptors/scottie-barnes-drops-54-points-has-legacy-game-for-raptors/",
+          "published": "2026-12-08T06:18:48Z"
+        },
+        {
+          "title": "Navy All-American Bowl\u2019s Road to the Dome digital series to be released December 9",
+          "source": "NBCSports.com",
+          "link": "https://www.nbcsports.com/college-football/navy-all-american-bowl/news/navy-all-american-bowls-road-to-the-dome-digital-series-to-be-released-december-9",
+          "published": "2026-12-08T06:18:27Z"
+        }
+      ]
+    },
+    {
+      "game": "Houston Rockets @ Los Angeles Clippers",
+      "home_team": "Los Angeles Clippers",
+      "away_team": "Houston Rockets",
+      "home_abbr": "LAC",
+      "away_abbr": "HOU",
+      "home_ml": "N/A",
+      "away_ml": "N/A",
+      "home_ml_raw": null,
+      "away_ml_raw": null,
+      "home_prob": 50.0,
+      "away_prob": 50.0,
+      "spread": "N/A",
+      "favorite": "Los Angeles Clippers",
+      "pick": "Los Angeles Clippers",
+      "pick_abbr": "LAC",
+      "moneyline": "N/A",
+      "win_probability": 50.0,
+      "confidence": "LOW",
+      "confidence_stars": "\u2605\u2606\u2606",
+      "commence_time": "2026-12-11T03:40:00Z",
+      "line_movement": {
+        "home": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "away": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "pick": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "snapshot_time": "\u2014"
+      },
+      "fatigue": {
+        "home": {
+          "status": "RESTED",
+          "label": "2 days rest \u2705",
+          "battery": 88,
+          "last_game": "Dec 06",
+          "days_rest": 3,
+          "games_last_4d": 1,
+          "travel_miles": 1522,
+          "travel_desc": "1,522 mi road trip",
+          "source": "ESPN Scoreboard API"
+        },
+        "away": {
+          "status": "RESTED",
+          "label": "2 days rest \u2705",
+          "battery": 88,
+          "last_game": "Dec 06",
+          "days_rest": 3,
+          "games_last_4d": 1,
+          "travel_miles": 0,
+          "travel_desc": "",
+          "source": "ESPN Scoreboard API"
+        }
+      },
+      "edge_factors": [
+        "\ud83d\udcca 0.0pt probability edge"
+      ],
+      "injury_notes": "No key injuries.",
+      "sharp": {
+        "away_t": null,
+        "home_t": null,
+        "source": null,
+        "sharp_signal": null,
+        "sharp_label": "Pending \u2014 check closer to tip-off",
+        "rlm": false
+      },
+      "form": {
+        "home": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        },
+        "away": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        }
+      },
+      "h2h": {
+        "total_meetings": 0,
+        "home_wins": 0,
+        "away_wins": 0,
+        "meetings": [],
+        "source": "\u2014"
+      },
+      "briefing": {
+        "trend": "Los Angeles Clippers hold a 50.0% edge.",
+        "matchup": "Both rosters appear healthy \u2014 clean line.",
+        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
+        "injury_notes": "No key injuries."
+      },
+      "live": {
+        "status": "pre",
+        "status_detail": "Upcoming",
+        "period": 0,
+        "clock": "",
+        "home_score": 0,
+        "away_score": 0,
+        "spread_alert": null
+      },
+      "news": [
+        {
+          "title": "\u201cCC adding jellies to her game\u201d \u2013 WNBA Fans Left Buzzing As Caitlin Clark Rocks Caitlin 1s \u2018Christmas\u2019 Sneakers During Offseason Practice",
+          "source": "Collegefootballnetwork.com",
+          "link": "https://collegefootballnetwork.com/wnba/cc-adding-jellies-to-her-game-wnba-fans-left-buzzing-as-caitlin-clark-rocks-caitlin-1s-christmas-sneakers-during-offseason-practice/",
+          "published": "2026-12-08T06:19:14Z"
+        },
+        {
+          "title": "Scottie Barnes Drops 54 Points, Has Legacy Game for Raptors",
+          "source": "Heavy.com",
+          "link": "https://heavy.com/sports/nba/toronto-raptors/scottie-barnes-drops-54-points-has-legacy-game-for-raptors/",
+          "published": "2026-12-08T06:18:48Z"
+        },
+        {
+          "title": "Navy All-American Bowl\u2019s Road to the Dome digital series to be released December 9",
+          "source": "NBCSports.com",
+          "link": "https://www.nbcsports.com/college-football/navy-all-american-bowl/news/navy-all-american-bowls-road-to-the-dome-digital-series-to-be-released-december-9",
+          "published": "2026-12-08T06:18:27Z"
+        }
+      ]
+    },
+    {
+      "game": "San Antonio Spurs @ Boston Celtics",
+      "home_team": "Boston Celtics",
+      "away_team": "San Antonio Spurs",
+      "home_abbr": "BOS",
+      "away_abbr": "SAS",
+      "home_ml": "+125",
+      "away_ml": "-148",
+      "home_ml_raw": 125,
+      "away_ml_raw": -148,
+      "home_prob": 42.7,
+      "away_prob": 57.3,
+      "spread": "BOS +2.5",
+      "favorite": "San Antonio Spurs",
+      "pick": "San Antonio Spurs",
+      "pick_abbr": "SAS",
+      "moneyline": "-148",
+      "win_probability": 57.3,
+      "confidence": "LOW",
+      "confidence_stars": "\u2605\u2606\u2606",
+      "commence_time": "2026-12-12T01:10:00Z",
+      "line_movement": {
+        "home": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "away": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "pick": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "snapshot_time": "\u2014"
+      },
+      "fatigue": {
+        "home": {
+          "status": "B2B",
+          "label": "Back-to-Back \u26a0\ufe0f",
+          "battery": 20,
+          "last_game": "Dec 08",
+          "days_rest": 1,
+          "games_last_4d": 2,
+          "travel_miles": 936,
+          "travel_desc": "936 mi road trip",
+          "source": "ESPN Scoreboard API"
+        },
+        "away": {
+          "status": "B2B",
+          "label": "Back-to-Back \u26a0\ufe0f",
+          "battery": 20,
+          "last_game": "Dec 08",
+          "days_rest": 1,
+          "games_last_4d": 1,
+          "travel_miles": 629,
+          "travel_desc": "629 mi road trip",
+          "source": "ESPN Scoreboard API"
+        }
+      },
+      "edge_factors": [
+        "\ud83d\udca4 BOS fatigued (B2B) \u2014 source: ESPN"
+      ],
+      "injury_notes": "No key injuries.",
+      "sharp": {
+        "away_t": null,
+        "home_t": null,
+        "source": null,
+        "sharp_signal": null,
+        "sharp_label": "Pending \u2014 check closer to tip-off",
+        "rlm": false
+      },
+      "form": {
+        "home": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        },
+        "away": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        }
+      },
+      "h2h": {
+        "total_meetings": 0,
+        "home_wins": 0,
+        "away_wins": 0,
+        "meetings": [],
+        "source": "\u2014"
+      },
+      "briefing": {
+        "trend": "BOS on Back-to-Back \u26a0\ufe0f per ESPN schedule data. SAS on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
+        "matchup": "Both rosters appear healthy \u2014 clean line.",
+        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
+        "injury_notes": "No key injuries."
+      },
+      "live": {
+        "status": "pre",
+        "status_detail": "Upcoming",
+        "period": 0,
+        "clock": "",
+        "home_score": 0,
+        "away_score": 0,
+        "spread_alert": null
+      },
+      "news": [
+        {
+          "title": "\u201cCC adding jellies to her game\u201d \u2013 WNBA Fans Left Buzzing As Caitlin Clark Rocks Caitlin 1s \u2018Christmas\u2019 Sneakers During Offseason Practice",
+          "source": "Collegefootballnetwork.com",
+          "link": "https://collegefootballnetwork.com/wnba/cc-adding-jellies-to-her-game-wnba-fans-left-buzzing-as-caitlin-clark-rocks-caitlin-1s-christmas-sneakers-during-offseason-practice/",
+          "published": "2026-12-08T06:19:14Z"
+        },
+        {
+          "title": "Scottie Barnes Drops 54 Points, Has Legacy Game for Raptors",
+          "source": "Heavy.com",
+          "link": "https://heavy.com/sports/nba/toronto-raptors/scottie-barnes-drops-54-points-has-legacy-game-for-raptors/",
+          "published": "2026-12-08T06:18:48Z"
+        },
+        {
+          "title": "Navy All-American Bowl\u2019s Road to the Dome digital series to be released December 9",
+          "source": "NBCSports.com",
+          "link": "https://www.nbcsports.com/college-football/navy-all-american-bowl/news/navy-all-american-bowls-road-to-the-dome-digital-series-to-be-released-december-9",
+          "published": "2026-12-08T06:18:27Z"
         }
       ]
     }
   ],
   "track_record": {
     "MEDIUM": {
-      "wins": 80,
+      "wins": 82,
       "losses": 38,
-      "total": 118,
-      "win_pct": 67.8,
-      "roi": 1.0,
-      "profit": 121.68
+      "total": 120,
+      "win_pct": 68.3,
+      "roi": 1.8,
+      "profit": 221.04
     },
     "HIGH": {
       "wins": 75,
@@ -320,20 +754,20 @@
       "profit": 400.58
     },
     "overall_7d": {
-      "wins": 16,
-      "losses": 10,
-      "total": 26,
-      "win_pct": 61.5,
-      "roi": -12.6,
-      "profit": -326.71
+      "wins": 15,
+      "losses": 8,
+      "total": 23,
+      "win_pct": 65.2,
+      "roi": -8.4,
+      "profit": -192.55
     },
     "overall_30d": {
-      "wins": 111,
-      "losses": 54,
-      "total": 165,
-      "win_pct": 67.3,
-      "roi": -2.7,
-      "profit": -438.7
+      "wins": 107,
+      "losses": 51,
+      "total": 158,
+      "win_pct": 67.7,
+      "roi": -1.8,
+      "profit": -288.75
     }
   }
 }
