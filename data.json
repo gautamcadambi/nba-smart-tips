@@ -1,6 +1,6 @@
 {
-  "last_updated": "December 09, 2026 at 10:30 AM UTC",
-  "total_games": 6,
+  "last_updated": "December 10, 2026 at 01:17 AM UTC",
+  "total_games": 12,
   "games": [
     {
       "game": "New York Knicks @ Charlotte Hornets",
@@ -8,66 +8,66 @@
       "away_team": "New York Knicks",
       "home_abbr": "CHA",
       "away_abbr": "NYK",
-      "home_ml": "+186",
-      "away_ml": "-224",
-      "home_ml_raw": 186,
-      "away_ml_raw": -224,
-      "home_prob": 33.6,
-      "away_prob": 66.4,
-      "spread": "CHA +5.5",
+      "home_ml": "+165",
+      "away_ml": "-197",
+      "home_ml_raw": 165,
+      "away_ml_raw": -197,
+      "home_prob": 36.3,
+      "away_prob": 63.7,
+      "spread": "CHA +4.5",
       "favorite": "New York Knicks",
       "pick": "New York Knicks",
       "pick_abbr": "NYK",
-      "moneyline": "-224",
-      "win_probability": 66.4,
+      "moneyline": "-197",
+      "win_probability": 63.7,
       "confidence": "MEDIUM",
       "confidence_stars": "\u2605\u2605\u2606",
       "commence_time": "2026-12-11T00:10:00Z",
       "line_movement": {
         "home": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "direction": "shorter",
+          "points_moved": 21,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM +165 \u2190 +186",
+          "old_ml": "+186",
+          "new_ml": "+165"
         },
         "away": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "direction": "longer",
+          "points_moved": 27,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM -197 \u2190 -224",
+          "old_ml": "-224",
+          "new_ml": "-197"
         },
         "pick": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "direction": "longer",
+          "points_moved": 27,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM -197 \u2190 -224",
+          "old_ml": "-224",
+          "new_ml": "-197"
         },
-        "snapshot_time": "December 09, 2026 at 06:29 AM UTC"
+        "snapshot_time": "December 09, 2026 at 10:30 AM UTC"
       },
       "fatigue": {
         "home": {
-          "status": "SOME_REST",
-          "label": "1 day rest",
-          "battery": 68,
+          "status": "RESTED",
+          "label": "2 days rest \u2705",
+          "battery": 88,
           "last_game": "Dec 07",
-          "days_rest": 2,
+          "days_rest": 3,
           "games_last_4d": 1,
           "travel_miles": 587,
           "travel_desc": "587 mi road trip",
           "source": "ESPN Scoreboard API"
         },
         "away": {
-          "status": "RESTED",
-          "label": "2 days rest \u2705",
-          "battery": 88,
+          "status": "FRESH",
+          "label": "Well rested \u2705",
+          "battery": 100,
           "last_game": "Dec 06",
-          "days_rest": 3,
+          "days_rest": 4,
           "games_last_4d": 1,
           "travel_miles": 0,
           "travel_desc": "",
@@ -75,7 +75,7 @@
         }
       },
       "edge_factors": [
-        "\ud83d\udcca 32.8pt probability edge"
+        "\ud83d\udd25 Sharp steam detected"
       ],
       "injury_notes": "No key injuries.",
       "sharp": {
@@ -112,7 +112,152 @@
         "source": "\u2014"
       },
       "briefing": {
-        "trend": "New York Knicks hold a 66.4% edge.",
+        "trend": "New York Knicks hold a 63.7% edge.",
+        "matchup": "Both rosters appear healthy \u2014 clean line.",
+        "steam": "Line steamed from -224 to -197 (27pt move) \u2014 heavy professional action on New York Knicks.",
+        "injury_notes": "No key injuries."
+      },
+      "live": {
+        "status": "pre",
+        "status_detail": "Upcoming",
+        "period": 0,
+        "clock": "",
+        "home_score": 0,
+        "away_score": 0,
+        "spread_alert": null
+      },
+      "news": [
+        {
+          "title": "Buss family\u2019s Lakers decision allows everyone to move forward",
+          "source": "New York Post",
+          "link": "https://nypost.com/2026/12/08/sports/buss-family-lakers-stake-sibling-infighting/",
+          "published": "2026-12-09T01:06:40Z"
+        },
+        {
+          "title": "Ben Shelton reveals heartbreaking family tragedy in social media post... just two weeks after high-profile split from soccer star ex Trinity Rodman",
+          "source": "Dailymail.com",
+          "link": "https://www.dailymail.com/sport/tennis/article-16354779/Ben-Shelton-family-tragedy-split-Trinity-Rodman.html",
+          "published": "2026-12-09T01:05:11Z"
+        },
+        {
+          "title": "Charlotte Hornets jersey history No. 10 Caleb Martin 2019-2021",
+          "source": "USA Today",
+          "link": "https://therookiewire.usatoday.com/story/sports/nba/rookie/2026/12/08/hornets-jersey-history-no-10-caleb-martin-2019-2021/93152594007/",
+          "published": "2026-12-09T01:00:52Z"
+        }
+      ]
+    },
+    {
+      "game": "Chicago Bulls @ Orlando Magic",
+      "home_team": "Orlando Magic",
+      "away_team": "Chicago Bulls",
+      "home_abbr": "ORL",
+      "away_abbr": "CHI",
+      "home_ml": "-344",
+      "away_ml": "+276",
+      "home_ml_raw": -344,
+      "away_ml_raw": 276,
+      "home_prob": 74.4,
+      "away_prob": 25.6,
+      "spread": "ORL -8.5",
+      "favorite": "Orlando Magic",
+      "pick": "Orlando Magic",
+      "pick_abbr": "ORL",
+      "moneyline": "-344",
+      "win_probability": 74.4,
+      "confidence": "HIGH",
+      "confidence_stars": "\u2605\u2605\u2605",
+      "commence_time": "2026-12-11T00:10:00Z",
+      "line_movement": {
+        "home": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "away": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "pick": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "snapshot_time": "\u2014"
+      },
+      "fatigue": {
+        "home": {
+          "status": "FRESH",
+          "label": "Well rested \u2705",
+          "battery": 100,
+          "last_game": "Dec 06",
+          "days_rest": 4,
+          "games_last_4d": 1,
+          "travel_miles": 895,
+          "travel_desc": "895 mi road trip",
+          "source": "ESPN Scoreboard API"
+        },
+        "away": {
+          "status": "RESTED",
+          "label": "2 days rest \u2705",
+          "battery": 88,
+          "last_game": "Dec 07",
+          "days_rest": 3,
+          "games_last_4d": 1,
+          "travel_miles": 0,
+          "travel_desc": "",
+          "source": "ESPN Scoreboard API"
+        }
+      },
+      "edge_factors": [
+        "\ud83d\udcca 48.8pt probability edge"
+      ],
+      "injury_notes": "No key injuries.",
+      "sharp": {
+        "away_t": null,
+        "home_t": null,
+        "source": null,
+        "sharp_signal": null,
+        "sharp_label": "Pending \u2014 check closer to tip-off",
+        "rlm": false
+      },
+      "form": {
+        "home": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        },
+        "away": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        }
+      },
+      "h2h": {
+        "total_meetings": 0,
+        "home_wins": 0,
+        "away_wins": 0,
+        "meetings": [],
+        "source": "\u2014"
+      },
+      "briefing": {
+        "trend": "Orlando Magic hold a 74.4% edge.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
         "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
         "injury_notes": "No key injuries."
@@ -128,22 +273,167 @@
       },
       "news": [
         {
-          "title": "From LeBron to Jordan: All the records Raptors\u2019 Scottie Barnes broke in 54-point outburst",
-          "source": "Sporting News",
-          "link": "https://www.sportingnews.com/us/nba/toronto-raptors/news/nba-news-lebron-james-michael-jordan-all-records-raptors-scottie-barnes-broke-54-point-outburst-hornets/fe20025e1225ed628a652b57",
-          "published": "2026-12-08T10:25:30Z"
+          "title": "Buss family\u2019s Lakers decision allows everyone to move forward",
+          "source": "New York Post",
+          "link": "https://nypost.com/2026/12/08/sports/buss-family-lakers-stake-sibling-infighting/",
+          "published": "2026-12-09T01:06:40Z"
         },
         {
-          "title": "I\u2019m still hurt\u2026\u2019- Draymond Green opens up on Jordan Poole episode after postgame moment",
-          "source": "HITC - Football, Gaming, Movies, TV, Music",
-          "link": "https://www.hitc.com/im-still-hurt-draymond-green-opens-up-on-jordan-poole-episode-after-postgame-moment/",
-          "published": "2026-12-08T10:20:00Z"
+          "title": "Ben Shelton reveals heartbreaking family tragedy in social media post... just two weeks after high-profile split from soccer star ex Trinity Rodman",
+          "source": "Dailymail.com",
+          "link": "https://www.dailymail.com/sport/tennis/article-16354779/Ben-Shelton-family-tragedy-split-Trinity-Rodman.html",
+          "published": "2026-12-09T01:05:11Z"
         },
         {
-          "title": "The three NBA lives of Reed Sheppard",
-          "source": "The Dream Shake",
-          "link": "https://www.thedreamshake.com/rockets-analysis/42903/the-three-nba-lives-of-reed-sheppard-houston-rockets",
-          "published": "2026-12-08T10:11:53Z"
+          "title": "Charlotte Hornets jersey history No. 10 Caleb Martin 2019-2021",
+          "source": "USA Today",
+          "link": "https://therookiewire.usatoday.com/story/sports/nba/rookie/2026/12/08/hornets-jersey-history-no-10-caleb-martin-2019-2021/93152594007/",
+          "published": "2026-12-09T01:00:52Z"
+        }
+      ]
+    },
+    {
+      "game": "Detroit Pistons @ Philadelphia 76ers",
+      "home_team": "Philadelphia 76ers",
+      "away_team": "Detroit Pistons",
+      "home_abbr": "PHI",
+      "away_abbr": "DET",
+      "home_ml": "-188",
+      "away_ml": "+157",
+      "home_ml_raw": -188,
+      "away_ml_raw": 157,
+      "home_prob": 62.7,
+      "away_prob": 37.3,
+      "spread": "PHI -5.5",
+      "favorite": "Philadelphia 76ers",
+      "pick": "Philadelphia 76ers",
+      "pick_abbr": "PHI",
+      "moneyline": "-188",
+      "win_probability": 62.7,
+      "confidence": "MEDIUM",
+      "confidence_stars": "\u2605\u2605\u2606",
+      "commence_time": "2026-12-11T00:10:00Z",
+      "line_movement": {
+        "home": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "away": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "pick": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "snapshot_time": "\u2014"
+      },
+      "fatigue": {
+        "home": {
+          "status": "FRESH",
+          "label": "Well rested \u2705",
+          "battery": 100,
+          "last_game": "\u2014",
+          "days_rest": 99,
+          "games_last_4d": 0,
+          "travel_miles": 0,
+          "travel_desc": "",
+          "source": "ESPN Scoreboard API"
+        },
+        "away": {
+          "status": "FRESH",
+          "label": "Well rested \u2705",
+          "battery": 100,
+          "last_game": "\u2014",
+          "days_rest": 99,
+          "games_last_4d": 0,
+          "travel_miles": 0,
+          "travel_desc": "",
+          "source": "ESPN Scoreboard API"
+        }
+      },
+      "edge_factors": [
+        "\ud83d\udcca 25.4pt probability edge"
+      ],
+      "injury_notes": "No key injuries.",
+      "sharp": {
+        "away_t": null,
+        "home_t": null,
+        "source": null,
+        "sharp_signal": null,
+        "sharp_label": "Pending \u2014 check closer to tip-off",
+        "rlm": false
+      },
+      "form": {
+        "home": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        },
+        "away": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        }
+      },
+      "h2h": {
+        "total_meetings": 0,
+        "home_wins": 0,
+        "away_wins": 0,
+        "meetings": [],
+        "source": "\u2014"
+      },
+      "briefing": {
+        "trend": "Philadelphia 76ers hold a 62.7% edge.",
+        "matchup": "Both rosters appear healthy \u2014 clean line.",
+        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
+        "injury_notes": "No key injuries."
+      },
+      "live": {
+        "status": "pre",
+        "status_detail": "Upcoming",
+        "period": 0,
+        "clock": "",
+        "home_score": 0,
+        "away_score": 0,
+        "spread_alert": null
+      },
+      "news": [
+        {
+          "title": "Buss family\u2019s Lakers decision allows everyone to move forward",
+          "source": "New York Post",
+          "link": "https://nypost.com/2026/12/08/sports/buss-family-lakers-stake-sibling-infighting/",
+          "published": "2026-12-09T01:06:40Z"
+        },
+        {
+          "title": "Ben Shelton reveals heartbreaking family tragedy in social media post... just two weeks after high-profile split from soccer star ex Trinity Rodman",
+          "source": "Dailymail.com",
+          "link": "https://www.dailymail.com/sport/tennis/article-16354779/Ben-Shelton-family-tragedy-split-Trinity-Rodman.html",
+          "published": "2026-12-09T01:05:11Z"
+        },
+        {
+          "title": "Charlotte Hornets jersey history No. 10 Caleb Martin 2019-2021",
+          "source": "USA Today",
+          "link": "https://therookiewire.usatoday.com/story/sports/nba/rookie/2026/12/08/hornets-jersey-history-no-10-caleb-martin-2019-2021/93152594007/",
+          "published": "2026-12-09T01:00:52Z"
         }
       ]
     },
@@ -153,66 +443,66 @@
       "away_team": "Indiana Pacers",
       "home_abbr": "WAS",
       "away_abbr": "IND",
-      "home_ml": "+151",
-      "away_ml": "-180",
-      "home_ml_raw": 151,
-      "away_ml_raw": -180,
-      "home_prob": 38.3,
-      "away_prob": 61.7,
-      "spread": "WAS +4.5",
+      "home_ml": "+171",
+      "away_ml": "-205",
+      "home_ml_raw": 171,
+      "away_ml_raw": -205,
+      "home_prob": 35.4,
+      "away_prob": 64.6,
+      "spread": "WAS +5.5",
       "favorite": "Indiana Pacers",
       "pick": "Indiana Pacers",
       "pick_abbr": "IND",
-      "moneyline": "-180",
-      "win_probability": 61.7,
+      "moneyline": "-205",
+      "win_probability": 64.6,
       "confidence": "MEDIUM",
       "confidence_stars": "\u2605\u2605\u2606",
       "commence_time": "2026-12-11T00:10:00Z",
       "line_movement": {
         "home": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "direction": "longer",
+          "points_moved": 20,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM +171 \u2190 +151",
+          "old_ml": "+151",
+          "new_ml": "+171"
         },
         "away": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "direction": "shorter",
+          "points_moved": 25,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM -205 \u2190 -180",
+          "old_ml": "-180",
+          "new_ml": "-205"
         },
         "pick": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "direction": "shorter",
+          "points_moved": 25,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM -205 \u2190 -180",
+          "old_ml": "-180",
+          "new_ml": "-205"
         },
-        "snapshot_time": "December 09, 2026 at 06:29 AM UTC"
+        "snapshot_time": "December 09, 2026 at 10:30 AM UTC"
       },
       "fatigue": {
         "home": {
-          "status": "RESTED",
-          "label": "2 days rest \u2705",
-          "battery": 88,
+          "status": "FRESH",
+          "label": "Well rested \u2705",
+          "battery": 100,
           "last_game": "Dec 06",
-          "days_rest": 3,
+          "days_rest": 4,
           "games_last_4d": 1,
           "travel_miles": 205,
           "travel_desc": "205 mi road trip",
           "source": "ESPN Scoreboard API"
         },
         "away": {
-          "status": "SOME_REST",
-          "label": "1 day rest",
-          "battery": 68,
+          "status": "RESTED",
+          "label": "2 days rest \u2705",
+          "battery": 88,
           "last_game": "Dec 07",
-          "days_rest": 2,
+          "days_rest": 3,
           "games_last_4d": 1,
           "travel_miles": 0,
           "travel_desc": "",
@@ -220,7 +510,7 @@
         }
       },
       "edge_factors": [
-        "\ud83d\udcca 23.4pt probability edge"
+        "\ud83d\udd25 Sharp steam detected"
       ],
       "injury_notes": "No key injuries.",
       "sharp": {
@@ -257,9 +547,9 @@
         "source": "\u2014"
       },
       "briefing": {
-        "trend": "Indiana Pacers hold a 61.7% edge.",
+        "trend": "Indiana Pacers hold a 64.6% edge.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
+        "steam": "Line steamed from -180 to -205 (25pt move) \u2014 heavy professional action on Indiana Pacers.",
         "injury_notes": "No key injuries."
       },
       "live": {
@@ -273,22 +563,22 @@
       },
       "news": [
         {
-          "title": "From LeBron to Jordan: All the records Raptors\u2019 Scottie Barnes broke in 54-point outburst",
-          "source": "Sporting News",
-          "link": "https://www.sportingnews.com/us/nba/toronto-raptors/news/nba-news-lebron-james-michael-jordan-all-records-raptors-scottie-barnes-broke-54-point-outburst-hornets/fe20025e1225ed628a652b57",
-          "published": "2026-12-08T10:25:30Z"
+          "title": "Buss family\u2019s Lakers decision allows everyone to move forward",
+          "source": "New York Post",
+          "link": "https://nypost.com/2026/12/08/sports/buss-family-lakers-stake-sibling-infighting/",
+          "published": "2026-12-09T01:06:40Z"
         },
         {
-          "title": "I\u2019m still hurt\u2026\u2019- Draymond Green opens up on Jordan Poole episode after postgame moment",
-          "source": "HITC - Football, Gaming, Movies, TV, Music",
-          "link": "https://www.hitc.com/im-still-hurt-draymond-green-opens-up-on-jordan-poole-episode-after-postgame-moment/",
-          "published": "2026-12-08T10:20:00Z"
+          "title": "Ben Shelton reveals heartbreaking family tragedy in social media post... just two weeks after high-profile split from soccer star ex Trinity Rodman",
+          "source": "Dailymail.com",
+          "link": "https://www.dailymail.com/sport/tennis/article-16354779/Ben-Shelton-family-tragedy-split-Trinity-Rodman.html",
+          "published": "2026-12-09T01:05:11Z"
         },
         {
-          "title": "The three NBA lives of Reed Sheppard",
-          "source": "The Dream Shake",
-          "link": "https://www.thedreamshake.com/rockets-analysis/42903/the-three-nba-lives-of-reed-sheppard-houston-rockets",
-          "published": "2026-12-08T10:11:53Z"
+          "title": "Charlotte Hornets jersey history No. 10 Caleb Martin 2019-2021",
+          "source": "USA Today",
+          "link": "https://therookiewire.usatoday.com/story/sports/nba/rookie/2026/12/08/hornets-jersey-history-no-10-caleb-martin-2019-2021/93152594007/",
+          "published": "2026-12-09T01:00:52Z"
         }
       ]
     },
@@ -298,18 +588,163 @@
       "away_team": "New Orleans Pelicans",
       "home_abbr": "BKN",
       "away_abbr": "NOP",
-      "home_ml": "-114",
-      "away_ml": "-104",
-      "home_ml_raw": -114,
-      "away_ml_raw": -104,
-      "home_prob": 51.1,
-      "away_prob": 48.9,
+      "home_ml": "-116",
+      "away_ml": "-102",
+      "home_ml_raw": -116,
+      "away_ml_raw": -102,
+      "home_prob": 51.5,
+      "away_prob": 48.5,
       "spread": "BKN -1.5",
       "favorite": "Brooklyn Nets",
       "pick": "Brooklyn Nets",
       "pick_abbr": "BKN",
-      "moneyline": "-114",
-      "win_probability": 51.1,
+      "moneyline": "-116",
+      "win_probability": 51.5,
+      "confidence": "LOW",
+      "confidence_stars": "\u2605\u2606\u2606",
+      "commence_time": "2026-12-11T00:40:00Z",
+      "line_movement": {
+        "home": {
+          "direction": "shorter",
+          "points_moved": 2,
+          "steam": false,
+          "label": "\ud83d\udfe2 -116 \u2190 -114",
+          "old_ml": "-114",
+          "new_ml": "-116"
+        },
+        "away": {
+          "direction": "longer",
+          "points_moved": 2,
+          "steam": false,
+          "label": "\ud83d\udd34 -102 \u2190 -104",
+          "old_ml": "-104",
+          "new_ml": "-102"
+        },
+        "pick": {
+          "direction": "shorter",
+          "points_moved": 2,
+          "steam": false,
+          "label": "\ud83d\udfe2 -116 \u2190 -114",
+          "old_ml": "-114",
+          "new_ml": "-116"
+        },
+        "snapshot_time": "December 09, 2026 at 10:30 AM UTC"
+      },
+      "fatigue": {
+        "home": {
+          "status": "RESTED",
+          "label": "2 days rest \u2705",
+          "battery": 88,
+          "last_game": "Dec 07",
+          "days_rest": 3,
+          "games_last_4d": 1,
+          "travel_miles": 715,
+          "travel_desc": "715 mi road trip",
+          "source": "ESPN Scoreboard API"
+        },
+        "away": {
+          "status": "RESTED",
+          "label": "2 days rest \u2705",
+          "battery": 88,
+          "last_game": "Dec 07",
+          "days_rest": 3,
+          "games_last_4d": 1,
+          "travel_miles": 0,
+          "travel_desc": "",
+          "source": "ESPN Scoreboard API"
+        }
+      },
+      "edge_factors": [
+        "\ud83d\udcca 3.0pt probability edge"
+      ],
+      "injury_notes": "No key injuries.",
+      "sharp": {
+        "away_t": null,
+        "home_t": null,
+        "source": null,
+        "sharp_signal": null,
+        "sharp_label": "Pending \u2014 check closer to tip-off",
+        "rlm": false
+      },
+      "form": {
+        "home": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        },
+        "away": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        }
+      },
+      "h2h": {
+        "total_meetings": 0,
+        "home_wins": 0,
+        "away_wins": 0,
+        "meetings": [],
+        "source": "\u2014"
+      },
+      "briefing": {
+        "trend": "Brooklyn Nets hold a 51.5% edge.",
+        "matchup": "Both rosters appear healthy \u2014 clean line.",
+        "steam": "Line moved -114\u2192-116 (2pts). Pending \u2014 check closer to tip-off",
+        "injury_notes": "No key injuries."
+      },
+      "live": {
+        "status": "pre",
+        "status_detail": "Upcoming",
+        "period": 0,
+        "clock": "",
+        "home_score": 0,
+        "away_score": 0,
+        "spread_alert": null
+      },
+      "news": [
+        {
+          "title": "Buss family\u2019s Lakers decision allows everyone to move forward",
+          "source": "New York Post",
+          "link": "https://nypost.com/2026/12/08/sports/buss-family-lakers-stake-sibling-infighting/",
+          "published": "2026-12-09T01:06:40Z"
+        },
+        {
+          "title": "Ben Shelton reveals heartbreaking family tragedy in social media post... just two weeks after high-profile split from soccer star ex Trinity Rodman",
+          "source": "Dailymail.com",
+          "link": "https://www.dailymail.com/sport/tennis/article-16354779/Ben-Shelton-family-tragedy-split-Trinity-Rodman.html",
+          "published": "2026-12-09T01:05:11Z"
+        },
+        {
+          "title": "Charlotte Hornets jersey history No. 10 Caleb Martin 2019-2021",
+          "source": "USA Today",
+          "link": "https://therookiewire.usatoday.com/story/sports/nba/rookie/2026/12/08/hornets-jersey-history-no-10-caleb-martin-2019-2021/93152594007/",
+          "published": "2026-12-09T01:00:52Z"
+        }
+      ]
+    },
+    {
+      "game": "Cleveland Cavaliers @ Miami Heat",
+      "home_team": "Miami Heat",
+      "away_team": "Cleveland Cavaliers",
+      "home_abbr": "MIA",
+      "away_abbr": "CLE",
+      "home_ml": "-113",
+      "away_ml": "-105",
+      "home_ml_raw": -113,
+      "away_ml_raw": -105,
+      "home_prob": 50.9,
+      "away_prob": 49.1,
+      "spread": "MIA -1.5",
+      "favorite": "Miami Heat",
+      "pick": "Miami Heat",
+      "pick_abbr": "MIA",
+      "moneyline": "-113",
+      "win_probability": 50.9,
       "confidence": "LOW",
       "confidence_stars": "\u2605\u2606\u2606",
       "commence_time": "2026-12-11T00:40:00Z",
@@ -342,22 +777,22 @@
       },
       "fatigue": {
         "home": {
-          "status": "SOME_REST",
-          "label": "1 day rest",
-          "battery": 68,
+          "status": "RESTED",
+          "label": "2 days rest \u2705",
+          "battery": 88,
           "last_game": "Dec 07",
-          "days_rest": 2,
+          "days_rest": 3,
           "games_last_4d": 1,
-          "travel_miles": 715,
-          "travel_desc": "715 mi road trip",
+          "travel_miles": 1026,
+          "travel_desc": "1,026 mi road trip",
           "source": "ESPN Scoreboard API"
         },
         "away": {
-          "status": "SOME_REST",
-          "label": "1 day rest",
-          "battery": 68,
-          "last_game": "Dec 07",
-          "days_rest": 2,
+          "status": "FRESH",
+          "label": "Well rested \u2705",
+          "battery": 100,
+          "last_game": "Dec 06",
+          "days_rest": 4,
           "games_last_4d": 1,
           "travel_miles": 0,
           "travel_desc": "",
@@ -365,7 +800,7 @@
         }
       },
       "edge_factors": [
-        "\ud83d\udcca 2.2pt probability edge"
+        "\ud83d\udcca 1.8pt probability edge"
       ],
       "injury_notes": "No key injuries.",
       "sharp": {
@@ -402,7 +837,7 @@
         "source": "\u2014"
       },
       "briefing": {
-        "trend": "Brooklyn Nets hold a 51.1% edge.",
+        "trend": "Miami Heat hold a 50.9% edge.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
         "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
         "injury_notes": "No key injuries."
@@ -418,22 +853,312 @@
       },
       "news": [
         {
-          "title": "From LeBron to Jordan: All the records Raptors\u2019 Scottie Barnes broke in 54-point outburst",
-          "source": "Sporting News",
-          "link": "https://www.sportingnews.com/us/nba/toronto-raptors/news/nba-news-lebron-james-michael-jordan-all-records-raptors-scottie-barnes-broke-54-point-outburst-hornets/fe20025e1225ed628a652b57",
-          "published": "2026-12-08T10:25:30Z"
+          "title": "Buss family\u2019s Lakers decision allows everyone to move forward",
+          "source": "New York Post",
+          "link": "https://nypost.com/2026/12/08/sports/buss-family-lakers-stake-sibling-infighting/",
+          "published": "2026-12-09T01:06:40Z"
         },
         {
-          "title": "I\u2019m still hurt\u2026\u2019- Draymond Green opens up on Jordan Poole episode after postgame moment",
-          "source": "HITC - Football, Gaming, Movies, TV, Music",
-          "link": "https://www.hitc.com/im-still-hurt-draymond-green-opens-up-on-jordan-poole-episode-after-postgame-moment/",
-          "published": "2026-12-08T10:20:00Z"
+          "title": "Ben Shelton reveals heartbreaking family tragedy in social media post... just two weeks after high-profile split from soccer star ex Trinity Rodman",
+          "source": "Dailymail.com",
+          "link": "https://www.dailymail.com/sport/tennis/article-16354779/Ben-Shelton-family-tragedy-split-Trinity-Rodman.html",
+          "published": "2026-12-09T01:05:11Z"
         },
         {
-          "title": "The three NBA lives of Reed Sheppard",
-          "source": "The Dream Shake",
-          "link": "https://www.thedreamshake.com/rockets-analysis/42903/the-three-nba-lives-of-reed-sheppard-houston-rockets",
-          "published": "2026-12-08T10:11:53Z"
+          "title": "Charlotte Hornets jersey history No. 10 Caleb Martin 2019-2021",
+          "source": "USA Today",
+          "link": "https://therookiewire.usatoday.com/story/sports/nba/rookie/2026/12/08/hornets-jersey-history-no-10-caleb-martin-2019-2021/93152594007/",
+          "published": "2026-12-09T01:00:52Z"
+        }
+      ]
+    },
+    {
+      "game": "Portland Trail Blazers @ Dallas Mavericks",
+      "home_team": "Dallas Mavericks",
+      "away_team": "Portland Trail Blazers",
+      "home_abbr": "DAL",
+      "away_abbr": "POR",
+      "home_ml": "-119",
+      "away_ml": "+101",
+      "home_ml_raw": -119,
+      "away_ml_raw": 101,
+      "home_prob": 52.2,
+      "away_prob": 47.8,
+      "spread": "DAL -1.5",
+      "favorite": "Dallas Mavericks",
+      "pick": "Dallas Mavericks",
+      "pick_abbr": "DAL",
+      "moneyline": "-119",
+      "win_probability": 52.2,
+      "confidence": "LOW",
+      "confidence_stars": "\u2605\u2606\u2606",
+      "commence_time": "2026-12-11T01:10:00Z",
+      "line_movement": {
+        "home": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "away": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "pick": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "snapshot_time": "\u2014"
+      },
+      "fatigue": {
+        "home": {
+          "status": "FRESH",
+          "label": "Well rested \u2705",
+          "battery": 100,
+          "last_game": "\u2014",
+          "days_rest": 99,
+          "games_last_4d": 0,
+          "travel_miles": 0,
+          "travel_desc": "",
+          "source": "ESPN Scoreboard API"
+        },
+        "away": {
+          "status": "FRESH",
+          "label": "Well rested \u2705",
+          "battery": 100,
+          "last_game": "\u2014",
+          "days_rest": 99,
+          "games_last_4d": 0,
+          "travel_miles": 0,
+          "travel_desc": "",
+          "source": "ESPN Scoreboard API"
+        }
+      },
+      "edge_factors": [
+        "\ud83d\udcca 4.4pt probability edge"
+      ],
+      "injury_notes": "No key injuries.",
+      "sharp": {
+        "away_t": null,
+        "home_t": null,
+        "source": null,
+        "sharp_signal": null,
+        "sharp_label": "Pending \u2014 check closer to tip-off",
+        "rlm": false
+      },
+      "form": {
+        "home": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        },
+        "away": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        }
+      },
+      "h2h": {
+        "total_meetings": 0,
+        "home_wins": 0,
+        "away_wins": 0,
+        "meetings": [],
+        "source": "\u2014"
+      },
+      "briefing": {
+        "trend": "Dallas Mavericks hold a 52.2% edge.",
+        "matchup": "Both rosters appear healthy \u2014 clean line.",
+        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
+        "injury_notes": "No key injuries."
+      },
+      "live": {
+        "status": "pre",
+        "status_detail": "Upcoming",
+        "period": 0,
+        "clock": "",
+        "home_score": 0,
+        "away_score": 0,
+        "spread_alert": null
+      },
+      "news": [
+        {
+          "title": "Buss family\u2019s Lakers decision allows everyone to move forward",
+          "source": "New York Post",
+          "link": "https://nypost.com/2026/12/08/sports/buss-family-lakers-stake-sibling-infighting/",
+          "published": "2026-12-09T01:06:40Z"
+        },
+        {
+          "title": "Ben Shelton reveals heartbreaking family tragedy in social media post... just two weeks after high-profile split from soccer star ex Trinity Rodman",
+          "source": "Dailymail.com",
+          "link": "https://www.dailymail.com/sport/tennis/article-16354779/Ben-Shelton-family-tragedy-split-Trinity-Rodman.html",
+          "published": "2026-12-09T01:05:11Z"
+        },
+        {
+          "title": "Charlotte Hornets jersey history No. 10 Caleb Martin 2019-2021",
+          "source": "USA Today",
+          "link": "https://therookiewire.usatoday.com/story/sports/nba/rookie/2026/12/08/hornets-jersey-history-no-10-caleb-martin-2019-2021/93152594007/",
+          "published": "2026-12-09T01:00:52Z"
+        }
+      ]
+    },
+    {
+      "game": "Toronto Raptors @ Milwaukee Bucks",
+      "home_team": "Milwaukee Bucks",
+      "away_team": "Toronto Raptors",
+      "home_abbr": "MIL",
+      "away_abbr": "TOR",
+      "home_ml": "+227",
+      "away_ml": "-277",
+      "home_ml_raw": 227,
+      "away_ml_raw": -277,
+      "home_prob": 29.4,
+      "away_prob": 70.6,
+      "spread": "MIL +6.5",
+      "favorite": "Toronto Raptors",
+      "pick": "Toronto Raptors",
+      "pick_abbr": "TOR",
+      "moneyline": "-277",
+      "win_probability": 70.6,
+      "confidence": "MEDIUM",
+      "confidence_stars": "\u2605\u2605\u2606",
+      "commence_time": "2026-12-11T01:10:00Z",
+      "line_movement": {
+        "home": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "away": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "pick": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "snapshot_time": "\u2014"
+      },
+      "fatigue": {
+        "home": {
+          "status": "FRESH",
+          "label": "Well rested \u2705",
+          "battery": 100,
+          "last_game": "Dec 06",
+          "days_rest": 4,
+          "games_last_4d": 1,
+          "travel_miles": 0,
+          "travel_desc": "",
+          "source": "ESPN Scoreboard API"
+        },
+        "away": {
+          "status": "RESTED",
+          "label": "2 days rest \u2705",
+          "battery": 88,
+          "last_game": "Dec 07",
+          "days_rest": 3,
+          "games_last_4d": 1,
+          "travel_miles": 0,
+          "travel_desc": "",
+          "source": "ESPN Scoreboard API"
+        }
+      },
+      "edge_factors": [
+        "\ud83d\udcca 41.2pt probability edge"
+      ],
+      "injury_notes": "No key injuries.",
+      "sharp": {
+        "away_t": null,
+        "home_t": null,
+        "source": null,
+        "sharp_signal": null,
+        "sharp_label": "Pending \u2014 check closer to tip-off",
+        "rlm": false
+      },
+      "form": {
+        "home": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        },
+        "away": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        }
+      },
+      "h2h": {
+        "total_meetings": 0,
+        "home_wins": 0,
+        "away_wins": 0,
+        "meetings": [],
+        "source": "\u2014"
+      },
+      "briefing": {
+        "trend": "Toronto Raptors hold a 70.6% edge.",
+        "matchup": "Both rosters appear healthy \u2014 clean line.",
+        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
+        "injury_notes": "No key injuries."
+      },
+      "live": {
+        "status": "pre",
+        "status_detail": "Upcoming",
+        "period": 0,
+        "clock": "",
+        "home_score": 0,
+        "away_score": 0,
+        "spread_alert": null
+      },
+      "news": [
+        {
+          "title": "Buss family\u2019s Lakers decision allows everyone to move forward",
+          "source": "New York Post",
+          "link": "https://nypost.com/2026/12/08/sports/buss-family-lakers-stake-sibling-infighting/",
+          "published": "2026-12-09T01:06:40Z"
+        },
+        {
+          "title": "Ben Shelton reveals heartbreaking family tragedy in social media post... just two weeks after high-profile split from soccer star ex Trinity Rodman",
+          "source": "Dailymail.com",
+          "link": "https://www.dailymail.com/sport/tennis/article-16354779/Ben-Shelton-family-tragedy-split-Trinity-Rodman.html",
+          "published": "2026-12-09T01:05:11Z"
+        },
+        {
+          "title": "Charlotte Hornets jersey history No. 10 Caleb Martin 2019-2021",
+          "source": "USA Today",
+          "link": "https://therookiewire.usatoday.com/story/sports/nba/rookie/2026/12/08/hornets-jersey-history-no-10-caleb-martin-2019-2021/93152594007/",
+          "published": "2026-12-09T01:00:52Z"
         }
       ]
     },
@@ -443,66 +1168,66 @@
       "away_team": "Oklahoma City Thunder",
       "home_abbr": "PHX",
       "away_abbr": "OKC",
-      "home_ml": "+133",
-      "away_ml": "-158",
-      "home_ml_raw": 133,
-      "away_ml_raw": -158,
-      "home_prob": 41.2,
-      "away_prob": 58.8,
-      "spread": "PHX +2.5",
+      "home_ml": "+135",
+      "away_ml": "-161",
+      "home_ml_raw": 135,
+      "away_ml_raw": -161,
+      "home_prob": 40.8,
+      "away_prob": 59.2,
+      "spread": "PHX +3.5",
       "favorite": "Oklahoma City Thunder",
       "pick": "Oklahoma City Thunder",
       "pick_abbr": "OKC",
-      "moneyline": "-158",
-      "win_probability": 58.8,
+      "moneyline": "-161",
+      "win_probability": 59.2,
       "confidence": "MEDIUM",
       "confidence_stars": "\u2605\u2605\u2606",
       "commence_time": "2026-12-11T02:10:00Z",
       "line_movement": {
         "home": {
-          "direction": "none",
-          "points_moved": 0,
+          "direction": "longer",
+          "points_moved": 2,
           "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "label": "\ud83d\udd34 +135 \u2190 +133",
+          "old_ml": "+133",
+          "new_ml": "+135"
         },
         "away": {
-          "direction": "none",
-          "points_moved": 0,
+          "direction": "shorter",
+          "points_moved": 3,
           "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "label": "\ud83d\udfe2 -161 \u2190 -158",
+          "old_ml": "-158",
+          "new_ml": "-161"
         },
         "pick": {
-          "direction": "none",
-          "points_moved": 0,
+          "direction": "shorter",
+          "points_moved": 3,
           "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "label": "\ud83d\udfe2 -161 \u2190 -158",
+          "old_ml": "-158",
+          "new_ml": "-161"
         },
-        "snapshot_time": "December 09, 2026 at 06:29 AM UTC"
+        "snapshot_time": "December 09, 2026 at 10:30 AM UTC"
       },
       "fatigue": {
         "home": {
-          "status": "RESTED",
-          "label": "2 days rest \u2705",
-          "battery": 88,
+          "status": "FRESH",
+          "label": "Well rested \u2705",
+          "battery": 100,
           "last_game": "Dec 06",
-          "days_rest": 3,
+          "days_rest": 4,
           "games_last_4d": 1,
           "travel_miles": 1015,
           "travel_desc": "1,015 mi road trip",
           "source": "ESPN Scoreboard API"
         },
         "away": {
-          "status": "RESTED",
-          "label": "2 days rest \u2705",
-          "battery": 88,
+          "status": "FRESH",
+          "label": "Well rested \u2705",
+          "battery": 100,
           "last_game": "Dec 06",
-          "days_rest": 3,
+          "days_rest": 4,
           "games_last_4d": 1,
           "travel_miles": 0,
           "travel_desc": "",
@@ -510,7 +1235,7 @@
         }
       },
       "edge_factors": [
-        "\ud83d\udcca 17.6pt probability edge"
+        "\ud83d\udcca 18.4pt probability edge"
       ],
       "injury_notes": "No key injuries.",
       "sharp": {
@@ -547,7 +1272,152 @@
         "source": "\u2014"
       },
       "briefing": {
-        "trend": "Oklahoma City Thunder hold a 58.8% edge.",
+        "trend": "Oklahoma City Thunder hold a 59.2% edge.",
+        "matchup": "Both rosters appear healthy \u2014 clean line.",
+        "steam": "Line moved -158\u2192-161 (3pts). Pending \u2014 check closer to tip-off",
+        "injury_notes": "No key injuries."
+      },
+      "live": {
+        "status": "pre",
+        "status_detail": "Upcoming",
+        "period": 0,
+        "clock": "",
+        "home_score": 0,
+        "away_score": 0,
+        "spread_alert": null
+      },
+      "news": [
+        {
+          "title": "Buss family\u2019s Lakers decision allows everyone to move forward",
+          "source": "New York Post",
+          "link": "https://nypost.com/2026/12/08/sports/buss-family-lakers-stake-sibling-infighting/",
+          "published": "2026-12-09T01:06:40Z"
+        },
+        {
+          "title": "Ben Shelton reveals heartbreaking family tragedy in social media post... just two weeks after high-profile split from soccer star ex Trinity Rodman",
+          "source": "Dailymail.com",
+          "link": "https://www.dailymail.com/sport/tennis/article-16354779/Ben-Shelton-family-tragedy-split-Trinity-Rodman.html",
+          "published": "2026-12-09T01:05:11Z"
+        },
+        {
+          "title": "Charlotte Hornets jersey history No. 10 Caleb Martin 2019-2021",
+          "source": "USA Today",
+          "link": "https://therookiewire.usatoday.com/story/sports/nba/rookie/2026/12/08/hornets-jersey-history-no-10-caleb-martin-2019-2021/93152594007/",
+          "published": "2026-12-09T01:00:52Z"
+        }
+      ]
+    },
+    {
+      "game": "Denver Nuggets @ Golden State Warriors",
+      "home_team": "Golden State Warriors",
+      "away_team": "Denver Nuggets",
+      "home_abbr": "GSW",
+      "away_abbr": "DEN",
+      "home_ml": "-103",
+      "away_ml": "-115",
+      "home_ml_raw": -103,
+      "away_ml_raw": -115,
+      "home_prob": 48.7,
+      "away_prob": 51.3,
+      "spread": "GSW +1.5",
+      "favorite": "Denver Nuggets",
+      "pick": "Denver Nuggets",
+      "pick_abbr": "DEN",
+      "moneyline": "-115",
+      "win_probability": 51.3,
+      "confidence": "LOW",
+      "confidence_stars": "\u2605\u2606\u2606",
+      "commence_time": "2026-12-11T03:10:00Z",
+      "line_movement": {
+        "home": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "away": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "pick": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "snapshot_time": "\u2014"
+      },
+      "fatigue": {
+        "home": {
+          "status": "RESTED",
+          "label": "2 days rest \u2705",
+          "battery": 88,
+          "last_game": "Dec 07",
+          "days_rest": 3,
+          "games_last_4d": 1,
+          "travel_miles": 1920,
+          "travel_desc": "1,920 mi road trip",
+          "source": "ESPN Scoreboard API"
+        },
+        "away": {
+          "status": "FRESH",
+          "label": "Well rested \u2705",
+          "battery": 100,
+          "last_game": "Dec 06",
+          "days_rest": 4,
+          "games_last_4d": 1,
+          "travel_miles": 0,
+          "travel_desc": "",
+          "source": "ESPN Scoreboard API"
+        }
+      },
+      "edge_factors": [
+        "\u2708\ufe0f GSW traveled 1,920 mi"
+      ],
+      "injury_notes": "No key injuries.",
+      "sharp": {
+        "away_t": null,
+        "home_t": null,
+        "source": null,
+        "sharp_signal": null,
+        "sharp_label": "Pending \u2014 check closer to tip-off",
+        "rlm": false
+      },
+      "form": {
+        "home": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        },
+        "away": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        }
+      },
+      "h2h": {
+        "total_meetings": 0,
+        "home_wins": 0,
+        "away_wins": 0,
+        "meetings": [],
+        "source": "\u2014"
+      },
+      "briefing": {
+        "trend": "Denver Nuggets hold a 51.3% edge.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
         "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
         "injury_notes": "No key injuries."
@@ -563,22 +1433,22 @@
       },
       "news": [
         {
-          "title": "From LeBron to Jordan: All the records Raptors\u2019 Scottie Barnes broke in 54-point outburst",
-          "source": "Sporting News",
-          "link": "https://www.sportingnews.com/us/nba/toronto-raptors/news/nba-news-lebron-james-michael-jordan-all-records-raptors-scottie-barnes-broke-54-point-outburst-hornets/fe20025e1225ed628a652b57",
-          "published": "2026-12-08T10:25:30Z"
+          "title": "Buss family\u2019s Lakers decision allows everyone to move forward",
+          "source": "New York Post",
+          "link": "https://nypost.com/2026/12/08/sports/buss-family-lakers-stake-sibling-infighting/",
+          "published": "2026-12-09T01:06:40Z"
         },
         {
-          "title": "I\u2019m still hurt\u2026\u2019- Draymond Green opens up on Jordan Poole episode after postgame moment",
-          "source": "HITC - Football, Gaming, Movies, TV, Music",
-          "link": "https://www.hitc.com/im-still-hurt-draymond-green-opens-up-on-jordan-poole-episode-after-postgame-moment/",
-          "published": "2026-12-08T10:20:00Z"
+          "title": "Ben Shelton reveals heartbreaking family tragedy in social media post... just two weeks after high-profile split from soccer star ex Trinity Rodman",
+          "source": "Dailymail.com",
+          "link": "https://www.dailymail.com/sport/tennis/article-16354779/Ben-Shelton-family-tragedy-split-Trinity-Rodman.html",
+          "published": "2026-12-09T01:05:11Z"
         },
         {
-          "title": "The three NBA lives of Reed Sheppard",
-          "source": "The Dream Shake",
-          "link": "https://www.thedreamshake.com/rockets-analysis/42903/the-three-nba-lives-of-reed-sheppard-houston-rockets",
-          "published": "2026-12-08T10:11:53Z"
+          "title": "Charlotte Hornets jersey history No. 10 Caleb Martin 2019-2021",
+          "source": "USA Today",
+          "link": "https://therookiewire.usatoday.com/story/sports/nba/rookie/2026/12/08/hornets-jersey-history-no-10-caleb-martin-2019-2021/93152594007/",
+          "published": "2026-12-09T01:00:52Z"
         }
       ]
     },
@@ -588,66 +1458,66 @@
       "away_team": "Houston Rockets",
       "home_abbr": "LAC",
       "away_abbr": "HOU",
-      "home_ml": "+319",
-      "away_ml": "-405",
-      "home_ml_raw": 319,
-      "away_ml_raw": -405,
-      "home_prob": 22.9,
-      "away_prob": 77.1,
+      "home_ml": "+322",
+      "away_ml": "-410",
+      "home_ml_raw": 322,
+      "away_ml_raw": -410,
+      "home_prob": 22.8,
+      "away_prob": 77.2,
       "spread": "LAC +9.5",
       "favorite": "Houston Rockets",
       "pick": "Houston Rockets",
       "pick_abbr": "HOU",
-      "moneyline": "-405",
-      "win_probability": 77.1,
+      "moneyline": "-410",
+      "win_probability": 77.2,
       "confidence": "HIGH",
       "confidence_stars": "\u2605\u2605\u2605",
       "commence_time": "2026-12-11T03:40:00Z",
       "line_movement": {
         "home": {
-          "direction": "none",
-          "points_moved": 0,
+          "direction": "longer",
+          "points_moved": 3,
           "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "label": "\ud83d\udd34 +322 \u2190 +319",
+          "old_ml": "+319",
+          "new_ml": "+322"
         },
         "away": {
-          "direction": "none",
-          "points_moved": 0,
+          "direction": "shorter",
+          "points_moved": 5,
           "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "label": "\ud83d\udfe2 -410 \u2190 -405",
+          "old_ml": "-405",
+          "new_ml": "-410"
         },
         "pick": {
-          "direction": "none",
-          "points_moved": 0,
+          "direction": "shorter",
+          "points_moved": 5,
           "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "label": "\ud83d\udfe2 -410 \u2190 -405",
+          "old_ml": "-405",
+          "new_ml": "-410"
         },
-        "snapshot_time": "December 09, 2026 at 06:29 AM UTC"
+        "snapshot_time": "December 09, 2026 at 10:30 AM UTC"
       },
       "fatigue": {
         "home": {
-          "status": "RESTED",
-          "label": "2 days rest \u2705",
-          "battery": 88,
+          "status": "FRESH",
+          "label": "Well rested \u2705",
+          "battery": 100,
           "last_game": "Dec 06",
-          "days_rest": 3,
+          "days_rest": 4,
           "games_last_4d": 1,
           "travel_miles": 1522,
           "travel_desc": "1,522 mi road trip",
           "source": "ESPN Scoreboard API"
         },
         "away": {
-          "status": "RESTED",
-          "label": "2 days rest \u2705",
-          "battery": 88,
+          "status": "FRESH",
+          "label": "Well rested \u2705",
+          "battery": 100,
           "last_game": "Dec 06",
-          "days_rest": 3,
+          "days_rest": 4,
           "games_last_4d": 1,
           "travel_miles": 0,
           "travel_desc": "",
@@ -655,7 +1525,7 @@
         }
       },
       "edge_factors": [
-        "\ud83d\udcca 54.2pt probability edge"
+        "\ud83d\udcca 54.4pt probability edge"
       ],
       "injury_notes": "No key injuries.",
       "sharp": {
@@ -692,9 +1562,9 @@
         "source": "\u2014"
       },
       "briefing": {
-        "trend": "Houston Rockets hold a 77.1% edge.",
+        "trend": "Houston Rockets hold a 77.2% edge.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
+        "steam": "Line moved -405\u2192-410 (5pts). Pending \u2014 check closer to tip-off",
         "injury_notes": "No key injuries."
       },
       "live": {
@@ -708,22 +1578,22 @@
       },
       "news": [
         {
-          "title": "From LeBron to Jordan: All the records Raptors\u2019 Scottie Barnes broke in 54-point outburst",
-          "source": "Sporting News",
-          "link": "https://www.sportingnews.com/us/nba/toronto-raptors/news/nba-news-lebron-james-michael-jordan-all-records-raptors-scottie-barnes-broke-54-point-outburst-hornets/fe20025e1225ed628a652b57",
-          "published": "2026-12-08T10:25:30Z"
+          "title": "Buss family\u2019s Lakers decision allows everyone to move forward",
+          "source": "New York Post",
+          "link": "https://nypost.com/2026/12/08/sports/buss-family-lakers-stake-sibling-infighting/",
+          "published": "2026-12-09T01:06:40Z"
         },
         {
-          "title": "I\u2019m still hurt\u2026\u2019- Draymond Green opens up on Jordan Poole episode after postgame moment",
-          "source": "HITC - Football, Gaming, Movies, TV, Music",
-          "link": "https://www.hitc.com/im-still-hurt-draymond-green-opens-up-on-jordan-poole-episode-after-postgame-moment/",
-          "published": "2026-12-08T10:20:00Z"
+          "title": "Ben Shelton reveals heartbreaking family tragedy in social media post... just two weeks after high-profile split from soccer star ex Trinity Rodman",
+          "source": "Dailymail.com",
+          "link": "https://www.dailymail.com/sport/tennis/article-16354779/Ben-Shelton-family-tragedy-split-Trinity-Rodman.html",
+          "published": "2026-12-09T01:05:11Z"
         },
         {
-          "title": "The three NBA lives of Reed Sheppard",
-          "source": "The Dream Shake",
-          "link": "https://www.thedreamshake.com/rockets-analysis/42903/the-three-nba-lives-of-reed-sheppard-houston-rockets",
-          "published": "2026-12-08T10:11:53Z"
+          "title": "Charlotte Hornets jersey history No. 10 Caleb Martin 2019-2021",
+          "source": "USA Today",
+          "link": "https://therookiewire.usatoday.com/story/sports/nba/rookie/2026/12/08/hornets-jersey-history-no-10-caleb-martin-2019-2021/93152594007/",
+          "published": "2026-12-09T01:00:52Z"
         }
       ]
     },
@@ -733,66 +1603,66 @@
       "away_team": "San Antonio Spurs",
       "home_abbr": "BOS",
       "away_abbr": "SAS",
-      "home_ml": "+125",
-      "away_ml": "-148",
-      "home_ml_raw": 125,
-      "away_ml_raw": -148,
-      "home_prob": 42.7,
-      "away_prob": 57.3,
+      "home_ml": "+130",
+      "away_ml": "-155",
+      "home_ml_raw": 130,
+      "away_ml_raw": -155,
+      "home_prob": 41.7,
+      "away_prob": 58.3,
       "spread": "BOS +2.5",
       "favorite": "San Antonio Spurs",
       "pick": "San Antonio Spurs",
       "pick_abbr": "SAS",
-      "moneyline": "-148",
-      "win_probability": 57.3,
-      "confidence": "LOW",
-      "confidence_stars": "\u2605\u2606\u2606",
+      "moneyline": "-155",
+      "win_probability": 58.3,
+      "confidence": "MEDIUM",
+      "confidence_stars": "\u2605\u2605\u2606",
       "commence_time": "2026-12-12T01:10:00Z",
       "line_movement": {
         "home": {
-          "direction": "none",
-          "points_moved": 0,
+          "direction": "longer",
+          "points_moved": 5,
           "steam": false,
-          "label": "No movement",
+          "label": "\ud83d\udd34 +130 \u2190 +125",
           "old_ml": "+125",
-          "new_ml": "+125"
+          "new_ml": "+130"
         },
         "away": {
-          "direction": "none",
-          "points_moved": 0,
+          "direction": "shorter",
+          "points_moved": 7,
           "steam": false,
-          "label": "No movement",
+          "label": "\ud83d\udfe2 -155 \u2190 -148",
           "old_ml": "-148",
-          "new_ml": "-148"
+          "new_ml": "-155"
         },
         "pick": {
-          "direction": "none",
-          "points_moved": 0,
+          "direction": "shorter",
+          "points_moved": 7,
           "steam": false,
-          "label": "No movement",
+          "label": "\ud83d\udfe2 -155 \u2190 -148",
           "old_ml": "-148",
-          "new_ml": "-148"
+          "new_ml": "-155"
         },
-        "snapshot_time": "December 09, 2026 at 06:29 AM UTC"
+        "snapshot_time": "December 09, 2026 at 10:30 AM UTC"
       },
       "fatigue": {
         "home": {
-          "status": "B2B",
-          "label": "Back-to-Back \u26a0\ufe0f",
-          "battery": 20,
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
           "last_game": "Dec 08",
-          "days_rest": 1,
-          "games_last_4d": 2,
+          "days_rest": 2,
+          "games_last_4d": 1,
           "travel_miles": 936,
           "travel_desc": "936 mi road trip",
           "source": "ESPN Scoreboard API"
         },
         "away": {
-          "status": "B2B",
-          "label": "Back-to-Back \u26a0\ufe0f",
-          "battery": 20,
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
           "last_game": "Dec 08",
-          "days_rest": 1,
+          "days_rest": 2,
           "games_last_4d": 1,
           "travel_miles": 629,
           "travel_desc": "629 mi road trip",
@@ -800,7 +1670,7 @@
         }
       },
       "edge_factors": [
-        "\ud83d\udca4 BOS fatigued (B2B) \u2014 source: ESPN"
+        "\ud83d\udcca 16.6pt probability edge"
       ],
       "injury_notes": "No key injuries.",
       "sharp": {
@@ -837,9 +1707,9 @@
         "source": "\u2014"
       },
       "briefing": {
-        "trend": "BOS on Back-to-Back \u26a0\ufe0f per ESPN schedule data. SAS on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
+        "trend": "San Antonio Spurs hold a 58.3% edge.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
+        "steam": "Line moved -148\u2192-155 (7pts). Pending \u2014 check closer to tip-off",
         "injury_notes": "No key injuries."
       },
       "live": {
@@ -853,22 +1723,22 @@
       },
       "news": [
         {
-          "title": "From LeBron to Jordan: All the records Raptors\u2019 Scottie Barnes broke in 54-point outburst",
-          "source": "Sporting News",
-          "link": "https://www.sportingnews.com/us/nba/toronto-raptors/news/nba-news-lebron-james-michael-jordan-all-records-raptors-scottie-barnes-broke-54-point-outburst-hornets/fe20025e1225ed628a652b57",
-          "published": "2026-12-08T10:25:30Z"
+          "title": "Buss family\u2019s Lakers decision allows everyone to move forward",
+          "source": "New York Post",
+          "link": "https://nypost.com/2026/12/08/sports/buss-family-lakers-stake-sibling-infighting/",
+          "published": "2026-12-09T01:06:40Z"
         },
         {
-          "title": "I\u2019m still hurt\u2026\u2019- Draymond Green opens up on Jordan Poole episode after postgame moment",
-          "source": "HITC - Football, Gaming, Movies, TV, Music",
-          "link": "https://www.hitc.com/im-still-hurt-draymond-green-opens-up-on-jordan-poole-episode-after-postgame-moment/",
-          "published": "2026-12-08T10:20:00Z"
+          "title": "Ben Shelton reveals heartbreaking family tragedy in social media post... just two weeks after high-profile split from soccer star ex Trinity Rodman",
+          "source": "Dailymail.com",
+          "link": "https://www.dailymail.com/sport/tennis/article-16354779/Ben-Shelton-family-tragedy-split-Trinity-Rodman.html",
+          "published": "2026-12-09T01:05:11Z"
         },
         {
-          "title": "The three NBA lives of Reed Sheppard",
-          "source": "The Dream Shake",
-          "link": "https://www.thedreamshake.com/rockets-analysis/42903/the-three-nba-lives-of-reed-sheppard-houston-rockets",
-          "published": "2026-12-08T10:11:53Z"
+          "title": "Charlotte Hornets jersey history No. 10 Caleb Martin 2019-2021",
+          "source": "USA Today",
+          "link": "https://therookiewire.usatoday.com/story/sports/nba/rookie/2026/12/08/hornets-jersey-history-no-10-caleb-martin-2019-2021/93152594007/",
+          "published": "2026-12-09T01:00:52Z"
         }
       ]
     }
