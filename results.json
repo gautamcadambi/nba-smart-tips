@@ -2118,9 +2118,11 @@
       "win_probability": 50.0,
       "commence_time": "2026-12-26T03:30:00Z",
       "date": "2026-11-10T06:40:55.704224+00:00",
-      "graded": false,
-      "result": null,
-      "profit": null
+      "graded": true,
+      "result": "WIN",
+      "profit": 100,
+      "home_score": 142,
+      "away_score": 117
     },
     {
       "game": "Washington Wizards @ Indiana Pacers",
@@ -4612,9 +4614,11 @@
       "win_probability": 50.0,
       "commence_time": "2026-12-11T02:10:00Z",
       "date": "2026-12-09T06:29:20.295029+00:00",
-      "graded": false,
-      "result": null,
-      "profit": null
+      "graded": true,
+      "result": "LOSS",
+      "profit": -100,
+      "home_score": 104,
+      "away_score": 123
     },
     {
       "game": "Houston Rockets @ Los Angeles Clippers",
@@ -4626,9 +4630,11 @@
       "win_probability": 50.0,
       "commence_time": "2026-12-11T03:40:00Z",
       "date": "2026-12-09T06:29:20.295029+00:00",
-      "graded": false,
-      "result": null,
-      "profit": null
+      "graded": true,
+      "result": "LOSS",
+      "profit": -100,
+      "home_score": 113,
+      "away_score": 127
     },
     {
       "game": "San Antonio Spurs @ Boston Celtics",
@@ -4711,29 +4717,29 @@
       "profit": -449.84
     },
     "LOW": {
-      "wins": 43,
-      "losses": 30,
-      "total": 73,
-      "win_pct": 58.9,
-      "roi": 7.8,
-      "profit": 572.33
+      "wins": 44,
+      "losses": 32,
+      "total": 76,
+      "win_pct": 57.9,
+      "roi": 6.2,
+      "profit": 472.33
     },
     "overall_7d": {
       "wins": 10,
-      "losses": 5,
-      "total": 15,
-      "win_pct": 66.7,
-      "roi": 10.8,
-      "profit": 161.95
+      "losses": 7,
+      "total": 17,
+      "win_pct": 58.8,
+      "roi": -2.2,
+      "profit": -38.05
     },
     "overall_30d": {
-      "wins": 102,
-      "losses": 51,
-      "total": 153,
-      "win_pct": 66.7,
-      "roi": -2.2,
-      "profit": -338.54
+      "wins": 100,
+      "losses": 52,
+      "total": 152,
+      "win_pct": 65.8,
+      "roi": -3.3,
+      "profit": -494.08
     }
   },
-  "last_graded": "2026-12-11T04:08:36.678137+00:00"
+  "last_graded": "2026-12-11T11:24:21.204968+00:00"
 }
