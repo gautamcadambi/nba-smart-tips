@@ -4580,9 +4580,11 @@
       "win_probability": 50.0,
       "commence_time": "2026-12-11T00:10:00Z",
       "date": "2026-12-09T06:29:20.295029+00:00",
-      "graded": false,
-      "result": null,
-      "profit": null
+      "graded": true,
+      "result": "LOSS",
+      "profit": -100,
+      "home_score": 103,
+      "away_score": 114
     },
     {
       "game": "Indiana Pacers @ Washington Wizards",
@@ -4594,9 +4596,11 @@
       "win_probability": 50.0,
       "commence_time": "2026-12-11T00:10:00Z",
       "date": "2026-12-09T06:29:20.295029+00:00",
-      "graded": false,
-      "result": null,
-      "profit": null
+      "graded": true,
+      "result": "WIN",
+      "profit": 100,
+      "home_score": 106,
+      "away_score": 105
     },
     {
       "game": "Oklahoma City Thunder @ Phoenix Suns",
@@ -4650,9 +4654,11 @@
       "win_probability": 51.1,
       "commence_time": "2026-12-11T00:40:00Z",
       "date": "2026-12-09T10:30:34.838203+00:00",
-      "graded": false,
-      "result": null,
-      "profit": null
+      "graded": true,
+      "result": "WIN",
+      "profit": 87.72,
+      "home_score": 121,
+      "away_score": 116
     },
     {
       "game": "Chicago Bulls @ Orlando Magic",
@@ -4664,9 +4670,11 @@
       "win_probability": 74.4,
       "commence_time": "2026-12-11T00:10:00Z",
       "date": "2026-12-10T01:17:10.110108+00:00",
-      "graded": false,
-      "result": null,
-      "profit": null
+      "graded": true,
+      "result": "LOSS",
+      "profit": -100,
+      "home_score": 101,
+      "away_score": 106
     },
     {
       "game": "Portland Trail Blazers @ Dallas Mavericks",
@@ -4678,9 +4686,11 @@
       "win_probability": 52.2,
       "commence_time": "2026-12-11T01:10:00Z",
       "date": "2026-12-10T01:17:10.110108+00:00",
-      "graded": false,
-      "result": null,
-      "profit": null
+      "graded": true,
+      "result": "WIN",
+      "profit": 84.03,
+      "home_score": 129,
+      "away_score": 95
     }
   ],
   "summary": {
@@ -4694,36 +4704,36 @@
     },
     "HIGH": {
       "wins": 75,
-      "losses": 19,
-      "total": 94,
-      "win_pct": 79.8,
-      "roi": -3.7,
-      "profit": -349.84
+      "losses": 20,
+      "total": 95,
+      "win_pct": 78.9,
+      "roi": -4.7,
+      "profit": -449.84
     },
     "LOW": {
-      "wins": 40,
-      "losses": 29,
-      "total": 69,
-      "win_pct": 58.0,
-      "roi": 5.8,
-      "profit": 400.58
+      "wins": 43,
+      "losses": 30,
+      "total": 73,
+      "win_pct": 58.9,
+      "roi": 7.8,
+      "profit": 572.33
     },
     "overall_7d": {
-      "wins": 15,
-      "losses": 8,
-      "total": 23,
-      "win_pct": 65.2,
-      "roi": -8.4,
-      "profit": -192.55
+      "wins": 10,
+      "losses": 5,
+      "total": 15,
+      "win_pct": 66.7,
+      "roi": 10.8,
+      "profit": 161.95
     },
     "overall_30d": {
-      "wins": 107,
+      "wins": 102,
       "losses": 51,
-      "total": 158,
-      "win_pct": 67.7,
-      "roi": -1.8,
-      "profit": -288.75
+      "total": 153,
+      "win_pct": 66.7,
+      "roi": -2.2,
+      "profit": -338.54
     }
   },
-  "last_graded": "2026-12-09T06:28:33.940696+00:00"
+  "last_graded": "2026-12-11T04:08:36.678137+00:00"
 }
