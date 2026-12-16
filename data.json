@@ -1,82 +1,81 @@
 {
-  "last_updated": "December 16, 2026 at 04:56 AM UTC",
-  "total_games": 12,
+  "last_updated": "December 16, 2026 at 09:43 AM UTC",
+  "total_games": 13,
   "games": [
     {
-      "game": "Denver Nuggets @ Portland Trail Blazers",
-      "home_team": "Portland Trail Blazers",
-      "away_team": "Denver Nuggets",
-      "home_abbr": "POR",
-      "away_abbr": "DEN",
-      "home_ml": "+166",
-      "away_ml": "-218",
-      "home_ml_raw": 166,
-      "away_ml_raw": -218,
-      "home_prob": 35.4,
-      "away_prob": 64.6,
-      "spread": "POR +5.5",
-      "favorite": "Denver Nuggets",
-      "pick": "Denver Nuggets",
-      "pick_abbr": "DEN",
-      "moneyline": "-218",
-      "win_probability": 64.6,
-      "confidence": "MEDIUM",
-      "confidence_stars": "\u2605\u2605\u2606",
-      "commence_time": "2026-12-16T04:12:56Z",
+      "game": "Washington Wizards @ Boston Celtics",
+      "home_team": "Boston Celtics",
+      "away_team": "Washington Wizards",
+      "home_abbr": "BOS",
+      "away_abbr": "WAS",
+      "home_ml": "-610",
+      "away_ml": "+447",
+      "home_ml_raw": -610,
+      "away_ml_raw": 447,
+      "home_prob": 82.5,
+      "away_prob": 17.5,
+      "spread": "BOS -12.5",
+      "favorite": "Boston Celtics",
+      "pick": "Boston Celtics",
+      "pick_abbr": "BOS",
+      "moneyline": "-610",
+      "win_probability": 82.5,
+      "confidence": "HIGH",
+      "confidence_stars": "\u2605\u2605\u2605",
+      "commence_time": "2026-12-17T00:10:00Z",
       "line_movement": {
         "home": {
           "direction": "longer",
-          "points_moved": 57,
+          "points_moved": 20,
           "steam": true,
-          "label": "\ud83d\udd25 STEAM +166 \u2190 +109",
-          "old_ml": "+109",
-          "new_ml": "+166"
+          "label": "\ud83d\udd25 STEAM -610 \u2190 -630",
+          "old_ml": "-630",
+          "new_ml": "-610"
         },
         "away": {
           "direction": "shorter",
-          "points_moved": 89,
+          "points_moved": 17,
           "steam": true,
-          "label": "\ud83d\udd25 STEAM -218 \u2190 -129",
-          "old_ml": "-129",
-          "new_ml": "-218"
+          "label": "\ud83d\udd25 STEAM +447 \u2190 +464",
+          "old_ml": "+464",
+          "new_ml": "+447"
         },
         "pick": {
-          "direction": "shorter",
-          "points_moved": 89,
+          "direction": "longer",
+          "points_moved": 20,
           "steam": true,
-          "label": "\ud83d\udd25 STEAM -218 \u2190 -129",
-          "old_ml": "-129",
-          "new_ml": "-218"
+          "label": "\ud83d\udd25 STEAM -610 \u2190 -630",
+          "old_ml": "-630",
+          "new_ml": "-610"
         },
-        "snapshot_time": "December 15, 2026 at 07:00 PM UTC"
+        "snapshot_time": "December 16, 2026 at 04:56 AM UTC"
       },
       "fatigue": {
         "home": {
-          "status": "B2B",
-          "label": "Back-to-Back \u26a0\ufe0f",
-          "battery": 20,
-          "last_game": "Dec 15",
-          "days_rest": 1,
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
+          "last_game": "Dec 14",
+          "days_rest": 2,
           "games_last_4d": 2,
-          "travel_miles": 0,
-          "travel_desc": "",
+          "travel_miles": 190,
+          "travel_desc": "190 mi road trip",
           "source": "ESPN Scoreboard API"
         },
         "away": {
-          "status": "B2B",
-          "label": "Back-to-Back \u26a0\ufe0f",
-          "battery": 20,
-          "last_game": "Dec 15",
-          "days_rest": 1,
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
+          "last_game": "Dec 14",
+          "days_rest": 2,
           "games_last_4d": 2,
-          "travel_miles": 980,
-          "travel_desc": "980 mi road trip",
+          "travel_miles": 394,
+          "travel_desc": "394 mi road trip",
           "source": "ESPN Scoreboard API"
         }
       },
       "edge_factors": [
-        "\ud83d\udd25 Sharp steam detected",
-        "\ud83d\udca4 POR fatigued (B2B) \u2014 source: ESPN"
+        "\ud83d\udd25 Sharp steam detected"
       ],
       "injury_notes": "No key injuries.",
       "sharp": {
@@ -113,9 +112,9 @@
         "source": "\u2014"
       },
       "briefing": {
-        "trend": "POR on Back-to-Back \u26a0\ufe0f per ESPN schedule data. DEN on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
+        "trend": "Boston Celtics hold a 82.5% edge.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line steamed from -129 to -218 (89pt move) \u2014 heavy professional action on Denver Nuggets.",
+        "steam": "Line steamed from -630 to -610 (20pt move) \u2014 heavy professional action on Boston Celtics.",
         "injury_notes": "No key injuries."
       },
       "live": {
@@ -129,22 +128,22 @@
       },
       "news": [
         {
-          "title": "NBA\u300b\u4f5b\u62c9\u683c\u8d85\u8d8a\u8a79\u59c6\u65af\u7d00\u9304 35\u520611\u52a9\u653b\u7387\u7368\u884c\u4fe0\u9000\u516c\u9e7f - \u81ea\u7531\u9ad4\u80b2",
-          "source": "Google News",
-          "link": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Tb1VVOGZoN0VpU2xKQXh6MG5JcHZZUk5Ja1B1aVB0TDJRbTlaLWVFMnl6N1hmUlIwckd5bUtoZ0FIdEJ4Sk5OdjZ2bmFRQ1ZMemZMZUJCYXMtcERUNUhVVNIBZkFVX3lxTFB5X05XeUw1c0lrREZDTGtxUnlvMUVPczVkXy1pSVZvSkxsNTJpUHZTb0VfVTNab2FaVl9mWFB4VWVyZTNsNkEtcGdyM2tKVWdrUGhob0dUeDYzSTc4d25nMG9HTWxiQQ?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AXlot9xbknKXFQrPfQmgbeA6n3e7GVvuQeZ12uhUdsTLEaLiL-qdgAJfVxju0o7rD_rNqqShuU70VxpkbcWT-jW8Q9w6bkbMBihV",
-          "published": "2026-12-15T04:54:00Z"
+          "title": "Kristaps Porzi\u0146\u0123is trade Warriors could make before deadline, per Bobby Marks",
+          "source": "Yahoo Entertainment",
+          "link": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_c70dd51d-493e-4cb6-8219-172b837944bf",
+          "published": "2026-12-15T09:37:26Z"
         },
         {
-          "title": "Booker scores 33 points as Suns snap 3-game losing streak by beating the Hawks 124-106",
-          "source": "Yahoo Entertainment",
-          "link": "https://sports.yahoo.com/nba/articles/booker-scores-33-points-suns-044438884.html",
-          "published": "2026-12-15T04:44:38Z"
+          "title": "Nuggets Key NBA Championship Contributor Gets Trade Interest From Lowly Team",
+          "source": "Heavy.com",
+          "link": "https://heavy.com/sports/nba/denver-nuggets/key-championship-contributor-gets-interest/",
+          "published": "2026-12-15T09:33:16Z"
         },
         {
-          "title": "LaMelo Ball scores 29 in return from ankle sprain as Timberwolves edge Jazz 119-115",
-          "source": "Yahoo Entertainment",
-          "link": "https://sports.yahoo.com/nba/articles/lamelo-ball-scores-29-return-043824762.html",
-          "published": "2026-12-15T04:38:24Z"
+          "title": "\u505a\u6a21\u578b\u592a\u70e7\u94b1\uff0c\u505a\u4ea7\u54c1\u6ca1\u58c1\u5792\uff1f\u66f9\u8d8a\u8bf4\u4e24\u5934\u90fd\u505a",
+          "source": "36kr.com",
+          "link": "https://36kr.com/p/4113180167669253?f=rss",
+          "published": "2026-12-15T09:30:33Z"
         }
       ]
     },
@@ -168,33 +167,33 @@
       "win_probability": 58.2,
       "confidence": "MEDIUM",
       "confidence_stars": "\u2605\u2605\u2606",
-      "commence_time": "2026-12-17T00:00:00Z",
+      "commence_time": "2026-12-17T00:10:00Z",
       "line_movement": {
         "home": {
           "direction": "none",
           "points_moved": 0,
           "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "label": "No movement",
+          "old_ml": "-154",
+          "new_ml": "-154"
         },
         "away": {
           "direction": "none",
           "points_moved": 0,
           "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "label": "No movement",
+          "old_ml": "+130",
+          "new_ml": "+130"
         },
         "pick": {
           "direction": "none",
           "points_moved": 0,
           "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "label": "No movement",
+          "old_ml": "-154",
+          "new_ml": "-154"
         },
-        "snapshot_time": "\u2014"
+        "snapshot_time": "December 16, 2026 at 04:56 AM UTC"
       },
       "fatigue": {
         "home": {
@@ -274,188 +273,43 @@
       },
       "news": [
         {
-          "title": "NBA\u300b\u4f5b\u62c9\u683c\u8d85\u8d8a\u8a79\u59c6\u65af\u7d00\u9304 35\u520611\u52a9\u653b\u7387\u7368\u884c\u4fe0\u9000\u516c\u9e7f - \u81ea\u7531\u9ad4\u80b2",
-          "source": "Google News",
-          "link": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Tb1VVOGZoN0VpU2xKQXh6MG5JcHZZUk5Ja1B1aVB0TDJRbTlaLWVFMnl6N1hmUlIwckd5bUtoZ0FIdEJ4Sk5OdjZ2bmFRQ1ZMemZMZUJCYXMtcERUNUhVVNIBZkFVX3lxTFB5X05XeUw1c0lrREZDTGtxUnlvMUVPczVkXy1pSVZvSkxsNTJpUHZTb0VfVTNab2FaVl9mWFB4VWVyZTNsNkEtcGdyM2tKVWdrUGhob0dUeDYzSTc4d25nMG9HTWxiQQ?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AXlot9xbknKXFQrPfQmgbeA6n3e7GVvuQeZ12uhUdsTLEaLiL-qdgAJfVxju0o7rD_rNqqShuU70VxpkbcWT-jW8Q9w6bkbMBihV",
-          "published": "2026-12-15T04:54:00Z"
+          "title": "Kristaps Porzi\u0146\u0123is trade Warriors could make before deadline, per Bobby Marks",
+          "source": "Yahoo Entertainment",
+          "link": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_c70dd51d-493e-4cb6-8219-172b837944bf",
+          "published": "2026-12-15T09:37:26Z"
         },
         {
-          "title": "Booker scores 33 points as Suns snap 3-game losing streak by beating the Hawks 124-106",
-          "source": "Yahoo Entertainment",
-          "link": "https://sports.yahoo.com/nba/articles/booker-scores-33-points-suns-044438884.html",
-          "published": "2026-12-15T04:44:38Z"
+          "title": "Nuggets Key NBA Championship Contributor Gets Trade Interest From Lowly Team",
+          "source": "Heavy.com",
+          "link": "https://heavy.com/sports/nba/denver-nuggets/key-championship-contributor-gets-interest/",
+          "published": "2026-12-15T09:33:16Z"
         },
         {
-          "title": "LaMelo Ball scores 29 in return from ankle sprain as Timberwolves edge Jazz 119-115",
-          "source": "Yahoo Entertainment",
-          "link": "https://sports.yahoo.com/nba/articles/lamelo-ball-scores-29-return-043824762.html",
-          "published": "2026-12-15T04:38:24Z"
+          "title": "\u505a\u6a21\u578b\u592a\u70e7\u94b1\uff0c\u505a\u4ea7\u54c1\u6ca1\u58c1\u5792\uff1f\u66f9\u8d8a\u8bf4\u4e24\u5934\u90fd\u505a",
+          "source": "36kr.com",
+          "link": "https://36kr.com/p/4113180167669253?f=rss",
+          "published": "2026-12-15T09:30:33Z"
         }
       ]
     },
     {
-      "game": "Washington Wizards @ Boston Celtics",
-      "home_team": "Boston Celtics",
-      "away_team": "Washington Wizards",
-      "home_abbr": "BOS",
-      "away_abbr": "WAS",
-      "home_ml": "-630",
-      "away_ml": "+464",
-      "home_ml_raw": -630,
-      "away_ml_raw": 464,
-      "home_prob": 83.0,
-      "away_prob": 17.0,
-      "spread": "BOS -11.5",
-      "favorite": "Boston Celtics",
-      "pick": "Boston Celtics",
-      "pick_abbr": "BOS",
-      "moneyline": "-630",
-      "win_probability": 83.0,
-      "confidence": "HIGH",
-      "confidence_stars": "\u2605\u2605\u2605",
-      "commence_time": "2026-12-17T00:10:00Z",
-      "line_movement": {
-        "home": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
-        },
-        "away": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
-        },
-        "pick": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
-        },
-        "snapshot_time": "\u2014"
-      },
-      "fatigue": {
-        "home": {
-          "status": "SOME_REST",
-          "label": "1 day rest",
-          "battery": 68,
-          "last_game": "Dec 14",
-          "days_rest": 2,
-          "games_last_4d": 2,
-          "travel_miles": 190,
-          "travel_desc": "190 mi road trip",
-          "source": "ESPN Scoreboard API"
-        },
-        "away": {
-          "status": "SOME_REST",
-          "label": "1 day rest",
-          "battery": 68,
-          "last_game": "Dec 14",
-          "days_rest": 2,
-          "games_last_4d": 2,
-          "travel_miles": 394,
-          "travel_desc": "394 mi road trip",
-          "source": "ESPN Scoreboard API"
-        }
-      },
-      "edge_factors": [
-        "\ud83d\udcca 66.0pt probability edge"
-      ],
-      "injury_notes": "No key injuries.",
-      "sharp": {
-        "away_t": null,
-        "home_t": null,
-        "source": null,
-        "sharp_signal": null,
-        "sharp_label": "Pending \u2014 check closer to tip-off",
-        "rlm": false
-      },
-      "form": {
-        "home": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        },
-        "away": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        }
-      },
-      "h2h": {
-        "total_meetings": 0,
-        "home_wins": 0,
-        "away_wins": 0,
-        "meetings": [],
-        "source": "\u2014"
-      },
-      "briefing": {
-        "trend": "Boston Celtics hold a 83.0% edge.",
-        "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
-        "injury_notes": "No key injuries."
-      },
-      "live": {
-        "status": "pre",
-        "status_detail": "Upcoming",
-        "period": 0,
-        "clock": "",
-        "home_score": 0,
-        "away_score": 0,
-        "spread_alert": null
-      },
-      "news": [
-        {
-          "title": "NBA\u300b\u4f5b\u62c9\u683c\u8d85\u8d8a\u8a79\u59c6\u65af\u7d00\u9304 35\u520611\u52a9\u653b\u7387\u7368\u884c\u4fe0\u9000\u516c\u9e7f - \u81ea\u7531\u9ad4\u80b2",
-          "source": "Google News",
-          "link": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Tb1VVOGZoN0VpU2xKQXh6MG5JcHZZUk5Ja1B1aVB0TDJRbTlaLWVFMnl6N1hmUlIwckd5bUtoZ0FIdEJ4Sk5OdjZ2bmFRQ1ZMemZMZUJCYXMtcERUNUhVVNIBZkFVX3lxTFB5X05XeUw1c0lrREZDTGtxUnlvMUVPczVkXy1pSVZvSkxsNTJpUHZTb0VfVTNab2FaVl9mWFB4VWVyZTNsNkEtcGdyM2tKVWdrUGhob0dUeDYzSTc4d25nMG9HTWxiQQ?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AXlot9xbknKXFQrPfQmgbeA6n3e7GVvuQeZ12uhUdsTLEaLiL-qdgAJfVxju0o7rD_rNqqShuU70VxpkbcWT-jW8Q9w6bkbMBihV",
-          "published": "2026-12-15T04:54:00Z"
-        },
-        {
-          "title": "Booker scores 33 points as Suns snap 3-game losing streak by beating the Hawks 124-106",
-          "source": "Yahoo Entertainment",
-          "link": "https://sports.yahoo.com/nba/articles/booker-scores-33-points-suns-044438884.html",
-          "published": "2026-12-15T04:44:38Z"
-        },
-        {
-          "title": "LaMelo Ball scores 29 in return from ankle sprain as Timberwolves edge Jazz 119-115",
-          "source": "Yahoo Entertainment",
-          "link": "https://sports.yahoo.com/nba/articles/lamelo-ball-scores-29-return-043824762.html",
-          "published": "2026-12-15T04:38:24Z"
-        }
-      ]
-    },
-    {
-      "game": "Phoenix Suns @ Detroit Pistons",
-      "home_team": "Detroit Pistons",
-      "away_team": "Phoenix Suns",
-      "home_abbr": "DET",
-      "away_abbr": "PHX",
-      "home_ml": "-203",
-      "away_ml": "+170",
-      "home_ml_raw": -203,
-      "away_ml_raw": 170,
-      "home_prob": 64.4,
-      "away_prob": 35.6,
-      "spread": "DET -5.5",
-      "favorite": "Detroit Pistons",
-      "pick": "Detroit Pistons",
-      "pick_abbr": "DET",
-      "moneyline": "-203",
-      "win_probability": 64.4,
+      "game": "Cleveland Cavaliers @ Orlando Magic",
+      "home_team": "Orlando Magic",
+      "away_team": "Cleveland Cavaliers",
+      "home_abbr": "ORL",
+      "away_abbr": "CLE",
+      "home_ml": "-161",
+      "away_ml": "+135",
+      "home_ml_raw": -161,
+      "away_ml_raw": 135,
+      "home_prob": 59.2,
+      "away_prob": 40.8,
+      "spread": "ORL -3.5",
+      "favorite": "Orlando Magic",
+      "pick": "Orlando Magic",
+      "pick_abbr": "ORL",
+      "moneyline": "-161",
+      "win_probability": 59.2,
       "confidence": "MEDIUM",
       "confidence_stars": "\u2605\u2605\u2606",
       "commence_time": "2026-12-17T00:10:00Z",
@@ -494,16 +348,16 @@
           "last_game": "Dec 14",
           "days_rest": 2,
           "games_last_4d": 2,
-          "travel_miles": 240,
-          "travel_desc": "240 mi road trip",
+          "travel_miles": 861,
+          "travel_desc": "861 mi road trip",
           "source": "ESPN Scoreboard API"
         },
         "away": {
-          "status": "SOME_REST",
-          "label": "1 day rest",
-          "battery": 68,
-          "last_game": "Dec 14",
-          "days_rest": 2,
+          "status": "B2B",
+          "label": "Back-to-Back \u26a0\ufe0f",
+          "battery": 20,
+          "last_game": "Dec 15",
+          "days_rest": 1,
           "games_last_4d": 2,
           "travel_miles": 0,
           "travel_desc": "",
@@ -511,7 +365,7 @@
         }
       },
       "edge_factors": [
-        "\ud83d\udcca 28.8pt probability edge"
+        "\ud83d\udca4 CLE fatigued (B2B) \u2014 source: ESPN"
       ],
       "injury_notes": "No key injuries.",
       "sharp": {
@@ -548,7 +402,7 @@
         "source": "\u2014"
       },
       "briefing": {
-        "trend": "Detroit Pistons hold a 64.4% edge.",
+        "trend": "CLE on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
         "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
         "injury_notes": "No key injuries."
@@ -564,22 +418,167 @@
       },
       "news": [
         {
-          "title": "NBA\u300b\u4f5b\u62c9\u683c\u8d85\u8d8a\u8a79\u59c6\u65af\u7d00\u9304 35\u520611\u52a9\u653b\u7387\u7368\u884c\u4fe0\u9000\u516c\u9e7f - \u81ea\u7531\u9ad4\u80b2",
-          "source": "Google News",
-          "link": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Tb1VVOGZoN0VpU2xKQXh6MG5JcHZZUk5Ja1B1aVB0TDJRbTlaLWVFMnl6N1hmUlIwckd5bUtoZ0FIdEJ4Sk5OdjZ2bmFRQ1ZMemZMZUJCYXMtcERUNUhVVNIBZkFVX3lxTFB5X05XeUw1c0lrREZDTGtxUnlvMUVPczVkXy1pSVZvSkxsNTJpUHZTb0VfVTNab2FaVl9mWFB4VWVyZTNsNkEtcGdyM2tKVWdrUGhob0dUeDYzSTc4d25nMG9HTWxiQQ?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AXlot9xbknKXFQrPfQmgbeA6n3e7GVvuQeZ12uhUdsTLEaLiL-qdgAJfVxju0o7rD_rNqqShuU70VxpkbcWT-jW8Q9w6bkbMBihV",
-          "published": "2026-12-15T04:54:00Z"
+          "title": "Kristaps Porzi\u0146\u0123is trade Warriors could make before deadline, per Bobby Marks",
+          "source": "Yahoo Entertainment",
+          "link": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_c70dd51d-493e-4cb6-8219-172b837944bf",
+          "published": "2026-12-15T09:37:26Z"
         },
         {
-          "title": "Booker scores 33 points as Suns snap 3-game losing streak by beating the Hawks 124-106",
-          "source": "Yahoo Entertainment",
-          "link": "https://sports.yahoo.com/nba/articles/booker-scores-33-points-suns-044438884.html",
-          "published": "2026-12-15T04:44:38Z"
+          "title": "Nuggets Key NBA Championship Contributor Gets Trade Interest From Lowly Team",
+          "source": "Heavy.com",
+          "link": "https://heavy.com/sports/nba/denver-nuggets/key-championship-contributor-gets-interest/",
+          "published": "2026-12-15T09:33:16Z"
         },
         {
-          "title": "LaMelo Ball scores 29 in return from ankle sprain as Timberwolves edge Jazz 119-115",
+          "title": "\u505a\u6a21\u578b\u592a\u70e7\u94b1\uff0c\u505a\u4ea7\u54c1\u6ca1\u58c1\u5792\uff1f\u66f9\u8d8a\u8bf4\u4e24\u5934\u90fd\u505a",
+          "source": "36kr.com",
+          "link": "https://36kr.com/p/4113180167669253?f=rss",
+          "published": "2026-12-15T09:30:33Z"
+        }
+      ]
+    },
+    {
+      "game": "Phoenix Suns @ Detroit Pistons",
+      "home_team": "Detroit Pistons",
+      "away_team": "Phoenix Suns",
+      "home_abbr": "DET",
+      "away_abbr": "PHX",
+      "home_ml": "-202",
+      "away_ml": "+168",
+      "home_ml_raw": -202,
+      "away_ml_raw": 168,
+      "home_prob": 64.2,
+      "away_prob": 35.8,
+      "spread": "DET -4.5",
+      "favorite": "Detroit Pistons",
+      "pick": "Detroit Pistons",
+      "pick_abbr": "DET",
+      "moneyline": "-202",
+      "win_probability": 64.2,
+      "confidence": "MEDIUM",
+      "confidence_stars": "\u2605\u2605\u2606",
+      "commence_time": "2026-12-17T00:10:00Z",
+      "line_movement": {
+        "home": {
+          "direction": "longer",
+          "points_moved": 1,
+          "steam": false,
+          "label": "\ud83d\udd34 -202 \u2190 -203",
+          "old_ml": "-203",
+          "new_ml": "-202"
+        },
+        "away": {
+          "direction": "shorter",
+          "points_moved": 2,
+          "steam": false,
+          "label": "\ud83d\udfe2 +168 \u2190 +170",
+          "old_ml": "+170",
+          "new_ml": "+168"
+        },
+        "pick": {
+          "direction": "longer",
+          "points_moved": 1,
+          "steam": false,
+          "label": "\ud83d\udd34 -202 \u2190 -203",
+          "old_ml": "-203",
+          "new_ml": "-202"
+        },
+        "snapshot_time": "December 16, 2026 at 04:56 AM UTC"
+      },
+      "fatigue": {
+        "home": {
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
+          "last_game": "Dec 14",
+          "days_rest": 2,
+          "games_last_4d": 2,
+          "travel_miles": 240,
+          "travel_desc": "240 mi road trip",
+          "source": "ESPN Scoreboard API"
+        },
+        "away": {
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
+          "last_game": "Dec 14",
+          "days_rest": 2,
+          "games_last_4d": 2,
+          "travel_miles": 0,
+          "travel_desc": "",
+          "source": "ESPN Scoreboard API"
+        }
+      },
+      "edge_factors": [
+        "\ud83d\udcca 28.4pt probability edge"
+      ],
+      "injury_notes": "No key injuries.",
+      "sharp": {
+        "away_t": null,
+        "home_t": null,
+        "source": null,
+        "sharp_signal": null,
+        "sharp_label": "Pending \u2014 check closer to tip-off",
+        "rlm": false
+      },
+      "form": {
+        "home": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        },
+        "away": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        }
+      },
+      "h2h": {
+        "total_meetings": 0,
+        "home_wins": 0,
+        "away_wins": 0,
+        "meetings": [],
+        "source": "\u2014"
+      },
+      "briefing": {
+        "trend": "Detroit Pistons hold a 64.2% edge.",
+        "matchup": "Both rosters appear healthy \u2014 clean line.",
+        "steam": "Line moved -203\u2192-202 (1pts). Pending \u2014 check closer to tip-off",
+        "injury_notes": "No key injuries."
+      },
+      "live": {
+        "status": "pre",
+        "status_detail": "Upcoming",
+        "period": 0,
+        "clock": "",
+        "home_score": 0,
+        "away_score": 0,
+        "spread_alert": null
+      },
+      "news": [
+        {
+          "title": "Kristaps Porzi\u0146\u0123is trade Warriors could make before deadline, per Bobby Marks",
           "source": "Yahoo Entertainment",
-          "link": "https://sports.yahoo.com/nba/articles/lamelo-ball-scores-29-return-043824762.html",
-          "published": "2026-12-15T04:38:24Z"
+          "link": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_c70dd51d-493e-4cb6-8219-172b837944bf",
+          "published": "2026-12-15T09:37:26Z"
+        },
+        {
+          "title": "Nuggets Key NBA Championship Contributor Gets Trade Interest From Lowly Team",
+          "source": "Heavy.com",
+          "link": "https://heavy.com/sports/nba/denver-nuggets/key-championship-contributor-gets-interest/",
+          "published": "2026-12-15T09:33:16Z"
+        },
+        {
+          "title": "\u505a\u6a21\u578b\u592a\u70e7\u94b1\uff0c\u505a\u4ea7\u54c1\u6ca1\u58c1\u5792\uff1f\u66f9\u8d8a\u8bf4\u4e24\u5934\u90fd\u505a",
+          "source": "36kr.com",
+          "link": "https://36kr.com/p/4113180167669253?f=rss",
+          "published": "2026-12-15T09:30:33Z"
         }
       ]
     },
@@ -609,27 +608,27 @@
           "direction": "none",
           "points_moved": 0,
           "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "label": "No movement",
+          "old_ml": "-121",
+          "new_ml": "-121"
         },
         "away": {
           "direction": "none",
           "points_moved": 0,
           "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "label": "No movement",
+          "old_ml": "+102",
+          "new_ml": "+102"
         },
         "pick": {
           "direction": "none",
           "points_moved": 0,
           "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "label": "No movement",
+          "old_ml": "-121",
+          "new_ml": "-121"
         },
-        "snapshot_time": "\u2014"
+        "snapshot_time": "December 16, 2026 at 04:56 AM UTC"
       },
       "fatigue": {
         "home": {
@@ -709,22 +708,22 @@
       },
       "news": [
         {
-          "title": "NBA\u300b\u4f5b\u62c9\u683c\u8d85\u8d8a\u8a79\u59c6\u65af\u7d00\u9304 35\u520611\u52a9\u653b\u7387\u7368\u884c\u4fe0\u9000\u516c\u9e7f - \u81ea\u7531\u9ad4\u80b2",
-          "source": "Google News",
-          "link": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Tb1VVOGZoN0VpU2xKQXh6MG5JcHZZUk5Ja1B1aVB0TDJRbTlaLWVFMnl6N1hmUlIwckd5bUtoZ0FIdEJ4Sk5OdjZ2bmFRQ1ZMemZMZUJCYXMtcERUNUhVVNIBZkFVX3lxTFB5X05XeUw1c0lrREZDTGtxUnlvMUVPczVkXy1pSVZvSkxsNTJpUHZTb0VfVTNab2FaVl9mWFB4VWVyZTNsNkEtcGdyM2tKVWdrUGhob0dUeDYzSTc4d25nMG9HTWxiQQ?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AXlot9xbknKXFQrPfQmgbeA6n3e7GVvuQeZ12uhUdsTLEaLiL-qdgAJfVxju0o7rD_rNqqShuU70VxpkbcWT-jW8Q9w6bkbMBihV",
-          "published": "2026-12-15T04:54:00Z"
+          "title": "Kristaps Porzi\u0146\u0123is trade Warriors could make before deadline, per Bobby Marks",
+          "source": "Yahoo Entertainment",
+          "link": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_c70dd51d-493e-4cb6-8219-172b837944bf",
+          "published": "2026-12-15T09:37:26Z"
         },
         {
-          "title": "Booker scores 33 points as Suns snap 3-game losing streak by beating the Hawks 124-106",
-          "source": "Yahoo Entertainment",
-          "link": "https://sports.yahoo.com/nba/articles/booker-scores-33-points-suns-044438884.html",
-          "published": "2026-12-15T04:44:38Z"
+          "title": "Nuggets Key NBA Championship Contributor Gets Trade Interest From Lowly Team",
+          "source": "Heavy.com",
+          "link": "https://heavy.com/sports/nba/denver-nuggets/key-championship-contributor-gets-interest/",
+          "published": "2026-12-15T09:33:16Z"
         },
         {
-          "title": "LaMelo Ball scores 29 in return from ankle sprain as Timberwolves edge Jazz 119-115",
-          "source": "Yahoo Entertainment",
-          "link": "https://sports.yahoo.com/nba/articles/lamelo-ball-scores-29-return-043824762.html",
-          "published": "2026-12-15T04:38:24Z"
+          "title": "\u505a\u6a21\u578b\u592a\u70e7\u94b1\uff0c\u505a\u4ea7\u54c1\u6ca1\u58c1\u5792\uff1f\u66f9\u8d8a\u8bf4\u4e24\u5934\u90fd\u505a",
+          "source": "36kr.com",
+          "link": "https://36kr.com/p/4113180167669253?f=rss",
+          "published": "2026-12-15T09:30:33Z"
         }
       ]
     },
@@ -734,47 +733,47 @@
       "away_team": "Dallas Mavericks",
       "home_abbr": "BKN",
       "away_abbr": "DAL",
-      "home_ml": "+136",
-      "away_ml": "-161",
-      "home_ml_raw": 136,
-      "away_ml_raw": -161,
-      "home_prob": 40.7,
-      "away_prob": 59.3,
+      "home_ml": "+135",
+      "away_ml": "-160",
+      "home_ml_raw": 135,
+      "away_ml_raw": -160,
+      "home_prob": 40.9,
+      "away_prob": 59.1,
       "spread": "BKN +3.5",
       "favorite": "Dallas Mavericks",
       "pick": "Dallas Mavericks",
       "pick_abbr": "DAL",
-      "moneyline": "-161",
-      "win_probability": 59.3,
+      "moneyline": "-160",
+      "win_probability": 59.1,
       "confidence": "MEDIUM",
       "confidence_stars": "\u2605\u2605\u2606",
       "commence_time": "2026-12-17T00:40:00Z",
       "line_movement": {
         "home": {
-          "direction": "none",
-          "points_moved": 0,
+          "direction": "shorter",
+          "points_moved": 1,
           "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "label": "\ud83d\udfe2 +135 \u2190 +136",
+          "old_ml": "+136",
+          "new_ml": "+135"
         },
         "away": {
-          "direction": "none",
-          "points_moved": 0,
+          "direction": "longer",
+          "points_moved": 1,
           "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "label": "\ud83d\udd34 -160 \u2190 -161",
+          "old_ml": "-161",
+          "new_ml": "-160"
         },
         "pick": {
-          "direction": "none",
-          "points_moved": 0,
+          "direction": "longer",
+          "points_moved": 1,
           "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "label": "\ud83d\udd34 -160 \u2190 -161",
+          "old_ml": "-161",
+          "new_ml": "-160"
         },
-        "snapshot_time": "\u2014"
+        "snapshot_time": "December 16, 2026 at 04:56 AM UTC"
       },
       "fatigue": {
         "home": {
@@ -801,7 +800,7 @@
         }
       },
       "edge_factors": [
-        "\ud83d\udcca 18.6pt probability edge"
+        "\ud83d\udcca 18.2pt probability edge"
       ],
       "injury_notes": "No key injuries.",
       "sharp": {
@@ -838,9 +837,9 @@
         "source": "\u2014"
       },
       "briefing": {
-        "trend": "Dallas Mavericks hold a 59.3% edge.",
+        "trend": "Dallas Mavericks hold a 59.1% edge.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
+        "steam": "Line moved -161\u2192-160 (1pts). Pending \u2014 check closer to tip-off",
         "injury_notes": "No key injuries."
       },
       "live": {
@@ -854,46 +853,46 @@
       },
       "news": [
         {
-          "title": "NBA\u300b\u4f5b\u62c9\u683c\u8d85\u8d8a\u8a79\u59c6\u65af\u7d00\u9304 35\u520611\u52a9\u653b\u7387\u7368\u884c\u4fe0\u9000\u516c\u9e7f - \u81ea\u7531\u9ad4\u80b2",
-          "source": "Google News",
-          "link": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Tb1VVOGZoN0VpU2xKQXh6MG5JcHZZUk5Ja1B1aVB0TDJRbTlaLWVFMnl6N1hmUlIwckd5bUtoZ0FIdEJ4Sk5OdjZ2bmFRQ1ZMemZMZUJCYXMtcERUNUhVVNIBZkFVX3lxTFB5X05XeUw1c0lrREZDTGtxUnlvMUVPczVkXy1pSVZvSkxsNTJpUHZTb0VfVTNab2FaVl9mWFB4VWVyZTNsNkEtcGdyM2tKVWdrUGhob0dUeDYzSTc4d25nMG9HTWxiQQ?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AXlot9xbknKXFQrPfQmgbeA6n3e7GVvuQeZ12uhUdsTLEaLiL-qdgAJfVxju0o7rD_rNqqShuU70VxpkbcWT-jW8Q9w6bkbMBihV",
-          "published": "2026-12-15T04:54:00Z"
+          "title": "Kristaps Porzi\u0146\u0123is trade Warriors could make before deadline, per Bobby Marks",
+          "source": "Yahoo Entertainment",
+          "link": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_c70dd51d-493e-4cb6-8219-172b837944bf",
+          "published": "2026-12-15T09:37:26Z"
         },
         {
-          "title": "Booker scores 33 points as Suns snap 3-game losing streak by beating the Hawks 124-106",
-          "source": "Yahoo Entertainment",
-          "link": "https://sports.yahoo.com/nba/articles/booker-scores-33-points-suns-044438884.html",
-          "published": "2026-12-15T04:44:38Z"
+          "title": "Nuggets Key NBA Championship Contributor Gets Trade Interest From Lowly Team",
+          "source": "Heavy.com",
+          "link": "https://heavy.com/sports/nba/denver-nuggets/key-championship-contributor-gets-interest/",
+          "published": "2026-12-15T09:33:16Z"
         },
         {
-          "title": "LaMelo Ball scores 29 in return from ankle sprain as Timberwolves edge Jazz 119-115",
-          "source": "Yahoo Entertainment",
-          "link": "https://sports.yahoo.com/nba/articles/lamelo-ball-scores-29-return-043824762.html",
-          "published": "2026-12-15T04:38:24Z"
+          "title": "\u505a\u6a21\u578b\u592a\u70e7\u94b1\uff0c\u505a\u4ea7\u54c1\u6ca1\u58c1\u5792\uff1f\u66f9\u8d8a\u8bf4\u4e24\u5934\u90fd\u505a",
+          "source": "36kr.com",
+          "link": "https://36kr.com/p/4113180167669253?f=rss",
+          "published": "2026-12-15T09:30:33Z"
         }
       ]
     },
     {
-      "game": "Utah Jazz @ Chicago Bulls",
-      "home_team": "Chicago Bulls",
-      "away_team": "Utah Jazz",
-      "home_abbr": "CHI",
-      "away_abbr": "UTA",
-      "home_ml": "-125",
-      "away_ml": "+105",
-      "home_ml_raw": -125,
-      "away_ml_raw": 105,
-      "home_prob": 53.2,
-      "away_prob": 46.8,
-      "spread": "CHI -1.5",
-      "favorite": "Chicago Bulls",
-      "pick": "Chicago Bulls",
-      "pick_abbr": "CHI",
-      "moneyline": "-125",
-      "win_probability": 53.2,
+      "game": "San Antonio Spurs @ Toronto Raptors",
+      "home_team": "Toronto Raptors",
+      "away_team": "San Antonio Spurs",
+      "home_abbr": "TOR",
+      "away_abbr": "SAS",
+      "home_ml": "+100",
+      "away_ml": "-119",
+      "home_ml_raw": 100,
+      "away_ml_raw": -119,
+      "home_prob": 47.9,
+      "away_prob": 52.1,
+      "spread": "TOR +1.5",
+      "favorite": "San Antonio Spurs",
+      "pick": "San Antonio Spurs",
+      "pick_abbr": "SAS",
+      "moneyline": "-119",
+      "win_probability": 52.1,
       "confidence": "LOW",
       "confidence_stars": "\u2605\u2606\u2606",
-      "commence_time": "2026-12-17T01:10:00Z",
+      "commence_time": "2026-12-17T00:40:00Z",
       "line_movement": {
         "home": {
           "direction": "none",
@@ -920,6 +919,151 @@
           "new_ml": "\u2014"
         },
         "snapshot_time": "\u2014"
+      },
+      "fatigue": {
+        "home": {
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
+          "last_game": "Dec 14",
+          "days_rest": 2,
+          "games_last_4d": 2,
+          "travel_miles": 587,
+          "travel_desc": "587 mi road trip",
+          "source": "ESPN Scoreboard API"
+        },
+        "away": {
+          "status": "B2B",
+          "label": "Back-to-Back \u26a0\ufe0f",
+          "battery": 20,
+          "last_game": "Dec 15",
+          "days_rest": 1,
+          "games_last_4d": 2,
+          "travel_miles": 1254,
+          "travel_desc": "1,254 mi road trip",
+          "source": "ESPN Scoreboard API"
+        }
+      },
+      "edge_factors": [
+        "\ud83d\udcca 4.2pt probability edge"
+      ],
+      "injury_notes": "No key injuries.",
+      "sharp": {
+        "away_t": null,
+        "home_t": null,
+        "source": null,
+        "sharp_signal": null,
+        "sharp_label": "Pending \u2014 check closer to tip-off",
+        "rlm": false
+      },
+      "form": {
+        "home": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        },
+        "away": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        }
+      },
+      "h2h": {
+        "total_meetings": 0,
+        "home_wins": 0,
+        "away_wins": 0,
+        "meetings": [],
+        "source": "\u2014"
+      },
+      "briefing": {
+        "trend": "SAS on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
+        "matchup": "Both rosters appear healthy \u2014 clean line.",
+        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
+        "injury_notes": "No key injuries."
+      },
+      "live": {
+        "status": "pre",
+        "status_detail": "Upcoming",
+        "period": 0,
+        "clock": "",
+        "home_score": 0,
+        "away_score": 0,
+        "spread_alert": null
+      },
+      "news": [
+        {
+          "title": "Kristaps Porzi\u0146\u0123is trade Warriors could make before deadline, per Bobby Marks",
+          "source": "Yahoo Entertainment",
+          "link": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_c70dd51d-493e-4cb6-8219-172b837944bf",
+          "published": "2026-12-15T09:37:26Z"
+        },
+        {
+          "title": "Nuggets Key NBA Championship Contributor Gets Trade Interest From Lowly Team",
+          "source": "Heavy.com",
+          "link": "https://heavy.com/sports/nba/denver-nuggets/key-championship-contributor-gets-interest/",
+          "published": "2026-12-15T09:33:16Z"
+        },
+        {
+          "title": "\u505a\u6a21\u578b\u592a\u70e7\u94b1\uff0c\u505a\u4ea7\u54c1\u6ca1\u58c1\u5792\uff1f\u66f9\u8d8a\u8bf4\u4e24\u5934\u90fd\u505a",
+          "source": "36kr.com",
+          "link": "https://36kr.com/p/4113180167669253?f=rss",
+          "published": "2026-12-15T09:30:33Z"
+        }
+      ]
+    },
+    {
+      "game": "Utah Jazz @ Chicago Bulls",
+      "home_team": "Chicago Bulls",
+      "away_team": "Utah Jazz",
+      "home_abbr": "CHI",
+      "away_abbr": "UTA",
+      "home_ml": "-124",
+      "away_ml": "+105",
+      "home_ml_raw": -124,
+      "away_ml_raw": 105,
+      "home_prob": 53.2,
+      "away_prob": 46.8,
+      "spread": "CHI -1.5",
+      "favorite": "Chicago Bulls",
+      "pick": "Chicago Bulls",
+      "pick_abbr": "CHI",
+      "moneyline": "-124",
+      "win_probability": 53.2,
+      "confidence": "LOW",
+      "confidence_stars": "\u2605\u2606\u2606",
+      "commence_time": "2026-12-17T01:10:00Z",
+      "line_movement": {
+        "home": {
+          "direction": "longer",
+          "points_moved": 1,
+          "steam": false,
+          "label": "\ud83d\udd34 -124 \u2190 -125",
+          "old_ml": "-125",
+          "new_ml": "-124"
+        },
+        "away": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "No movement",
+          "old_ml": "+105",
+          "new_ml": "+105"
+        },
+        "pick": {
+          "direction": "longer",
+          "points_moved": 1,
+          "steam": false,
+          "label": "\ud83d\udd34 -124 \u2190 -125",
+          "old_ml": "-125",
+          "new_ml": "-124"
+        },
+        "snapshot_time": "December 16, 2026 at 04:56 AM UTC"
       },
       "fatigue": {
         "home": {
@@ -985,7 +1129,7 @@
       "briefing": {
         "trend": "Chicago Bulls hold a 53.2% edge.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
+        "steam": "Line moved -125\u2192-124 (1pts). Pending \u2014 check closer to tip-off",
         "injury_notes": "No key injuries."
       },
       "live": {
@@ -999,22 +1143,22 @@
       },
       "news": [
         {
-          "title": "NBA\u300b\u4f5b\u62c9\u683c\u8d85\u8d8a\u8a79\u59c6\u65af\u7d00\u9304 35\u520611\u52a9\u653b\u7387\u7368\u884c\u4fe0\u9000\u516c\u9e7f - \u81ea\u7531\u9ad4\u80b2",
-          "source": "Google News",
-          "link": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Tb1VVOGZoN0VpU2xKQXh6MG5JcHZZUk5Ja1B1aVB0TDJRbTlaLWVFMnl6N1hmUlIwckd5bUtoZ0FIdEJ4Sk5OdjZ2bmFRQ1ZMemZMZUJCYXMtcERUNUhVVNIBZkFVX3lxTFB5X05XeUw1c0lrREZDTGtxUnlvMUVPczVkXy1pSVZvSkxsNTJpUHZTb0VfVTNab2FaVl9mWFB4VWVyZTNsNkEtcGdyM2tKVWdrUGhob0dUeDYzSTc4d25nMG9HTWxiQQ?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AXlot9xbknKXFQrPfQmgbeA6n3e7GVvuQeZ12uhUdsTLEaLiL-qdgAJfVxju0o7rD_rNqqShuU70VxpkbcWT-jW8Q9w6bkbMBihV",
-          "published": "2026-12-15T04:54:00Z"
+          "title": "Kristaps Porzi\u0146\u0123is trade Warriors could make before deadline, per Bobby Marks",
+          "source": "Yahoo Entertainment",
+          "link": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_c70dd51d-493e-4cb6-8219-172b837944bf",
+          "published": "2026-12-15T09:37:26Z"
         },
         {
-          "title": "Booker scores 33 points as Suns snap 3-game losing streak by beating the Hawks 124-106",
-          "source": "Yahoo Entertainment",
-          "link": "https://sports.yahoo.com/nba/articles/booker-scores-33-points-suns-044438884.html",
-          "published": "2026-12-15T04:44:38Z"
+          "title": "Nuggets Key NBA Championship Contributor Gets Trade Interest From Lowly Team",
+          "source": "Heavy.com",
+          "link": "https://heavy.com/sports/nba/denver-nuggets/key-championship-contributor-gets-interest/",
+          "published": "2026-12-15T09:33:16Z"
         },
         {
-          "title": "LaMelo Ball scores 29 in return from ankle sprain as Timberwolves edge Jazz 119-115",
-          "source": "Yahoo Entertainment",
-          "link": "https://sports.yahoo.com/nba/articles/lamelo-ball-scores-29-return-043824762.html",
-          "published": "2026-12-15T04:38:24Z"
+          "title": "\u505a\u6a21\u578b\u592a\u70e7\u94b1\uff0c\u505a\u4ea7\u54c1\u6ca1\u58c1\u5792\uff1f\u66f9\u8d8a\u8bf4\u4e24\u5934\u90fd\u505a",
+          "source": "36kr.com",
+          "link": "https://36kr.com/p/4113180167669253?f=rss",
+          "published": "2026-12-15T09:30:33Z"
         }
       ]
     },
@@ -1024,47 +1168,47 @@
       "away_team": "Miami Heat",
       "home_abbr": "MEM",
       "away_abbr": "MIA",
-      "home_ml": "+117",
-      "away_ml": "-139",
-      "home_ml_raw": 117,
-      "away_ml_raw": -139,
-      "home_prob": 44.2,
-      "away_prob": 55.8,
-      "spread": "MEM +2.5",
+      "home_ml": "+109",
+      "away_ml": "-129",
+      "home_ml_raw": 109,
+      "away_ml_raw": -129,
+      "home_prob": 45.9,
+      "away_prob": 54.1,
+      "spread": "MEM +1.5",
       "favorite": "Miami Heat",
       "pick": "Miami Heat",
       "pick_abbr": "MIA",
-      "moneyline": "-139",
-      "win_probability": 55.8,
+      "moneyline": "-129",
+      "win_probability": 54.1,
       "confidence": "LOW",
       "confidence_stars": "\u2605\u2606\u2606",
       "commence_time": "2026-12-17T01:10:00Z",
       "line_movement": {
         "home": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "direction": "shorter",
+          "points_moved": 8,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM +109 \u2190 +117",
+          "old_ml": "+117",
+          "new_ml": "+109"
         },
         "away": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "direction": "longer",
+          "points_moved": 10,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM -129 \u2190 -139",
+          "old_ml": "-139",
+          "new_ml": "-129"
         },
         "pick": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "direction": "longer",
+          "points_moved": 10,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM -129 \u2190 -139",
+          "old_ml": "-139",
+          "new_ml": "-129"
         },
-        "snapshot_time": "\u2014"
+        "snapshot_time": "December 16, 2026 at 04:56 AM UTC"
       },
       "fatigue": {
         "home": {
@@ -1091,7 +1235,7 @@
         }
       },
       "edge_factors": [
-        "\ud83d\udcca 11.6pt probability edge"
+        "\ud83d\udd25 Sharp steam detected"
       ],
       "injury_notes": "No key injuries.",
       "sharp": {
@@ -1128,9 +1272,9 @@
         "source": "\u2014"
       },
       "briefing": {
-        "trend": "Miami Heat hold a 55.8% edge.",
+        "trend": "Miami Heat hold a 54.1% edge.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
+        "steam": "Line steamed from -139 to -129 (10pt move) \u2014 heavy professional action on Miami Heat.",
         "injury_notes": "No key injuries."
       },
       "live": {
@@ -1144,22 +1288,22 @@
       },
       "news": [
         {
-          "title": "NBA\u300b\u4f5b\u62c9\u683c\u8d85\u8d8a\u8a79\u59c6\u65af\u7d00\u9304 35\u520611\u52a9\u653b\u7387\u7368\u884c\u4fe0\u9000\u516c\u9e7f - \u81ea\u7531\u9ad4\u80b2",
-          "source": "Google News",
-          "link": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Tb1VVOGZoN0VpU2xKQXh6MG5JcHZZUk5Ja1B1aVB0TDJRbTlaLWVFMnl6N1hmUlIwckd5bUtoZ0FIdEJ4Sk5OdjZ2bmFRQ1ZMemZMZUJCYXMtcERUNUhVVNIBZkFVX3lxTFB5X05XeUw1c0lrREZDTGtxUnlvMUVPczVkXy1pSVZvSkxsNTJpUHZTb0VfVTNab2FaVl9mWFB4VWVyZTNsNkEtcGdyM2tKVWdrUGhob0dUeDYzSTc4d25nMG9HTWxiQQ?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AXlot9xbknKXFQrPfQmgbeA6n3e7GVvuQeZ12uhUdsTLEaLiL-qdgAJfVxju0o7rD_rNqqShuU70VxpkbcWT-jW8Q9w6bkbMBihV",
-          "published": "2026-12-15T04:54:00Z"
+          "title": "Kristaps Porzi\u0146\u0123is trade Warriors could make before deadline, per Bobby Marks",
+          "source": "Yahoo Entertainment",
+          "link": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_c70dd51d-493e-4cb6-8219-172b837944bf",
+          "published": "2026-12-15T09:37:26Z"
         },
         {
-          "title": "Booker scores 33 points as Suns snap 3-game losing streak by beating the Hawks 124-106",
-          "source": "Yahoo Entertainment",
-          "link": "https://sports.yahoo.com/nba/articles/booker-scores-33-points-suns-044438884.html",
-          "published": "2026-12-15T04:44:38Z"
+          "title": "Nuggets Key NBA Championship Contributor Gets Trade Interest From Lowly Team",
+          "source": "Heavy.com",
+          "link": "https://heavy.com/sports/nba/denver-nuggets/key-championship-contributor-gets-interest/",
+          "published": "2026-12-15T09:33:16Z"
         },
         {
-          "title": "LaMelo Ball scores 29 in return from ankle sprain as Timberwolves edge Jazz 119-115",
-          "source": "Yahoo Entertainment",
-          "link": "https://sports.yahoo.com/nba/articles/lamelo-ball-scores-29-return-043824762.html",
-          "published": "2026-12-15T04:38:24Z"
+          "title": "\u505a\u6a21\u578b\u592a\u70e7\u94b1\uff0c\u505a\u4ea7\u54c1\u6ca1\u58c1\u5792\uff1f\u66f9\u8d8a\u8bf4\u4e24\u5934\u90fd\u505a",
+          "source": "36kr.com",
+          "link": "https://36kr.com/p/4113180167669253?f=rss",
+          "published": "2026-12-15T09:30:33Z"
         }
       ]
     },
@@ -1189,27 +1333,27 @@
           "direction": "none",
           "points_moved": 0,
           "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "label": "No movement",
+          "old_ml": "+199",
+          "new_ml": "+199"
         },
         "away": {
           "direction": "none",
           "points_moved": 0,
           "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "label": "No movement",
+          "old_ml": "-242",
+          "new_ml": "-242"
         },
         "pick": {
           "direction": "none",
           "points_moved": 0,
           "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "label": "No movement",
+          "old_ml": "-242",
+          "new_ml": "-242"
         },
-        "snapshot_time": "\u2014"
+        "snapshot_time": "December 16, 2026 at 04:56 AM UTC"
       },
       "fatigue": {
         "home": {
@@ -1289,22 +1433,22 @@
       },
       "news": [
         {
-          "title": "NBA\u300b\u4f5b\u62c9\u683c\u8d85\u8d8a\u8a79\u59c6\u65af\u7d00\u9304 35\u520611\u52a9\u653b\u7387\u7368\u884c\u4fe0\u9000\u516c\u9e7f - \u81ea\u7531\u9ad4\u80b2",
-          "source": "Google News",
-          "link": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Tb1VVOGZoN0VpU2xKQXh6MG5JcHZZUk5Ja1B1aVB0TDJRbTlaLWVFMnl6N1hmUlIwckd5bUtoZ0FIdEJ4Sk5OdjZ2bmFRQ1ZMemZMZUJCYXMtcERUNUhVVNIBZkFVX3lxTFB5X05XeUw1c0lrREZDTGtxUnlvMUVPczVkXy1pSVZvSkxsNTJpUHZTb0VfVTNab2FaVl9mWFB4VWVyZTNsNkEtcGdyM2tKVWdrUGhob0dUeDYzSTc4d25nMG9HTWxiQQ?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AXlot9xbknKXFQrPfQmgbeA6n3e7GVvuQeZ12uhUdsTLEaLiL-qdgAJfVxju0o7rD_rNqqShuU70VxpkbcWT-jW8Q9w6bkbMBihV",
-          "published": "2026-12-15T04:54:00Z"
+          "title": "Kristaps Porzi\u0146\u0123is trade Warriors could make before deadline, per Bobby Marks",
+          "source": "Yahoo Entertainment",
+          "link": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_c70dd51d-493e-4cb6-8219-172b837944bf",
+          "published": "2026-12-15T09:37:26Z"
         },
         {
-          "title": "Booker scores 33 points as Suns snap 3-game losing streak by beating the Hawks 124-106",
-          "source": "Yahoo Entertainment",
-          "link": "https://sports.yahoo.com/nba/articles/booker-scores-33-points-suns-044438884.html",
-          "published": "2026-12-15T04:44:38Z"
+          "title": "Nuggets Key NBA Championship Contributor Gets Trade Interest From Lowly Team",
+          "source": "Heavy.com",
+          "link": "https://heavy.com/sports/nba/denver-nuggets/key-championship-contributor-gets-interest/",
+          "published": "2026-12-15T09:33:16Z"
         },
         {
-          "title": "LaMelo Ball scores 29 in return from ankle sprain as Timberwolves edge Jazz 119-115",
-          "source": "Yahoo Entertainment",
-          "link": "https://sports.yahoo.com/nba/articles/lamelo-ball-scores-29-return-043824762.html",
-          "published": "2026-12-15T04:38:24Z"
+          "title": "\u505a\u6a21\u578b\u592a\u70e7\u94b1\uff0c\u505a\u4ea7\u54c1\u6ca1\u58c1\u5792\uff1f\u66f9\u8d8a\u8bf4\u4e24\u5934\u90fd\u505a",
+          "source": "36kr.com",
+          "link": "https://36kr.com/p/4113180167669253?f=rss",
+          "published": "2026-12-15T09:30:33Z"
         }
       ]
     },
@@ -1314,47 +1458,47 @@
       "away_team": "Sacramento Kings",
       "home_abbr": "OKC",
       "away_abbr": "SAC",
-      "home_ml": "-840",
-      "away_ml": "+578",
-      "home_ml_raw": -840,
-      "away_ml_raw": 578,
-      "home_prob": 85.8,
-      "away_prob": 14.2,
+      "home_ml": "-740",
+      "away_ml": "+527",
+      "home_ml_raw": -740,
+      "away_ml_raw": 527,
+      "home_prob": 84.7,
+      "away_prob": 15.3,
       "spread": "OKC -14.5",
       "favorite": "Oklahoma City Thunder",
       "pick": "Oklahoma City Thunder",
       "pick_abbr": "OKC",
-      "moneyline": "-840",
-      "win_probability": 85.8,
+      "moneyline": "-740",
+      "win_probability": 84.7,
       "confidence": "HIGH",
       "confidence_stars": "\u2605\u2605\u2605",
       "commence_time": "2026-12-17T01:10:00Z",
       "line_movement": {
         "home": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "direction": "longer",
+          "points_moved": 100,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM -740 \u2190 -840",
+          "old_ml": "-840",
+          "new_ml": "-740"
         },
         "away": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "direction": "shorter",
+          "points_moved": 51,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM +527 \u2190 +578",
+          "old_ml": "+578",
+          "new_ml": "+527"
         },
         "pick": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "direction": "longer",
+          "points_moved": 100,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM -740 \u2190 -840",
+          "old_ml": "-840",
+          "new_ml": "-740"
         },
-        "snapshot_time": "\u2014"
+        "snapshot_time": "December 16, 2026 at 04:56 AM UTC"
       },
       "fatigue": {
         "home": {
@@ -1381,7 +1525,7 @@
         }
       },
       "edge_factors": [
-        "\ud83d\udcca 71.6pt probability edge"
+        "\ud83d\udd25 Sharp steam detected"
       ],
       "injury_notes": "No key injuries.",
       "sharp": {
@@ -1418,9 +1562,9 @@
         "source": "\u2014"
       },
       "briefing": {
-        "trend": "Oklahoma City Thunder hold a 85.8% edge.",
+        "trend": "Oklahoma City Thunder hold a 84.7% edge.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
+        "steam": "Line steamed from -840 to -740 (100pt move) \u2014 heavy professional action on Oklahoma City Thunder.",
         "injury_notes": "No key injuries."
       },
       "live": {
@@ -1434,22 +1578,22 @@
       },
       "news": [
         {
-          "title": "NBA\u300b\u4f5b\u62c9\u683c\u8d85\u8d8a\u8a79\u59c6\u65af\u7d00\u9304 35\u520611\u52a9\u653b\u7387\u7368\u884c\u4fe0\u9000\u516c\u9e7f - \u81ea\u7531\u9ad4\u80b2",
-          "source": "Google News",
-          "link": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Tb1VVOGZoN0VpU2xKQXh6MG5JcHZZUk5Ja1B1aVB0TDJRbTlaLWVFMnl6N1hmUlIwckd5bUtoZ0FIdEJ4Sk5OdjZ2bmFRQ1ZMemZMZUJCYXMtcERUNUhVVNIBZkFVX3lxTFB5X05XeUw1c0lrREZDTGtxUnlvMUVPczVkXy1pSVZvSkxsNTJpUHZTb0VfVTNab2FaVl9mWFB4VWVyZTNsNkEtcGdyM2tKVWdrUGhob0dUeDYzSTc4d25nMG9HTWxiQQ?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AXlot9xbknKXFQrPfQmgbeA6n3e7GVvuQeZ12uhUdsTLEaLiL-qdgAJfVxju0o7rD_rNqqShuU70VxpkbcWT-jW8Q9w6bkbMBihV",
-          "published": "2026-12-15T04:54:00Z"
+          "title": "Kristaps Porzi\u0146\u0123is trade Warriors could make before deadline, per Bobby Marks",
+          "source": "Yahoo Entertainment",
+          "link": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_c70dd51d-493e-4cb6-8219-172b837944bf",
+          "published": "2026-12-15T09:37:26Z"
         },
         {
-          "title": "Booker scores 33 points as Suns snap 3-game losing streak by beating the Hawks 124-106",
-          "source": "Yahoo Entertainment",
-          "link": "https://sports.yahoo.com/nba/articles/booker-scores-33-points-suns-044438884.html",
-          "published": "2026-12-15T04:44:38Z"
+          "title": "Nuggets Key NBA Championship Contributor Gets Trade Interest From Lowly Team",
+          "source": "Heavy.com",
+          "link": "https://heavy.com/sports/nba/denver-nuggets/key-championship-contributor-gets-interest/",
+          "published": "2026-12-15T09:33:16Z"
         },
         {
-          "title": "LaMelo Ball scores 29 in return from ankle sprain as Timberwolves edge Jazz 119-115",
-          "source": "Yahoo Entertainment",
-          "link": "https://sports.yahoo.com/nba/articles/lamelo-ball-scores-29-return-043824762.html",
-          "published": "2026-12-15T04:38:24Z"
+          "title": "\u505a\u6a21\u578b\u592a\u70e7\u94b1\uff0c\u505a\u4ea7\u54c1\u6ca1\u58c1\u5792\uff1f\u66f9\u8d8a\u8bf4\u4e24\u5934\u90fd\u505a",
+          "source": "36kr.com",
+          "link": "https://36kr.com/p/4113180167669253?f=rss",
+          "published": "2026-12-15T09:30:33Z"
         }
       ]
     },
@@ -1459,47 +1603,47 @@
       "away_team": "Milwaukee Bucks",
       "home_abbr": "HOU",
       "away_abbr": "MIL",
-      "home_ml": "-1060",
-      "away_ml": "+680",
-      "home_ml_raw": -1060,
-      "away_ml_raw": 680,
-      "home_prob": 87.7,
-      "away_prob": 12.3,
+      "home_ml": "-920",
+      "away_ml": "+620",
+      "home_ml_raw": -920,
+      "away_ml_raw": 620,
+      "home_prob": 86.7,
+      "away_prob": 13.3,
       "spread": "HOU -14.5",
       "favorite": "Houston Rockets",
       "pick": "Houston Rockets",
       "pick_abbr": "HOU",
-      "moneyline": "-1060",
-      "win_probability": 87.7,
+      "moneyline": "-920",
+      "win_probability": 86.7,
       "confidence": "HIGH",
       "confidence_stars": "\u2605\u2605\u2605",
       "commence_time": "2026-12-17T01:40:00Z",
       "line_movement": {
         "home": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "direction": "longer",
+          "points_moved": 140,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM -920 \u2190 -1060",
+          "old_ml": "-1060",
+          "new_ml": "-920"
         },
         "away": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "direction": "shorter",
+          "points_moved": 60,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM +620 \u2190 +680",
+          "old_ml": "+680",
+          "new_ml": "+620"
         },
         "pick": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "direction": "longer",
+          "points_moved": 140,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM -920 \u2190 -1060",
+          "old_ml": "-1060",
+          "new_ml": "-920"
         },
-        "snapshot_time": "\u2014"
+        "snapshot_time": "December 16, 2026 at 04:56 AM UTC"
       },
       "fatigue": {
         "home": {
@@ -1526,7 +1670,7 @@
         }
       },
       "edge_factors": [
-        "\ud83d\udcca 75.4pt probability edge"
+        "\ud83d\udd25 Sharp steam detected"
       ],
       "injury_notes": "No key injuries.",
       "sharp": {
@@ -1563,9 +1707,9 @@
         "source": "\u2014"
       },
       "briefing": {
-        "trend": "Houston Rockets hold a 87.7% edge.",
+        "trend": "Houston Rockets hold a 86.7% edge.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
+        "steam": "Line steamed from -1060 to -920 (140pt move) \u2014 heavy professional action on Houston Rockets.",
         "injury_notes": "No key injuries."
       },
       "live": {
@@ -1579,22 +1723,22 @@
       },
       "news": [
         {
-          "title": "NBA\u300b\u4f5b\u62c9\u683c\u8d85\u8d8a\u8a79\u59c6\u65af\u7d00\u9304 35\u520611\u52a9\u653b\u7387\u7368\u884c\u4fe0\u9000\u516c\u9e7f - \u81ea\u7531\u9ad4\u80b2",
-          "source": "Google News",
-          "link": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Tb1VVOGZoN0VpU2xKQXh6MG5JcHZZUk5Ja1B1aVB0TDJRbTlaLWVFMnl6N1hmUlIwckd5bUtoZ0FIdEJ4Sk5OdjZ2bmFRQ1ZMemZMZUJCYXMtcERUNUhVVNIBZkFVX3lxTFB5X05XeUw1c0lrREZDTGtxUnlvMUVPczVkXy1pSVZvSkxsNTJpUHZTb0VfVTNab2FaVl9mWFB4VWVyZTNsNkEtcGdyM2tKVWdrUGhob0dUeDYzSTc4d25nMG9HTWxiQQ?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AXlot9xbknKXFQrPfQmgbeA6n3e7GVvuQeZ12uhUdsTLEaLiL-qdgAJfVxju0o7rD_rNqqShuU70VxpkbcWT-jW8Q9w6bkbMBihV",
-          "published": "2026-12-15T04:54:00Z"
+          "title": "Kristaps Porzi\u0146\u0123is trade Warriors could make before deadline, per Bobby Marks",
+          "source": "Yahoo Entertainment",
+          "link": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_c70dd51d-493e-4cb6-8219-172b837944bf",
+          "published": "2026-12-15T09:37:26Z"
         },
         {
-          "title": "Booker scores 33 points as Suns snap 3-game losing streak by beating the Hawks 124-106",
-          "source": "Yahoo Entertainment",
-          "link": "https://sports.yahoo.com/nba/articles/booker-scores-33-points-suns-044438884.html",
-          "published": "2026-12-15T04:44:38Z"
+          "title": "Nuggets Key NBA Championship Contributor Gets Trade Interest From Lowly Team",
+          "source": "Heavy.com",
+          "link": "https://heavy.com/sports/nba/denver-nuggets/key-championship-contributor-gets-interest/",
+          "published": "2026-12-15T09:33:16Z"
         },
         {
-          "title": "LaMelo Ball scores 29 in return from ankle sprain as Timberwolves edge Jazz 119-115",
-          "source": "Yahoo Entertainment",
-          "link": "https://sports.yahoo.com/nba/articles/lamelo-ball-scores-29-return-043824762.html",
-          "published": "2026-12-15T04:38:24Z"
+          "title": "\u505a\u6a21\u578b\u592a\u70e7\u94b1\uff0c\u505a\u4ea7\u54c1\u6ca1\u58c1\u5792\uff1f\u66f9\u8d8a\u8bf4\u4e24\u5934\u90fd\u505a",
+          "source": "36kr.com",
+          "link": "https://36kr.com/p/4113180167669253?f=rss",
+          "published": "2026-12-15T09:30:33Z"
         }
       ]
     },
@@ -1624,27 +1768,27 @@
           "direction": "none",
           "points_moved": 0,
           "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "label": "No movement",
+          "old_ml": "-147",
+          "new_ml": "-147"
         },
         "away": {
           "direction": "none",
           "points_moved": 0,
           "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "label": "No movement",
+          "old_ml": "+124",
+          "new_ml": "+124"
         },
         "pick": {
           "direction": "none",
           "points_moved": 0,
           "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "label": "No movement",
+          "old_ml": "-147",
+          "new_ml": "-147"
         },
-        "snapshot_time": "\u2014"
+        "snapshot_time": "December 16, 2026 at 04:56 AM UTC"
       },
       "fatigue": {
         "home": {
@@ -1724,22 +1868,22 @@
       },
       "news": [
         {
-          "title": "NBA\u300b\u4f5b\u62c9\u683c\u8d85\u8d8a\u8a79\u59c6\u65af\u7d00\u9304 35\u520611\u52a9\u653b\u7387\u7368\u884c\u4fe0\u9000\u516c\u9e7f - \u81ea\u7531\u9ad4\u80b2",
-          "source": "Google News",
-          "link": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Tb1VVOGZoN0VpU2xKQXh6MG5JcHZZUk5Ja1B1aVB0TDJRbTlaLWVFMnl6N1hmUlIwckd5bUtoZ0FIdEJ4Sk5OdjZ2bmFRQ1ZMemZMZUJCYXMtcERUNUhVVNIBZkFVX3lxTFB5X05XeUw1c0lrREZDTGtxUnlvMUVPczVkXy1pSVZvSkxsNTJpUHZTb0VfVTNab2FaVl9mWFB4VWVyZTNsNkEtcGdyM2tKVWdrUGhob0dUeDYzSTc4d25nMG9HTWxiQQ?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AXlot9xbknKXFQrPfQmgbeA6n3e7GVvuQeZ12uhUdsTLEaLiL-qdgAJfVxju0o7rD_rNqqShuU70VxpkbcWT-jW8Q9w6bkbMBihV",
-          "published": "2026-12-15T04:54:00Z"
+          "title": "Kristaps Porzi\u0146\u0123is trade Warriors could make before deadline, per Bobby Marks",
+          "source": "Yahoo Entertainment",
+          "link": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_c70dd51d-493e-4cb6-8219-172b837944bf",
+          "published": "2026-12-15T09:37:26Z"
         },
         {
-          "title": "Booker scores 33 points as Suns snap 3-game losing streak by beating the Hawks 124-106",
-          "source": "Yahoo Entertainment",
-          "link": "https://sports.yahoo.com/nba/articles/booker-scores-33-points-suns-044438884.html",
-          "published": "2026-12-15T04:44:38Z"
+          "title": "Nuggets Key NBA Championship Contributor Gets Trade Interest From Lowly Team",
+          "source": "Heavy.com",
+          "link": "https://heavy.com/sports/nba/denver-nuggets/key-championship-contributor-gets-interest/",
+          "published": "2026-12-15T09:33:16Z"
         },
         {
-          "title": "LaMelo Ball scores 29 in return from ankle sprain as Timberwolves edge Jazz 119-115",
-          "source": "Yahoo Entertainment",
-          "link": "https://sports.yahoo.com/nba/articles/lamelo-ball-scores-29-return-043824762.html",
-          "published": "2026-12-15T04:38:24Z"
+          "title": "\u505a\u6a21\u578b\u592a\u70e7\u94b1\uff0c\u505a\u4ea7\u54c1\u6ca1\u58c1\u5792\uff1f\u66f9\u8d8a\u8bf4\u4e24\u5934\u90fd\u505a",
+          "source": "36kr.com",
+          "link": "https://36kr.com/p/4113180167669253?f=rss",
+          "published": "2026-12-15T09:30:33Z"
         }
       ]
     }
@@ -1762,28 +1906,28 @@
       "profit": -537.29
     },
     "LOW": {
-      "wins": 48,
+      "wins": 49,
       "losses": 38,
-      "total": 86,
-      "win_pct": 55.8,
-      "roi": 2.1,
-      "profit": 179.08
+      "total": 87,
+      "win_pct": 56.3,
+      "roi": 3.0,
+      "profit": 261.72
     },
     "overall_7d": {
       "wins": 16,
-      "losses": 13,
-      "total": 29,
-      "win_pct": 55.2,
-      "roi": -13.2,
-      "profit": -381.95
+      "losses": 9,
+      "total": 25,
+      "win_pct": 64.0,
+      "roi": 0.0,
+      "profit": 0.69
     },
     "overall_30d": {
-      "wins": 92,
-      "losses": 56,
-      "total": 148,
-      "win_pct": 62.2,
-      "roi": -7.9,
-      "profit": -1162.95
+      "wins": 90,
+      "losses": 53,
+      "total": 143,
+      "win_pct": 62.9,
+      "roi": -6.3,
+      "profit": -906.91
     }
   }
 }
