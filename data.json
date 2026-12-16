@@ -1,61 +1,642 @@
 {
-  "last_updated": "December 15, 2026 at 07:00 PM UTC",
-  "total_games": 2,
+  "last_updated": "December 16, 2026 at 04:56 AM UTC",
+  "total_games": 12,
   "games": [
     {
-      "game": "San Antonio Spurs @ Cleveland Cavaliers",
-      "home_team": "Cleveland Cavaliers",
-      "away_team": "San Antonio Spurs",
-      "home_abbr": "CLE",
-      "away_abbr": "SAS",
-      "home_ml": "+175",
-      "away_ml": "-210",
-      "home_ml_raw": 175,
-      "away_ml_raw": -210,
-      "home_prob": 34.9,
-      "away_prob": 65.1,
-      "spread": "CLE +5.5",
-      "favorite": "San Antonio Spurs",
-      "pick": "San Antonio Spurs",
-      "pick_abbr": "SAS",
-      "moneyline": "-210",
-      "win_probability": 65.1,
+      "game": "Denver Nuggets @ Portland Trail Blazers",
+      "home_team": "Portland Trail Blazers",
+      "away_team": "Denver Nuggets",
+      "home_abbr": "POR",
+      "away_abbr": "DEN",
+      "home_ml": "+166",
+      "away_ml": "-218",
+      "home_ml_raw": 166,
+      "away_ml_raw": -218,
+      "home_prob": 35.4,
+      "away_prob": 64.6,
+      "spread": "POR +5.5",
+      "favorite": "Denver Nuggets",
+      "pick": "Denver Nuggets",
+      "pick_abbr": "DEN",
+      "moneyline": "-218",
+      "win_probability": 64.6,
       "confidence": "MEDIUM",
       "confidence_stars": "\u2605\u2605\u2606",
-      "commence_time": "2026-12-16T01:11:00Z",
+      "commence_time": "2026-12-16T04:12:56Z",
       "line_movement": {
         "home": {
           "direction": "longer",
-          "points_moved": 13,
+          "points_moved": 57,
           "steam": true,
-          "label": "\ud83d\udd25 STEAM +175 \u2190 +162",
-          "old_ml": "+162",
-          "new_ml": "+175"
+          "label": "\ud83d\udd25 STEAM +166 \u2190 +109",
+          "old_ml": "+109",
+          "new_ml": "+166"
         },
         "away": {
           "direction": "shorter",
-          "points_moved": 16,
+          "points_moved": 89,
           "steam": true,
-          "label": "\ud83d\udd25 STEAM -210 \u2190 -194",
-          "old_ml": "-194",
-          "new_ml": "-210"
+          "label": "\ud83d\udd25 STEAM -218 \u2190 -129",
+          "old_ml": "-129",
+          "new_ml": "-218"
         },
         "pick": {
           "direction": "shorter",
-          "points_moved": 16,
+          "points_moved": 89,
           "steam": true,
-          "label": "\ud83d\udd25 STEAM -210 \u2190 -194",
-          "old_ml": "-194",
-          "new_ml": "-210"
+          "label": "\ud83d\udd25 STEAM -218 \u2190 -129",
+          "old_ml": "-129",
+          "new_ml": "-218"
         },
-        "snapshot_time": "December 15, 2026 at 03:56 PM UTC"
+        "snapshot_time": "December 15, 2026 at 07:00 PM UTC"
+      },
+      "fatigue": {
+        "home": {
+          "status": "B2B",
+          "label": "Back-to-Back \u26a0\ufe0f",
+          "battery": 20,
+          "last_game": "Dec 15",
+          "days_rest": 1,
+          "games_last_4d": 2,
+          "travel_miles": 0,
+          "travel_desc": "",
+          "source": "ESPN Scoreboard API"
+        },
+        "away": {
+          "status": "B2B",
+          "label": "Back-to-Back \u26a0\ufe0f",
+          "battery": 20,
+          "last_game": "Dec 15",
+          "days_rest": 1,
+          "games_last_4d": 2,
+          "travel_miles": 980,
+          "travel_desc": "980 mi road trip",
+          "source": "ESPN Scoreboard API"
+        }
+      },
+      "edge_factors": [
+        "\ud83d\udd25 Sharp steam detected",
+        "\ud83d\udca4 POR fatigued (B2B) \u2014 source: ESPN"
+      ],
+      "injury_notes": "No key injuries.",
+      "sharp": {
+        "away_t": null,
+        "home_t": null,
+        "source": null,
+        "sharp_signal": null,
+        "sharp_label": "Pending \u2014 check closer to tip-off",
+        "rlm": false
+      },
+      "form": {
+        "home": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        },
+        "away": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        }
+      },
+      "h2h": {
+        "total_meetings": 0,
+        "home_wins": 0,
+        "away_wins": 0,
+        "meetings": [],
+        "source": "\u2014"
+      },
+      "briefing": {
+        "trend": "POR on Back-to-Back \u26a0\ufe0f per ESPN schedule data. DEN on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
+        "matchup": "Both rosters appear healthy \u2014 clean line.",
+        "steam": "Line steamed from -129 to -218 (89pt move) \u2014 heavy professional action on Denver Nuggets.",
+        "injury_notes": "No key injuries."
+      },
+      "live": {
+        "status": "pre",
+        "status_detail": "Upcoming",
+        "period": 0,
+        "clock": "",
+        "home_score": 0,
+        "away_score": 0,
+        "spread_alert": null
+      },
+      "news": [
+        {
+          "title": "NBA\u300b\u4f5b\u62c9\u683c\u8d85\u8d8a\u8a79\u59c6\u65af\u7d00\u9304 35\u520611\u52a9\u653b\u7387\u7368\u884c\u4fe0\u9000\u516c\u9e7f - \u81ea\u7531\u9ad4\u80b2",
+          "source": "Google News",
+          "link": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Tb1VVOGZoN0VpU2xKQXh6MG5JcHZZUk5Ja1B1aVB0TDJRbTlaLWVFMnl6N1hmUlIwckd5bUtoZ0FIdEJ4Sk5OdjZ2bmFRQ1ZMemZMZUJCYXMtcERUNUhVVNIBZkFVX3lxTFB5X05XeUw1c0lrREZDTGtxUnlvMUVPczVkXy1pSVZvSkxsNTJpUHZTb0VfVTNab2FaVl9mWFB4VWVyZTNsNkEtcGdyM2tKVWdrUGhob0dUeDYzSTc4d25nMG9HTWxiQQ?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AXlot9xbknKXFQrPfQmgbeA6n3e7GVvuQeZ12uhUdsTLEaLiL-qdgAJfVxju0o7rD_rNqqShuU70VxpkbcWT-jW8Q9w6bkbMBihV",
+          "published": "2026-12-15T04:54:00Z"
+        },
+        {
+          "title": "Booker scores 33 points as Suns snap 3-game losing streak by beating the Hawks 124-106",
+          "source": "Yahoo Entertainment",
+          "link": "https://sports.yahoo.com/nba/articles/booker-scores-33-points-suns-044438884.html",
+          "published": "2026-12-15T04:44:38Z"
+        },
+        {
+          "title": "LaMelo Ball scores 29 in return from ankle sprain as Timberwolves edge Jazz 119-115",
+          "source": "Yahoo Entertainment",
+          "link": "https://sports.yahoo.com/nba/articles/lamelo-ball-scores-29-return-043824762.html",
+          "published": "2026-12-15T04:38:24Z"
+        }
+      ]
+    },
+    {
+      "game": "Los Angeles Clippers @ Charlotte Hornets",
+      "home_team": "Charlotte Hornets",
+      "away_team": "Los Angeles Clippers",
+      "home_abbr": "CHA",
+      "away_abbr": "LAC",
+      "home_ml": "-154",
+      "away_ml": "+130",
+      "home_ml_raw": -154,
+      "away_ml_raw": 130,
+      "home_prob": 58.2,
+      "away_prob": 41.8,
+      "spread": "CHA -3.5",
+      "favorite": "Charlotte Hornets",
+      "pick": "Charlotte Hornets",
+      "pick_abbr": "CHA",
+      "moneyline": "-154",
+      "win_probability": 58.2,
+      "confidence": "MEDIUM",
+      "confidence_stars": "\u2605\u2605\u2606",
+      "commence_time": "2026-12-17T00:00:00Z",
+      "line_movement": {
+        "home": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "away": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "pick": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "snapshot_time": "\u2014"
+      },
+      "fatigue": {
+        "home": {
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
+          "last_game": "Dec 14",
+          "days_rest": 2,
+          "games_last_4d": 2,
+          "travel_miles": 330,
+          "travel_desc": "330 mi road trip",
+          "source": "ESPN Scoreboard API"
+        },
+        "away": {
+          "status": "RESTED",
+          "label": "2 days rest \u2705",
+          "battery": 88,
+          "last_game": "Dec 13",
+          "days_rest": 3,
+          "games_last_4d": 1,
+          "travel_miles": 1206,
+          "travel_desc": "1,206 mi road trip",
+          "source": "ESPN Scoreboard API"
+        }
+      },
+      "edge_factors": [
+        "\ud83d\udcca 16.4pt probability edge"
+      ],
+      "injury_notes": "No key injuries.",
+      "sharp": {
+        "away_t": null,
+        "home_t": null,
+        "source": null,
+        "sharp_signal": null,
+        "sharp_label": "Pending \u2014 check closer to tip-off",
+        "rlm": false
+      },
+      "form": {
+        "home": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        },
+        "away": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        }
+      },
+      "h2h": {
+        "total_meetings": 0,
+        "home_wins": 0,
+        "away_wins": 0,
+        "meetings": [],
+        "source": "\u2014"
+      },
+      "briefing": {
+        "trend": "Charlotte Hornets hold a 58.2% edge.",
+        "matchup": "Both rosters appear healthy \u2014 clean line.",
+        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
+        "injury_notes": "No key injuries."
+      },
+      "live": {
+        "status": "pre",
+        "status_detail": "Upcoming",
+        "period": 0,
+        "clock": "",
+        "home_score": 0,
+        "away_score": 0,
+        "spread_alert": null
+      },
+      "news": [
+        {
+          "title": "NBA\u300b\u4f5b\u62c9\u683c\u8d85\u8d8a\u8a79\u59c6\u65af\u7d00\u9304 35\u520611\u52a9\u653b\u7387\u7368\u884c\u4fe0\u9000\u516c\u9e7f - \u81ea\u7531\u9ad4\u80b2",
+          "source": "Google News",
+          "link": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Tb1VVOGZoN0VpU2xKQXh6MG5JcHZZUk5Ja1B1aVB0TDJRbTlaLWVFMnl6N1hmUlIwckd5bUtoZ0FIdEJ4Sk5OdjZ2bmFRQ1ZMemZMZUJCYXMtcERUNUhVVNIBZkFVX3lxTFB5X05XeUw1c0lrREZDTGtxUnlvMUVPczVkXy1pSVZvSkxsNTJpUHZTb0VfVTNab2FaVl9mWFB4VWVyZTNsNkEtcGdyM2tKVWdrUGhob0dUeDYzSTc4d25nMG9HTWxiQQ?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AXlot9xbknKXFQrPfQmgbeA6n3e7GVvuQeZ12uhUdsTLEaLiL-qdgAJfVxju0o7rD_rNqqShuU70VxpkbcWT-jW8Q9w6bkbMBihV",
+          "published": "2026-12-15T04:54:00Z"
+        },
+        {
+          "title": "Booker scores 33 points as Suns snap 3-game losing streak by beating the Hawks 124-106",
+          "source": "Yahoo Entertainment",
+          "link": "https://sports.yahoo.com/nba/articles/booker-scores-33-points-suns-044438884.html",
+          "published": "2026-12-15T04:44:38Z"
+        },
+        {
+          "title": "LaMelo Ball scores 29 in return from ankle sprain as Timberwolves edge Jazz 119-115",
+          "source": "Yahoo Entertainment",
+          "link": "https://sports.yahoo.com/nba/articles/lamelo-ball-scores-29-return-043824762.html",
+          "published": "2026-12-15T04:38:24Z"
+        }
+      ]
+    },
+    {
+      "game": "Washington Wizards @ Boston Celtics",
+      "home_team": "Boston Celtics",
+      "away_team": "Washington Wizards",
+      "home_abbr": "BOS",
+      "away_abbr": "WAS",
+      "home_ml": "-630",
+      "away_ml": "+464",
+      "home_ml_raw": -630,
+      "away_ml_raw": 464,
+      "home_prob": 83.0,
+      "away_prob": 17.0,
+      "spread": "BOS -11.5",
+      "favorite": "Boston Celtics",
+      "pick": "Boston Celtics",
+      "pick_abbr": "BOS",
+      "moneyline": "-630",
+      "win_probability": 83.0,
+      "confidence": "HIGH",
+      "confidence_stars": "\u2605\u2605\u2605",
+      "commence_time": "2026-12-17T00:10:00Z",
+      "line_movement": {
+        "home": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "away": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "pick": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "snapshot_time": "\u2014"
+      },
+      "fatigue": {
+        "home": {
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
+          "last_game": "Dec 14",
+          "days_rest": 2,
+          "games_last_4d": 2,
+          "travel_miles": 190,
+          "travel_desc": "190 mi road trip",
+          "source": "ESPN Scoreboard API"
+        },
+        "away": {
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
+          "last_game": "Dec 14",
+          "days_rest": 2,
+          "games_last_4d": 2,
+          "travel_miles": 394,
+          "travel_desc": "394 mi road trip",
+          "source": "ESPN Scoreboard API"
+        }
+      },
+      "edge_factors": [
+        "\ud83d\udcca 66.0pt probability edge"
+      ],
+      "injury_notes": "No key injuries.",
+      "sharp": {
+        "away_t": null,
+        "home_t": null,
+        "source": null,
+        "sharp_signal": null,
+        "sharp_label": "Pending \u2014 check closer to tip-off",
+        "rlm": false
+      },
+      "form": {
+        "home": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        },
+        "away": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        }
+      },
+      "h2h": {
+        "total_meetings": 0,
+        "home_wins": 0,
+        "away_wins": 0,
+        "meetings": [],
+        "source": "\u2014"
+      },
+      "briefing": {
+        "trend": "Boston Celtics hold a 83.0% edge.",
+        "matchup": "Both rosters appear healthy \u2014 clean line.",
+        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
+        "injury_notes": "No key injuries."
+      },
+      "live": {
+        "status": "pre",
+        "status_detail": "Upcoming",
+        "period": 0,
+        "clock": "",
+        "home_score": 0,
+        "away_score": 0,
+        "spread_alert": null
+      },
+      "news": [
+        {
+          "title": "NBA\u300b\u4f5b\u62c9\u683c\u8d85\u8d8a\u8a79\u59c6\u65af\u7d00\u9304 35\u520611\u52a9\u653b\u7387\u7368\u884c\u4fe0\u9000\u516c\u9e7f - \u81ea\u7531\u9ad4\u80b2",
+          "source": "Google News",
+          "link": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Tb1VVOGZoN0VpU2xKQXh6MG5JcHZZUk5Ja1B1aVB0TDJRbTlaLWVFMnl6N1hmUlIwckd5bUtoZ0FIdEJ4Sk5OdjZ2bmFRQ1ZMemZMZUJCYXMtcERUNUhVVNIBZkFVX3lxTFB5X05XeUw1c0lrREZDTGtxUnlvMUVPczVkXy1pSVZvSkxsNTJpUHZTb0VfVTNab2FaVl9mWFB4VWVyZTNsNkEtcGdyM2tKVWdrUGhob0dUeDYzSTc4d25nMG9HTWxiQQ?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AXlot9xbknKXFQrPfQmgbeA6n3e7GVvuQeZ12uhUdsTLEaLiL-qdgAJfVxju0o7rD_rNqqShuU70VxpkbcWT-jW8Q9w6bkbMBihV",
+          "published": "2026-12-15T04:54:00Z"
+        },
+        {
+          "title": "Booker scores 33 points as Suns snap 3-game losing streak by beating the Hawks 124-106",
+          "source": "Yahoo Entertainment",
+          "link": "https://sports.yahoo.com/nba/articles/booker-scores-33-points-suns-044438884.html",
+          "published": "2026-12-15T04:44:38Z"
+        },
+        {
+          "title": "LaMelo Ball scores 29 in return from ankle sprain as Timberwolves edge Jazz 119-115",
+          "source": "Yahoo Entertainment",
+          "link": "https://sports.yahoo.com/nba/articles/lamelo-ball-scores-29-return-043824762.html",
+          "published": "2026-12-15T04:38:24Z"
+        }
+      ]
+    },
+    {
+      "game": "Phoenix Suns @ Detroit Pistons",
+      "home_team": "Detroit Pistons",
+      "away_team": "Phoenix Suns",
+      "home_abbr": "DET",
+      "away_abbr": "PHX",
+      "home_ml": "-203",
+      "away_ml": "+170",
+      "home_ml_raw": -203,
+      "away_ml_raw": 170,
+      "home_prob": 64.4,
+      "away_prob": 35.6,
+      "spread": "DET -5.5",
+      "favorite": "Detroit Pistons",
+      "pick": "Detroit Pistons",
+      "pick_abbr": "DET",
+      "moneyline": "-203",
+      "win_probability": 64.4,
+      "confidence": "MEDIUM",
+      "confidence_stars": "\u2605\u2605\u2606",
+      "commence_time": "2026-12-17T00:10:00Z",
+      "line_movement": {
+        "home": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "away": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "pick": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "snapshot_time": "\u2014"
+      },
+      "fatigue": {
+        "home": {
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
+          "last_game": "Dec 14",
+          "days_rest": 2,
+          "games_last_4d": 2,
+          "travel_miles": 240,
+          "travel_desc": "240 mi road trip",
+          "source": "ESPN Scoreboard API"
+        },
+        "away": {
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
+          "last_game": "Dec 14",
+          "days_rest": 2,
+          "games_last_4d": 2,
+          "travel_miles": 0,
+          "travel_desc": "",
+          "source": "ESPN Scoreboard API"
+        }
+      },
+      "edge_factors": [
+        "\ud83d\udcca 28.8pt probability edge"
+      ],
+      "injury_notes": "No key injuries.",
+      "sharp": {
+        "away_t": null,
+        "home_t": null,
+        "source": null,
+        "sharp_signal": null,
+        "sharp_label": "Pending \u2014 check closer to tip-off",
+        "rlm": false
+      },
+      "form": {
+        "home": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        },
+        "away": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        }
+      },
+      "h2h": {
+        "total_meetings": 0,
+        "home_wins": 0,
+        "away_wins": 0,
+        "meetings": [],
+        "source": "\u2014"
+      },
+      "briefing": {
+        "trend": "Detroit Pistons hold a 64.4% edge.",
+        "matchup": "Both rosters appear healthy \u2014 clean line.",
+        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
+        "injury_notes": "No key injuries."
+      },
+      "live": {
+        "status": "pre",
+        "status_detail": "Upcoming",
+        "period": 0,
+        "clock": "",
+        "home_score": 0,
+        "away_score": 0,
+        "spread_alert": null
+      },
+      "news": [
+        {
+          "title": "NBA\u300b\u4f5b\u62c9\u683c\u8d85\u8d8a\u8a79\u59c6\u65af\u7d00\u9304 35\u520611\u52a9\u653b\u7387\u7368\u884c\u4fe0\u9000\u516c\u9e7f - \u81ea\u7531\u9ad4\u80b2",
+          "source": "Google News",
+          "link": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Tb1VVOGZoN0VpU2xKQXh6MG5JcHZZUk5Ja1B1aVB0TDJRbTlaLWVFMnl6N1hmUlIwckd5bUtoZ0FIdEJ4Sk5OdjZ2bmFRQ1ZMemZMZUJCYXMtcERUNUhVVNIBZkFVX3lxTFB5X05XeUw1c0lrREZDTGtxUnlvMUVPczVkXy1pSVZvSkxsNTJpUHZTb0VfVTNab2FaVl9mWFB4VWVyZTNsNkEtcGdyM2tKVWdrUGhob0dUeDYzSTc4d25nMG9HTWxiQQ?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AXlot9xbknKXFQrPfQmgbeA6n3e7GVvuQeZ12uhUdsTLEaLiL-qdgAJfVxju0o7rD_rNqqShuU70VxpkbcWT-jW8Q9w6bkbMBihV",
+          "published": "2026-12-15T04:54:00Z"
+        },
+        {
+          "title": "Booker scores 33 points as Suns snap 3-game losing streak by beating the Hawks 124-106",
+          "source": "Yahoo Entertainment",
+          "link": "https://sports.yahoo.com/nba/articles/booker-scores-33-points-suns-044438884.html",
+          "published": "2026-12-15T04:44:38Z"
+        },
+        {
+          "title": "LaMelo Ball scores 29 in return from ankle sprain as Timberwolves edge Jazz 119-115",
+          "source": "Yahoo Entertainment",
+          "link": "https://sports.yahoo.com/nba/articles/lamelo-ball-scores-29-return-043824762.html",
+          "published": "2026-12-15T04:38:24Z"
+        }
+      ]
+    },
+    {
+      "game": "Golden State Warriors @ Indiana Pacers",
+      "home_team": "Indiana Pacers",
+      "away_team": "Golden State Warriors",
+      "home_abbr": "IND",
+      "away_abbr": "GSW",
+      "home_ml": "-121",
+      "away_ml": "+102",
+      "home_ml_raw": -121,
+      "away_ml_raw": 102,
+      "home_prob": 52.5,
+      "away_prob": 47.5,
+      "spread": "IND -1.5",
+      "favorite": "Indiana Pacers",
+      "pick": "Indiana Pacers",
+      "pick_abbr": "IND",
+      "moneyline": "-121",
+      "win_probability": 52.5,
+      "confidence": "LOW",
+      "confidence_stars": "\u2605\u2606\u2606",
+      "commence_time": "2026-12-17T00:10:00Z",
+      "line_movement": {
+        "home": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "away": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "pick": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "snapshot_time": "\u2014"
       },
       "fatigue": {
         "home": {
           "status": "RESTED",
           "label": "2 days rest \u2705",
           "battery": 88,
-          "last_game": "Dec 12",
+          "last_game": "Dec 13",
           "days_rest": 3,
           "games_last_4d": 1,
           "travel_miles": 0,
@@ -66,16 +647,16 @@
           "status": "SOME_REST",
           "label": "1 day rest",
           "battery": 68,
-          "last_game": "Dec 13",
+          "last_game": "Dec 14",
           "days_rest": 2,
           "games_last_4d": 2,
-          "travel_miles": 1762,
-          "travel_desc": "1,762 mi road trip",
+          "travel_miles": 1797,
+          "travel_desc": "1,797 mi road trip",
           "source": "ESPN Scoreboard API"
         }
       },
       "edge_factors": [
-        "\ud83d\udd25 Sharp steam detected"
+        "\ud83d\udcca 5.0pt probability edge"
       ],
       "injury_notes": "No key injuries.",
       "sharp": {
@@ -112,9 +693,9 @@
         "source": "\u2014"
       },
       "briefing": {
-        "trend": "San Antonio Spurs hold a 65.1% edge.",
+        "trend": "Indiana Pacers hold a 52.5% edge.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line steamed from -194 to -210 (16pt move) \u2014 heavy professional action on San Antonio Spurs.",
+        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
         "injury_notes": "No key injuries."
       },
       "live": {
@@ -128,79 +709,659 @@
       },
       "news": [
         {
-          "title": "Trey Murphy III reacts to 'exciting' Nets debut after loss to Celtics",
-          "source": "USA Today",
-          "link": "https://netswire.usatoday.com/story/sports/nba/nets/2026/12/14/trey-murphy-iii-reacts-to-exciting-nets-debut-after-loss-to-celtics/93232722007/",
-          "published": "2026-12-14T18:59:16Z"
+          "title": "NBA\u300b\u4f5b\u62c9\u683c\u8d85\u8d8a\u8a79\u59c6\u65af\u7d00\u9304 35\u520611\u52a9\u653b\u7387\u7368\u884c\u4fe0\u9000\u516c\u9e7f - \u81ea\u7531\u9ad4\u80b2",
+          "source": "Google News",
+          "link": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Tb1VVOGZoN0VpU2xKQXh6MG5JcHZZUk5Ja1B1aVB0TDJRbTlaLWVFMnl6N1hmUlIwckd5bUtoZ0FIdEJ4Sk5OdjZ2bmFRQ1ZMemZMZUJCYXMtcERUNUhVVNIBZkFVX3lxTFB5X05XeUw1c0lrREZDTGtxUnlvMUVPczVkXy1pSVZvSkxsNTJpUHZTb0VfVTNab2FaVl9mWFB4VWVyZTNsNkEtcGdyM2tKVWdrUGhob0dUeDYzSTc4d25nMG9HTWxiQQ?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AXlot9xbknKXFQrPfQmgbeA6n3e7GVvuQeZ12uhUdsTLEaLiL-qdgAJfVxju0o7rD_rNqqShuU70VxpkbcWT-jW8Q9w6bkbMBihV",
+          "published": "2026-12-15T04:54:00Z"
         },
         {
-          "title": "UCLA\u2019s Mick Cronin among hoops figures paying tribute to Dinos Trigonis",
-          "source": "New York Post",
-          "link": "https://nypost.com/2026/12/14/sports/uclas-mick-cronin-pays-tribute-to-dinos-trigonis-with-message/",
-          "published": "2026-12-14T18:58:54Z"
+          "title": "Booker scores 33 points as Suns snap 3-game losing streak by beating the Hawks 124-106",
+          "source": "Yahoo Entertainment",
+          "link": "https://sports.yahoo.com/nba/articles/booker-scores-33-points-suns-044438884.html",
+          "published": "2026-12-15T04:44:38Z"
         },
         {
-          "title": "Is Kyrie Irving playing tonight after fracturing thumb? Mavericks vs. Bucks injury report",
-          "source": "ClutchPoints",
-          "link": "https://clutchpoints.com/nba/dallas-mavericks/mavericks-news-kyrie-irving-bucks-injury-report",
-          "published": "2026-12-14T18:56:37Z"
+          "title": "LaMelo Ball scores 29 in return from ankle sprain as Timberwolves edge Jazz 119-115",
+          "source": "Yahoo Entertainment",
+          "link": "https://sports.yahoo.com/nba/articles/lamelo-ball-scores-29-return-043824762.html",
+          "published": "2026-12-15T04:38:24Z"
         }
       ]
     },
     {
-      "game": "Denver Nuggets @ Portland Trail Blazers",
-      "home_team": "Portland Trail Blazers",
-      "away_team": "Denver Nuggets",
-      "home_abbr": "POR",
-      "away_abbr": "DEN",
-      "home_ml": "+109",
-      "away_ml": "-129",
-      "home_ml_raw": 109,
-      "away_ml_raw": -129,
-      "home_prob": 45.9,
-      "away_prob": 54.1,
-      "spread": "POR +2.5",
-      "favorite": "Denver Nuggets",
-      "pick": "Denver Nuggets",
-      "pick_abbr": "DEN",
-      "moneyline": "-129",
-      "win_probability": 54.1,
-      "confidence": "LOW",
-      "confidence_stars": "\u2605\u2606\u2606",
-      "commence_time": "2026-12-16T04:10:00Z",
+      "game": "Dallas Mavericks @ Brooklyn Nets",
+      "home_team": "Brooklyn Nets",
+      "away_team": "Dallas Mavericks",
+      "home_abbr": "BKN",
+      "away_abbr": "DAL",
+      "home_ml": "+136",
+      "away_ml": "-161",
+      "home_ml_raw": 136,
+      "away_ml_raw": -161,
+      "home_prob": 40.7,
+      "away_prob": 59.3,
+      "spread": "BKN +3.5",
+      "favorite": "Dallas Mavericks",
+      "pick": "Dallas Mavericks",
+      "pick_abbr": "DAL",
+      "moneyline": "-161",
+      "win_probability": 59.3,
+      "confidence": "MEDIUM",
+      "confidence_stars": "\u2605\u2605\u2606",
+      "commence_time": "2026-12-17T00:40:00Z",
       "line_movement": {
         "home": {
-          "direction": "longer",
-          "points_moved": 4,
+          "direction": "none",
+          "points_moved": 0,
           "steam": false,
-          "label": "\ud83d\udd34 +109 \u2190 +105",
-          "old_ml": "+105",
-          "new_ml": "+109"
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
         },
         "away": {
-          "direction": "shorter",
-          "points_moved": 5,
+          "direction": "none",
+          "points_moved": 0,
           "steam": false,
-          "label": "\ud83d\udfe2 -129 \u2190 -124",
-          "old_ml": "-124",
-          "new_ml": "-129"
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
         },
         "pick": {
-          "direction": "shorter",
-          "points_moved": 5,
+          "direction": "none",
+          "points_moved": 0,
           "steam": false,
-          "label": "\ud83d\udfe2 -129 \u2190 -124",
-          "old_ml": "-124",
-          "new_ml": "-129"
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
         },
-        "snapshot_time": "December 15, 2026 at 03:56 PM UTC"
+        "snapshot_time": "\u2014"
+      },
+      "fatigue": {
+        "home": {
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
+          "last_game": "Dec 14",
+          "days_rest": 2,
+          "games_last_4d": 2,
+          "travel_miles": 483,
+          "travel_desc": "483 mi road trip",
+          "source": "ESPN Scoreboard API"
+        },
+        "away": {
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
+          "last_game": "Dec 14",
+          "days_rest": 2,
+          "games_last_4d": 1,
+          "travel_miles": 0,
+          "travel_desc": "",
+          "source": "ESPN Scoreboard API"
+        }
+      },
+      "edge_factors": [
+        "\ud83d\udcca 18.6pt probability edge"
+      ],
+      "injury_notes": "No key injuries.",
+      "sharp": {
+        "away_t": null,
+        "home_t": null,
+        "source": null,
+        "sharp_signal": null,
+        "sharp_label": "Pending \u2014 check closer to tip-off",
+        "rlm": false
+      },
+      "form": {
+        "home": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        },
+        "away": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        }
+      },
+      "h2h": {
+        "total_meetings": 0,
+        "home_wins": 0,
+        "away_wins": 0,
+        "meetings": [],
+        "source": "\u2014"
+      },
+      "briefing": {
+        "trend": "Dallas Mavericks hold a 59.3% edge.",
+        "matchup": "Both rosters appear healthy \u2014 clean line.",
+        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
+        "injury_notes": "No key injuries."
+      },
+      "live": {
+        "status": "pre",
+        "status_detail": "Upcoming",
+        "period": 0,
+        "clock": "",
+        "home_score": 0,
+        "away_score": 0,
+        "spread_alert": null
+      },
+      "news": [
+        {
+          "title": "NBA\u300b\u4f5b\u62c9\u683c\u8d85\u8d8a\u8a79\u59c6\u65af\u7d00\u9304 35\u520611\u52a9\u653b\u7387\u7368\u884c\u4fe0\u9000\u516c\u9e7f - \u81ea\u7531\u9ad4\u80b2",
+          "source": "Google News",
+          "link": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Tb1VVOGZoN0VpU2xKQXh6MG5JcHZZUk5Ja1B1aVB0TDJRbTlaLWVFMnl6N1hmUlIwckd5bUtoZ0FIdEJ4Sk5OdjZ2bmFRQ1ZMemZMZUJCYXMtcERUNUhVVNIBZkFVX3lxTFB5X05XeUw1c0lrREZDTGtxUnlvMUVPczVkXy1pSVZvSkxsNTJpUHZTb0VfVTNab2FaVl9mWFB4VWVyZTNsNkEtcGdyM2tKVWdrUGhob0dUeDYzSTc4d25nMG9HTWxiQQ?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AXlot9xbknKXFQrPfQmgbeA6n3e7GVvuQeZ12uhUdsTLEaLiL-qdgAJfVxju0o7rD_rNqqShuU70VxpkbcWT-jW8Q9w6bkbMBihV",
+          "published": "2026-12-15T04:54:00Z"
+        },
+        {
+          "title": "Booker scores 33 points as Suns snap 3-game losing streak by beating the Hawks 124-106",
+          "source": "Yahoo Entertainment",
+          "link": "https://sports.yahoo.com/nba/articles/booker-scores-33-points-suns-044438884.html",
+          "published": "2026-12-15T04:44:38Z"
+        },
+        {
+          "title": "LaMelo Ball scores 29 in return from ankle sprain as Timberwolves edge Jazz 119-115",
+          "source": "Yahoo Entertainment",
+          "link": "https://sports.yahoo.com/nba/articles/lamelo-ball-scores-29-return-043824762.html",
+          "published": "2026-12-15T04:38:24Z"
+        }
+      ]
+    },
+    {
+      "game": "Utah Jazz @ Chicago Bulls",
+      "home_team": "Chicago Bulls",
+      "away_team": "Utah Jazz",
+      "home_abbr": "CHI",
+      "away_abbr": "UTA",
+      "home_ml": "-125",
+      "away_ml": "+105",
+      "home_ml_raw": -125,
+      "away_ml_raw": 105,
+      "home_prob": 53.2,
+      "away_prob": 46.8,
+      "spread": "CHI -1.5",
+      "favorite": "Chicago Bulls",
+      "pick": "Chicago Bulls",
+      "pick_abbr": "CHI",
+      "moneyline": "-125",
+      "win_probability": 53.2,
+      "confidence": "LOW",
+      "confidence_stars": "\u2605\u2606\u2606",
+      "commence_time": "2026-12-17T01:10:00Z",
+      "line_movement": {
+        "home": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "away": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "pick": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "snapshot_time": "\u2014"
+      },
+      "fatigue": {
+        "home": {
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
+          "last_game": "Dec 14",
+          "days_rest": 2,
+          "games_last_4d": 2,
+          "travel_miles": 0,
+          "travel_desc": "",
+          "source": "ESPN Scoreboard API"
+        },
+        "away": {
+          "status": "FRESH",
+          "label": "Well rested \u2705",
+          "battery": 100,
+          "last_game": "\u2014",
+          "days_rest": 99,
+          "games_last_4d": 0,
+          "travel_miles": 0,
+          "travel_desc": "",
+          "source": "ESPN Scoreboard API"
+        }
+      },
+      "edge_factors": [
+        "\ud83d\udcca 6.4pt probability edge"
+      ],
+      "injury_notes": "No key injuries.",
+      "sharp": {
+        "away_t": null,
+        "home_t": null,
+        "source": null,
+        "sharp_signal": null,
+        "sharp_label": "Pending \u2014 check closer to tip-off",
+        "rlm": false
+      },
+      "form": {
+        "home": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        },
+        "away": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        }
+      },
+      "h2h": {
+        "total_meetings": 0,
+        "home_wins": 0,
+        "away_wins": 0,
+        "meetings": [],
+        "source": "\u2014"
+      },
+      "briefing": {
+        "trend": "Chicago Bulls hold a 53.2% edge.",
+        "matchup": "Both rosters appear healthy \u2014 clean line.",
+        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
+        "injury_notes": "No key injuries."
+      },
+      "live": {
+        "status": "pre",
+        "status_detail": "Upcoming",
+        "period": 0,
+        "clock": "",
+        "home_score": 0,
+        "away_score": 0,
+        "spread_alert": null
+      },
+      "news": [
+        {
+          "title": "NBA\u300b\u4f5b\u62c9\u683c\u8d85\u8d8a\u8a79\u59c6\u65af\u7d00\u9304 35\u520611\u52a9\u653b\u7387\u7368\u884c\u4fe0\u9000\u516c\u9e7f - \u81ea\u7531\u9ad4\u80b2",
+          "source": "Google News",
+          "link": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Tb1VVOGZoN0VpU2xKQXh6MG5JcHZZUk5Ja1B1aVB0TDJRbTlaLWVFMnl6N1hmUlIwckd5bUtoZ0FIdEJ4Sk5OdjZ2bmFRQ1ZMemZMZUJCYXMtcERUNUhVVNIBZkFVX3lxTFB5X05XeUw1c0lrREZDTGtxUnlvMUVPczVkXy1pSVZvSkxsNTJpUHZTb0VfVTNab2FaVl9mWFB4VWVyZTNsNkEtcGdyM2tKVWdrUGhob0dUeDYzSTc4d25nMG9HTWxiQQ?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AXlot9xbknKXFQrPfQmgbeA6n3e7GVvuQeZ12uhUdsTLEaLiL-qdgAJfVxju0o7rD_rNqqShuU70VxpkbcWT-jW8Q9w6bkbMBihV",
+          "published": "2026-12-15T04:54:00Z"
+        },
+        {
+          "title": "Booker scores 33 points as Suns snap 3-game losing streak by beating the Hawks 124-106",
+          "source": "Yahoo Entertainment",
+          "link": "https://sports.yahoo.com/nba/articles/booker-scores-33-points-suns-044438884.html",
+          "published": "2026-12-15T04:44:38Z"
+        },
+        {
+          "title": "LaMelo Ball scores 29 in return from ankle sprain as Timberwolves edge Jazz 119-115",
+          "source": "Yahoo Entertainment",
+          "link": "https://sports.yahoo.com/nba/articles/lamelo-ball-scores-29-return-043824762.html",
+          "published": "2026-12-15T04:38:24Z"
+        }
+      ]
+    },
+    {
+      "game": "Miami Heat @ Memphis Grizzlies",
+      "home_team": "Memphis Grizzlies",
+      "away_team": "Miami Heat",
+      "home_abbr": "MEM",
+      "away_abbr": "MIA",
+      "home_ml": "+117",
+      "away_ml": "-139",
+      "home_ml_raw": 117,
+      "away_ml_raw": -139,
+      "home_prob": 44.2,
+      "away_prob": 55.8,
+      "spread": "MEM +2.5",
+      "favorite": "Miami Heat",
+      "pick": "Miami Heat",
+      "pick_abbr": "MIA",
+      "moneyline": "-139",
+      "win_probability": 55.8,
+      "confidence": "LOW",
+      "confidence_stars": "\u2605\u2606\u2606",
+      "commence_time": "2026-12-17T01:10:00Z",
+      "line_movement": {
+        "home": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "away": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "pick": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "snapshot_time": "\u2014"
+      },
+      "fatigue": {
+        "home": {
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
+          "last_game": "Dec 14",
+          "days_rest": 2,
+          "games_last_4d": 2,
+          "travel_miles": 0,
+          "travel_desc": "",
+          "source": "ESPN Scoreboard API"
+        },
+        "away": {
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
+          "last_game": "Dec 14",
+          "days_rest": 2,
+          "games_last_4d": 2,
+          "travel_miles": 1191,
+          "travel_desc": "1,191 mi road trip",
+          "source": "ESPN Scoreboard API"
+        }
+      },
+      "edge_factors": [
+        "\ud83d\udcca 11.6pt probability edge"
+      ],
+      "injury_notes": "No key injuries.",
+      "sharp": {
+        "away_t": null,
+        "home_t": null,
+        "source": null,
+        "sharp_signal": null,
+        "sharp_label": "Pending \u2014 check closer to tip-off",
+        "rlm": false
+      },
+      "form": {
+        "home": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        },
+        "away": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        }
+      },
+      "h2h": {
+        "total_meetings": 0,
+        "home_wins": 0,
+        "away_wins": 0,
+        "meetings": [],
+        "source": "\u2014"
+      },
+      "briefing": {
+        "trend": "Miami Heat hold a 55.8% edge.",
+        "matchup": "Both rosters appear healthy \u2014 clean line.",
+        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
+        "injury_notes": "No key injuries."
+      },
+      "live": {
+        "status": "pre",
+        "status_detail": "Upcoming",
+        "period": 0,
+        "clock": "",
+        "home_score": 0,
+        "away_score": 0,
+        "spread_alert": null
+      },
+      "news": [
+        {
+          "title": "NBA\u300b\u4f5b\u62c9\u683c\u8d85\u8d8a\u8a79\u59c6\u65af\u7d00\u9304 35\u520611\u52a9\u653b\u7387\u7368\u884c\u4fe0\u9000\u516c\u9e7f - \u81ea\u7531\u9ad4\u80b2",
+          "source": "Google News",
+          "link": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Tb1VVOGZoN0VpU2xKQXh6MG5JcHZZUk5Ja1B1aVB0TDJRbTlaLWVFMnl6N1hmUlIwckd5bUtoZ0FIdEJ4Sk5OdjZ2bmFRQ1ZMemZMZUJCYXMtcERUNUhVVNIBZkFVX3lxTFB5X05XeUw1c0lrREZDTGtxUnlvMUVPczVkXy1pSVZvSkxsNTJpUHZTb0VfVTNab2FaVl9mWFB4VWVyZTNsNkEtcGdyM2tKVWdrUGhob0dUeDYzSTc4d25nMG9HTWxiQQ?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AXlot9xbknKXFQrPfQmgbeA6n3e7GVvuQeZ12uhUdsTLEaLiL-qdgAJfVxju0o7rD_rNqqShuU70VxpkbcWT-jW8Q9w6bkbMBihV",
+          "published": "2026-12-15T04:54:00Z"
+        },
+        {
+          "title": "Booker scores 33 points as Suns snap 3-game losing streak by beating the Hawks 124-106",
+          "source": "Yahoo Entertainment",
+          "link": "https://sports.yahoo.com/nba/articles/booker-scores-33-points-suns-044438884.html",
+          "published": "2026-12-15T04:44:38Z"
+        },
+        {
+          "title": "LaMelo Ball scores 29 in return from ankle sprain as Timberwolves edge Jazz 119-115",
+          "source": "Yahoo Entertainment",
+          "link": "https://sports.yahoo.com/nba/articles/lamelo-ball-scores-29-return-043824762.html",
+          "published": "2026-12-15T04:38:24Z"
+        }
+      ]
+    },
+    {
+      "game": "New York Knicks @ New Orleans Pelicans",
+      "home_team": "New Orleans Pelicans",
+      "away_team": "New York Knicks",
+      "home_abbr": "NOP",
+      "away_abbr": "NYK",
+      "home_ml": "+199",
+      "away_ml": "-242",
+      "home_ml_raw": 199,
+      "away_ml_raw": -242,
+      "home_prob": 32.1,
+      "away_prob": 67.9,
+      "spread": "NOP +6.5",
+      "favorite": "New York Knicks",
+      "pick": "New York Knicks",
+      "pick_abbr": "NYK",
+      "moneyline": "-242",
+      "win_probability": 67.9,
+      "confidence": "MEDIUM",
+      "confidence_stars": "\u2605\u2605\u2606",
+      "commence_time": "2026-12-17T01:10:00Z",
+      "line_movement": {
+        "home": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "away": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "pick": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "snapshot_time": "\u2014"
+      },
+      "fatigue": {
+        "home": {
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
+          "last_game": "Dec 14",
+          "days_rest": 2,
+          "games_last_4d": 2,
+          "travel_miles": 1670,
+          "travel_desc": "1,670 mi road trip",
+          "source": "ESPN Scoreboard API"
+        },
+        "away": {
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
+          "last_game": "Dec 14",
+          "days_rest": 2,
+          "games_last_4d": 2,
+          "travel_miles": 1419,
+          "travel_desc": "1,419 mi road trip",
+          "source": "ESPN Scoreboard API"
+        }
+      },
+      "edge_factors": [
+        "\ud83d\udcca 35.8pt probability edge"
+      ],
+      "injury_notes": "No key injuries.",
+      "sharp": {
+        "away_t": null,
+        "home_t": null,
+        "source": null,
+        "sharp_signal": null,
+        "sharp_label": "Pending \u2014 check closer to tip-off",
+        "rlm": false
+      },
+      "form": {
+        "home": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        },
+        "away": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        }
+      },
+      "h2h": {
+        "total_meetings": 0,
+        "home_wins": 0,
+        "away_wins": 0,
+        "meetings": [],
+        "source": "\u2014"
+      },
+      "briefing": {
+        "trend": "New York Knicks hold a 67.9% edge.",
+        "matchup": "Both rosters appear healthy \u2014 clean line.",
+        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
+        "injury_notes": "No key injuries."
+      },
+      "live": {
+        "status": "pre",
+        "status_detail": "Upcoming",
+        "period": 0,
+        "clock": "",
+        "home_score": 0,
+        "away_score": 0,
+        "spread_alert": null
+      },
+      "news": [
+        {
+          "title": "NBA\u300b\u4f5b\u62c9\u683c\u8d85\u8d8a\u8a79\u59c6\u65af\u7d00\u9304 35\u520611\u52a9\u653b\u7387\u7368\u884c\u4fe0\u9000\u516c\u9e7f - \u81ea\u7531\u9ad4\u80b2",
+          "source": "Google News",
+          "link": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Tb1VVOGZoN0VpU2xKQXh6MG5JcHZZUk5Ja1B1aVB0TDJRbTlaLWVFMnl6N1hmUlIwckd5bUtoZ0FIdEJ4Sk5OdjZ2bmFRQ1ZMemZMZUJCYXMtcERUNUhVVNIBZkFVX3lxTFB5X05XeUw1c0lrREZDTGtxUnlvMUVPczVkXy1pSVZvSkxsNTJpUHZTb0VfVTNab2FaVl9mWFB4VWVyZTNsNkEtcGdyM2tKVWdrUGhob0dUeDYzSTc4d25nMG9HTWxiQQ?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AXlot9xbknKXFQrPfQmgbeA6n3e7GVvuQeZ12uhUdsTLEaLiL-qdgAJfVxju0o7rD_rNqqShuU70VxpkbcWT-jW8Q9w6bkbMBihV",
+          "published": "2026-12-15T04:54:00Z"
+        },
+        {
+          "title": "Booker scores 33 points as Suns snap 3-game losing streak by beating the Hawks 124-106",
+          "source": "Yahoo Entertainment",
+          "link": "https://sports.yahoo.com/nba/articles/booker-scores-33-points-suns-044438884.html",
+          "published": "2026-12-15T04:44:38Z"
+        },
+        {
+          "title": "LaMelo Ball scores 29 in return from ankle sprain as Timberwolves edge Jazz 119-115",
+          "source": "Yahoo Entertainment",
+          "link": "https://sports.yahoo.com/nba/articles/lamelo-ball-scores-29-return-043824762.html",
+          "published": "2026-12-15T04:38:24Z"
+        }
+      ]
+    },
+    {
+      "game": "Sacramento Kings @ Oklahoma City Thunder",
+      "home_team": "Oklahoma City Thunder",
+      "away_team": "Sacramento Kings",
+      "home_abbr": "OKC",
+      "away_abbr": "SAC",
+      "home_ml": "-840",
+      "away_ml": "+578",
+      "home_ml_raw": -840,
+      "away_ml_raw": 578,
+      "home_prob": 85.8,
+      "away_prob": 14.2,
+      "spread": "OKC -14.5",
+      "favorite": "Oklahoma City Thunder",
+      "pick": "Oklahoma City Thunder",
+      "pick_abbr": "OKC",
+      "moneyline": "-840",
+      "win_probability": 85.8,
+      "confidence": "HIGH",
+      "confidence_stars": "\u2605\u2605\u2605",
+      "commence_time": "2026-12-17T01:10:00Z",
+      "line_movement": {
+        "home": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "away": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "pick": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "snapshot_time": "\u2014"
       },
       "fatigue": {
         "home": {
           "status": "RESTED",
           "label": "2 days rest \u2705",
           "battery": 88,
-          "last_game": "Dec 12",
+          "last_game": "Dec 13",
           "days_rest": 3,
           "games_last_4d": 1,
           "travel_miles": 0,
@@ -211,7 +1372,7 @@
           "status": "RESTED",
           "label": "2 days rest \u2705",
           "battery": 88,
-          "last_game": "Dec 12",
+          "last_game": "Dec 13",
           "days_rest": 3,
           "games_last_4d": 1,
           "travel_miles": 0,
@@ -220,7 +1381,7 @@
         }
       },
       "edge_factors": [
-        "\ud83d\udcca 8.2pt probability edge"
+        "\ud83d\udcca 71.6pt probability edge"
       ],
       "injury_notes": "No key injuries.",
       "sharp": {
@@ -257,9 +1418,9 @@
         "source": "\u2014"
       },
       "briefing": {
-        "trend": "Denver Nuggets hold a 54.1% edge.",
+        "trend": "Oklahoma City Thunder hold a 85.8% edge.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line moved -124\u2192-129 (5pts). Pending \u2014 check closer to tip-off",
+        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
         "injury_notes": "No key injuries."
       },
       "live": {
@@ -273,34 +1434,324 @@
       },
       "news": [
         {
-          "title": "Trey Murphy III reacts to 'exciting' Nets debut after loss to Celtics",
-          "source": "USA Today",
-          "link": "https://netswire.usatoday.com/story/sports/nba/nets/2026/12/14/trey-murphy-iii-reacts-to-exciting-nets-debut-after-loss-to-celtics/93232722007/",
-          "published": "2026-12-14T18:59:16Z"
+          "title": "NBA\u300b\u4f5b\u62c9\u683c\u8d85\u8d8a\u8a79\u59c6\u65af\u7d00\u9304 35\u520611\u52a9\u653b\u7387\u7368\u884c\u4fe0\u9000\u516c\u9e7f - \u81ea\u7531\u9ad4\u80b2",
+          "source": "Google News",
+          "link": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Tb1VVOGZoN0VpU2xKQXh6MG5JcHZZUk5Ja1B1aVB0TDJRbTlaLWVFMnl6N1hmUlIwckd5bUtoZ0FIdEJ4Sk5OdjZ2bmFRQ1ZMemZMZUJCYXMtcERUNUhVVNIBZkFVX3lxTFB5X05XeUw1c0lrREZDTGtxUnlvMUVPczVkXy1pSVZvSkxsNTJpUHZTb0VfVTNab2FaVl9mWFB4VWVyZTNsNkEtcGdyM2tKVWdrUGhob0dUeDYzSTc4d25nMG9HTWxiQQ?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AXlot9xbknKXFQrPfQmgbeA6n3e7GVvuQeZ12uhUdsTLEaLiL-qdgAJfVxju0o7rD_rNqqShuU70VxpkbcWT-jW8Q9w6bkbMBihV",
+          "published": "2026-12-15T04:54:00Z"
         },
         {
-          "title": "UCLA\u2019s Mick Cronin among hoops figures paying tribute to Dinos Trigonis",
-          "source": "New York Post",
-          "link": "https://nypost.com/2026/12/14/sports/uclas-mick-cronin-pays-tribute-to-dinos-trigonis-with-message/",
-          "published": "2026-12-14T18:58:54Z"
+          "title": "Booker scores 33 points as Suns snap 3-game losing streak by beating the Hawks 124-106",
+          "source": "Yahoo Entertainment",
+          "link": "https://sports.yahoo.com/nba/articles/booker-scores-33-points-suns-044438884.html",
+          "published": "2026-12-15T04:44:38Z"
         },
         {
-          "title": "Is Kyrie Irving playing tonight after fracturing thumb? Mavericks vs. Bucks injury report",
-          "source": "ClutchPoints",
-          "link": "https://clutchpoints.com/nba/dallas-mavericks/mavericks-news-kyrie-irving-bucks-injury-report",
-          "published": "2026-12-14T18:56:37Z"
+          "title": "LaMelo Ball scores 29 in return from ankle sprain as Timberwolves edge Jazz 119-115",
+          "source": "Yahoo Entertainment",
+          "link": "https://sports.yahoo.com/nba/articles/lamelo-ball-scores-29-return-043824762.html",
+          "published": "2026-12-15T04:38:24Z"
+        }
+      ]
+    },
+    {
+      "game": "Milwaukee Bucks @ Houston Rockets",
+      "home_team": "Houston Rockets",
+      "away_team": "Milwaukee Bucks",
+      "home_abbr": "HOU",
+      "away_abbr": "MIL",
+      "home_ml": "-1060",
+      "away_ml": "+680",
+      "home_ml_raw": -1060,
+      "away_ml_raw": 680,
+      "home_prob": 87.7,
+      "away_prob": 12.3,
+      "spread": "HOU -14.5",
+      "favorite": "Houston Rockets",
+      "pick": "Houston Rockets",
+      "pick_abbr": "HOU",
+      "moneyline": "-1060",
+      "win_probability": 87.7,
+      "confidence": "HIGH",
+      "confidence_stars": "\u2605\u2605\u2605",
+      "commence_time": "2026-12-17T01:40:00Z",
+      "line_movement": {
+        "home": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "away": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "pick": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "snapshot_time": "\u2014"
+      },
+      "fatigue": {
+        "home": {
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
+          "last_game": "Dec 14",
+          "days_rest": 2,
+          "games_last_4d": 2,
+          "travel_miles": 941,
+          "travel_desc": "941 mi road trip",
+          "source": "ESPN Scoreboard API"
+        },
+        "away": {
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
+          "last_game": "Dec 14",
+          "days_rest": 2,
+          "games_last_4d": 2,
+          "travel_miles": 857,
+          "travel_desc": "857 mi road trip",
+          "source": "ESPN Scoreboard API"
+        }
+      },
+      "edge_factors": [
+        "\ud83d\udcca 75.4pt probability edge"
+      ],
+      "injury_notes": "No key injuries.",
+      "sharp": {
+        "away_t": null,
+        "home_t": null,
+        "source": null,
+        "sharp_signal": null,
+        "sharp_label": "Pending \u2014 check closer to tip-off",
+        "rlm": false
+      },
+      "form": {
+        "home": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        },
+        "away": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        }
+      },
+      "h2h": {
+        "total_meetings": 0,
+        "home_wins": 0,
+        "away_wins": 0,
+        "meetings": [],
+        "source": "\u2014"
+      },
+      "briefing": {
+        "trend": "Houston Rockets hold a 87.7% edge.",
+        "matchup": "Both rosters appear healthy \u2014 clean line.",
+        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
+        "injury_notes": "No key injuries."
+      },
+      "live": {
+        "status": "pre",
+        "status_detail": "Upcoming",
+        "period": 0,
+        "clock": "",
+        "home_score": 0,
+        "away_score": 0,
+        "spread_alert": null
+      },
+      "news": [
+        {
+          "title": "NBA\u300b\u4f5b\u62c9\u683c\u8d85\u8d8a\u8a79\u59c6\u65af\u7d00\u9304 35\u520611\u52a9\u653b\u7387\u7368\u884c\u4fe0\u9000\u516c\u9e7f - \u81ea\u7531\u9ad4\u80b2",
+          "source": "Google News",
+          "link": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Tb1VVOGZoN0VpU2xKQXh6MG5JcHZZUk5Ja1B1aVB0TDJRbTlaLWVFMnl6N1hmUlIwckd5bUtoZ0FIdEJ4Sk5OdjZ2bmFRQ1ZMemZMZUJCYXMtcERUNUhVVNIBZkFVX3lxTFB5X05XeUw1c0lrREZDTGtxUnlvMUVPczVkXy1pSVZvSkxsNTJpUHZTb0VfVTNab2FaVl9mWFB4VWVyZTNsNkEtcGdyM2tKVWdrUGhob0dUeDYzSTc4d25nMG9HTWxiQQ?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AXlot9xbknKXFQrPfQmgbeA6n3e7GVvuQeZ12uhUdsTLEaLiL-qdgAJfVxju0o7rD_rNqqShuU70VxpkbcWT-jW8Q9w6bkbMBihV",
+          "published": "2026-12-15T04:54:00Z"
+        },
+        {
+          "title": "Booker scores 33 points as Suns snap 3-game losing streak by beating the Hawks 124-106",
+          "source": "Yahoo Entertainment",
+          "link": "https://sports.yahoo.com/nba/articles/booker-scores-33-points-suns-044438884.html",
+          "published": "2026-12-15T04:44:38Z"
+        },
+        {
+          "title": "LaMelo Ball scores 29 in return from ankle sprain as Timberwolves edge Jazz 119-115",
+          "source": "Yahoo Entertainment",
+          "link": "https://sports.yahoo.com/nba/articles/lamelo-ball-scores-29-return-043824762.html",
+          "published": "2026-12-15T04:38:24Z"
+        }
+      ]
+    },
+    {
+      "game": "Los Angeles Lakers @ Minnesota Timberwolves",
+      "home_team": "Minnesota Timberwolves",
+      "away_team": "Los Angeles Lakers",
+      "home_abbr": "MIN",
+      "away_abbr": "LAL",
+      "home_ml": "-147",
+      "away_ml": "+124",
+      "home_ml_raw": -147,
+      "away_ml_raw": 124,
+      "home_prob": 57.1,
+      "away_prob": 42.9,
+      "spread": "MIN -2.5",
+      "favorite": "Minnesota Timberwolves",
+      "pick": "Minnesota Timberwolves",
+      "pick_abbr": "MIN",
+      "moneyline": "-147",
+      "win_probability": 57.1,
+      "confidence": "LOW",
+      "confidence_stars": "\u2605\u2606\u2606",
+      "commence_time": "2026-12-17T02:40:00Z",
+      "line_movement": {
+        "home": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "away": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "pick": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "snapshot_time": "\u2014"
+      },
+      "fatigue": {
+        "home": {
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
+          "last_game": "Dec 14",
+          "days_rest": 2,
+          "games_last_4d": 2,
+          "travel_miles": 1278,
+          "travel_desc": "1,278 mi road trip",
+          "source": "ESPN Scoreboard API"
+        },
+        "away": {
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
+          "last_game": "Dec 14",
+          "days_rest": 2,
+          "games_last_4d": 1,
+          "travel_miles": 0,
+          "travel_desc": "",
+          "source": "ESPN Scoreboard API"
+        }
+      },
+      "edge_factors": [
+        "\ud83d\udcca 14.2pt probability edge"
+      ],
+      "injury_notes": "No key injuries.",
+      "sharp": {
+        "away_t": null,
+        "home_t": null,
+        "source": null,
+        "sharp_signal": null,
+        "sharp_label": "Pending \u2014 check closer to tip-off",
+        "rlm": false
+      },
+      "form": {
+        "home": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        },
+        "away": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        }
+      },
+      "h2h": {
+        "total_meetings": 0,
+        "home_wins": 0,
+        "away_wins": 0,
+        "meetings": [],
+        "source": "\u2014"
+      },
+      "briefing": {
+        "trend": "Minnesota Timberwolves hold a 57.1% edge.",
+        "matchup": "Both rosters appear healthy \u2014 clean line.",
+        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
+        "injury_notes": "No key injuries."
+      },
+      "live": {
+        "status": "pre",
+        "status_detail": "Upcoming",
+        "period": 0,
+        "clock": "",
+        "home_score": 0,
+        "away_score": 0,
+        "spread_alert": null
+      },
+      "news": [
+        {
+          "title": "NBA\u300b\u4f5b\u62c9\u683c\u8d85\u8d8a\u8a79\u59c6\u65af\u7d00\u9304 35\u520611\u52a9\u653b\u7387\u7368\u884c\u4fe0\u9000\u516c\u9e7f - \u81ea\u7531\u9ad4\u80b2",
+          "source": "Google News",
+          "link": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Tb1VVOGZoN0VpU2xKQXh6MG5JcHZZUk5Ja1B1aVB0TDJRbTlaLWVFMnl6N1hmUlIwckd5bUtoZ0FIdEJ4Sk5OdjZ2bmFRQ1ZMemZMZUJCYXMtcERUNUhVVNIBZkFVX3lxTFB5X05XeUw1c0lrREZDTGtxUnlvMUVPczVkXy1pSVZvSkxsNTJpUHZTb0VfVTNab2FaVl9mWFB4VWVyZTNsNkEtcGdyM2tKVWdrUGhob0dUeDYzSTc4d25nMG9HTWxiQQ?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AXlot9xbknKXFQrPfQmgbeA6n3e7GVvuQeZ12uhUdsTLEaLiL-qdgAJfVxju0o7rD_rNqqShuU70VxpkbcWT-jW8Q9w6bkbMBihV",
+          "published": "2026-12-15T04:54:00Z"
+        },
+        {
+          "title": "Booker scores 33 points as Suns snap 3-game losing streak by beating the Hawks 124-106",
+          "source": "Yahoo Entertainment",
+          "link": "https://sports.yahoo.com/nba/articles/booker-scores-33-points-suns-044438884.html",
+          "published": "2026-12-15T04:44:38Z"
+        },
+        {
+          "title": "LaMelo Ball scores 29 in return from ankle sprain as Timberwolves edge Jazz 119-115",
+          "source": "Yahoo Entertainment",
+          "link": "https://sports.yahoo.com/nba/articles/lamelo-ball-scores-29-return-043824762.html",
+          "published": "2026-12-15T04:38:24Z"
         }
       ]
     }
   ],
   "track_record": {
     "MEDIUM": {
-      "wins": 86,
+      "wins": 87,
       "losses": 39,
-      "total": 125,
-      "win_pct": 68.8,
-      "roi": 2.4,
-      "profit": 296.49
+      "total": 126,
+      "win_pct": 69.0,
+      "roi": 2.8,
+      "profit": 348.04
     },
     "HIGH": {
       "wins": 79,
@@ -319,20 +1770,20 @@
       "profit": 179.08
     },
     "overall_7d": {
-      "wins": 15,
+      "wins": 16,
       "losses": 13,
-      "total": 28,
-      "win_pct": 53.6,
-      "roi": -15.5,
-      "profit": -433.5
+      "total": 29,
+      "win_pct": 55.2,
+      "roi": -13.2,
+      "profit": -381.95
     },
     "overall_30d": {
       "wins": 92,
-      "losses": 57,
-      "total": 149,
-      "win_pct": 61.7,
-      "roi": -8.3,
-      "profit": -1239.31
+      "losses": 56,
+      "total": 148,
+      "win_pct": 62.2,
+      "roi": -7.9,
+      "profit": -1162.95
     }
   }
 }
