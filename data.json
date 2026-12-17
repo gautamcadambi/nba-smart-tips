@@ -1,1754 +1,84 @@
 {
-  "last_updated": "December 17, 2026 at 02:04 AM UTC",
-  "total_games": 15,
+  "last_updated": "December 17, 2026 at 05:13 AM UTC",
+  "total_games": 4,
   "games": [
-    {
-      "game": "Golden State Warriors @ Indiana Pacers",
-      "home_team": "Indiana Pacers",
-      "away_team": "Golden State Warriors",
-      "home_abbr": "IND",
-      "away_abbr": "GSW",
-      "home_ml": "N/A",
-      "away_ml": "N/A",
-      "home_ml_raw": null,
-      "away_ml_raw": null,
-      "home_prob": 50.0,
-      "away_prob": 50.0,
-      "spread": "IND -23.5",
-      "favorite": "Indiana Pacers",
-      "pick": "Indiana Pacers",
-      "pick_abbr": "IND",
-      "moneyline": "N/A",
-      "win_probability": 50.0,
-      "confidence": "LOW",
-      "confidence_stars": "\u2605\u2606\u2606",
-      "commence_time": "2026-12-17T00:10:00Z",
-      "line_movement": {
-        "home": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
-        },
-        "away": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
-        },
-        "pick": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
-        },
-        "snapshot_time": "December 16, 2026 at 08:09 PM UTC"
-      },
-      "fatigue": {
-        "home": {
-          "status": "B2B",
-          "label": "Back-to-Back \u26a0\ufe0f",
-          "battery": 20,
-          "last_game": "Dec 16",
-          "days_rest": 1,
-          "games_last_4d": 2,
-          "travel_miles": 0,
-          "travel_desc": "",
-          "source": "ESPN Scoreboard API"
-        },
-        "away": {
-          "status": "B2B",
-          "label": "Back-to-Back \u26a0\ufe0f",
-          "battery": 20,
-          "last_game": "Dec 16",
-          "days_rest": 1,
-          "games_last_4d": 2,
-          "travel_miles": 1944,
-          "travel_desc": "1,944 mi road trip",
-          "source": "ESPN Scoreboard API"
-        }
-      },
-      "edge_factors": [
-        "\ud83d\udca4 GSW fatigued (B2B) \u2014 source: ESPN",
-        "\u2708\ufe0f GSW traveled 1,944 mi"
-      ],
-      "injury_notes": "Tyrese Haliburton (G); Johnny Furphy (G); Quenton Jackson (G); Ben Sheppard (G)",
-      "sharp": {
-        "away_t": null,
-        "home_t": null,
-        "source": null,
-        "sharp_signal": null,
-        "sharp_label": "Pending \u2014 check closer to tip-off",
-        "rlm": false
-      },
-      "form": {
-        "home": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        },
-        "away": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        }
-      },
-      "h2h": {
-        "total_meetings": 0,
-        "home_wins": 0,
-        "away_wins": 0,
-        "meetings": [],
-        "source": "\u2014"
-      },
-      "briefing": {
-        "trend": "IND on Back-to-Back \u26a0\ufe0f per ESPN schedule data. GSW on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
-        "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
-        "injury_notes": "Tyrese Haliburton (G); Johnny Furphy (G); Quenton Jackson (G); Ben Sheppard (G)"
-      },
-      "live": {
-        "status": "pre",
-        "status_detail": "Upcoming",
-        "period": 0,
-        "clock": "",
-        "home_score": 0,
-        "away_score": 0,
-        "spread_alert": null
-      },
-      "news": [
-        {
-          "title": "Haliburton's injury woes continue as Pacers star exits with sore left leg",
-          "source": "www.espn.com - NBA",
-          "link": "https://www.espn.com/nba/story/_/id/50804751/pacers-tyrese-haliburton-exits-vs-warriors-sore-left-leg",
-          "published": "Wed, 16 Dec 2026 21:01:47 EST"
-        },
-        {
-          "title": "Steph out vs. Pacers; MRI on elbow clean but injury 'little bit of a mystery'",
-          "source": "www.espn.com - NBA",
-          "link": "https://www.espn.com/nba/story/_/id/50802515/warriors-rule-steph-curry-elbow-vs-pacers",
-          "published": "Wed, 16 Dec 2026 21:01:47 EST"
-        }
-      ]
-    },
-    {
-      "game": "Cleveland Cavaliers @ Orlando Magic",
-      "home_team": "Orlando Magic",
-      "away_team": "Cleveland Cavaliers",
-      "home_abbr": "ORL",
-      "away_abbr": "CLE",
-      "home_ml": "N/A",
-      "away_ml": "N/A",
-      "home_ml_raw": null,
-      "away_ml_raw": null,
-      "home_prob": 50.0,
-      "away_prob": 50.0,
-      "spread": "ORL +23.5",
-      "favorite": "Orlando Magic",
-      "pick": "Orlando Magic",
-      "pick_abbr": "ORL",
-      "moneyline": "N/A",
-      "win_probability": 50.0,
-      "confidence": "LOW",
-      "confidence_stars": "\u2605\u2606\u2606",
-      "commence_time": "2026-12-17T00:11:00Z",
-      "line_movement": {
-        "home": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
-        },
-        "away": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
-        },
-        "pick": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
-        },
-        "snapshot_time": "December 16, 2026 at 08:09 PM UTC"
-      },
-      "fatigue": {
-        "home": {
-          "status": "B2B",
-          "label": "Back-to-Back \u26a0\ufe0f",
-          "battery": 20,
-          "last_game": "Dec 16",
-          "days_rest": 1,
-          "games_last_4d": 2,
-          "travel_miles": 0,
-          "travel_desc": "",
-          "source": "ESPN Scoreboard API"
-        },
-        "away": {
-          "status": "B2B",
-          "label": "Back-to-Back \u26a0\ufe0f",
-          "battery": 20,
-          "last_game": "Dec 16",
-          "days_rest": 1,
-          "games_last_4d": 2,
-          "travel_miles": 895,
-          "travel_desc": "895 mi road trip",
-          "source": "ESPN Scoreboard API"
-        }
-      },
-      "edge_factors": [
-        "\ud83d\udca4 CLE fatigued (B2B) \u2014 source: ESPN"
-      ],
-      "injury_notes": "Noah Penda (F); Jonathan Isaac (F); Paolo Banchero (F); Franz Wagner (F)",
-      "sharp": {
-        "away_t": null,
-        "home_t": null,
-        "source": null,
-        "sharp_signal": null,
-        "sharp_label": "Pending \u2014 check closer to tip-off",
-        "rlm": false
-      },
-      "form": {
-        "home": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        },
-        "away": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        }
-      },
-      "h2h": {
-        "total_meetings": 0,
-        "home_wins": 0,
-        "away_wins": 0,
-        "meetings": [],
-        "source": "\u2014"
-      },
-      "briefing": {
-        "trend": "ORL on Back-to-Back \u26a0\ufe0f per ESPN schedule data. CLE on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
-        "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
-        "injury_notes": "Noah Penda (F); Jonathan Isaac (F); Paolo Banchero (F); Franz Wagner (F)"
-      },
-      "live": {
-        "status": "pre",
-        "status_detail": "Upcoming",
-        "period": 0,
-        "clock": "",
-        "home_score": 0,
-        "away_score": 0,
-        "spread_alert": null
-      },
-      "news": [
-        {
-          "title": "Grizzlies\u2019 Cedric Coward admits he didn\u2019t realize he was in epic scoring duel with Stephen Curry",
-          "source": "ClutchPoints",
-          "link": "https://clutchpoints.com/nba/memphis-grizzlies/grizzlies-news-cedric-coward-realize-scoring-duel-stephen-curry",
-          "published": "2026-12-16T02:01:38Z"
-        },
-        {
-          "title": "Every player from California to play for the Golden State Warriors - Phil Smith",
-          "source": "USA Today",
-          "link": "https://warriorswire.usatoday.com/story/sports/nba/warriors/2026/12/15/every-player-from-california-to-play-for-the-warriors-phil-smith/93153555007/",
-          "published": "2026-12-16T02:00:41Z"
-        },
-        {
-          "title": "Every player from Connecticut to play for the Brooklyn Nets - Scott Burrell",
-          "source": "USA Today",
-          "link": "https://netswire.usatoday.com/story/sports/nba/nets/2026/12/15/every-player-from-connecticut-to-play-for-the-nets-scott-burrell/93138380007/",
-          "published": "2026-12-16T02:00:34Z"
-        }
-      ]
-    },
-    {
-      "game": "Phoenix Suns @ Detroit Pistons",
-      "home_team": "Detroit Pistons",
-      "away_team": "Phoenix Suns",
-      "home_abbr": "DET",
-      "away_abbr": "PHX",
-      "home_ml": "N/A",
-      "away_ml": "N/A",
-      "home_ml_raw": null,
-      "away_ml_raw": null,
-      "home_prob": 50.0,
-      "away_prob": 50.0,
-      "spread": "DET +19.5",
-      "favorite": "Detroit Pistons",
-      "pick": "Detroit Pistons",
-      "pick_abbr": "DET",
-      "moneyline": "N/A",
-      "win_probability": 50.0,
-      "confidence": "LOW",
-      "confidence_stars": "\u2605\u2606\u2606",
-      "commence_time": "2026-12-17T00:11:00Z",
-      "line_movement": {
-        "home": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
-        },
-        "away": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
-        },
-        "pick": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
-        },
-        "snapshot_time": "December 16, 2026 at 08:09 PM UTC"
-      },
-      "fatigue": {
-        "home": {
-          "status": "B2B",
-          "label": "Back-to-Back \u26a0\ufe0f",
-          "battery": 20,
-          "last_game": "Dec 16",
-          "days_rest": 1,
-          "games_last_4d": 3,
-          "travel_miles": 240,
-          "travel_desc": "240 mi road trip",
-          "source": "ESPN Scoreboard API"
-        },
-        "away": {
-          "status": "B2B",
-          "label": "Back-to-Back \u26a0\ufe0f",
-          "battery": 20,
-          "last_game": "Dec 16",
-          "days_rest": 1,
-          "games_last_4d": 2,
-          "travel_miles": 1687,
-          "travel_desc": "1,687 mi road trip",
-          "source": "ESPN Scoreboard API"
-        }
-      },
-      "edge_factors": [
-        "\ud83d\udca4 PHX fatigued (B2B) \u2014 source: ESPN"
-      ],
-      "injury_notes": "Isaiah Joe (G); Paul Reed (F); Javonte Green (G); Cade Cunningham (G)",
-      "sharp": {
-        "away_t": null,
-        "home_t": null,
-        "source": null,
-        "sharp_signal": null,
-        "sharp_label": "Pending \u2014 check closer to tip-off",
-        "rlm": false
-      },
-      "form": {
-        "home": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        },
-        "away": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        }
-      },
-      "h2h": {
-        "total_meetings": 0,
-        "home_wins": 0,
-        "away_wins": 0,
-        "meetings": [],
-        "source": "\u2014"
-      },
-      "briefing": {
-        "trend": "DET on Back-to-Back \u26a0\ufe0f per ESPN schedule data. PHX on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
-        "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
-        "injury_notes": "Isaiah Joe (G); Paul Reed (F); Javonte Green (G); Cade Cunningham (G)"
-      },
-      "live": {
-        "status": "pre",
-        "status_detail": "Upcoming",
-        "period": 0,
-        "clock": "",
-        "home_score": 0,
-        "away_score": 0,
-        "spread_alert": null
-      },
-      "news": [
-        {
-          "title": "Grizzlies\u2019 Cedric Coward admits he didn\u2019t realize he was in epic scoring duel with Stephen Curry",
-          "source": "ClutchPoints",
-          "link": "https://clutchpoints.com/nba/memphis-grizzlies/grizzlies-news-cedric-coward-realize-scoring-duel-stephen-curry",
-          "published": "2026-12-16T02:01:38Z"
-        },
-        {
-          "title": "Every player from California to play for the Golden State Warriors - Phil Smith",
-          "source": "USA Today",
-          "link": "https://warriorswire.usatoday.com/story/sports/nba/warriors/2026/12/15/every-player-from-california-to-play-for-the-warriors-phil-smith/93153555007/",
-          "published": "2026-12-16T02:00:41Z"
-        },
-        {
-          "title": "Every player from Connecticut to play for the Brooklyn Nets - Scott Burrell",
-          "source": "USA Today",
-          "link": "https://netswire.usatoday.com/story/sports/nba/nets/2026/12/15/every-player-from-connecticut-to-play-for-the-nets-scott-burrell/93138380007/",
-          "published": "2026-12-16T02:00:34Z"
-        }
-      ]
-    },
-    {
-      "game": "Los Angeles Clippers @ Charlotte Hornets",
-      "home_team": "Charlotte Hornets",
-      "away_team": "Los Angeles Clippers",
-      "home_abbr": "CHA",
-      "away_abbr": "LAC",
-      "home_ml": "N/A",
-      "away_ml": "N/A",
-      "home_ml_raw": null,
-      "away_ml_raw": null,
-      "home_prob": 50.0,
-      "away_prob": 50.0,
-      "spread": "CHA -17.5",
-      "favorite": "Charlotte Hornets",
-      "pick": "Charlotte Hornets",
-      "pick_abbr": "CHA",
-      "moneyline": "N/A",
-      "win_probability": 50.0,
-      "confidence": "LOW",
-      "confidence_stars": "\u2605\u2606\u2606",
-      "commence_time": "2026-12-17T00:12:00Z",
-      "line_movement": {
-        "home": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
-        },
-        "away": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
-        },
-        "pick": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
-        },
-        "snapshot_time": "December 16, 2026 at 08:09 PM UTC"
-      },
-      "fatigue": {
-        "home": {
-          "status": "B2B",
-          "label": "Back-to-Back \u26a0\ufe0f",
-          "battery": 20,
-          "last_game": "Dec 16",
-          "days_rest": 1,
-          "games_last_4d": 2,
-          "travel_miles": 0,
-          "travel_desc": "",
-          "source": "ESPN Scoreboard API"
-        },
-        "away": {
-          "status": "B2B",
-          "label": "Back-to-Back \u26a0\ufe0f",
-          "battery": 20,
-          "last_game": "Dec 16",
-          "days_rest": 1,
-          "games_last_4d": 2,
-          "travel_miles": 2117,
-          "travel_desc": "2,117 mi road trip",
-          "source": "ESPN Scoreboard API"
-        }
-      },
-      "edge_factors": [
-        "\ud83d\udca4 LAC fatigued (B2B) \u2014 source: ESPN",
-        "\u2708\ufe0f LAC traveled 2,117 mi"
-      ],
-      "injury_notes": "Kon Knueppel (G); Yanic Konan Niederhauser (C); Bradley Beal (G); Jordan Miller (G)",
-      "sharp": {
-        "away_t": null,
-        "home_t": null,
-        "source": null,
-        "sharp_signal": null,
-        "sharp_label": "Pending \u2014 check closer to tip-off",
-        "rlm": false
-      },
-      "form": {
-        "home": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        },
-        "away": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        }
-      },
-      "h2h": {
-        "total_meetings": 0,
-        "home_wins": 0,
-        "away_wins": 0,
-        "meetings": [],
-        "source": "\u2014"
-      },
-      "briefing": {
-        "trend": "CHA on Back-to-Back \u26a0\ufe0f per ESPN schedule data. LAC on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
-        "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
-        "injury_notes": "Kon Knueppel (G); Yanic Konan Niederhauser (C); Bradley Beal (G); Jordan Miller (G)"
-      },
-      "live": {
-        "status": "pre",
-        "status_detail": "Upcoming",
-        "period": 0,
-        "clock": "",
-        "home_score": 0,
-        "away_score": 0,
-        "spread_alert": null
-      },
-      "news": [
-        {
-          "title": "Grizzlies\u2019 Cedric Coward admits he didn\u2019t realize he was in epic scoring duel with Stephen Curry",
-          "source": "ClutchPoints",
-          "link": "https://clutchpoints.com/nba/memphis-grizzlies/grizzlies-news-cedric-coward-realize-scoring-duel-stephen-curry",
-          "published": "2026-12-16T02:01:38Z"
-        },
-        {
-          "title": "Every player from California to play for the Golden State Warriors - Phil Smith",
-          "source": "USA Today",
-          "link": "https://warriorswire.usatoday.com/story/sports/nba/warriors/2026/12/15/every-player-from-california-to-play-for-the-warriors-phil-smith/93153555007/",
-          "published": "2026-12-16T02:00:41Z"
-        },
-        {
-          "title": "Every player from Connecticut to play for the Brooklyn Nets - Scott Burrell",
-          "source": "USA Today",
-          "link": "https://netswire.usatoday.com/story/sports/nba/nets/2026/12/15/every-player-from-connecticut-to-play-for-the-nets-scott-burrell/93138380007/",
-          "published": "2026-12-16T02:00:34Z"
-        }
-      ]
-    },
-    {
-      "game": "Washington Wizards @ Boston Celtics",
-      "home_team": "Boston Celtics",
-      "away_team": "Washington Wizards",
-      "home_abbr": "BOS",
-      "away_abbr": "WAS",
-      "home_ml": "-454",
-      "away_ml": "+325",
-      "home_ml_raw": -454,
-      "away_ml_raw": 325,
-      "home_prob": 77.7,
-      "away_prob": 22.3,
-      "spread": "BOS -7.5",
-      "favorite": "Boston Celtics",
-      "pick": "Boston Celtics",
-      "pick_abbr": "BOS",
-      "moneyline": "-454",
-      "win_probability": 77.7,
-      "confidence": "HIGH",
-      "confidence_stars": "\u2605\u2605\u2605",
-      "commence_time": "2026-12-17T00:13:00Z",
-      "line_movement": {
-        "home": {
-          "direction": "longer",
-          "points_moved": 89,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -454 \u2190 -543",
-          "old_ml": "-543",
-          "new_ml": "-454"
-        },
-        "away": {
-          "direction": "shorter",
-          "points_moved": 84,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM +325 \u2190 +409",
-          "old_ml": "+409",
-          "new_ml": "+325"
-        },
-        "pick": {
-          "direction": "longer",
-          "points_moved": 89,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -454 \u2190 -543",
-          "old_ml": "-543",
-          "new_ml": "-454"
-        },
-        "snapshot_time": "December 16, 2026 at 08:09 PM UTC"
-      },
-      "fatigue": {
-        "home": {
-          "status": "B2B",
-          "label": "Back-to-Back \u26a0\ufe0f",
-          "battery": 20,
-          "last_game": "Dec 16",
-          "days_rest": 1,
-          "games_last_4d": 3,
-          "travel_miles": 190,
-          "travel_desc": "190 mi road trip",
-          "source": "ESPN Scoreboard API"
-        },
-        "away": {
-          "status": "B2B",
-          "label": "Back-to-Back \u26a0\ufe0f",
-          "battery": 20,
-          "last_game": "Dec 16",
-          "days_rest": 1,
-          "games_last_4d": 2,
-          "travel_miles": 394,
-          "travel_desc": "394 mi road trip",
-          "source": "ESPN Scoreboard API"
-        }
-      },
-      "edge_factors": [
-        "\ud83d\udd25 Sharp steam detected",
-        "\ud83d\udca4 WAS fatigued (B2B) \u2014 source: ESPN"
-      ],
-      "injury_notes": "Payton Pritchard (G); Paul George (F); Derrick White (G); Tristan Vukcevic (F)",
-      "sharp": {
-        "away_t": null,
-        "home_t": null,
-        "source": null,
-        "sharp_signal": null,
-        "sharp_label": "Pending \u2014 check closer to tip-off",
-        "rlm": false
-      },
-      "form": {
-        "home": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        },
-        "away": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        }
-      },
-      "h2h": {
-        "total_meetings": 0,
-        "home_wins": 0,
-        "away_wins": 0,
-        "meetings": [],
-        "source": "\u2014"
-      },
-      "briefing": {
-        "trend": "BOS on Back-to-Back \u26a0\ufe0f per ESPN schedule data. WAS on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
-        "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line steamed from -543 to -454 (89pt move) \u2014 heavy professional action on Boston Celtics.",
-        "injury_notes": "Payton Pritchard (G); Paul George (F); Derrick White (G); Tristan Vukcevic (F)"
-      },
-      "live": {
-        "status": "pre",
-        "status_detail": "Upcoming",
-        "period": 0,
-        "clock": "",
-        "home_score": 0,
-        "away_score": 0,
-        "spread_alert": null
-      },
-      "news": [
-        {
-          "title": "Updated NBA title and MVP odds: Celtics gaining ground; Tatum fourth in MVP race",
-          "source": "www.espn.com - NBA",
-          "link": "https://www.espn.com/espn/betting/story/_/id/44679680/2026-nba-finals-championship-mvp-odds",
-          "published": "Wed, 16 Dec 2026 14:21:16 EST"
-        }
-      ]
-    },
-    {
-      "game": "Dallas Mavericks @ Brooklyn Nets",
-      "home_team": "Brooklyn Nets",
-      "away_team": "Dallas Mavericks",
-      "home_abbr": "BKN",
-      "away_abbr": "DAL",
-      "home_ml": "-222",
-      "away_ml": "+168",
-      "home_ml_raw": -222,
-      "away_ml_raw": 168,
-      "home_prob": 64.9,
-      "away_prob": 35.1,
-      "spread": "BKN -4.5",
-      "favorite": "Brooklyn Nets",
-      "pick": "Brooklyn Nets",
-      "pick_abbr": "BKN",
-      "moneyline": "-222",
-      "win_probability": 64.9,
-      "confidence": "MEDIUM",
-      "confidence_stars": "\u2605\u2605\u2606",
-      "commence_time": "2026-12-17T00:41:00Z",
-      "line_movement": {
-        "home": {
-          "direction": "shorter",
-          "points_moved": 381,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -222 \u2190 +159",
-          "old_ml": "+159",
-          "new_ml": "-222"
-        },
-        "away": {
-          "direction": "longer",
-          "points_moved": 359,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM +168 \u2190 -191",
-          "old_ml": "-191",
-          "new_ml": "+168"
-        },
-        "pick": {
-          "direction": "shorter",
-          "points_moved": 381,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -222 \u2190 +159",
-          "old_ml": "+159",
-          "new_ml": "-222"
-        },
-        "snapshot_time": "December 16, 2026 at 08:09 PM UTC"
-      },
-      "fatigue": {
-        "home": {
-          "status": "B2B",
-          "label": "Back-to-Back \u26a0\ufe0f",
-          "battery": 20,
-          "last_game": "Dec 16",
-          "days_rest": 1,
-          "games_last_4d": 3,
-          "travel_miles": 483,
-          "travel_desc": "483 mi road trip",
-          "source": "ESPN Scoreboard API"
-        },
-        "away": {
-          "status": "B2B",
-          "label": "Back-to-Back \u26a0\ufe0f",
-          "battery": 20,
-          "last_game": "Dec 16",
-          "days_rest": 1,
-          "games_last_4d": 2,
-          "travel_miles": 1372,
-          "travel_desc": "1,372 mi road trip",
-          "source": "ESPN Scoreboard API"
-        }
-      },
-      "edge_factors": [
-        "\ud83d\udd25 Sharp steam detected",
-        "\ud83d\udca4 DAL fatigued (B2B) \u2014 source: ESPN"
-      ],
-      "injury_notes": "Moritz Wagner (C); Nolan Traore (G); P.J. Washington (F); Tobi Lawal (F)",
-      "sharp": {
-        "away_t": null,
-        "home_t": null,
-        "source": null,
-        "sharp_signal": null,
-        "sharp_label": "Pending \u2014 check closer to tip-off",
-        "rlm": false
-      },
-      "form": {
-        "home": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        },
-        "away": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        }
-      },
-      "h2h": {
-        "total_meetings": 0,
-        "home_wins": 0,
-        "away_wins": 0,
-        "meetings": [],
-        "source": "\u2014"
-      },
-      "briefing": {
-        "trend": "BKN on Back-to-Back \u26a0\ufe0f per ESPN schedule data. DAL on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
-        "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line steamed from +159 to -222 (381pt move) \u2014 heavy professional action on Brooklyn Nets.",
-        "injury_notes": "Moritz Wagner (C); Nolan Traore (G); P.J. Washington (F); Tobi Lawal (F)"
-      },
-      "live": {
-        "status": "pre",
-        "status_detail": "Upcoming",
-        "period": 0,
-        "clock": "",
-        "home_score": 0,
-        "away_score": 0,
-        "spread_alert": null
-      },
-      "news": [
-        {
-          "title": "Grizzlies\u2019 Cedric Coward admits he didn\u2019t realize he was in epic scoring duel with Stephen Curry",
-          "source": "ClutchPoints",
-          "link": "https://clutchpoints.com/nba/memphis-grizzlies/grizzlies-news-cedric-coward-realize-scoring-duel-stephen-curry",
-          "published": "2026-12-16T02:01:38Z"
-        },
-        {
-          "title": "Every player from California to play for the Golden State Warriors - Phil Smith",
-          "source": "USA Today",
-          "link": "https://warriorswire.usatoday.com/story/sports/nba/warriors/2026/12/15/every-player-from-california-to-play-for-the-warriors-phil-smith/93153555007/",
-          "published": "2026-12-16T02:00:41Z"
-        },
-        {
-          "title": "Every player from Connecticut to play for the Brooklyn Nets - Scott Burrell",
-          "source": "USA Today",
-          "link": "https://netswire.usatoday.com/story/sports/nba/nets/2026/12/15/every-player-from-connecticut-to-play-for-the-nets-scott-burrell/93138380007/",
-          "published": "2026-12-16T02:00:34Z"
-        }
-      ]
-    },
-    {
-      "game": "San Antonio Spurs @ Toronto Raptors",
-      "home_team": "Toronto Raptors",
-      "away_team": "San Antonio Spurs",
-      "home_abbr": "TOR",
-      "away_abbr": "SAS",
-      "home_ml": "+381",
-      "away_ml": "-544",
-      "home_ml_raw": 381,
-      "away_ml_raw": -544,
-      "home_prob": 19.8,
-      "away_prob": 80.2,
-      "spread": "TOR +9.5",
-      "favorite": "San Antonio Spurs",
-      "pick": "San Antonio Spurs",
-      "pick_abbr": "SAS",
-      "moneyline": "-544",
-      "win_probability": 80.2,
-      "confidence": "HIGH",
-      "confidence_stars": "\u2605\u2605\u2605",
-      "commence_time": "2026-12-17T00:43:00Z",
-      "line_movement": {
-        "home": {
-          "direction": "longer",
-          "points_moved": 541,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM +381 \u2190 -160",
-          "old_ml": "-160",
-          "new_ml": "+381"
-        },
-        "away": {
-          "direction": "shorter",
-          "points_moved": 679,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -544 \u2190 +135",
-          "old_ml": "+135",
-          "new_ml": "-544"
-        },
-        "pick": {
-          "direction": "shorter",
-          "points_moved": 679,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -544 \u2190 +135",
-          "old_ml": "+135",
-          "new_ml": "-544"
-        },
-        "snapshot_time": "December 16, 2026 at 08:09 PM UTC"
-      },
-      "fatigue": {
-        "home": {
-          "status": "B2B",
-          "label": "Back-to-Back \u26a0\ufe0f",
-          "battery": 20,
-          "last_game": "Dec 16",
-          "days_rest": 1,
-          "games_last_4d": 3,
-          "travel_miles": 587,
-          "travel_desc": "587 mi road trip",
-          "source": "ESPN Scoreboard API"
-        },
-        "away": {
-          "status": "B2B",
-          "label": "Back-to-Back \u26a0\ufe0f",
-          "battery": 20,
-          "last_game": "Dec 16",
-          "days_rest": 1,
-          "games_last_4d": 3,
-          "travel_miles": 1437,
-          "travel_desc": "1,437 mi road trip",
-          "source": "ESPN Scoreboard API"
-        }
-      },
-      "edge_factors": [
-        "\ud83d\udd25 Sharp steam detected",
-        "\ud83d\udca4 TOR fatigued (B2B) \u2014 source: ESPN"
-      ],
-      "injury_notes": "Jamison Battle (F); Collin Murray-Boyles (F); Kawhi Leonard (F); Trayce Jackson-Davis (F)",
-      "sharp": {
-        "away_t": null,
-        "home_t": null,
-        "source": null,
-        "sharp_signal": null,
-        "sharp_label": "Pending \u2014 check closer to tip-off",
-        "rlm": false
-      },
-      "form": {
-        "home": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        },
-        "away": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        }
-      },
-      "h2h": {
-        "total_meetings": 0,
-        "home_wins": 0,
-        "away_wins": 0,
-        "meetings": [],
-        "source": "\u2014"
-      },
-      "briefing": {
-        "trend": "TOR on Back-to-Back \u26a0\ufe0f per ESPN schedule data. SAS on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
-        "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line steamed from +135 to -544 (679pt move) \u2014 heavy professional action on San Antonio Spurs.",
-        "injury_notes": "Jamison Battle (F); Collin Murray-Boyles (F); Kawhi Leonard (F); Trayce Jackson-Davis (F)"
-      },
-      "live": {
-        "status": "pre",
-        "status_detail": "Upcoming",
-        "period": 0,
-        "clock": "",
-        "home_score": 0,
-        "away_score": 0,
-        "spread_alert": null
-      },
-      "news": [
-        {
-          "title": "Updated NBA title and MVP odds: Celtics gaining ground; Tatum fourth in MVP race",
-          "source": "www.espn.com - NBA",
-          "link": "https://www.espn.com/espn/betting/story/_/id/44679680/2026-nba-finals-championship-mvp-odds",
-          "published": "Wed, 16 Dec 2026 14:21:16 EST"
-        }
-      ]
-    },
-    {
-      "game": "Sacramento Kings @ Oklahoma City Thunder",
-      "home_team": "Oklahoma City Thunder",
-      "away_team": "Sacramento Kings",
-      "home_abbr": "OKC",
-      "away_abbr": "SAC",
-      "home_ml": "-950",
-      "away_ml": "+610",
-      "home_ml_raw": -950,
-      "away_ml_raw": 610,
-      "home_prob": 86.5,
-      "away_prob": 13.5,
-      "spread": "OKC -12.5",
-      "favorite": "Oklahoma City Thunder",
-      "pick": "Oklahoma City Thunder",
-      "pick_abbr": "OKC",
-      "moneyline": "-950",
-      "win_probability": 86.5,
-      "confidence": "HIGH",
-      "confidence_stars": "\u2605\u2605\u2605",
-      "commence_time": "2026-12-17T01:10:00Z",
-      "line_movement": {
-        "home": {
-          "direction": "shorter",
-          "points_moved": 250,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -950 \u2190 -700",
-          "old_ml": "-700",
-          "new_ml": "-950"
-        },
-        "away": {
-          "direction": "longer",
-          "points_moved": 107,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM +610 \u2190 +503",
-          "old_ml": "+503",
-          "new_ml": "+610"
-        },
-        "pick": {
-          "direction": "shorter",
-          "points_moved": 250,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -950 \u2190 -700",
-          "old_ml": "-700",
-          "new_ml": "-950"
-        },
-        "snapshot_time": "December 16, 2026 at 08:09 PM UTC"
-      },
-      "fatigue": {
-        "home": {
-          "status": "B2B",
-          "label": "Back-to-Back \u26a0\ufe0f",
-          "battery": 20,
-          "last_game": "Dec 16",
-          "days_rest": 1,
-          "games_last_4d": 2,
-          "travel_miles": 0,
-          "travel_desc": "",
-          "source": "ESPN Scoreboard API"
-        },
-        "away": {
-          "status": "B2B",
-          "label": "Back-to-Back \u26a0\ufe0f",
-          "battery": 20,
-          "last_game": "Dec 16",
-          "days_rest": 1,
-          "games_last_4d": 2,
-          "travel_miles": 1337,
-          "travel_desc": "1,337 mi road trip",
-          "source": "ESPN Scoreboard API"
-        }
-      },
-      "edge_factors": [
-        "\ud83d\udd25 Sharp steam detected",
-        "\ud83d\udca4 SAC fatigued (B2B) \u2014 source: ESPN"
-      ],
-      "injury_notes": "Isaiah Hartenstein (C); Jalen Williams (G); Thomas Sorber (C); Cason Wallace (G)",
-      "sharp": {
-        "away_t": null,
-        "home_t": null,
-        "source": null,
-        "sharp_signal": null,
-        "sharp_label": "Pending \u2014 check closer to tip-off",
-        "rlm": false
-      },
-      "form": {
-        "home": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        },
-        "away": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        }
-      },
-      "h2h": {
-        "total_meetings": 0,
-        "home_wins": 0,
-        "away_wins": 0,
-        "meetings": [],
-        "source": "\u2014"
-      },
-      "briefing": {
-        "trend": "OKC on Back-to-Back \u26a0\ufe0f per ESPN schedule data. SAC on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
-        "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line steamed from -700 to -950 (250pt move) \u2014 heavy professional action on Oklahoma City Thunder.",
-        "injury_notes": "Isaiah Hartenstein (C); Jalen Williams (G); Thomas Sorber (C); Cason Wallace (G)"
-      },
-      "live": {
-        "status": "pre",
-        "status_detail": "Upcoming",
-        "period": 0,
-        "clock": "",
-        "home_score": 0,
-        "away_score": 0,
-        "spread_alert": null
-      },
-      "news": [
-        {
-          "title": "NBA Power Rankings: Who is the most impactful bench player on all 30 teams?",
-          "source": "www.espn.com - NBA",
-          "link": "https://www.espn.com/nba/story/_/id/50790752/power-rankings-week-8-best-bench-players",
-          "published": "Wed, 16 Dec 2026 08:50:40 EST"
-        }
-      ]
-    },
-    {
-      "game": "Utah Jazz @ Chicago Bulls",
-      "home_team": "Chicago Bulls",
-      "away_team": "Utah Jazz",
-      "home_abbr": "CHI",
-      "away_abbr": "UTA",
-      "home_ml": "-940",
-      "away_ml": "+600",
-      "home_ml_raw": -940,
-      "away_ml_raw": 600,
-      "home_prob": 86.4,
-      "away_prob": 13.6,
-      "spread": "CHI -13.5",
-      "favorite": "Chicago Bulls",
-      "pick": "Chicago Bulls",
-      "pick_abbr": "CHI",
-      "moneyline": "-940",
-      "win_probability": 86.4,
-      "confidence": "HIGH",
-      "confidence_stars": "\u2605\u2605\u2605",
-      "commence_time": "2026-12-17T01:11:00Z",
-      "line_movement": {
-        "home": {
-          "direction": "shorter",
-          "points_moved": 832,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -940 \u2190 -108",
-          "old_ml": "-108",
-          "new_ml": "-940"
-        },
-        "away": {
-          "direction": "longer",
-          "points_moved": 710,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM +600 \u2190 -110",
-          "old_ml": "-110",
-          "new_ml": "+600"
-        },
-        "pick": {
-          "direction": "shorter",
-          "points_moved": 832,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -940 \u2190 -108",
-          "old_ml": "-108",
-          "new_ml": "-940"
-        },
-        "snapshot_time": "December 16, 2026 at 08:09 PM UTC"
-      },
-      "fatigue": {
-        "home": {
-          "status": "B2B",
-          "label": "Back-to-Back \u26a0\ufe0f",
-          "battery": 20,
-          "last_game": "Dec 16",
-          "days_rest": 1,
-          "games_last_4d": 3,
-          "travel_miles": 0,
-          "travel_desc": "",
-          "source": "ESPN Scoreboard API"
-        },
-        "away": {
-          "status": "FRESH",
-          "label": "Well rested \u2705",
-          "battery": 100,
-          "last_game": "\u2014",
-          "days_rest": 99,
-          "games_last_4d": 0,
-          "travel_miles": 0,
-          "travel_desc": "",
-          "source": "ESPN Scoreboard API"
-        }
-      },
-      "edge_factors": [
-        "\ud83d\udd25 Sharp steam detected"
-      ],
-      "injury_notes": "Caleb Wilson (F); Darryn Peterson (G); Josh Green (G)",
-      "sharp": {
-        "away_t": null,
-        "home_t": null,
-        "source": null,
-        "sharp_signal": null,
-        "sharp_label": "Pending \u2014 check closer to tip-off",
-        "rlm": false
-      },
-      "form": {
-        "home": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        },
-        "away": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        }
-      },
-      "h2h": {
-        "total_meetings": 0,
-        "home_wins": 0,
-        "away_wins": 0,
-        "meetings": [],
-        "source": "\u2014"
-      },
-      "briefing": {
-        "trend": "CHI on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
-        "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line steamed from -108 to -940 (832pt move) \u2014 heavy professional action on Chicago Bulls.",
-        "injury_notes": "Caleb Wilson (F); Darryn Peterson (G); Josh Green (G)"
-      },
-      "live": {
-        "status": "pre",
-        "status_detail": "Upcoming",
-        "period": 0,
-        "clock": "",
-        "home_score": 0,
-        "away_score": 0,
-        "spread_alert": null
-      },
-      "news": [
-        {
-          "title": "Bulls rookie Wilson (hand) cleared for contact, will travel with team",
-          "source": "www.espn.com - NBA",
-          "link": "https://www.espn.com/nba/story/_/id/50804268/bulls-rookie-caleb-wilson-cleared-contact-breaking-hand",
-          "published": "Wed, 16 Dec 2026 21:01:47 EST"
-        }
-      ]
-    },
-    {
-      "game": "Miami Heat @ Memphis Grizzlies",
-      "home_team": "Memphis Grizzlies",
-      "away_team": "Miami Heat",
-      "home_abbr": "MEM",
-      "away_abbr": "MIA",
-      "home_ml": "+144",
-      "away_ml": "-189",
-      "home_ml_raw": 144,
-      "away_ml_raw": -189,
-      "home_prob": 38.5,
-      "away_prob": 61.5,
-      "spread": "MEM +4.5",
-      "favorite": "Miami Heat",
-      "pick": "Miami Heat",
-      "pick_abbr": "MIA",
-      "moneyline": "-189",
-      "win_probability": 61.5,
-      "confidence": "MEDIUM",
-      "confidence_stars": "\u2605\u2605\u2606",
-      "commence_time": "2026-12-17T01:11:00Z",
-      "line_movement": {
-        "home": {
-          "direction": "longer",
-          "points_moved": 246,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM +144 \u2190 -102",
-          "old_ml": "-102",
-          "new_ml": "+144"
-        },
-        "away": {
-          "direction": "shorter",
-          "points_moved": 73,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -189 \u2190 -116",
-          "old_ml": "-116",
-          "new_ml": "-189"
-        },
-        "pick": {
-          "direction": "shorter",
-          "points_moved": 73,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -189 \u2190 -116",
-          "old_ml": "-116",
-          "new_ml": "-189"
-        },
-        "snapshot_time": "December 16, 2026 at 08:09 PM UTC"
-      },
-      "fatigue": {
-        "home": {
-          "status": "B2B",
-          "label": "Back-to-Back \u26a0\ufe0f",
-          "battery": 20,
-          "last_game": "Dec 16",
-          "days_rest": 1,
-          "games_last_4d": 2,
-          "travel_miles": 0,
-          "travel_desc": "",
-          "source": "ESPN Scoreboard API"
-        },
-        "away": {
-          "status": "B2B",
-          "label": "Back-to-Back \u26a0\ufe0f",
-          "battery": 20,
-          "last_game": "Dec 16",
-          "days_rest": 1,
-          "games_last_4d": 2,
-          "travel_miles": 872,
-          "travel_desc": "872 mi road trip",
-          "source": "ESPN Scoreboard API"
-        }
-      },
-      "edge_factors": [
-        "\ud83d\udd25 Sharp steam detected",
-        "\ud83d\udca4 MEM fatigued (B2B) \u2014 source: ESPN"
-      ],
-      "injury_notes": "Quinten Post (C); Karim Lopez (F); Lawson Lovering (C); Ty Jerome (G)",
-      "sharp": {
-        "away_t": null,
-        "home_t": null,
-        "source": null,
-        "sharp_signal": null,
-        "sharp_label": "Pending \u2014 check closer to tip-off",
-        "rlm": false
-      },
-      "form": {
-        "home": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        },
-        "away": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        }
-      },
-      "h2h": {
-        "total_meetings": 0,
-        "home_wins": 0,
-        "away_wins": 0,
-        "meetings": [],
-        "source": "\u2014"
-      },
-      "briefing": {
-        "trend": "MEM on Back-to-Back \u26a0\ufe0f per ESPN schedule data. MIA on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
-        "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line steamed from -116 to -189 (73pt move) \u2014 heavy professional action on Miami Heat.",
-        "injury_notes": "Quinten Post (C); Karim Lopez (F); Lawson Lovering (C); Ty Jerome (G)"
-      },
-      "live": {
-        "status": "pre",
-        "status_detail": "Upcoming",
-        "period": 0,
-        "clock": "",
-        "home_score": 0,
-        "away_score": 0,
-        "spread_alert": null
-      },
-      "news": [
-        {
-          "title": "Grizzlies\u2019 Cedric Coward admits he didn\u2019t realize he was in epic scoring duel with Stephen Curry",
-          "source": "ClutchPoints",
-          "link": "https://clutchpoints.com/nba/memphis-grizzlies/grizzlies-news-cedric-coward-realize-scoring-duel-stephen-curry",
-          "published": "2026-12-16T02:01:38Z"
-        },
-        {
-          "title": "Every player from California to play for the Golden State Warriors - Phil Smith",
-          "source": "USA Today",
-          "link": "https://warriorswire.usatoday.com/story/sports/nba/warriors/2026/12/15/every-player-from-california-to-play-for-the-warriors-phil-smith/93153555007/",
-          "published": "2026-12-16T02:00:41Z"
-        },
-        {
-          "title": "Every player from Connecticut to play for the Brooklyn Nets - Scott Burrell",
-          "source": "USA Today",
-          "link": "https://netswire.usatoday.com/story/sports/nba/nets/2026/12/15/every-player-from-connecticut-to-play-for-the-nets-scott-burrell/93138380007/",
-          "published": "2026-12-16T02:00:34Z"
-        }
-      ]
-    },
-    {
-      "game": "New York Knicks @ New Orleans Pelicans",
-      "home_team": "New Orleans Pelicans",
-      "away_team": "New York Knicks",
-      "home_abbr": "NOP",
-      "away_abbr": "NYK",
-      "home_ml": "+490",
-      "away_ml": "-810",
-      "home_ml_raw": 490,
-      "away_ml_raw": -810,
-      "home_prob": 16.0,
-      "away_prob": 84.0,
-      "spread": "NOP +10.5",
-      "favorite": "New York Knicks",
-      "pick": "New York Knicks",
-      "pick_abbr": "NYK",
-      "moneyline": "-810",
-      "win_probability": 84.0,
-      "confidence": "HIGH",
-      "confidence_stars": "\u2605\u2605\u2605",
-      "commence_time": "2026-12-17T01:11:00Z",
-      "line_movement": {
-        "home": {
-          "direction": "longer",
-          "points_moved": 291,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM +490 \u2190 +199",
-          "old_ml": "+199",
-          "new_ml": "+490"
-        },
-        "away": {
-          "direction": "shorter",
-          "points_moved": 568,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -810 \u2190 -242",
-          "old_ml": "-242",
-          "new_ml": "-810"
-        },
-        "pick": {
-          "direction": "shorter",
-          "points_moved": 568,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -810 \u2190 -242",
-          "old_ml": "-242",
-          "new_ml": "-810"
-        },
-        "snapshot_time": "December 16, 2026 at 08:09 PM UTC"
-      },
-      "fatigue": {
-        "home": {
-          "status": "B2B",
-          "label": "Back-to-Back \u26a0\ufe0f",
-          "battery": 20,
-          "last_game": "Dec 16",
-          "days_rest": 1,
-          "games_last_4d": 3,
-          "travel_miles": 1670,
-          "travel_desc": "1,670 mi road trip",
-          "source": "ESPN Scoreboard API"
-        },
-        "away": {
-          "status": "B2B",
-          "label": "Back-to-Back \u26a0\ufe0f",
-          "battery": 20,
-          "last_game": "Dec 16",
-          "days_rest": 1,
-          "games_last_4d": 2,
-          "travel_miles": 1171,
-          "travel_desc": "1,171 mi road trip",
-          "source": "ESPN Scoreboard API"
-        }
-      },
-      "edge_factors": [
-        "\ud83d\udd25 Sharp steam detected",
-        "\ud83d\udca4 NOP fatigued (B2B) \u2014 source: ESPN"
-      ],
-      "injury_notes": "AJ Johnson (G); Karlo Matkovic (F); Bennedict Mathurin (G); Jordan Clarkson (G)",
-      "sharp": {
-        "away_t": null,
-        "home_t": null,
-        "source": null,
-        "sharp_signal": null,
-        "sharp_label": "Pending \u2014 check closer to tip-off",
-        "rlm": false
-      },
-      "form": {
-        "home": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        },
-        "away": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        }
-      },
-      "h2h": {
-        "total_meetings": 0,
-        "home_wins": 0,
-        "away_wins": 0,
-        "meetings": [],
-        "source": "\u2014"
-      },
-      "briefing": {
-        "trend": "NOP on Back-to-Back \u26a0\ufe0f per ESPN schedule data. NYK on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
-        "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line steamed from -242 to -810 (568pt move) \u2014 heavy professional action on New York Knicks.",
-        "injury_notes": "AJ Johnson (G); Karlo Matkovic (F); Bennedict Mathurin (G); Jordan Clarkson (G)"
-      },
-      "live": {
-        "status": "pre",
-        "status_detail": "Upcoming",
-        "period": 0,
-        "clock": "",
-        "home_score": 0,
-        "away_score": 0,
-        "spread_alert": null
-      },
-      "news": [
-        {
-          "title": "Rockets coach Udoka fined $50K for Monday's ejection vs. Knicks",
-          "source": "www.espn.com - NBA",
-          "link": "https://www.espn.com/nba/story/_/id/50800997/rockets-coach-ime-udoka-fined-50k-ejection-vs-knicks",
-          "published": "Wed, 16 Dec 2026 21:01:47 EST"
-        }
-      ]
-    },
-    {
-      "game": "Milwaukee Bucks @ Houston Rockets",
-      "home_team": "Houston Rockets",
-      "away_team": "Milwaukee Bucks",
-      "home_abbr": "HOU",
-      "away_abbr": "MIL",
-      "home_ml": "-4200",
-      "away_ml": "+1680",
-      "home_ml_raw": -4200,
-      "away_ml_raw": 1680,
-      "home_prob": 94.6,
-      "away_prob": 5.4,
-      "spread": "HOU -24.5",
-      "favorite": "Houston Rockets",
-      "pick": "Houston Rockets",
-      "pick_abbr": "HOU",
-      "moneyline": "-4200",
-      "win_probability": 94.6,
-      "confidence": "HIGH",
-      "confidence_stars": "\u2605\u2605\u2605",
-      "commence_time": "2026-12-17T01:41:00Z",
-      "line_movement": {
-        "home": {
-          "direction": "shorter",
-          "points_moved": 3280,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -4200 \u2190 -920",
-          "old_ml": "-920",
-          "new_ml": "-4200"
-        },
-        "away": {
-          "direction": "longer",
-          "points_moved": 1060,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM +1680 \u2190 +620",
-          "old_ml": "+620",
-          "new_ml": "+1680"
-        },
-        "pick": {
-          "direction": "shorter",
-          "points_moved": 3280,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -4200 \u2190 -920",
-          "old_ml": "-920",
-          "new_ml": "-4200"
-        },
-        "snapshot_time": "December 16, 2026 at 08:09 PM UTC"
-      },
-      "fatigue": {
-        "home": {
-          "status": "B2B",
-          "label": "Back-to-Back \u26a0\ufe0f",
-          "battery": 20,
-          "last_game": "Dec 16",
-          "days_rest": 1,
-          "games_last_4d": 3,
-          "travel_miles": 941,
-          "travel_desc": "941 mi road trip",
-          "source": "ESPN Scoreboard API"
-        },
-        "away": {
-          "status": "B2B",
-          "label": "Back-to-Back \u26a0\ufe0f",
-          "battery": 20,
-          "last_game": "Dec 16",
-          "days_rest": 1,
-          "games_last_4d": 2,
-          "travel_miles": 1006,
-          "travel_desc": "1,006 mi road trip",
-          "source": "ESPN Scoreboard API"
-        }
-      },
-      "edge_factors": [
-        "\ud83d\udd25 Sharp steam detected",
-        "\ud83d\udca4 MIL fatigued (B2B) \u2014 source: ESPN"
-      ],
-      "injury_notes": "Kyle Kuzma (F); Nate Ament (F); Kasparas Jakucionis (G); Jaime Jaquez Jr. (F)",
-      "sharp": {
-        "away_t": null,
-        "home_t": null,
-        "source": null,
-        "sharp_signal": null,
-        "sharp_label": "Pending \u2014 check closer to tip-off",
-        "rlm": false
-      },
-      "form": {
-        "home": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        },
-        "away": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        }
-      },
-      "h2h": {
-        "total_meetings": 0,
-        "home_wins": 0,
-        "away_wins": 0,
-        "meetings": [],
-        "source": "\u2014"
-      },
-      "briefing": {
-        "trend": "HOU on Back-to-Back \u26a0\ufe0f per ESPN schedule data. MIL on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
-        "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line steamed from -920 to -4200 (3280pt move) \u2014 heavy professional action on Houston Rockets.",
-        "injury_notes": "Kyle Kuzma (F); Nate Ament (F); Kasparas Jakucionis (G); Jaime Jaquez Jr. (F)"
-      },
-      "live": {
-        "status": "pre",
-        "status_detail": "Upcoming",
-        "period": 0,
-        "clock": "",
-        "home_score": 0,
-        "away_score": 0,
-        "spread_alert": null
-      },
-      "news": [
-        {
-          "title": "Rockets coach Udoka fined $50K for Monday's ejection vs. Knicks",
-          "source": "www.espn.com - NBA",
-          "link": "https://www.espn.com/nba/story/_/id/50800997/rockets-coach-ime-udoka-fined-50k-ejection-vs-knicks",
-          "published": "Wed, 16 Dec 2026 21:01:47 EST"
-        }
-      ]
-    },
     {
       "game": "Los Angeles Lakers @ Minnesota Timberwolves",
       "home_team": "Minnesota Timberwolves",
       "away_team": "Los Angeles Lakers",
       "home_abbr": "MIN",
       "away_abbr": "LAL",
-      "home_ml": "-103",
-      "away_ml": "-115",
-      "home_ml_raw": -103,
-      "away_ml_raw": -115,
-      "home_prob": 48.7,
-      "away_prob": 51.3,
-      "spread": "MIN +1.5",
+      "home_ml": "+740",
+      "away_ml": "-1220",
+      "home_ml_raw": 740,
+      "away_ml_raw": -1220,
+      "home_prob": 11.4,
+      "away_prob": 88.6,
+      "spread": "MIN +2.5",
       "favorite": "Los Angeles Lakers",
       "pick": "Los Angeles Lakers",
       "pick_abbr": "LAL",
-      "moneyline": "-115",
-      "win_probability": 51.3,
-      "confidence": "LOW",
-      "confidence_stars": "\u2605\u2606\u2606",
-      "commence_time": "2026-12-17T02:41:00Z",
+      "moneyline": "-1220",
+      "win_probability": 88.6,
+      "confidence": "HIGH",
+      "confidence_stars": "\u2605\u2605\u2605",
+      "commence_time": "2026-12-17T02:47:00Z",
       "line_movement": {
         "home": {
           "direction": "longer",
-          "points_moved": 51,
+          "points_moved": 843,
           "steam": true,
-          "label": "\ud83d\udd25 STEAM -103 \u2190 -154",
-          "old_ml": "-154",
-          "new_ml": "-103"
+          "label": "\ud83d\udd25 STEAM +740 \u2190 -103",
+          "old_ml": "-103",
+          "new_ml": "+740"
         },
         "away": {
           "direction": "shorter",
-          "points_moved": 245,
+          "points_moved": 1105,
           "steam": true,
-          "label": "\ud83d\udd25 STEAM -115 \u2190 +130",
-          "old_ml": "+130",
-          "new_ml": "-115"
+          "label": "\ud83d\udd25 STEAM -1220 \u2190 -115",
+          "old_ml": "-115",
+          "new_ml": "-1220"
         },
         "pick": {
           "direction": "shorter",
-          "points_moved": 245,
+          "points_moved": 1105,
           "steam": true,
-          "label": "\ud83d\udd25 STEAM -115 \u2190 +130",
-          "old_ml": "+130",
-          "new_ml": "-115"
+          "label": "\ud83d\udd25 STEAM -1220 \u2190 -115",
+          "old_ml": "-115",
+          "new_ml": "-1220"
         },
-        "snapshot_time": "December 16, 2026 at 08:09 PM UTC"
+        "snapshot_time": "December 17, 2026 at 02:04 AM UTC"
       },
       "fatigue": {
         "home": {
-          "status": "RESTED",
-          "label": "2 days rest \u2705",
-          "battery": 88,
-          "last_game": "Dec 14",
-          "days_rest": 3,
-          "games_last_4d": 1,
+          "status": "B2B",
+          "label": "Back-to-Back \u26a0\ufe0f",
+          "battery": 20,
+          "last_game": "Dec 16",
+          "days_rest": 1,
+          "games_last_4d": 2,
           "travel_miles": 0,
           "travel_desc": "",
           "source": "ESPN Scoreboard API"
         },
         "away": {
-          "status": "RESTED",
-          "label": "2 days rest \u2705",
-          "battery": 88,
-          "last_game": "Dec 14",
-          "days_rest": 3,
-          "games_last_4d": 1,
-          "travel_miles": 0,
-          "travel_desc": "",
+          "status": "B2B",
+          "label": "Back-to-Back \u26a0\ufe0f",
+          "battery": 20,
+          "last_game": "Dec 16",
+          "days_rest": 1,
+          "games_last_4d": 2,
+          "travel_miles": 1522,
+          "travel_desc": "1,522 mi road trip",
           "source": "ESPN Scoreboard API"
         }
       },
       "edge_factors": [
-        "\ud83d\udd25 Sharp steam detected"
+        "\ud83d\udd25 Sharp steam detected",
+        "\ud83d\udca4 MIN fatigued (B2B) \u2014 source: ESPN"
       ],
-      "injury_notes": "Bones Hyland (G); Terrence Shannon Jr. (G); Joan Beringer (F); Donte DiVincenzo (G)",
+      "injury_notes": "No key injuries.",
       "sharp": {
         "away_t": null,
         "home_t": null,
@@ -1783,10 +113,10 @@
         "source": "\u2014"
       },
       "briefing": {
-        "trend": "Los Angeles Lakers hold a 51.3% edge.",
+        "trend": "MIN on Back-to-Back \u26a0\ufe0f per ESPN schedule data. LAL on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line steamed from +130 to -115 (245pt move) \u2014 heavy professional action on Los Angeles Lakers.",
-        "injury_notes": "Bones Hyland (G); Terrence Shannon Jr. (G); Joan Beringer (F); Donte DiVincenzo (G)"
+        "steam": "Line steamed from -115 to -1220 (1105pt move) \u2014 heavy professional action on Los Angeles Lakers.",
+        "injury_notes": "No key injuries."
       },
       "live": {
         "status": "pre",
@@ -1799,16 +129,22 @@
       },
       "news": [
         {
-          "title": "Lakers' Doncic available vs. Wolves after 2-game absence",
-          "source": "www.espn.com - NBA",
-          "link": "https://www.espn.com/nba/story/_/id/50804058/lakers-upgrade-luka-doncic-available-2-game-absence",
-          "published": "Wed, 16 Dec 2026 21:01:47 EST"
+          "title": "Victor Wembanyama gets his first win over Cavs with huge second half",
+          "source": "Pounding The Rock ",
+          "link": "https://www.poundingtherock.com/game-recaps/112079/victor-wembanyama-gets-his-first-win-over-cavs-with-huge-second-half",
+          "published": "2026-12-16T05:11:28Z"
         },
         {
-          "title": "The Big Figurine: Timberwolves to distribute Kevin Garnett-inspired keepsake",
-          "source": "www.espn.com - NBA",
-          "link": "https://www.espn.com/nba/story/_/id/50803933/kevin-garnett-minnesota-timberwolves-figurine",
-          "published": "Wed, 16 Dec 2026 20:09:06 EST"
+          "title": "Exclusive: Shaquille O\u2019Neal Makes Telling Austin Reaves Admission Amid Luka Doncic Injury",
+          "source": "Heavy.com",
+          "link": "https://heavy.com/sports/nba/los-angeles-lakers/shaquille-oneal-austin-reaves-luka-doncic-lakers-championship/",
+          "published": "2026-12-16T05:11:14Z"
+        },
+        {
+          "title": "Jason Kidd names Stephen Curry the best player in the world at 38",
+          "source": "HITC - Football, Gaming, Movies, TV, Music",
+          "link": "https://www.hitc.com/jason-kidd-names-stephen-curry-the-best-player-in-the-world-at-38/",
+          "published": "2026-12-16T05:10:48Z"
         }
       ]
     },
@@ -1818,47 +154,47 @@
       "away_team": "Dallas Mavericks",
       "home_abbr": "PHI",
       "away_abbr": "DAL",
-      "home_ml": "-223",
-      "away_ml": "+185",
-      "home_ml_raw": -223,
-      "away_ml_raw": 185,
-      "home_prob": 66.3,
-      "away_prob": 33.7,
-      "spread": "PHI -5.5",
+      "home_ml": "-280",
+      "away_ml": "+229",
+      "home_ml_raw": -280,
+      "away_ml_raw": 229,
+      "home_prob": 70.8,
+      "away_prob": 29.2,
+      "spread": "PHI -7.5",
       "favorite": "Philadelphia 76ers",
       "pick": "Philadelphia 76ers",
       "pick_abbr": "PHI",
-      "moneyline": "-223",
-      "win_probability": 66.3,
+      "moneyline": "-280",
+      "win_probability": 70.8,
       "confidence": "MEDIUM",
       "confidence_stars": "\u2605\u2605\u2606",
       "commence_time": "2026-12-18T00:10:00Z",
       "line_movement": {
         "home": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "direction": "shorter",
+          "points_moved": 57,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM -280 \u2190 -223",
+          "old_ml": "-223",
+          "new_ml": "-280"
         },
         "away": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "direction": "longer",
+          "points_moved": 44,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM +229 \u2190 +185",
+          "old_ml": "+185",
+          "new_ml": "+229"
         },
         "pick": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "direction": "shorter",
+          "points_moved": 57,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM -280 \u2190 -223",
+          "old_ml": "-223",
+          "new_ml": "-280"
         },
-        "snapshot_time": "\u2014"
+        "snapshot_time": "December 17, 2026 at 02:04 AM UTC"
       },
       "fatigue": {
         "home": {
@@ -1885,9 +221,10 @@
         }
       },
       "edge_factors": [
+        "\ud83d\udd25 Sharp steam detected",
         "\ud83d\udca4 DAL fatigued (B2B) \u2014 source: ESPN"
       ],
-      "injury_notes": "Jaylen Brown (G); Labaron Philon Jr. (G); Dean Wade (F); Ariel Hukporti (C)",
+      "injury_notes": "No key injuries.",
       "sharp": {
         "away_t": null,
         "home_t": null,
@@ -1924,8 +261,8 @@
       "briefing": {
         "trend": "DAL on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
-        "injury_notes": "Jaylen Brown (G); Labaron Philon Jr. (G); Dean Wade (F); Ariel Hukporti (C)"
+        "steam": "Line steamed from -223 to -280 (57pt move) \u2014 heavy professional action on Philadelphia 76ers.",
+        "injury_notes": "No key injuries."
       },
       "live": {
         "status": "pre",
@@ -1938,34 +275,46 @@
       },
       "news": [
         {
-          "title": "Nurse says Sixers can't react to trade rumors amid Embiid-AD report",
-          "source": "www.espn.com - NBA",
-          "link": "https://www.espn.com/nba/story/_/id/50801114/nick-nurse-says-76ers-looking-trade-joel-embiid",
-          "published": "Wed, 16 Dec 2026 21:01:47 EST"
+          "title": "Victor Wembanyama gets his first win over Cavs with huge second half",
+          "source": "Pounding The Rock ",
+          "link": "https://www.poundingtherock.com/game-recaps/112079/victor-wembanyama-gets-his-first-win-over-cavs-with-huge-second-half",
+          "published": "2026-12-16T05:11:28Z"
+        },
+        {
+          "title": "Exclusive: Shaquille O\u2019Neal Makes Telling Austin Reaves Admission Amid Luka Doncic Injury",
+          "source": "Heavy.com",
+          "link": "https://heavy.com/sports/nba/los-angeles-lakers/shaquille-oneal-austin-reaves-luka-doncic-lakers-championship/",
+          "published": "2026-12-16T05:11:14Z"
+        },
+        {
+          "title": "Jason Kidd names Stephen Curry the best player in the world at 38",
+          "source": "HITC - Football, Gaming, Movies, TV, Music",
+          "link": "https://www.hitc.com/jason-kidd-names-stephen-curry-the-best-player-in-the-world-at-38/",
+          "published": "2026-12-16T05:10:48Z"
         }
       ]
     },
     {
-      "game": "Atlanta Hawks @ Denver Nuggets",
-      "home_team": "Denver Nuggets",
-      "away_team": "Atlanta Hawks",
-      "home_abbr": "DEN",
-      "away_abbr": "ATL",
-      "home_ml": "-242",
-      "away_ml": "+200",
-      "home_ml_raw": -242,
-      "away_ml_raw": 200,
-      "home_prob": 68.0,
-      "away_prob": 32.0,
-      "spread": "DEN -7.5",
-      "favorite": "Denver Nuggets",
-      "pick": "Denver Nuggets",
-      "pick_abbr": "DEN",
-      "moneyline": "-242",
-      "win_probability": 68.0,
-      "confidence": "MEDIUM",
-      "confidence_stars": "\u2605\u2605\u2606",
-      "commence_time": "2026-12-18T02:10:00Z",
+      "game": "Portland Trail Blazers @ Indiana Pacers",
+      "home_team": "Indiana Pacers",
+      "away_team": "Portland Trail Blazers",
+      "home_abbr": "IND",
+      "away_abbr": "POR",
+      "home_ml": "-106",
+      "away_ml": "-112",
+      "home_ml_raw": -106,
+      "away_ml_raw": -112,
+      "home_prob": 49.3,
+      "away_prob": 50.7,
+      "spread": "IND +1.5",
+      "favorite": "Portland Trail Blazers",
+      "pick": "Portland Trail Blazers",
+      "pick_abbr": "POR",
+      "moneyline": "-112",
+      "win_probability": 50.7,
+      "confidence": "LOW",
+      "confidence_stars": "\u2605\u2606\u2606",
+      "commence_time": "2026-12-18T00:10:00Z",
       "line_movement": {
         "home": {
           "direction": "none",
@@ -1995,32 +344,32 @@
       },
       "fatigue": {
         "home": {
+          "status": "B2B",
+          "label": "Back-to-Back \u26a0\ufe0f",
+          "battery": 20,
+          "last_game": "Dec 16",
+          "days_rest": 1,
+          "games_last_4d": 2,
+          "travel_miles": 0,
+          "travel_desc": "",
+          "source": "ESPN Scoreboard API"
+        },
+        "away": {
           "status": "SOME_REST",
           "label": "1 day rest",
           "battery": 68,
           "last_game": "Dec 15",
           "days_rest": 2,
           "games_last_4d": 1,
-          "travel_miles": 980,
-          "travel_desc": "980 mi road trip",
-          "source": "ESPN Scoreboard API"
-        },
-        "away": {
-          "status": "RESTED",
-          "label": "2 days rest \u2705",
-          "battery": 88,
-          "last_game": "Dec 14",
-          "days_rest": 3,
-          "games_last_4d": 1,
-          "travel_miles": 1588,
-          "travel_desc": "1,588 mi road trip",
+          "travel_miles": 0,
+          "travel_desc": "",
           "source": "ESPN Scoreboard API"
         }
       },
       "edge_factors": [
-        "\ud83d\udcca 36.0pt probability edge"
+        "\ud83d\udca4 IND fatigued (B2B) \u2014 source: ESPN"
       ],
-      "injury_notes": "Spencer Jones (F); Mouhamed Gueye (F); CJ McCollum (G); Jalen Johnson (F)",
+      "injury_notes": "No key injuries.",
       "sharp": {
         "away_t": null,
         "home_t": null,
@@ -2055,10 +404,10 @@
         "source": "\u2014"
       },
       "briefing": {
-        "trend": "Denver Nuggets hold a 68.0% edge.",
+        "trend": "IND on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
         "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
-        "injury_notes": "Spencer Jones (F); Mouhamed Gueye (F); CJ McCollum (G); Jalen Johnson (F)"
+        "injury_notes": "No key injuries."
       },
       "live": {
         "status": "pre",
@@ -2071,66 +420,211 @@
       },
       "news": [
         {
-          "title": "Grizzlies\u2019 Cedric Coward admits he didn\u2019t realize he was in epic scoring duel with Stephen Curry",
-          "source": "ClutchPoints",
-          "link": "https://clutchpoints.com/nba/memphis-grizzlies/grizzlies-news-cedric-coward-realize-scoring-duel-stephen-curry",
-          "published": "2026-12-16T02:01:38Z"
+          "title": "Victor Wembanyama gets his first win over Cavs with huge second half",
+          "source": "Pounding The Rock ",
+          "link": "https://www.poundingtherock.com/game-recaps/112079/victor-wembanyama-gets-his-first-win-over-cavs-with-huge-second-half",
+          "published": "2026-12-16T05:11:28Z"
         },
         {
-          "title": "Every player from California to play for the Golden State Warriors - Phil Smith",
-          "source": "USA Today",
-          "link": "https://warriorswire.usatoday.com/story/sports/nba/warriors/2026/12/15/every-player-from-california-to-play-for-the-warriors-phil-smith/93153555007/",
-          "published": "2026-12-16T02:00:41Z"
+          "title": "Exclusive: Shaquille O\u2019Neal Makes Telling Austin Reaves Admission Amid Luka Doncic Injury",
+          "source": "Heavy.com",
+          "link": "https://heavy.com/sports/nba/los-angeles-lakers/shaquille-oneal-austin-reaves-luka-doncic-lakers-championship/",
+          "published": "2026-12-16T05:11:14Z"
         },
         {
-          "title": "Every player from Connecticut to play for the Brooklyn Nets - Scott Burrell",
-          "source": "USA Today",
-          "link": "https://netswire.usatoday.com/story/sports/nba/nets/2026/12/15/every-player-from-connecticut-to-play-for-the-nets-scott-burrell/93138380007/",
-          "published": "2026-12-16T02:00:34Z"
+          "title": "Jason Kidd names Stephen Curry the best player in the world at 38",
+          "source": "HITC - Football, Gaming, Movies, TV, Music",
+          "link": "https://www.hitc.com/jason-kidd-names-stephen-curry-the-best-player-in-the-world-at-38/",
+          "published": "2026-12-16T05:10:48Z"
+        }
+      ]
+    },
+    {
+      "game": "Atlanta Hawks @ Denver Nuggets",
+      "home_team": "Denver Nuggets",
+      "away_team": "Atlanta Hawks",
+      "home_abbr": "DEN",
+      "away_abbr": "ATL",
+      "home_ml": "-198",
+      "away_ml": "+165",
+      "home_ml_raw": -198,
+      "away_ml_raw": 165,
+      "home_prob": 63.8,
+      "away_prob": 36.2,
+      "spread": "DEN -5.5",
+      "favorite": "Denver Nuggets",
+      "pick": "Denver Nuggets",
+      "pick_abbr": "DEN",
+      "moneyline": "-198",
+      "win_probability": 63.8,
+      "confidence": "MEDIUM",
+      "confidence_stars": "\u2605\u2605\u2606",
+      "commence_time": "2026-12-18T02:10:00Z",
+      "line_movement": {
+        "home": {
+          "direction": "longer",
+          "points_moved": 44,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM -198 \u2190 -242",
+          "old_ml": "-242",
+          "new_ml": "-198"
+        },
+        "away": {
+          "direction": "shorter",
+          "points_moved": 35,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM +165 \u2190 +200",
+          "old_ml": "+200",
+          "new_ml": "+165"
+        },
+        "pick": {
+          "direction": "longer",
+          "points_moved": 44,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM -198 \u2190 -242",
+          "old_ml": "-242",
+          "new_ml": "-198"
+        },
+        "snapshot_time": "December 17, 2026 at 02:04 AM UTC"
+      },
+      "fatigue": {
+        "home": {
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
+          "last_game": "Dec 15",
+          "days_rest": 2,
+          "games_last_4d": 1,
+          "travel_miles": 980,
+          "travel_desc": "980 mi road trip",
+          "source": "ESPN Scoreboard API"
+        },
+        "away": {
+          "status": "RESTED",
+          "label": "2 days rest \u2705",
+          "battery": 88,
+          "last_game": "Dec 14",
+          "days_rest": 3,
+          "games_last_4d": 1,
+          "travel_miles": 1588,
+          "travel_desc": "1,588 mi road trip",
+          "source": "ESPN Scoreboard API"
+        }
+      },
+      "edge_factors": [
+        "\ud83d\udd25 Sharp steam detected"
+      ],
+      "injury_notes": "No key injuries.",
+      "sharp": {
+        "away_t": null,
+        "home_t": null,
+        "source": null,
+        "sharp_signal": null,
+        "sharp_label": "Pending \u2014 check closer to tip-off",
+        "rlm": false
+      },
+      "form": {
+        "home": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        },
+        "away": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        }
+      },
+      "h2h": {
+        "total_meetings": 0,
+        "home_wins": 0,
+        "away_wins": 0,
+        "meetings": [],
+        "source": "\u2014"
+      },
+      "briefing": {
+        "trend": "Denver Nuggets hold a 63.8% edge.",
+        "matchup": "Both rosters appear healthy \u2014 clean line.",
+        "steam": "Line steamed from -242 to -198 (44pt move) \u2014 heavy professional action on Denver Nuggets.",
+        "injury_notes": "No key injuries."
+      },
+      "live": {
+        "status": "pre",
+        "status_detail": "Upcoming",
+        "period": 0,
+        "clock": "",
+        "home_score": 0,
+        "away_score": 0,
+        "spread_alert": null
+      },
+      "news": [
+        {
+          "title": "Victor Wembanyama gets his first win over Cavs with huge second half",
+          "source": "Pounding The Rock ",
+          "link": "https://www.poundingtherock.com/game-recaps/112079/victor-wembanyama-gets-his-first-win-over-cavs-with-huge-second-half",
+          "published": "2026-12-16T05:11:28Z"
+        },
+        {
+          "title": "Exclusive: Shaquille O\u2019Neal Makes Telling Austin Reaves Admission Amid Luka Doncic Injury",
+          "source": "Heavy.com",
+          "link": "https://heavy.com/sports/nba/los-angeles-lakers/shaquille-oneal-austin-reaves-luka-doncic-lakers-championship/",
+          "published": "2026-12-16T05:11:14Z"
+        },
+        {
+          "title": "Jason Kidd names Stephen Curry the best player in the world at 38",
+          "source": "HITC - Football, Gaming, Movies, TV, Music",
+          "link": "https://www.hitc.com/jason-kidd-names-stephen-curry-the-best-player-in-the-world-at-38/",
+          "published": "2026-12-16T05:10:48Z"
         }
       ]
     }
   ],
   "track_record": {
     "MEDIUM": {
-      "wins": 87,
-      "losses": 39,
-      "total": 126,
-      "win_pct": 69.0,
-      "roi": 2.8,
-      "profit": 348.04
+      "wins": 90,
+      "losses": 41,
+      "total": 131,
+      "win_pct": 68.7,
+      "roi": 2.4,
+      "profit": 316.41
     },
     "HIGH": {
-      "wins": 79,
+      "wins": 81,
       "losses": 22,
-      "total": 101,
-      "win_pct": 78.2,
-      "roi": -5.3,
-      "profit": -537.29
+      "total": 103,
+      "win_pct": 78.6,
+      "roi": -5.0,
+      "profit": -515.96
     },
     "LOW": {
-      "wins": 49,
-      "losses": 38,
-      "total": 87,
-      "win_pct": 56.3,
-      "roi": 3.0,
-      "profit": 261.72
+      "wins": 52,
+      "losses": 40,
+      "total": 92,
+      "win_pct": 56.5,
+      "roi": 3.4,
+      "profit": 308.39
     },
     "overall_7d": {
-      "wins": 16,
-      "losses": 9,
-      "total": 25,
-      "win_pct": 64.0,
-      "roi": 0.0,
-      "profit": 0.69
+      "wins": 22,
+      "losses": 12,
+      "total": 34,
+      "win_pct": 64.7,
+      "roi": -1.0,
+      "profit": -34.69
     },
     "overall_30d": {
-      "wins": 90,
-      "losses": 53,
-      "total": 143,
-      "win_pct": 62.9,
-      "roi": -6.3,
-      "profit": -906.91
+      "wins": 97,
+      "losses": 55,
+      "total": 152,
+      "win_pct": 63.8,
+      "roi": -4.6,
+      "profit": -702.19
     }
   }
 }
