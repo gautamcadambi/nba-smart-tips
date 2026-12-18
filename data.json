@@ -1,373 +1,81 @@
 {
-  "last_updated": "December 18, 2026 at 01:15 AM UTC",
-  "total_games": 15,
+  "last_updated": "December 18, 2026 at 04:40 AM UTC",
+  "total_games": 13,
   "games": [
-    {
-      "game": "Dallas Mavericks @ Philadelphia 76ers",
-      "home_team": "Philadelphia 76ers",
-      "away_team": "Dallas Mavericks",
-      "home_abbr": "PHI",
-      "away_abbr": "DAL",
-      "home_ml": "-350",
-      "away_ml": "+257",
-      "home_ml_raw": -350,
-      "away_ml_raw": 257,
-      "home_prob": 73.5,
-      "away_prob": 26.5,
-      "spread": "PHI -7.5",
-      "favorite": "Philadelphia 76ers",
-      "pick": "Philadelphia 76ers",
-      "pick_abbr": "PHI",
-      "moneyline": "-350",
-      "win_probability": 73.5,
-      "confidence": "HIGH",
-      "confidence_stars": "\u2605\u2605\u2605",
-      "commence_time": "2026-12-18T00:10:00Z",
-      "line_movement": {
-        "home": {
-          "direction": "shorter",
-          "points_moved": 26,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -350 \u2190 -324",
-          "old_ml": "-324",
-          "new_ml": "-350"
-        },
-        "away": {
-          "direction": "shorter",
-          "points_moved": 4,
-          "steam": false,
-          "label": "\ud83d\udfe2 +257 \u2190 +261",
-          "old_ml": "+261",
-          "new_ml": "+257"
-        },
-        "pick": {
-          "direction": "shorter",
-          "points_moved": 26,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -350 \u2190 -324",
-          "old_ml": "-324",
-          "new_ml": "-350"
-        },
-        "snapshot_time": "December 17, 2026 at 05:04 PM UTC"
-      },
-      "fatigue": {
-        "home": {
-          "status": "B2B",
-          "label": "Back-to-Back \u26a0\ufe0f",
-          "battery": 20,
-          "last_game": "Dec 17",
-          "days_rest": 1,
-          "games_last_4d": 2,
-          "travel_miles": 861,
-          "travel_desc": "861 mi road trip",
-          "source": "ESPN Scoreboard API"
-        },
-        "away": {
-          "status": "B2B",
-          "label": "Back-to-Back \u26a0\ufe0f",
-          "battery": 20,
-          "last_game": "Dec 17",
-          "days_rest": 1,
-          "games_last_4d": 3,
-          "travel_miles": 1296,
-          "travel_desc": "1,296 mi road trip",
-          "source": "ESPN Scoreboard API"
-        }
-      },
-      "edge_factors": [
-        "\ud83d\udd25 Sharp steam detected",
-        "\ud83d\udca4 DAL fatigued (B2B) \u2014 source: ESPN"
-      ],
-      "injury_notes": "No key injuries.",
-      "sharp": {
-        "away_t": null,
-        "home_t": null,
-        "source": null,
-        "sharp_signal": null,
-        "sharp_label": "Pending \u2014 check closer to tip-off",
-        "rlm": false
-      },
-      "form": {
-        "home": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        },
-        "away": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        }
-      },
-      "h2h": {
-        "total_meetings": 0,
-        "home_wins": 0,
-        "away_wins": 0,
-        "meetings": [],
-        "source": "\u2014"
-      },
-      "briefing": {
-        "trend": "PHI on Back-to-Back \u26a0\ufe0f per ESPN schedule data. DAL on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
-        "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line steamed from -324 to -350 (26pt move) \u2014 heavy professional action on Philadelphia 76ers.",
-        "injury_notes": "No key injuries."
-      },
-      "live": {
-        "status": "pre",
-        "status_detail": "Upcoming",
-        "period": 0,
-        "clock": "",
-        "home_score": 0,
-        "away_score": 0,
-        "spread_alert": null
-      },
-      "news": [
-        {
-          "title": "Basketballer 'grateful' for US return after release from Indonesia jail",
-          "source": "Yahoo Entertainment",
-          "link": "https://sports.yahoo.com/mens-college-basketball/articles/basketballer-grateful-us-return-release-011433649.html",
-          "published": "2026-12-17T01:14:33Z"
-        },
-        {
-          "title": "The Lakers are witnessing Austin Reaves' transformation into a star",
-          "source": "USA Today",
-          "link": "https://www.usatoday.com/story/sports/nba/lakers/2026/12/16/austin-reaves-lakers-star-luka-doncic-breakout-season/93270529007/",
-          "published": "2026-12-17T01:11:42Z"
-        },
-        {
-          "title": "Bulls\u2019 Caleb Wilson cleared for controlled contact after G League stint during rehab",
-          "source": "ClutchPoints",
-          "link": "https://clutchpoints.com/nba/chicago-bulls/bulls-news-caleb-wilson-cleared-controlled-contact-g-league-stint-during-rehab",
-          "published": "2026-12-17T01:09:09Z"
-        }
-      ]
-    },
-    {
-      "game": "Portland Trail Blazers @ Indiana Pacers",
-      "home_team": "Indiana Pacers",
-      "away_team": "Portland Trail Blazers",
-      "home_abbr": "IND",
-      "away_abbr": "POR",
-      "home_ml": "+494",
-      "away_ml": "-740",
-      "home_ml_raw": 494,
-      "away_ml_raw": -740,
-      "home_prob": 16.0,
-      "away_prob": 84.0,
-      "spread": "IND +11.5",
-      "favorite": "Portland Trail Blazers",
-      "pick": "Portland Trail Blazers",
-      "pick_abbr": "POR",
-      "moneyline": "-740",
-      "win_probability": 84.0,
-      "confidence": "HIGH",
-      "confidence_stars": "\u2605\u2605\u2605",
-      "commence_time": "2026-12-18T00:10:00Z",
-      "line_movement": {
-        "home": {
-          "direction": "longer",
-          "points_moved": 385,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM +494 \u2190 +109",
-          "old_ml": "+109",
-          "new_ml": "+494"
-        },
-        "away": {
-          "direction": "shorter",
-          "points_moved": 611,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -740 \u2190 -129",
-          "old_ml": "-129",
-          "new_ml": "-740"
-        },
-        "pick": {
-          "direction": "shorter",
-          "points_moved": 611,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -740 \u2190 -129",
-          "old_ml": "-129",
-          "new_ml": "-740"
-        },
-        "snapshot_time": "December 17, 2026 at 05:04 PM UTC"
-      },
-      "fatigue": {
-        "home": {
-          "status": "B2B",
-          "label": "Back-to-Back \u26a0\ufe0f",
-          "battery": 20,
-          "last_game": "Dec 17",
-          "days_rest": 1,
-          "games_last_4d": 2,
-          "travel_miles": 0,
-          "travel_desc": "",
-          "source": "ESPN Scoreboard API"
-        },
-        "away": {
-          "status": "B2B",
-          "label": "Back-to-Back \u26a0\ufe0f",
-          "battery": 20,
-          "last_game": "Dec 17",
-          "days_rest": 1,
-          "games_last_4d": 2,
-          "travel_miles": 1881,
-          "travel_desc": "1,881 mi road trip",
-          "source": "ESPN Scoreboard API"
-        }
-      },
-      "edge_factors": [
-        "\ud83d\udd25 Sharp steam detected",
-        "\ud83d\udca4 IND fatigued (B2B) \u2014 source: ESPN"
-      ],
-      "injury_notes": "No key injuries.",
-      "sharp": {
-        "away_t": null,
-        "home_t": null,
-        "source": null,
-        "sharp_signal": null,
-        "sharp_label": "Pending \u2014 check closer to tip-off",
-        "rlm": false
-      },
-      "form": {
-        "home": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        },
-        "away": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        }
-      },
-      "h2h": {
-        "total_meetings": 0,
-        "home_wins": 0,
-        "away_wins": 0,
-        "meetings": [],
-        "source": "\u2014"
-      },
-      "briefing": {
-        "trend": "IND on Back-to-Back \u26a0\ufe0f per ESPN schedule data. POR on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
-        "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line steamed from -129 to -740 (611pt move) \u2014 heavy professional action on Portland Trail Blazers.",
-        "injury_notes": "No key injuries."
-      },
-      "live": {
-        "status": "pre",
-        "status_detail": "Upcoming",
-        "period": 0,
-        "clock": "",
-        "home_score": 0,
-        "away_score": 0,
-        "spread_alert": null
-      },
-      "news": [
-        {
-          "title": "Basketballer 'grateful' for US return after release from Indonesia jail",
-          "source": "Yahoo Entertainment",
-          "link": "https://sports.yahoo.com/mens-college-basketball/articles/basketballer-grateful-us-return-release-011433649.html",
-          "published": "2026-12-17T01:14:33Z"
-        },
-        {
-          "title": "The Lakers are witnessing Austin Reaves' transformation into a star",
-          "source": "USA Today",
-          "link": "https://www.usatoday.com/story/sports/nba/lakers/2026/12/16/austin-reaves-lakers-star-luka-doncic-breakout-season/93270529007/",
-          "published": "2026-12-17T01:11:42Z"
-        },
-        {
-          "title": "Bulls\u2019 Caleb Wilson cleared for controlled contact after G League stint during rehab",
-          "source": "ClutchPoints",
-          "link": "https://clutchpoints.com/nba/chicago-bulls/bulls-news-caleb-wilson-cleared-controlled-contact-g-league-stint-during-rehab",
-          "published": "2026-12-17T01:09:09Z"
-        }
-      ]
-    },
     {
       "game": "Atlanta Hawks @ Denver Nuggets",
       "home_team": "Denver Nuggets",
       "away_team": "Atlanta Hawks",
       "home_abbr": "DEN",
       "away_abbr": "ATL",
-      "home_ml": "-178",
-      "away_ml": "+149",
-      "home_ml_raw": -178,
-      "away_ml_raw": 149,
-      "home_prob": 61.5,
-      "away_prob": 38.5,
-      "spread": "DEN -4.5",
+      "home_ml": "N/A",
+      "away_ml": "N/A",
+      "home_ml_raw": null,
+      "away_ml_raw": null,
+      "home_prob": 50.0,
+      "away_prob": 50.0,
+      "spread": "DEN +7.5",
       "favorite": "Denver Nuggets",
       "pick": "Denver Nuggets",
       "pick_abbr": "DEN",
-      "moneyline": "-178",
-      "win_probability": 61.5,
-      "confidence": "MEDIUM",
-      "confidence_stars": "\u2605\u2605\u2606",
-      "commence_time": "2026-12-18T02:10:00Z",
+      "moneyline": "N/A",
+      "win_probability": 50.0,
+      "confidence": "LOW",
+      "confidence_stars": "\u2605\u2606\u2606",
+      "commence_time": "2026-12-18T02:11:00Z",
       "line_movement": {
         "home": {
           "direction": "none",
           "points_moved": 0,
           "steam": false,
-          "label": "No movement",
-          "old_ml": "-178",
-          "new_ml": "-178"
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
         },
         "away": {
           "direction": "none",
           "points_moved": 0,
           "steam": false,
-          "label": "No movement",
-          "old_ml": "+149",
-          "new_ml": "+149"
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
         },
         "pick": {
           "direction": "none",
           "points_moved": 0,
           "steam": false,
-          "label": "No movement",
-          "old_ml": "-178",
-          "new_ml": "-178"
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
         },
-        "snapshot_time": "December 17, 2026 at 05:04 PM UTC"
+        "snapshot_time": "December 18, 2026 at 01:15 AM UTC"
       },
       "fatigue": {
         "home": {
-          "status": "RESTED",
-          "label": "2 days rest \u2705",
-          "battery": 88,
-          "last_game": "Dec 15",
-          "days_rest": 3,
-          "games_last_4d": 1,
+          "status": "B2B",
+          "label": "Back-to-Back \u26a0\ufe0f",
+          "battery": 20,
+          "last_game": "Dec 17",
+          "days_rest": 1,
+          "games_last_4d": 2,
           "travel_miles": 980,
           "travel_desc": "980 mi road trip",
           "source": "ESPN Scoreboard API"
         },
         "away": {
-          "status": "FRESH",
-          "label": "Well rested \u2705",
-          "battery": 100,
-          "last_game": "Dec 14",
-          "days_rest": 4,
-          "games_last_4d": 1,
-          "travel_miles": 1588,
-          "travel_desc": "1,588 mi road trip",
+          "status": "B2B",
+          "label": "Back-to-Back \u26a0\ufe0f",
+          "battery": 20,
+          "last_game": "Dec 17",
+          "days_rest": 1,
+          "games_last_4d": 2,
+          "travel_miles": 1210,
+          "travel_desc": "1,210 mi road trip",
           "source": "ESPN Scoreboard API"
         }
       },
       "edge_factors": [
-        "\ud83d\udcca 23.0pt probability edge"
+        "\ud83d\udca4 ATL fatigued (B2B) \u2014 source: ESPN"
       ],
       "injury_notes": "No key injuries.",
       "sharp": {
@@ -404,7 +112,7 @@
         "source": "\u2014"
       },
       "briefing": {
-        "trend": "Denver Nuggets hold a 61.5% edge.",
+        "trend": "DEN on Back-to-Back \u26a0\ufe0f per ESPN schedule data. ATL on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
         "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
         "injury_notes": "No key injuries."
@@ -420,22 +128,22 @@
       },
       "news": [
         {
-          "title": "Basketballer 'grateful' for US return after release from Indonesia jail",
-          "source": "Yahoo Entertainment",
-          "link": "https://sports.yahoo.com/mens-college-basketball/articles/basketballer-grateful-us-return-release-011433649.html",
-          "published": "2026-12-17T01:14:33Z"
-        },
-        {
-          "title": "The Lakers are witnessing Austin Reaves' transformation into a star",
-          "source": "USA Today",
-          "link": "https://www.usatoday.com/story/sports/nba/lakers/2026/12/16/austin-reaves-lakers-star-luka-doncic-breakout-season/93270529007/",
-          "published": "2026-12-17T01:11:42Z"
-        },
-        {
-          "title": "Bulls\u2019 Caleb Wilson cleared for controlled contact after G League stint during rehab",
+          "title": "Luka Doncic\u2019s career-best quarter vs. Timberwolves has Lakers fans going wild",
           "source": "ClutchPoints",
-          "link": "https://clutchpoints.com/nba/chicago-bulls/bulls-news-caleb-wilson-cleared-controlled-contact-g-league-stint-during-rehab",
-          "published": "2026-12-17T01:09:09Z"
+          "link": "https://clutchpoints.com/nba/los-angeles-lakers/lakers-news-luka-doncic-career-best-first-quarter-timberwolves-fans",
+          "published": "2026-12-17T04:37:03Z"
+        },
+        {
+          "title": "Hornets dominate the glass, rout Clippers 109-86 for 3rd straight win",
+          "source": "USA Today",
+          "link": "https://therookiewire.usatoday.com/story/sports/nba/rookie/2026/12/16/hornets-dominate-the-glass-rout-clippers-for-3rd-straight-win/93273962007/",
+          "published": "2026-12-17T04:34:25Z"
+        },
+        {
+          "title": "Nuggets Open Aaron Gordon Trade Talks With Multiple Teams Amid Nikola Jokic\u2019s Frustration",
+          "source": "Heavy.com",
+          "link": "https://heavy.com/sports/nba/denver-nuggets/nuggets-aaron-gordon-trade-talks-jokic/",
+          "published": "2026-12-17T04:33:37Z"
         }
       ]
     },
@@ -445,47 +153,47 @@
       "away_team": "Oklahoma City Thunder",
       "home_abbr": "CHA",
       "away_abbr": "OKC",
-      "home_ml": "+139",
-      "away_ml": "-165",
-      "home_ml_raw": 139,
-      "away_ml_raw": -165,
-      "home_prob": 40.2,
-      "away_prob": 59.8,
-      "spread": "CHA +3.5",
+      "home_ml": "+141",
+      "away_ml": "-167",
+      "home_ml_raw": 141,
+      "away_ml_raw": -167,
+      "home_prob": 39.9,
+      "away_prob": 60.1,
+      "spread": "CHA +4.5",
       "favorite": "Oklahoma City Thunder",
       "pick": "Oklahoma City Thunder",
       "pick_abbr": "OKC",
-      "moneyline": "-165",
-      "win_probability": 59.8,
+      "moneyline": "-167",
+      "win_probability": 60.1,
       "confidence": "MEDIUM",
       "confidence_stars": "\u2605\u2605\u2606",
       "commence_time": "2026-12-19T00:10:00Z",
       "line_movement": {
         "home": {
-          "direction": "none",
-          "points_moved": 0,
+          "direction": "longer",
+          "points_moved": 2,
           "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "label": "\ud83d\udd34 +141 \u2190 +139",
+          "old_ml": "+139",
+          "new_ml": "+141"
         },
         "away": {
-          "direction": "none",
-          "points_moved": 0,
+          "direction": "shorter",
+          "points_moved": 2,
           "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "label": "\ud83d\udfe2 -167 \u2190 -165",
+          "old_ml": "-165",
+          "new_ml": "-167"
         },
         "pick": {
-          "direction": "none",
-          "points_moved": 0,
+          "direction": "shorter",
+          "points_moved": 2,
           "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "label": "\ud83d\udfe2 -167 \u2190 -165",
+          "old_ml": "-165",
+          "new_ml": "-167"
         },
-        "snapshot_time": "\u2014"
+        "snapshot_time": "December 18, 2026 at 01:15 AM UTC"
       },
       "fatigue": {
         "home": {
@@ -512,7 +220,7 @@
         }
       },
       "edge_factors": [
-        "\ud83d\udcca 19.6pt probability edge"
+        "\ud83d\udcca 20.2pt probability edge"
       ],
       "injury_notes": "No key injuries.",
       "sharp": {
@@ -549,9 +257,9 @@
         "source": "\u2014"
       },
       "briefing": {
-        "trend": "Oklahoma City Thunder hold a 59.8% edge.",
+        "trend": "Oklahoma City Thunder hold a 60.1% edge.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
+        "steam": "Line moved -165\u2192-167 (2pts). Pending \u2014 check closer to tip-off",
         "injury_notes": "No key injuries."
       },
       "live": {
@@ -565,22 +273,22 @@
       },
       "news": [
         {
-          "title": "Basketballer 'grateful' for US return after release from Indonesia jail",
-          "source": "Yahoo Entertainment",
-          "link": "https://sports.yahoo.com/mens-college-basketball/articles/basketballer-grateful-us-return-release-011433649.html",
-          "published": "2026-12-17T01:14:33Z"
-        },
-        {
-          "title": "The Lakers are witnessing Austin Reaves' transformation into a star",
-          "source": "USA Today",
-          "link": "https://www.usatoday.com/story/sports/nba/lakers/2026/12/16/austin-reaves-lakers-star-luka-doncic-breakout-season/93270529007/",
-          "published": "2026-12-17T01:11:42Z"
-        },
-        {
-          "title": "Bulls\u2019 Caleb Wilson cleared for controlled contact after G League stint during rehab",
+          "title": "Luka Doncic\u2019s career-best quarter vs. Timberwolves has Lakers fans going wild",
           "source": "ClutchPoints",
-          "link": "https://clutchpoints.com/nba/chicago-bulls/bulls-news-caleb-wilson-cleared-controlled-contact-g-league-stint-during-rehab",
-          "published": "2026-12-17T01:09:09Z"
+          "link": "https://clutchpoints.com/nba/los-angeles-lakers/lakers-news-luka-doncic-career-best-first-quarter-timberwolves-fans",
+          "published": "2026-12-17T04:37:03Z"
+        },
+        {
+          "title": "Hornets dominate the glass, rout Clippers 109-86 for 3rd straight win",
+          "source": "USA Today",
+          "link": "https://therookiewire.usatoday.com/story/sports/nba/rookie/2026/12/16/hornets-dominate-the-glass-rout-clippers-for-3rd-straight-win/93273962007/",
+          "published": "2026-12-17T04:34:25Z"
+        },
+        {
+          "title": "Nuggets Open Aaron Gordon Trade Talks With Multiple Teams Amid Nikola Jokic\u2019s Frustration",
+          "source": "Heavy.com",
+          "link": "https://heavy.com/sports/nba/denver-nuggets/nuggets-aaron-gordon-trade-talks-jokic/",
+          "published": "2026-12-17T04:33:37Z"
         }
       ]
     },
@@ -590,47 +298,47 @@
       "away_team": "Golden State Warriors",
       "home_abbr": "TOR",
       "away_abbr": "GSW",
-      "home_ml": "-117",
-      "away_ml": "-101",
-      "home_ml_raw": -117,
-      "away_ml_raw": -101,
-      "home_prob": 51.8,
-      "away_prob": 48.2,
+      "home_ml": "-111",
+      "away_ml": "-106",
+      "home_ml_raw": -111,
+      "away_ml_raw": -106,
+      "home_prob": 50.6,
+      "away_prob": 49.4,
       "spread": "TOR -1.5",
       "favorite": "Toronto Raptors",
       "pick": "Toronto Raptors",
       "pick_abbr": "TOR",
-      "moneyline": "-117",
-      "win_probability": 51.8,
+      "moneyline": "-111",
+      "win_probability": 50.6,
       "confidence": "LOW",
       "confidence_stars": "\u2605\u2606\u2606",
       "commence_time": "2026-12-19T00:10:00Z",
       "line_movement": {
         "home": {
-          "direction": "none",
-          "points_moved": 0,
+          "direction": "longer",
+          "points_moved": 6,
           "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "label": "\ud83d\udd34 -111 \u2190 -117",
+          "old_ml": "-117",
+          "new_ml": "-111"
         },
         "away": {
-          "direction": "none",
-          "points_moved": 0,
+          "direction": "shorter",
+          "points_moved": 5,
           "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "label": "\ud83d\udfe2 -106 \u2190 -101",
+          "old_ml": "-101",
+          "new_ml": "-106"
         },
         "pick": {
-          "direction": "none",
-          "points_moved": 0,
+          "direction": "longer",
+          "points_moved": 6,
           "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "label": "\ud83d\udd34 -111 \u2190 -117",
+          "old_ml": "-117",
+          "new_ml": "-111"
         },
-        "snapshot_time": "\u2014"
+        "snapshot_time": "December 18, 2026 at 01:15 AM UTC"
       },
       "fatigue": {
         "home": {
@@ -694,9 +402,9 @@
         "source": "\u2014"
       },
       "briefing": {
-        "trend": "Toronto Raptors hold a 51.8% edge.",
+        "trend": "Toronto Raptors hold a 50.6% edge.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
+        "steam": "Line moved -117\u2192-111 (6pts). Pending \u2014 check closer to tip-off",
         "injury_notes": "No key injuries."
       },
       "live": {
@@ -710,22 +418,22 @@
       },
       "news": [
         {
-          "title": "Basketballer 'grateful' for US return after release from Indonesia jail",
-          "source": "Yahoo Entertainment",
-          "link": "https://sports.yahoo.com/mens-college-basketball/articles/basketballer-grateful-us-return-release-011433649.html",
-          "published": "2026-12-17T01:14:33Z"
-        },
-        {
-          "title": "The Lakers are witnessing Austin Reaves' transformation into a star",
-          "source": "USA Today",
-          "link": "https://www.usatoday.com/story/sports/nba/lakers/2026/12/16/austin-reaves-lakers-star-luka-doncic-breakout-season/93270529007/",
-          "published": "2026-12-17T01:11:42Z"
-        },
-        {
-          "title": "Bulls\u2019 Caleb Wilson cleared for controlled contact after G League stint during rehab",
+          "title": "Luka Doncic\u2019s career-best quarter vs. Timberwolves has Lakers fans going wild",
           "source": "ClutchPoints",
-          "link": "https://clutchpoints.com/nba/chicago-bulls/bulls-news-caleb-wilson-cleared-controlled-contact-g-league-stint-during-rehab",
-          "published": "2026-12-17T01:09:09Z"
+          "link": "https://clutchpoints.com/nba/los-angeles-lakers/lakers-news-luka-doncic-career-best-first-quarter-timberwolves-fans",
+          "published": "2026-12-17T04:37:03Z"
+        },
+        {
+          "title": "Hornets dominate the glass, rout Clippers 109-86 for 3rd straight win",
+          "source": "USA Today",
+          "link": "https://therookiewire.usatoday.com/story/sports/nba/rookie/2026/12/16/hornets-dominate-the-glass-rout-clippers-for-3rd-straight-win/93273962007/",
+          "published": "2026-12-17T04:34:25Z"
+        },
+        {
+          "title": "Nuggets Open Aaron Gordon Trade Talks With Multiple Teams Amid Nikola Jokic\u2019s Frustration",
+          "source": "Heavy.com",
+          "link": "https://heavy.com/sports/nba/denver-nuggets/nuggets-aaron-gordon-trade-talks-jokic/",
+          "published": "2026-12-17T04:33:37Z"
         }
       ]
     },
@@ -735,47 +443,47 @@
       "away_team": "Los Angeles Clippers",
       "home_abbr": "MIA",
       "away_abbr": "LAC",
-      "home_ml": "-513",
-      "away_ml": "+390",
-      "home_ml_raw": -513,
-      "away_ml_raw": 390,
-      "home_prob": 80.4,
-      "away_prob": 19.6,
+      "home_ml": "-435",
+      "away_ml": "+339",
+      "home_ml_raw": -435,
+      "away_ml_raw": 339,
+      "home_prob": 78.1,
+      "away_prob": 21.9,
       "spread": "MIA -10.5",
       "favorite": "Miami Heat",
       "pick": "Miami Heat",
       "pick_abbr": "MIA",
-      "moneyline": "-513",
-      "win_probability": 80.4,
+      "moneyline": "-435",
+      "win_probability": 78.1,
       "confidence": "HIGH",
       "confidence_stars": "\u2605\u2605\u2605",
       "commence_time": "2026-12-19T00:10:00Z",
       "line_movement": {
         "home": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "direction": "longer",
+          "points_moved": 78,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM -435 \u2190 -513",
+          "old_ml": "-513",
+          "new_ml": "-435"
         },
         "away": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "direction": "shorter",
+          "points_moved": 51,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM +339 \u2190 +390",
+          "old_ml": "+390",
+          "new_ml": "+339"
         },
         "pick": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "direction": "longer",
+          "points_moved": 78,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM -435 \u2190 -513",
+          "old_ml": "-513",
+          "new_ml": "-435"
         },
-        "snapshot_time": "\u2014"
+        "snapshot_time": "December 18, 2026 at 01:15 AM UTC"
       },
       "fatigue": {
         "home": {
@@ -802,6 +510,7 @@
         }
       },
       "edge_factors": [
+        "\ud83d\udd25 Sharp steam detected",
         "\u2708\ufe0f LAC traveled 2,117 mi"
       ],
       "injury_notes": "No key injuries.",
@@ -839,9 +548,9 @@
         "source": "\u2014"
       },
       "briefing": {
-        "trend": "Miami Heat hold a 80.4% edge.",
+        "trend": "Miami Heat hold a 78.1% edge.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
+        "steam": "Line steamed from -513 to -435 (78pt move) \u2014 heavy professional action on Miami Heat.",
         "injury_notes": "No key injuries."
       },
       "live": {
@@ -855,22 +564,22 @@
       },
       "news": [
         {
-          "title": "Basketballer 'grateful' for US return after release from Indonesia jail",
-          "source": "Yahoo Entertainment",
-          "link": "https://sports.yahoo.com/mens-college-basketball/articles/basketballer-grateful-us-return-release-011433649.html",
-          "published": "2026-12-17T01:14:33Z"
-        },
-        {
-          "title": "The Lakers are witnessing Austin Reaves' transformation into a star",
-          "source": "USA Today",
-          "link": "https://www.usatoday.com/story/sports/nba/lakers/2026/12/16/austin-reaves-lakers-star-luka-doncic-breakout-season/93270529007/",
-          "published": "2026-12-17T01:11:42Z"
-        },
-        {
-          "title": "Bulls\u2019 Caleb Wilson cleared for controlled contact after G League stint during rehab",
+          "title": "Luka Doncic\u2019s career-best quarter vs. Timberwolves has Lakers fans going wild",
           "source": "ClutchPoints",
-          "link": "https://clutchpoints.com/nba/chicago-bulls/bulls-news-caleb-wilson-cleared-controlled-contact-g-league-stint-during-rehab",
-          "published": "2026-12-17T01:09:09Z"
+          "link": "https://clutchpoints.com/nba/los-angeles-lakers/lakers-news-luka-doncic-career-best-first-quarter-timberwolves-fans",
+          "published": "2026-12-17T04:37:03Z"
+        },
+        {
+          "title": "Hornets dominate the glass, rout Clippers 109-86 for 3rd straight win",
+          "source": "USA Today",
+          "link": "https://therookiewire.usatoday.com/story/sports/nba/rookie/2026/12/16/hornets-dominate-the-glass-rout-clippers-for-3rd-straight-win/93273962007/",
+          "published": "2026-12-17T04:34:25Z"
+        },
+        {
+          "title": "Nuggets Open Aaron Gordon Trade Talks With Multiple Teams Amid Nikola Jokic\u2019s Frustration",
+          "source": "Heavy.com",
+          "link": "https://heavy.com/sports/nba/denver-nuggets/nuggets-aaron-gordon-trade-talks-jokic/",
+          "published": "2026-12-17T04:33:37Z"
         }
       ]
     },
@@ -880,47 +589,47 @@
       "away_team": "New York Knicks",
       "home_abbr": "WAS",
       "away_abbr": "NYK",
-      "home_ml": "+207",
-      "away_ml": "-252",
-      "home_ml_raw": 207,
-      "away_ml_raw": -252,
-      "home_prob": 31.3,
-      "away_prob": 68.7,
+      "home_ml": "+216",
+      "away_ml": "-263",
+      "home_ml_raw": 216,
+      "away_ml_raw": -263,
+      "home_prob": 30.4,
+      "away_prob": 69.6,
       "spread": "WAS +6.5",
       "favorite": "New York Knicks",
       "pick": "New York Knicks",
       "pick_abbr": "NYK",
-      "moneyline": "-252",
-      "win_probability": 68.7,
+      "moneyline": "-263",
+      "win_probability": 69.6,
       "confidence": "MEDIUM",
       "confidence_stars": "\u2605\u2605\u2606",
       "commence_time": "2026-12-19T00:10:00Z",
       "line_movement": {
         "home": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "direction": "longer",
+          "points_moved": 9,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM +216 \u2190 +207",
+          "old_ml": "+207",
+          "new_ml": "+216"
         },
         "away": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "direction": "shorter",
+          "points_moved": 11,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM -263 \u2190 -252",
+          "old_ml": "-252",
+          "new_ml": "-263"
         },
         "pick": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "direction": "shorter",
+          "points_moved": 11,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM -263 \u2190 -252",
+          "old_ml": "-252",
+          "new_ml": "-263"
         },
-        "snapshot_time": "\u2014"
+        "snapshot_time": "December 18, 2026 at 01:15 AM UTC"
       },
       "fatigue": {
         "home": {
@@ -947,7 +656,7 @@
         }
       },
       "edge_factors": [
-        "\ud83d\udcca 37.4pt probability edge"
+        "\ud83d\udd25 Sharp steam detected"
       ],
       "injury_notes": "No key injuries.",
       "sharp": {
@@ -984,9 +693,9 @@
         "source": "\u2014"
       },
       "briefing": {
-        "trend": "New York Knicks hold a 68.7% edge.",
+        "trend": "New York Knicks hold a 69.6% edge.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
+        "steam": "Line steamed from -252 to -263 (11pt move) \u2014 heavy professional action on New York Knicks.",
         "injury_notes": "No key injuries."
       },
       "live": {
@@ -1000,22 +709,22 @@
       },
       "news": [
         {
-          "title": "Basketballer 'grateful' for US return after release from Indonesia jail",
-          "source": "Yahoo Entertainment",
-          "link": "https://sports.yahoo.com/mens-college-basketball/articles/basketballer-grateful-us-return-release-011433649.html",
-          "published": "2026-12-17T01:14:33Z"
-        },
-        {
-          "title": "The Lakers are witnessing Austin Reaves' transformation into a star",
-          "source": "USA Today",
-          "link": "https://www.usatoday.com/story/sports/nba/lakers/2026/12/16/austin-reaves-lakers-star-luka-doncic-breakout-season/93270529007/",
-          "published": "2026-12-17T01:11:42Z"
-        },
-        {
-          "title": "Bulls\u2019 Caleb Wilson cleared for controlled contact after G League stint during rehab",
+          "title": "Luka Doncic\u2019s career-best quarter vs. Timberwolves has Lakers fans going wild",
           "source": "ClutchPoints",
-          "link": "https://clutchpoints.com/nba/chicago-bulls/bulls-news-caleb-wilson-cleared-controlled-contact-g-league-stint-during-rehab",
-          "published": "2026-12-17T01:09:09Z"
+          "link": "https://clutchpoints.com/nba/los-angeles-lakers/lakers-news-luka-doncic-career-best-first-quarter-timberwolves-fans",
+          "published": "2026-12-17T04:37:03Z"
+        },
+        {
+          "title": "Hornets dominate the glass, rout Clippers 109-86 for 3rd straight win",
+          "source": "USA Today",
+          "link": "https://therookiewire.usatoday.com/story/sports/nba/rookie/2026/12/16/hornets-dominate-the-glass-rout-clippers-for-3rd-straight-win/93273962007/",
+          "published": "2026-12-17T04:34:25Z"
+        },
+        {
+          "title": "Nuggets Open Aaron Gordon Trade Talks With Multiple Teams Amid Nikola Jokic\u2019s Frustration",
+          "source": "Heavy.com",
+          "link": "https://heavy.com/sports/nba/denver-nuggets/nuggets-aaron-gordon-trade-talks-jokic/",
+          "published": "2026-12-17T04:33:37Z"
         }
       ]
     },
@@ -1045,27 +754,27 @@
           "direction": "none",
           "points_moved": 0,
           "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "label": "No movement",
+          "old_ml": "-750",
+          "new_ml": "-750"
         },
         "away": {
           "direction": "none",
           "points_moved": 0,
           "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "label": "No movement",
+          "old_ml": "+530",
+          "new_ml": "+530"
         },
         "pick": {
           "direction": "none",
           "points_moved": 0,
           "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "label": "No movement",
+          "old_ml": "-750",
+          "new_ml": "-750"
         },
-        "snapshot_time": "\u2014"
+        "snapshot_time": "December 18, 2026 at 01:15 AM UTC"
       },
       "fatigue": {
         "home": {
@@ -1145,22 +854,22 @@
       },
       "news": [
         {
-          "title": "Basketballer 'grateful' for US return after release from Indonesia jail",
-          "source": "Yahoo Entertainment",
-          "link": "https://sports.yahoo.com/mens-college-basketball/articles/basketballer-grateful-us-return-release-011433649.html",
-          "published": "2026-12-17T01:14:33Z"
-        },
-        {
-          "title": "The Lakers are witnessing Austin Reaves' transformation into a star",
-          "source": "USA Today",
-          "link": "https://www.usatoday.com/story/sports/nba/lakers/2026/12/16/austin-reaves-lakers-star-luka-doncic-breakout-season/93270529007/",
-          "published": "2026-12-17T01:11:42Z"
-        },
-        {
-          "title": "Bulls\u2019 Caleb Wilson cleared for controlled contact after G League stint during rehab",
+          "title": "Luka Doncic\u2019s career-best quarter vs. Timberwolves has Lakers fans going wild",
           "source": "ClutchPoints",
-          "link": "https://clutchpoints.com/nba/chicago-bulls/bulls-news-caleb-wilson-cleared-controlled-contact-g-league-stint-during-rehab",
-          "published": "2026-12-17T01:09:09Z"
+          "link": "https://clutchpoints.com/nba/los-angeles-lakers/lakers-news-luka-doncic-career-best-first-quarter-timberwolves-fans",
+          "published": "2026-12-17T04:37:03Z"
+        },
+        {
+          "title": "Hornets dominate the glass, rout Clippers 109-86 for 3rd straight win",
+          "source": "USA Today",
+          "link": "https://therookiewire.usatoday.com/story/sports/nba/rookie/2026/12/16/hornets-dominate-the-glass-rout-clippers-for-3rd-straight-win/93273962007/",
+          "published": "2026-12-17T04:34:25Z"
+        },
+        {
+          "title": "Nuggets Open Aaron Gordon Trade Talks With Multiple Teams Amid Nikola Jokic\u2019s Frustration",
+          "source": "Heavy.com",
+          "link": "https://heavy.com/sports/nba/denver-nuggets/nuggets-aaron-gordon-trade-talks-jokic/",
+          "published": "2026-12-17T04:33:37Z"
         }
       ]
     },
@@ -1190,27 +899,27 @@
           "direction": "none",
           "points_moved": 0,
           "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "label": "No movement",
+          "old_ml": "+121",
+          "new_ml": "+121"
         },
         "away": {
           "direction": "none",
           "points_moved": 0,
           "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "label": "No movement",
+          "old_ml": "-143",
+          "new_ml": "-143"
         },
         "pick": {
           "direction": "none",
           "points_moved": 0,
           "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "label": "No movement",
+          "old_ml": "-143",
+          "new_ml": "-143"
         },
-        "snapshot_time": "\u2014"
+        "snapshot_time": "December 18, 2026 at 01:15 AM UTC"
       },
       "fatigue": {
         "home": {
@@ -1290,22 +999,22 @@
       },
       "news": [
         {
-          "title": "Basketballer 'grateful' for US return after release from Indonesia jail",
-          "source": "Yahoo Entertainment",
-          "link": "https://sports.yahoo.com/mens-college-basketball/articles/basketballer-grateful-us-return-release-011433649.html",
-          "published": "2026-12-17T01:14:33Z"
-        },
-        {
-          "title": "The Lakers are witnessing Austin Reaves' transformation into a star",
-          "source": "USA Today",
-          "link": "https://www.usatoday.com/story/sports/nba/lakers/2026/12/16/austin-reaves-lakers-star-luka-doncic-breakout-season/93270529007/",
-          "published": "2026-12-17T01:11:42Z"
-        },
-        {
-          "title": "Bulls\u2019 Caleb Wilson cleared for controlled contact after G League stint during rehab",
+          "title": "Luka Doncic\u2019s career-best quarter vs. Timberwolves has Lakers fans going wild",
           "source": "ClutchPoints",
-          "link": "https://clutchpoints.com/nba/chicago-bulls/bulls-news-caleb-wilson-cleared-controlled-contact-g-league-stint-during-rehab",
-          "published": "2026-12-17T01:09:09Z"
+          "link": "https://clutchpoints.com/nba/los-angeles-lakers/lakers-news-luka-doncic-career-best-first-quarter-timberwolves-fans",
+          "published": "2026-12-17T04:37:03Z"
+        },
+        {
+          "title": "Hornets dominate the glass, rout Clippers 109-86 for 3rd straight win",
+          "source": "USA Today",
+          "link": "https://therookiewire.usatoday.com/story/sports/nba/rookie/2026/12/16/hornets-dominate-the-glass-rout-clippers-for-3rd-straight-win/93273962007/",
+          "published": "2026-12-17T04:34:25Z"
+        },
+        {
+          "title": "Nuggets Open Aaron Gordon Trade Talks With Multiple Teams Amid Nikola Jokic\u2019s Frustration",
+          "source": "Heavy.com",
+          "link": "https://heavy.com/sports/nba/denver-nuggets/nuggets-aaron-gordon-trade-talks-jokic/",
+          "published": "2026-12-17T04:33:37Z"
         }
       ]
     },
@@ -1335,27 +1044,27 @@
           "direction": "none",
           "points_moved": 0,
           "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "label": "No movement",
+          "old_ml": "-115",
+          "new_ml": "-115"
         },
         "away": {
           "direction": "none",
           "points_moved": 0,
           "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "label": "No movement",
+          "old_ml": "-103",
+          "new_ml": "-103"
         },
         "pick": {
           "direction": "none",
           "points_moved": 0,
           "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "label": "No movement",
+          "old_ml": "-115",
+          "new_ml": "-115"
         },
-        "snapshot_time": "\u2014"
+        "snapshot_time": "December 18, 2026 at 01:15 AM UTC"
       },
       "fatigue": {
         "home": {
@@ -1435,22 +1144,22 @@
       },
       "news": [
         {
-          "title": "Basketballer 'grateful' for US return after release from Indonesia jail",
-          "source": "Yahoo Entertainment",
-          "link": "https://sports.yahoo.com/mens-college-basketball/articles/basketballer-grateful-us-return-release-011433649.html",
-          "published": "2026-12-17T01:14:33Z"
-        },
-        {
-          "title": "The Lakers are witnessing Austin Reaves' transformation into a star",
-          "source": "USA Today",
-          "link": "https://www.usatoday.com/story/sports/nba/lakers/2026/12/16/austin-reaves-lakers-star-luka-doncic-breakout-season/93270529007/",
-          "published": "2026-12-17T01:11:42Z"
-        },
-        {
-          "title": "Bulls\u2019 Caleb Wilson cleared for controlled contact after G League stint during rehab",
+          "title": "Luka Doncic\u2019s career-best quarter vs. Timberwolves has Lakers fans going wild",
           "source": "ClutchPoints",
-          "link": "https://clutchpoints.com/nba/chicago-bulls/bulls-news-caleb-wilson-cleared-controlled-contact-g-league-stint-during-rehab",
-          "published": "2026-12-17T01:09:09Z"
+          "link": "https://clutchpoints.com/nba/los-angeles-lakers/lakers-news-luka-doncic-career-best-first-quarter-timberwolves-fans",
+          "published": "2026-12-17T04:37:03Z"
+        },
+        {
+          "title": "Hornets dominate the glass, rout Clippers 109-86 for 3rd straight win",
+          "source": "USA Today",
+          "link": "https://therookiewire.usatoday.com/story/sports/nba/rookie/2026/12/16/hornets-dominate-the-glass-rout-clippers-for-3rd-straight-win/93273962007/",
+          "published": "2026-12-17T04:34:25Z"
+        },
+        {
+          "title": "Nuggets Open Aaron Gordon Trade Talks With Multiple Teams Amid Nikola Jokic\u2019s Frustration",
+          "source": "Heavy.com",
+          "link": "https://heavy.com/sports/nba/denver-nuggets/nuggets-aaron-gordon-trade-talks-jokic/",
+          "published": "2026-12-17T04:33:37Z"
         }
       ]
     },
@@ -1460,47 +1169,47 @@
       "away_team": "Chicago Bulls",
       "home_abbr": "SAS",
       "away_abbr": "CHI",
-      "home_ml": "-680",
-      "away_ml": "+491",
-      "home_ml_raw": -680,
-      "away_ml_raw": 491,
-      "home_prob": 83.7,
-      "away_prob": 16.3,
-      "spread": "SAS -13.5",
+      "home_ml": "-599",
+      "away_ml": "+444",
+      "home_ml_raw": -599,
+      "away_ml_raw": 444,
+      "home_prob": 82.3,
+      "away_prob": 17.7,
+      "spread": "SAS -12.5",
       "favorite": "San Antonio Spurs",
       "pick": "San Antonio Spurs",
       "pick_abbr": "SAS",
-      "moneyline": "-680",
-      "win_probability": 83.7,
+      "moneyline": "-599",
+      "win_probability": 82.3,
       "confidence": "HIGH",
       "confidence_stars": "\u2605\u2605\u2605",
       "commence_time": "2026-12-19T01:10:00Z",
       "line_movement": {
         "home": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "direction": "longer",
+          "points_moved": 81,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM -599 \u2190 -680",
+          "old_ml": "-680",
+          "new_ml": "-599"
         },
         "away": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "direction": "shorter",
+          "points_moved": 47,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM +444 \u2190 +491",
+          "old_ml": "+491",
+          "new_ml": "+444"
         },
         "pick": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "direction": "longer",
+          "points_moved": 81,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM -599 \u2190 -680",
+          "old_ml": "-680",
+          "new_ml": "-599"
         },
-        "snapshot_time": "\u2014"
+        "snapshot_time": "December 18, 2026 at 01:15 AM UTC"
       },
       "fatigue": {
         "home": {
@@ -1527,7 +1236,7 @@
         }
       },
       "edge_factors": [
-        "\ud83d\udcca 67.4pt probability edge"
+        "\ud83d\udd25 Sharp steam detected"
       ],
       "injury_notes": "No key injuries.",
       "sharp": {
@@ -1564,9 +1273,9 @@
         "source": "\u2014"
       },
       "briefing": {
-        "trend": "San Antonio Spurs hold a 83.7% edge.",
+        "trend": "San Antonio Spurs hold a 82.3% edge.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
+        "steam": "Line steamed from -680 to -599 (81pt move) \u2014 heavy professional action on San Antonio Spurs.",
         "injury_notes": "No key injuries."
       },
       "live": {
@@ -1580,22 +1289,22 @@
       },
       "news": [
         {
-          "title": "Basketballer 'grateful' for US return after release from Indonesia jail",
-          "source": "Yahoo Entertainment",
-          "link": "https://sports.yahoo.com/mens-college-basketball/articles/basketballer-grateful-us-return-release-011433649.html",
-          "published": "2026-12-17T01:14:33Z"
-        },
-        {
-          "title": "The Lakers are witnessing Austin Reaves' transformation into a star",
-          "source": "USA Today",
-          "link": "https://www.usatoday.com/story/sports/nba/lakers/2026/12/16/austin-reaves-lakers-star-luka-doncic-breakout-season/93270529007/",
-          "published": "2026-12-17T01:11:42Z"
-        },
-        {
-          "title": "Bulls\u2019 Caleb Wilson cleared for controlled contact after G League stint during rehab",
+          "title": "Luka Doncic\u2019s career-best quarter vs. Timberwolves has Lakers fans going wild",
           "source": "ClutchPoints",
-          "link": "https://clutchpoints.com/nba/chicago-bulls/bulls-news-caleb-wilson-cleared-controlled-contact-g-league-stint-during-rehab",
-          "published": "2026-12-17T01:09:09Z"
+          "link": "https://clutchpoints.com/nba/los-angeles-lakers/lakers-news-luka-doncic-career-best-first-quarter-timberwolves-fans",
+          "published": "2026-12-17T04:37:03Z"
+        },
+        {
+          "title": "Hornets dominate the glass, rout Clippers 109-86 for 3rd straight win",
+          "source": "USA Today",
+          "link": "https://therookiewire.usatoday.com/story/sports/nba/rookie/2026/12/16/hornets-dominate-the-glass-rout-clippers-for-3rd-straight-win/93273962007/",
+          "published": "2026-12-17T04:34:25Z"
+        },
+        {
+          "title": "Nuggets Open Aaron Gordon Trade Talks With Multiple Teams Amid Nikola Jokic\u2019s Frustration",
+          "source": "Heavy.com",
+          "link": "https://heavy.com/sports/nba/denver-nuggets/nuggets-aaron-gordon-trade-talks-jokic/",
+          "published": "2026-12-17T04:33:37Z"
         }
       ]
     },
@@ -1605,47 +1314,47 @@
       "away_team": "Houston Rockets",
       "home_abbr": "MEM",
       "away_abbr": "HOU",
-      "home_ml": "+128",
-      "away_ml": "-152",
-      "home_ml_raw": 128,
-      "away_ml_raw": -152,
-      "home_prob": 42.1,
-      "away_prob": 57.9,
-      "spread": "MEM +3.5",
+      "home_ml": "+142",
+      "away_ml": "-169",
+      "home_ml_raw": 142,
+      "away_ml_raw": -169,
+      "home_prob": 39.7,
+      "away_prob": 60.3,
+      "spread": "MEM +4.5",
       "favorite": "Houston Rockets",
       "pick": "Houston Rockets",
       "pick_abbr": "HOU",
-      "moneyline": "-152",
-      "win_probability": 57.9,
-      "confidence": "LOW",
-      "confidence_stars": "\u2605\u2606\u2606",
+      "moneyline": "-169",
+      "win_probability": 60.3,
+      "confidence": "MEDIUM",
+      "confidence_stars": "\u2605\u2605\u2606",
       "commence_time": "2026-12-19T01:10:00Z",
       "line_movement": {
         "home": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "direction": "longer",
+          "points_moved": 14,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM +142 \u2190 +128",
+          "old_ml": "+128",
+          "new_ml": "+142"
         },
         "away": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "direction": "shorter",
+          "points_moved": 17,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM -169 \u2190 -152",
+          "old_ml": "-152",
+          "new_ml": "-169"
         },
         "pick": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "direction": "shorter",
+          "points_moved": 17,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM -169 \u2190 -152",
+          "old_ml": "-152",
+          "new_ml": "-169"
         },
-        "snapshot_time": "\u2014"
+        "snapshot_time": "December 18, 2026 at 01:15 AM UTC"
       },
       "fatigue": {
         "home": {
@@ -1672,7 +1381,7 @@
         }
       },
       "edge_factors": [
-        "\ud83d\udcca 15.8pt probability edge"
+        "\ud83d\udd25 Sharp steam detected"
       ],
       "injury_notes": "No key injuries.",
       "sharp": {
@@ -1709,9 +1418,9 @@
         "source": "\u2014"
       },
       "briefing": {
-        "trend": "Houston Rockets hold a 57.9% edge.",
+        "trend": "Houston Rockets hold a 60.3% edge.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
+        "steam": "Line steamed from -152 to -169 (17pt move) \u2014 heavy professional action on Houston Rockets.",
         "injury_notes": "No key injuries."
       },
       "live": {
@@ -1725,22 +1434,22 @@
       },
       "news": [
         {
-          "title": "Basketballer 'grateful' for US return after release from Indonesia jail",
-          "source": "Yahoo Entertainment",
-          "link": "https://sports.yahoo.com/mens-college-basketball/articles/basketballer-grateful-us-return-release-011433649.html",
-          "published": "2026-12-17T01:14:33Z"
-        },
-        {
-          "title": "The Lakers are witnessing Austin Reaves' transformation into a star",
-          "source": "USA Today",
-          "link": "https://www.usatoday.com/story/sports/nba/lakers/2026/12/16/austin-reaves-lakers-star-luka-doncic-breakout-season/93270529007/",
-          "published": "2026-12-17T01:11:42Z"
-        },
-        {
-          "title": "Bulls\u2019 Caleb Wilson cleared for controlled contact after G League stint during rehab",
+          "title": "Luka Doncic\u2019s career-best quarter vs. Timberwolves has Lakers fans going wild",
           "source": "ClutchPoints",
-          "link": "https://clutchpoints.com/nba/chicago-bulls/bulls-news-caleb-wilson-cleared-controlled-contact-g-league-stint-during-rehab",
-          "published": "2026-12-17T01:09:09Z"
+          "link": "https://clutchpoints.com/nba/los-angeles-lakers/lakers-news-luka-doncic-career-best-first-quarter-timberwolves-fans",
+          "published": "2026-12-17T04:37:03Z"
+        },
+        {
+          "title": "Hornets dominate the glass, rout Clippers 109-86 for 3rd straight win",
+          "source": "USA Today",
+          "link": "https://therookiewire.usatoday.com/story/sports/nba/rookie/2026/12/16/hornets-dominate-the-glass-rout-clippers-for-3rd-straight-win/93273962007/",
+          "published": "2026-12-17T04:34:25Z"
+        },
+        {
+          "title": "Nuggets Open Aaron Gordon Trade Talks With Multiple Teams Amid Nikola Jokic\u2019s Frustration",
+          "source": "Heavy.com",
+          "link": "https://heavy.com/sports/nba/denver-nuggets/nuggets-aaron-gordon-trade-talks-jokic/",
+          "published": "2026-12-17T04:33:37Z"
         }
       ]
     },
@@ -1750,47 +1459,47 @@
       "away_team": "Los Angeles Lakers",
       "home_abbr": "MIN",
       "away_abbr": "LAL",
-      "home_ml": "-127",
-      "away_ml": "+108",
-      "home_ml_raw": -127,
-      "away_ml_raw": 108,
-      "home_prob": 53.8,
-      "away_prob": 46.2,
-      "spread": "MIN -1.5",
+      "home_ml": "-130",
+      "away_ml": "+110",
+      "home_ml_raw": -130,
+      "away_ml_raw": 110,
+      "home_prob": 54.3,
+      "away_prob": 45.7,
+      "spread": "MIN -2.5",
       "favorite": "Minnesota Timberwolves",
       "pick": "Minnesota Timberwolves",
       "pick_abbr": "MIN",
-      "moneyline": "-127",
-      "win_probability": 53.8,
+      "moneyline": "-130",
+      "win_probability": 54.3,
       "confidence": "LOW",
       "confidence_stars": "\u2605\u2606\u2606",
       "commence_time": "2026-12-19T01:10:00Z",
       "line_movement": {
         "home": {
-          "direction": "none",
-          "points_moved": 0,
+          "direction": "shorter",
+          "points_moved": 3,
           "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "label": "\ud83d\udfe2 -130 \u2190 -127",
+          "old_ml": "-127",
+          "new_ml": "-130"
         },
         "away": {
-          "direction": "none",
-          "points_moved": 0,
+          "direction": "longer",
+          "points_moved": 2,
           "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "label": "\ud83d\udd34 +110 \u2190 +108",
+          "old_ml": "+108",
+          "new_ml": "+110"
         },
         "pick": {
-          "direction": "none",
-          "points_moved": 0,
+          "direction": "shorter",
+          "points_moved": 3,
           "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "label": "\ud83d\udfe2 -130 \u2190 -127",
+          "old_ml": "-127",
+          "new_ml": "-130"
         },
-        "snapshot_time": "\u2014"
+        "snapshot_time": "December 18, 2026 at 01:15 AM UTC"
       },
       "fatigue": {
         "home": {
@@ -1817,7 +1526,7 @@
         }
       },
       "edge_factors": [
-        "\ud83d\udcca 7.6pt probability edge"
+        "\ud83d\udcca 8.6pt probability edge"
       ],
       "injury_notes": "No key injuries.",
       "sharp": {
@@ -1854,9 +1563,9 @@
         "source": "\u2014"
       },
       "briefing": {
-        "trend": "Minnesota Timberwolves hold a 53.8% edge.",
+        "trend": "Minnesota Timberwolves hold a 54.3% edge.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
+        "steam": "Line moved -127\u2192-130 (3pts). Pending \u2014 check closer to tip-off",
         "injury_notes": "No key injuries."
       },
       "live": {
@@ -1870,22 +1579,22 @@
       },
       "news": [
         {
-          "title": "Basketballer 'grateful' for US return after release from Indonesia jail",
-          "source": "Yahoo Entertainment",
-          "link": "https://sports.yahoo.com/mens-college-basketball/articles/basketballer-grateful-us-return-release-011433649.html",
-          "published": "2026-12-17T01:14:33Z"
-        },
-        {
-          "title": "The Lakers are witnessing Austin Reaves' transformation into a star",
-          "source": "USA Today",
-          "link": "https://www.usatoday.com/story/sports/nba/lakers/2026/12/16/austin-reaves-lakers-star-luka-doncic-breakout-season/93270529007/",
-          "published": "2026-12-17T01:11:42Z"
-        },
-        {
-          "title": "Bulls\u2019 Caleb Wilson cleared for controlled contact after G League stint during rehab",
+          "title": "Luka Doncic\u2019s career-best quarter vs. Timberwolves has Lakers fans going wild",
           "source": "ClutchPoints",
-          "link": "https://clutchpoints.com/nba/chicago-bulls/bulls-news-caleb-wilson-cleared-controlled-contact-g-league-stint-during-rehab",
-          "published": "2026-12-17T01:09:09Z"
+          "link": "https://clutchpoints.com/nba/los-angeles-lakers/lakers-news-luka-doncic-career-best-first-quarter-timberwolves-fans",
+          "published": "2026-12-17T04:37:03Z"
+        },
+        {
+          "title": "Hornets dominate the glass, rout Clippers 109-86 for 3rd straight win",
+          "source": "USA Today",
+          "link": "https://therookiewire.usatoday.com/story/sports/nba/rookie/2026/12/16/hornets-dominate-the-glass-rout-clippers-for-3rd-straight-win/93273962007/",
+          "published": "2026-12-17T04:34:25Z"
+        },
+        {
+          "title": "Nuggets Open Aaron Gordon Trade Talks With Multiple Teams Amid Nikola Jokic\u2019s Frustration",
+          "source": "Heavy.com",
+          "link": "https://heavy.com/sports/nba/denver-nuggets/nuggets-aaron-gordon-trade-talks-jokic/",
+          "published": "2026-12-17T04:33:37Z"
         }
       ]
     },
@@ -1895,47 +1604,47 @@
       "away_team": "Phoenix Suns",
       "home_abbr": "MIL",
       "away_abbr": "PHX",
-      "home_ml": "+199",
-      "away_ml": "-241",
-      "home_ml_raw": 199,
-      "away_ml_raw": -241,
-      "home_prob": 32.1,
-      "away_prob": 67.9,
-      "spread": "MIL +6.5",
+      "home_ml": "+211",
+      "away_ml": "-256",
+      "home_ml_raw": 211,
+      "away_ml_raw": -256,
+      "home_prob": 30.9,
+      "away_prob": 69.1,
+      "spread": "MIL +7.5",
       "favorite": "Phoenix Suns",
       "pick": "Phoenix Suns",
       "pick_abbr": "PHX",
-      "moneyline": "-241",
-      "win_probability": 67.9,
+      "moneyline": "-256",
+      "win_probability": 69.1,
       "confidence": "MEDIUM",
       "confidence_stars": "\u2605\u2605\u2606",
       "commence_time": "2026-12-19T01:10:00Z",
       "line_movement": {
         "home": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "direction": "longer",
+          "points_moved": 12,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM +211 \u2190 +199",
+          "old_ml": "+199",
+          "new_ml": "+211"
         },
         "away": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "direction": "shorter",
+          "points_moved": 15,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM -256 \u2190 -241",
+          "old_ml": "-241",
+          "new_ml": "-256"
         },
         "pick": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "direction": "shorter",
+          "points_moved": 15,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM -256 \u2190 -241",
+          "old_ml": "-241",
+          "new_ml": "-256"
         },
-        "snapshot_time": "\u2014"
+        "snapshot_time": "December 18, 2026 at 01:15 AM UTC"
       },
       "fatigue": {
         "home": {
@@ -1962,7 +1671,7 @@
         }
       },
       "edge_factors": [
-        "\ud83d\udcca 35.8pt probability edge"
+        "\ud83d\udd25 Sharp steam detected"
       ],
       "injury_notes": "No key injuries.",
       "sharp": {
@@ -1999,9 +1708,9 @@
         "source": "\u2014"
       },
       "briefing": {
-        "trend": "Phoenix Suns hold a 67.9% edge.",
+        "trend": "Phoenix Suns hold a 69.1% edge.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
+        "steam": "Line steamed from -241 to -256 (15pt move) \u2014 heavy professional action on Phoenix Suns.",
         "injury_notes": "No key injuries."
       },
       "live": {
@@ -2015,22 +1724,22 @@
       },
       "news": [
         {
-          "title": "Basketballer 'grateful' for US return after release from Indonesia jail",
-          "source": "Yahoo Entertainment",
-          "link": "https://sports.yahoo.com/mens-college-basketball/articles/basketballer-grateful-us-return-release-011433649.html",
-          "published": "2026-12-17T01:14:33Z"
-        },
-        {
-          "title": "The Lakers are witnessing Austin Reaves' transformation into a star",
-          "source": "USA Today",
-          "link": "https://www.usatoday.com/story/sports/nba/lakers/2026/12/16/austin-reaves-lakers-star-luka-doncic-breakout-season/93270529007/",
-          "published": "2026-12-17T01:11:42Z"
-        },
-        {
-          "title": "Bulls\u2019 Caleb Wilson cleared for controlled contact after G League stint during rehab",
+          "title": "Luka Doncic\u2019s career-best quarter vs. Timberwolves has Lakers fans going wild",
           "source": "ClutchPoints",
-          "link": "https://clutchpoints.com/nba/chicago-bulls/bulls-news-caleb-wilson-cleared-controlled-contact-g-league-stint-during-rehab",
-          "published": "2026-12-17T01:09:09Z"
+          "link": "https://clutchpoints.com/nba/los-angeles-lakers/lakers-news-luka-doncic-career-best-first-quarter-timberwolves-fans",
+          "published": "2026-12-17T04:37:03Z"
+        },
+        {
+          "title": "Hornets dominate the glass, rout Clippers 109-86 for 3rd straight win",
+          "source": "USA Today",
+          "link": "https://therookiewire.usatoday.com/story/sports/nba/rookie/2026/12/16/hornets-dominate-the-glass-rout-clippers-for-3rd-straight-win/93273962007/",
+          "published": "2026-12-17T04:34:25Z"
+        },
+        {
+          "title": "Nuggets Open Aaron Gordon Trade Talks With Multiple Teams Amid Nikola Jokic\u2019s Frustration",
+          "source": "Heavy.com",
+          "link": "https://heavy.com/sports/nba/denver-nuggets/nuggets-aaron-gordon-trade-talks-jokic/",
+          "published": "2026-12-17T04:33:37Z"
         }
       ]
     },
@@ -2040,47 +1749,47 @@
       "away_team": "Sacramento Kings",
       "home_abbr": "NOP",
       "away_abbr": "SAC",
-      "home_ml": "-358",
-      "away_ml": "+286",
-      "home_ml_raw": -358,
-      "away_ml_raw": 286,
-      "home_prob": 75.1,
-      "away_prob": 24.9,
-      "spread": "NOP -8.5",
+      "home_ml": "-322",
+      "away_ml": "+260",
+      "home_ml_raw": -322,
+      "away_ml_raw": 260,
+      "home_prob": 73.3,
+      "away_prob": 26.7,
+      "spread": "NOP -7.5",
       "favorite": "New Orleans Pelicans",
       "pick": "New Orleans Pelicans",
       "pick_abbr": "NOP",
-      "moneyline": "-358",
-      "win_probability": 75.1,
+      "moneyline": "-322",
+      "win_probability": 73.3,
       "confidence": "HIGH",
       "confidence_stars": "\u2605\u2605\u2605",
       "commence_time": "2026-12-19T01:10:00Z",
       "line_movement": {
         "home": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "direction": "longer",
+          "points_moved": 36,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM -322 \u2190 -358",
+          "old_ml": "-358",
+          "new_ml": "-322"
         },
         "away": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "direction": "shorter",
+          "points_moved": 26,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM +260 \u2190 +286",
+          "old_ml": "+286",
+          "new_ml": "+260"
         },
         "pick": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "direction": "longer",
+          "points_moved": 36,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM -322 \u2190 -358",
+          "old_ml": "-358",
+          "new_ml": "-322"
         },
-        "snapshot_time": "\u2014"
+        "snapshot_time": "December 18, 2026 at 01:15 AM UTC"
       },
       "fatigue": {
         "home": {
@@ -2107,7 +1816,7 @@
         }
       },
       "edge_factors": [
-        "\ud83d\udcca 50.2pt probability edge"
+        "\ud83d\udd25 Sharp steam detected"
       ],
       "injury_notes": "No key injuries.",
       "sharp": {
@@ -2144,9 +1853,9 @@
         "source": "\u2014"
       },
       "briefing": {
-        "trend": "New Orleans Pelicans hold a 75.1% edge.",
+        "trend": "New Orleans Pelicans hold a 73.3% edge.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
+        "steam": "Line steamed from -358 to -322 (36pt move) \u2014 heavy professional action on New Orleans Pelicans.",
         "injury_notes": "No key injuries."
       },
       "live": {
@@ -2160,34 +1869,34 @@
       },
       "news": [
         {
-          "title": "Basketballer 'grateful' for US return after release from Indonesia jail",
-          "source": "Yahoo Entertainment",
-          "link": "https://sports.yahoo.com/mens-college-basketball/articles/basketballer-grateful-us-return-release-011433649.html",
-          "published": "2026-12-17T01:14:33Z"
-        },
-        {
-          "title": "The Lakers are witnessing Austin Reaves' transformation into a star",
-          "source": "USA Today",
-          "link": "https://www.usatoday.com/story/sports/nba/lakers/2026/12/16/austin-reaves-lakers-star-luka-doncic-breakout-season/93270529007/",
-          "published": "2026-12-17T01:11:42Z"
-        },
-        {
-          "title": "Bulls\u2019 Caleb Wilson cleared for controlled contact after G League stint during rehab",
+          "title": "Luka Doncic\u2019s career-best quarter vs. Timberwolves has Lakers fans going wild",
           "source": "ClutchPoints",
-          "link": "https://clutchpoints.com/nba/chicago-bulls/bulls-news-caleb-wilson-cleared-controlled-contact-g-league-stint-during-rehab",
-          "published": "2026-12-17T01:09:09Z"
+          "link": "https://clutchpoints.com/nba/los-angeles-lakers/lakers-news-luka-doncic-career-best-first-quarter-timberwolves-fans",
+          "published": "2026-12-17T04:37:03Z"
+        },
+        {
+          "title": "Hornets dominate the glass, rout Clippers 109-86 for 3rd straight win",
+          "source": "USA Today",
+          "link": "https://therookiewire.usatoday.com/story/sports/nba/rookie/2026/12/16/hornets-dominate-the-glass-rout-clippers-for-3rd-straight-win/93273962007/",
+          "published": "2026-12-17T04:34:25Z"
+        },
+        {
+          "title": "Nuggets Open Aaron Gordon Trade Talks With Multiple Teams Amid Nikola Jokic\u2019s Frustration",
+          "source": "Heavy.com",
+          "link": "https://heavy.com/sports/nba/denver-nuggets/nuggets-aaron-gordon-trade-talks-jokic/",
+          "published": "2026-12-17T04:33:37Z"
         }
       ]
     }
   ],
   "track_record": {
     "MEDIUM": {
-      "wins": 90,
-      "losses": 41,
-      "total": 131,
-      "win_pct": 68.7,
-      "roi": 2.4,
-      "profit": 316.41
+      "wins": 91,
+      "losses": 42,
+      "total": 133,
+      "win_pct": 68.4,
+      "roi": 2.0,
+      "profit": 261.25
     },
     "HIGH": {
       "wins": 81,
@@ -2198,28 +1907,28 @@
       "profit": -515.96
     },
     "LOW": {
-      "wins": 52,
+      "wins": 53,
       "losses": 40,
-      "total": 92,
-      "win_pct": 56.5,
-      "roi": 3.4,
-      "profit": 308.39
+      "total": 93,
+      "win_pct": 57.0,
+      "roi": 4.3,
+      "profit": 397.68
     },
     "overall_7d": {
-      "wins": 22,
-      "losses": 12,
-      "total": 34,
-      "win_pct": 64.7,
-      "roi": -1.0,
-      "profit": -34.69
+      "wins": 24,
+      "losses": 13,
+      "total": 37,
+      "win_pct": 64.9,
+      "roi": -0.0,
+      "profit": -0.56
     },
     "overall_30d": {
-      "wins": 97,
-      "losses": 55,
-      "total": 152,
-      "win_pct": 63.8,
-      "roi": -4.6,
-      "profit": -702.19
+      "wins": 94,
+      "losses": 51,
+      "total": 145,
+      "win_pct": 64.8,
+      "roi": -2.6,
+      "profit": -381.06
     }
   }
 }
