@@ -1,5 +1,5 @@
 {
-  "last_updated": "December 19, 2026 at 03:41 PM UTC",
+  "last_updated": "December 20, 2026 at 12:31 AM UTC",
   "total_games": 4,
   "games": [
     {
@@ -8,74 +8,76 @@
       "away_team": "Portland Trail Blazers",
       "home_abbr": "CHA",
       "away_abbr": "POR",
-      "home_ml": "+150",
-      "away_ml": "-179",
-      "home_ml_raw": 150,
-      "away_ml_raw": -179,
-      "home_prob": 38.4,
-      "away_prob": 61.6,
-      "spread": "CHA +4.5",
-      "favorite": "Portland Trail Blazers",
-      "pick": "Portland Trail Blazers",
-      "pick_abbr": "POR",
-      "moneyline": "-179",
-      "win_probability": 61.6,
+      "home_ml": "-166",
+      "away_ml": "+127",
+      "home_ml_raw": -166,
+      "away_ml_raw": 127,
+      "home_prob": 58.6,
+      "away_prob": 41.4,
+      "spread": "CHA -2.5",
+      "favorite": "Charlotte Hornets",
+      "pick": "Charlotte Hornets",
+      "pick_abbr": "CHA",
+      "moneyline": "-166",
+      "win_probability": 58.6,
       "confidence": "MEDIUM",
       "confidence_stars": "\u2605\u2605\u2606",
       "commence_time": "2026-12-19T23:10:00Z",
       "line_movement": {
         "home": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "No movement",
+          "direction": "shorter",
+          "points_moved": 316,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM -166 \u2190 +150",
           "old_ml": "+150",
-          "new_ml": "+150"
+          "new_ml": "-166"
         },
         "away": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "No movement",
+          "direction": "longer",
+          "points_moved": 306,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM +127 \u2190 -179",
           "old_ml": "-179",
-          "new_ml": "-179"
+          "new_ml": "+127"
         },
         "pick": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "No movement",
-          "old_ml": "-179",
-          "new_ml": "-179"
+          "direction": "shorter",
+          "points_moved": 316,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM -166 \u2190 +150",
+          "old_ml": "+150",
+          "new_ml": "-166"
         },
-        "snapshot_time": "December 19, 2026 at 10:18 AM UTC"
+        "snapshot_time": "December 19, 2026 at 03:41 PM UTC"
       },
       "fatigue": {
         "home": {
           "status": "B2B",
           "label": "Back-to-Back \u26a0\ufe0f",
           "battery": 20,
-          "last_game": "Dec 18",
+          "last_game": "Dec 19",
           "days_rest": 1,
-          "games_last_4d": 2,
+          "games_last_4d": 3,
           "travel_miles": 0,
           "travel_desc": "",
           "source": "ESPN Scoreboard API"
         },
         "away": {
-          "status": "TRAVEL",
-          "label": "Cross-country travel \ud83d\udfe3",
-          "battery": 50,
-          "last_game": "Dec 17",
-          "days_rest": 2,
+          "status": "B2B",
+          "label": "Back-to-Back \u26a0\ufe0f",
+          "battery": 20,
+          "last_game": "Dec 19",
+          "days_rest": 1,
           "games_last_4d": 2,
-          "travel_miles": 1881,
-          "travel_desc": "1,881 mi road trip",
+          "travel_miles": 2285,
+          "travel_desc": "2,285 mi road trip",
           "source": "ESPN Scoreboard API"
         }
       },
       "edge_factors": [
-        "\ud83d\udca4 CHA fatigued (B2B) \u2014 source: ESPN"
+        "\ud83d\udd25 Sharp steam detected",
+        "\ud83d\udca4 POR fatigued (B2B) \u2014 source: ESPN",
+        "\u2708\ufe0f POR traveled 2,285 mi"
       ],
       "injury_notes": "No key injuries.",
       "sharp": {
@@ -112,9 +114,9 @@
         "source": "\u2014"
       },
       "briefing": {
-        "trend": "CHA on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
+        "trend": "CHA on Back-to-Back \u26a0\ufe0f per ESPN schedule data. POR on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
+        "steam": "Line steamed from +150 to -166 (316pt move) \u2014 heavy professional action on Charlotte Hornets.",
         "injury_notes": "No key injuries."
       },
       "live": {
@@ -128,22 +130,22 @@
       },
       "news": [
         {
-          "title": "Rockets asset cache has an expiration date",
-          "source": "The Dream Shake",
-          "link": "https://www.thedreamshake.com/rockets-analysis/43029/houston-rockets-asset-cache-has-an-expiration-date",
-          "published": "2026-12-18T15:30:58Z"
+          "title": "Lakers Aaron Gordon Trade Package Emerges With News Of Clippers Plans",
+          "source": "Heavy.com",
+          "link": "https://heavy.com/sports/nba/los-angeles-lakers/aaron-gordon-trade-package-news-clippers-plans/",
+          "published": "2026-12-19T00:30:57Z"
         },
         {
-          "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Alabama-Cincinnati, Indiana-BYU, college football",
-          "source": "CBS Sports",
-          "link": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-alabama-cincinnati-indiana-byu-college-football/",
-          "published": "2026-12-18T15:27:26Z"
+          "title": "It\u2019s time for Basketball: San Antonio Spurs vs Chicago Bulls",
+          "source": "Pounding The Rock ",
+          "link": "https://www.poundingtherock.com/spurs-discussion-threads/112259/its-time-for-basketball-san-antonio-spurs-vs-chicago-bulls",
+          "published": "2026-12-19T00:30:00Z"
         },
         {
-          "title": "Manu Ginobili says he came close to leaving the Spurs for Philly",
-          "source": "Hoops Hype",
-          "link": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/18/manu-ginobili-says-he-came-close-to-leaving-the-spurs-for-philly/93294212007/",
-          "published": "2026-12-18T15:24:19Z"
+          "title": "Celtics get good news about Payton Pritchard",
+          "source": "Celtics Blog",
+          "link": "https://www.celticsblog.com/boston-celtics-news/152759/celtics-payton-pritchard-injury-report-starting-lineup",
+          "published": "2026-12-19T00:23:13Z"
         }
       ]
     },
@@ -153,56 +155,56 @@
       "away_team": "Orlando Magic",
       "home_abbr": "ATL",
       "away_abbr": "ORL",
-      "home_ml": "-184",
-      "away_ml": "+154",
-      "home_ml_raw": -184,
-      "away_ml_raw": 154,
-      "home_prob": 62.2,
-      "away_prob": 37.8,
-      "spread": "ATL -4.5",
+      "home_ml": "-167",
+      "away_ml": "+128",
+      "home_ml_raw": -167,
+      "away_ml_raw": 128,
+      "home_prob": 58.8,
+      "away_prob": 41.2,
+      "spread": "ATL -3.5",
       "favorite": "Atlanta Hawks",
       "pick": "Atlanta Hawks",
       "pick_abbr": "ATL",
-      "moneyline": "-184",
-      "win_probability": 62.2,
+      "moneyline": "-167",
+      "win_probability": 58.8,
       "confidence": "MEDIUM",
       "confidence_stars": "\u2605\u2605\u2606",
-      "commence_time": "2026-12-20T00:10:00Z",
+      "commence_time": "2026-12-20T00:11:00Z",
       "line_movement": {
         "home": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "No movement",
+          "direction": "longer",
+          "points_moved": 17,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM -167 \u2190 -184",
           "old_ml": "-184",
-          "new_ml": "-184"
+          "new_ml": "-167"
         },
         "away": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "No movement",
+          "direction": "shorter",
+          "points_moved": 26,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM +128 \u2190 +154",
           "old_ml": "+154",
-          "new_ml": "+154"
+          "new_ml": "+128"
         },
         "pick": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "No movement",
+          "direction": "longer",
+          "points_moved": 17,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM -167 \u2190 -184",
           "old_ml": "-184",
-          "new_ml": "-184"
+          "new_ml": "-167"
         },
-        "snapshot_time": "December 19, 2026 at 10:18 AM UTC"
+        "snapshot_time": "December 19, 2026 at 03:41 PM UTC"
       },
       "fatigue": {
         "home": {
-          "status": "SOME_REST",
-          "label": "1 day rest",
-          "battery": 68,
-          "last_game": "Dec 17",
-          "days_rest": 2,
-          "games_last_4d": 1,
+          "status": "B2B",
+          "label": "Back-to-Back \u26a0\ufe0f",
+          "battery": 20,
+          "last_game": "Dec 19",
+          "days_rest": 1,
+          "games_last_4d": 2,
           "travel_miles": 1210,
           "travel_desc": "1,210 mi road trip",
           "source": "ESPN Scoreboard API"
@@ -211,15 +213,16 @@
           "status": "B2B",
           "label": "Back-to-Back \u26a0\ufe0f",
           "battery": 20,
-          "last_game": "Dec 18",
+          "last_game": "Dec 19",
           "days_rest": 1,
-          "games_last_4d": 2,
-          "travel_miles": 938,
-          "travel_desc": "938 mi road trip",
+          "games_last_4d": 3,
+          "travel_miles": 402,
+          "travel_desc": "402 mi road trip",
           "source": "ESPN Scoreboard API"
         }
       },
       "edge_factors": [
+        "\ud83d\udd25 Sharp steam detected",
         "\ud83d\udca4 ORL fatigued (B2B) \u2014 source: ESPN"
       ],
       "injury_notes": "No key injuries.",
@@ -257,9 +260,9 @@
         "source": "\u2014"
       },
       "briefing": {
-        "trend": "ORL on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
+        "trend": "ATL on Back-to-Back \u26a0\ufe0f per ESPN schedule data. ORL on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
+        "steam": "Line steamed from -184 to -167 (17pt move) \u2014 heavy professional action on Atlanta Hawks.",
         "injury_notes": "No key injuries."
       },
       "live": {
@@ -273,22 +276,22 @@
       },
       "news": [
         {
-          "title": "Rockets asset cache has an expiration date",
-          "source": "The Dream Shake",
-          "link": "https://www.thedreamshake.com/rockets-analysis/43029/houston-rockets-asset-cache-has-an-expiration-date",
-          "published": "2026-12-18T15:30:58Z"
+          "title": "Lakers Aaron Gordon Trade Package Emerges With News Of Clippers Plans",
+          "source": "Heavy.com",
+          "link": "https://heavy.com/sports/nba/los-angeles-lakers/aaron-gordon-trade-package-news-clippers-plans/",
+          "published": "2026-12-19T00:30:57Z"
         },
         {
-          "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Alabama-Cincinnati, Indiana-BYU, college football",
-          "source": "CBS Sports",
-          "link": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-alabama-cincinnati-indiana-byu-college-football/",
-          "published": "2026-12-18T15:27:26Z"
+          "title": "It\u2019s time for Basketball: San Antonio Spurs vs Chicago Bulls",
+          "source": "Pounding The Rock ",
+          "link": "https://www.poundingtherock.com/spurs-discussion-threads/112259/its-time-for-basketball-san-antonio-spurs-vs-chicago-bulls",
+          "published": "2026-12-19T00:30:00Z"
         },
         {
-          "title": "Manu Ginobili says he came close to leaving the Spurs for Philly",
-          "source": "Hoops Hype",
-          "link": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/18/manu-ginobili-says-he-came-close-to-leaving-the-spurs-for-philly/93294212007/",
-          "published": "2026-12-18T15:24:19Z"
+          "title": "Celtics get good news about Payton Pritchard",
+          "source": "Celtics Blog",
+          "link": "https://www.celticsblog.com/boston-celtics-news/152759/celtics-payton-pritchard-injury-report-starting-lineup",
+          "published": "2026-12-19T00:23:13Z"
         }
       ]
     },
@@ -298,66 +301,66 @@
       "away_team": "Chicago Bulls",
       "home_abbr": "DAL",
       "away_abbr": "CHI",
-      "home_ml": "-229",
-      "away_ml": "+190",
-      "home_ml_raw": -229,
-      "away_ml_raw": 190,
-      "home_prob": 66.9,
-      "away_prob": 33.1,
-      "spread": "DAL -6.5",
+      "home_ml": "-205",
+      "away_ml": "+171",
+      "home_ml_raw": -205,
+      "away_ml_raw": 171,
+      "home_prob": 64.6,
+      "away_prob": 35.4,
+      "spread": "DAL -5.5",
       "favorite": "Dallas Mavericks",
       "pick": "Dallas Mavericks",
       "pick_abbr": "DAL",
-      "moneyline": "-229",
-      "win_probability": 66.9,
+      "moneyline": "-205",
+      "win_probability": 64.6,
       "confidence": "MEDIUM",
       "confidence_stars": "\u2605\u2605\u2606",
       "commence_time": "2026-12-20T01:10:00Z",
       "line_movement": {
         "home": {
           "direction": "longer",
-          "points_moved": 6,
-          "steam": false,
-          "label": "\ud83d\udd34 -229 \u2190 -235",
-          "old_ml": "-235",
-          "new_ml": "-229"
+          "points_moved": 24,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM -205 \u2190 -229",
+          "old_ml": "-229",
+          "new_ml": "-205"
         },
         "away": {
           "direction": "shorter",
-          "points_moved": 4,
-          "steam": false,
-          "label": "\ud83d\udfe2 +190 \u2190 +194",
-          "old_ml": "+194",
-          "new_ml": "+190"
+          "points_moved": 19,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM +171 \u2190 +190",
+          "old_ml": "+190",
+          "new_ml": "+171"
         },
         "pick": {
           "direction": "longer",
-          "points_moved": 6,
-          "steam": false,
-          "label": "\ud83d\udd34 -229 \u2190 -235",
-          "old_ml": "-235",
-          "new_ml": "-229"
+          "points_moved": 24,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM -205 \u2190 -229",
+          "old_ml": "-229",
+          "new_ml": "-205"
         },
-        "snapshot_time": "December 19, 2026 at 10:18 AM UTC"
+        "snapshot_time": "December 19, 2026 at 03:41 PM UTC"
       },
       "fatigue": {
         "home": {
-          "status": "SOME_REST",
-          "label": "1 day rest",
-          "battery": 68,
+          "status": "RESTED",
+          "label": "2 days rest \u2705",
+          "battery": 88,
           "last_game": "Dec 17",
-          "days_rest": 2,
+          "days_rest": 3,
           "games_last_4d": 2,
           "travel_miles": 1296,
           "travel_desc": "1,296 mi road trip",
           "source": "ESPN Scoreboard API"
         },
         "away": {
-          "status": "B2B",
-          "label": "Back-to-Back \u26a0\ufe0f",
-          "battery": 20,
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
           "last_game": "Dec 18",
-          "days_rest": 1,
+          "days_rest": 2,
           "games_last_4d": 2,
           "travel_miles": 1050,
           "travel_desc": "1,050 mi road trip",
@@ -365,7 +368,7 @@
         }
       },
       "edge_factors": [
-        "\ud83d\udca4 CHI fatigued (B2B) \u2014 source: ESPN"
+        "\ud83d\udd25 Sharp steam detected"
       ],
       "injury_notes": "No key injuries.",
       "sharp": {
@@ -402,9 +405,9 @@
         "source": "\u2014"
       },
       "briefing": {
-        "trend": "CHI on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
+        "trend": "Dallas Mavericks hold a 64.6% edge.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line moved -235\u2192-229 (6pts). Pending \u2014 check closer to tip-off",
+        "steam": "Line steamed from -229 to -205 (24pt move) \u2014 heavy professional action on Dallas Mavericks.",
         "injury_notes": "No key injuries."
       },
       "live": {
@@ -418,22 +421,22 @@
       },
       "news": [
         {
-          "title": "Rockets asset cache has an expiration date",
-          "source": "The Dream Shake",
-          "link": "https://www.thedreamshake.com/rockets-analysis/43029/houston-rockets-asset-cache-has-an-expiration-date",
-          "published": "2026-12-18T15:30:58Z"
+          "title": "Lakers Aaron Gordon Trade Package Emerges With News Of Clippers Plans",
+          "source": "Heavy.com",
+          "link": "https://heavy.com/sports/nba/los-angeles-lakers/aaron-gordon-trade-package-news-clippers-plans/",
+          "published": "2026-12-19T00:30:57Z"
         },
         {
-          "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Alabama-Cincinnati, Indiana-BYU, college football",
-          "source": "CBS Sports",
-          "link": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-alabama-cincinnati-indiana-byu-college-football/",
-          "published": "2026-12-18T15:27:26Z"
+          "title": "It\u2019s time for Basketball: San Antonio Spurs vs Chicago Bulls",
+          "source": "Pounding The Rock ",
+          "link": "https://www.poundingtherock.com/spurs-discussion-threads/112259/its-time-for-basketball-san-antonio-spurs-vs-chicago-bulls",
+          "published": "2026-12-19T00:30:00Z"
         },
         {
-          "title": "Manu Ginobili says he came close to leaving the Spurs for Philly",
-          "source": "Hoops Hype",
-          "link": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/18/manu-ginobili-says-he-came-close-to-leaving-the-spurs-for-philly/93294212007/",
-          "published": "2026-12-18T15:24:19Z"
+          "title": "Celtics get good news about Payton Pritchard",
+          "source": "Celtics Blog",
+          "link": "https://www.celticsblog.com/boston-celtics-news/152759/celtics-payton-pritchard-injury-report-starting-lineup",
+          "published": "2026-12-19T00:23:13Z"
         }
       ]
     },
@@ -443,66 +446,66 @@
       "away_team": "Los Angeles Lakers",
       "home_abbr": "DEN",
       "away_abbr": "LAL",
-      "home_ml": "-203",
-      "away_ml": "+169",
-      "home_ml_raw": -203,
-      "away_ml_raw": 169,
-      "home_prob": 64.3,
-      "away_prob": 35.7,
-      "spread": "DEN -5.5",
+      "home_ml": "-264",
+      "away_ml": "+217",
+      "home_ml_raw": -264,
+      "away_ml_raw": 217,
+      "home_prob": 69.7,
+      "away_prob": 30.3,
+      "spread": "DEN -7.5",
       "favorite": "Denver Nuggets",
       "pick": "Denver Nuggets",
       "pick_abbr": "DEN",
-      "moneyline": "-203",
-      "win_probability": 64.3,
+      "moneyline": "-264",
+      "win_probability": 69.7,
       "confidence": "MEDIUM",
       "confidence_stars": "\u2605\u2605\u2606",
       "commence_time": "2026-12-20T02:10:00Z",
       "line_movement": {
         "home": {
           "direction": "shorter",
-          "points_moved": 7,
-          "steam": false,
-          "label": "\ud83d\udfe2 -203 \u2190 -196",
-          "old_ml": "-196",
-          "new_ml": "-203"
+          "points_moved": 61,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM -264 \u2190 -203",
+          "old_ml": "-203",
+          "new_ml": "-264"
         },
         "away": {
           "direction": "longer",
-          "points_moved": 5,
-          "steam": false,
-          "label": "\ud83d\udd34 +169 \u2190 +164",
-          "old_ml": "+164",
-          "new_ml": "+169"
+          "points_moved": 48,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM +217 \u2190 +169",
+          "old_ml": "+169",
+          "new_ml": "+217"
         },
         "pick": {
           "direction": "shorter",
-          "points_moved": 7,
-          "steam": false,
-          "label": "\ud83d\udfe2 -203 \u2190 -196",
-          "old_ml": "-196",
-          "new_ml": "-203"
+          "points_moved": 61,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM -264 \u2190 -203",
+          "old_ml": "-203",
+          "new_ml": "-264"
         },
-        "snapshot_time": "December 19, 2026 at 10:18 AM UTC"
+        "snapshot_time": "December 19, 2026 at 03:41 PM UTC"
       },
       "fatigue": {
         "home": {
-          "status": "SOME_REST",
-          "label": "1 day rest",
-          "battery": 68,
+          "status": "RESTED",
+          "label": "2 days rest \u2705",
+          "battery": 88,
           "last_game": "Dec 17",
-          "days_rest": 2,
-          "games_last_4d": 2,
-          "travel_miles": 980,
-          "travel_desc": "980 mi road trip",
+          "days_rest": 3,
+          "games_last_4d": 1,
+          "travel_miles": 0,
+          "travel_desc": "",
           "source": "ESPN Scoreboard API"
         },
         "away": {
-          "status": "B2B",
-          "label": "Back-to-Back \u26a0\ufe0f",
-          "battery": 20,
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
           "last_game": "Dec 18",
-          "days_rest": 1,
+          "days_rest": 2,
           "games_last_4d": 2,
           "travel_miles": 1522,
           "travel_desc": "1,522 mi road trip",
@@ -510,7 +513,7 @@
         }
       },
       "edge_factors": [
-        "\ud83d\udca4 LAL fatigued (B2B) \u2014 source: ESPN"
+        "\ud83d\udd25 Sharp steam detected"
       ],
       "injury_notes": "No key injuries.",
       "sharp": {
@@ -547,9 +550,9 @@
         "source": "\u2014"
       },
       "briefing": {
-        "trend": "LAL on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
+        "trend": "Denver Nuggets hold a 69.7% edge.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line moved -196\u2192-203 (7pts). Pending \u2014 check closer to tip-off",
+        "steam": "Line steamed from -203 to -264 (61pt move) \u2014 heavy professional action on Denver Nuggets.",
         "injury_notes": "No key injuries."
       },
       "live": {
@@ -563,22 +566,22 @@
       },
       "news": [
         {
-          "title": "Rockets asset cache has an expiration date",
-          "source": "The Dream Shake",
-          "link": "https://www.thedreamshake.com/rockets-analysis/43029/houston-rockets-asset-cache-has-an-expiration-date",
-          "published": "2026-12-18T15:30:58Z"
+          "title": "Lakers Aaron Gordon Trade Package Emerges With News Of Clippers Plans",
+          "source": "Heavy.com",
+          "link": "https://heavy.com/sports/nba/los-angeles-lakers/aaron-gordon-trade-package-news-clippers-plans/",
+          "published": "2026-12-19T00:30:57Z"
         },
         {
-          "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Alabama-Cincinnati, Indiana-BYU, college football",
-          "source": "CBS Sports",
-          "link": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-alabama-cincinnati-indiana-byu-college-football/",
-          "published": "2026-12-18T15:27:26Z"
+          "title": "It\u2019s time for Basketball: San Antonio Spurs vs Chicago Bulls",
+          "source": "Pounding The Rock ",
+          "link": "https://www.poundingtherock.com/spurs-discussion-threads/112259/its-time-for-basketball-san-antonio-spurs-vs-chicago-bulls",
+          "published": "2026-12-19T00:30:00Z"
         },
         {
-          "title": "Manu Ginobili says he came close to leaving the Spurs for Philly",
-          "source": "Hoops Hype",
-          "link": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/18/manu-ginobili-says-he-came-close-to-leaving-the-spurs-for-philly/93294212007/",
-          "published": "2026-12-18T15:24:19Z"
+          "title": "Celtics get good news about Payton Pritchard",
+          "source": "Celtics Blog",
+          "link": "https://www.celticsblog.com/boston-celtics-news/152759/celtics-payton-pritchard-injury-report-starting-lineup",
+          "published": "2026-12-19T00:23:13Z"
         }
       ]
     }
