@@ -1,54 +1,54 @@
 {
-  "last_updated": "December 20, 2026 at 12:31 AM UTC",
-  "total_games": 4,
+  "last_updated": "December 20, 2026 at 04:18 AM UTC",
+  "total_games": 11,
   "games": [
     {
-      "game": "Portland Trail Blazers @ Charlotte Hornets",
-      "home_team": "Charlotte Hornets",
-      "away_team": "Portland Trail Blazers",
-      "home_abbr": "CHA",
-      "away_abbr": "POR",
-      "home_ml": "-166",
-      "away_ml": "+127",
-      "home_ml_raw": -166,
-      "away_ml_raw": 127,
-      "home_prob": 58.6,
-      "away_prob": 41.4,
-      "spread": "CHA -2.5",
-      "favorite": "Charlotte Hornets",
-      "pick": "Charlotte Hornets",
-      "pick_abbr": "CHA",
-      "moneyline": "-166",
-      "win_probability": 58.6,
+      "game": "Los Angeles Lakers @ Denver Nuggets",
+      "home_team": "Denver Nuggets",
+      "away_team": "Los Angeles Lakers",
+      "home_abbr": "DEN",
+      "away_abbr": "LAL",
+      "home_ml": "-238",
+      "away_ml": "+180",
+      "home_ml_raw": -238,
+      "away_ml_raw": 180,
+      "home_prob": 66.3,
+      "away_prob": 33.7,
+      "spread": "DEN -3.5",
+      "favorite": "Denver Nuggets",
+      "pick": "Denver Nuggets",
+      "pick_abbr": "DEN",
+      "moneyline": "-238",
+      "win_probability": 66.3,
       "confidence": "MEDIUM",
       "confidence_stars": "\u2605\u2605\u2606",
-      "commence_time": "2026-12-19T23:10:00Z",
+      "commence_time": "2026-12-20T02:11:00Z",
       "line_movement": {
         "home": {
-          "direction": "shorter",
-          "points_moved": 316,
+          "direction": "longer",
+          "points_moved": 26,
           "steam": true,
-          "label": "\ud83d\udd25 STEAM -166 \u2190 +150",
-          "old_ml": "+150",
-          "new_ml": "-166"
+          "label": "\ud83d\udd25 STEAM -238 \u2190 -264",
+          "old_ml": "-264",
+          "new_ml": "-238"
         },
         "away": {
-          "direction": "longer",
-          "points_moved": 306,
+          "direction": "shorter",
+          "points_moved": 37,
           "steam": true,
-          "label": "\ud83d\udd25 STEAM +127 \u2190 -179",
-          "old_ml": "-179",
-          "new_ml": "+127"
+          "label": "\ud83d\udd25 STEAM +180 \u2190 +217",
+          "old_ml": "+217",
+          "new_ml": "+180"
         },
         "pick": {
-          "direction": "shorter",
-          "points_moved": 316,
+          "direction": "longer",
+          "points_moved": 26,
           "steam": true,
-          "label": "\ud83d\udd25 STEAM -166 \u2190 +150",
-          "old_ml": "+150",
-          "new_ml": "-166"
+          "label": "\ud83d\udd25 STEAM -238 \u2190 -264",
+          "old_ml": "-264",
+          "new_ml": "-238"
         },
-        "snapshot_time": "December 19, 2026 at 03:41 PM UTC"
+        "snapshot_time": "December 20, 2026 at 12:31 AM UTC"
       },
       "fatigue": {
         "home": {
@@ -57,7 +57,7 @@
           "battery": 20,
           "last_game": "Dec 19",
           "days_rest": 1,
-          "games_last_4d": 3,
+          "games_last_4d": 2,
           "travel_miles": 0,
           "travel_desc": "",
           "source": "ESPN Scoreboard API"
@@ -68,16 +68,15 @@
           "battery": 20,
           "last_game": "Dec 19",
           "days_rest": 1,
-          "games_last_4d": 2,
-          "travel_miles": 2285,
-          "travel_desc": "2,285 mi road trip",
+          "games_last_4d": 3,
+          "travel_miles": 831,
+          "travel_desc": "831 mi road trip",
           "source": "ESPN Scoreboard API"
         }
       },
       "edge_factors": [
         "\ud83d\udd25 Sharp steam detected",
-        "\ud83d\udca4 POR fatigued (B2B) \u2014 source: ESPN",
-        "\u2708\ufe0f POR traveled 2,285 mi"
+        "\ud83d\udca4 LAL fatigued (B2B) \u2014 source: ESPN"
       ],
       "injury_notes": "No key injuries.",
       "sharp": {
@@ -114,9 +113,9 @@
         "source": "\u2014"
       },
       "briefing": {
-        "trend": "CHA on Back-to-Back \u26a0\ufe0f per ESPN schedule data. POR on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
+        "trend": "DEN on Back-to-Back \u26a0\ufe0f per ESPN schedule data. LAL on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line steamed from +150 to -166 (316pt move) \u2014 heavy professional action on Charlotte Hornets.",
+        "steam": "Line steamed from -264 to -238 (26pt move) \u2014 heavy professional action on Denver Nuggets.",
         "injury_notes": "No key injuries."
       },
       "live": {
@@ -130,72 +129,797 @@
       },
       "news": [
         {
-          "title": "Lakers Aaron Gordon Trade Package Emerges With News Of Clippers Plans",
-          "source": "Heavy.com",
-          "link": "https://heavy.com/sports/nba/los-angeles-lakers/aaron-gordon-trade-package-news-clippers-plans/",
-          "published": "2026-12-19T00:30:57Z"
+          "title": "Steph Curry held in check in arm-sleeved return as Warriors fall in close loss to Raptors",
+          "source": "San Francisco Chronicle",
+          "link": "https://www.sfchronicle.com/sports/warriors/article/stephen-curry-held-check-return-warriors-edged-22588536.php",
+          "published": "2026-12-19T04:13:32Z"
         },
         {
-          "title": "It\u2019s time for Basketball: San Antonio Spurs vs Chicago Bulls",
-          "source": "Pounding The Rock ",
-          "link": "https://www.poundingtherock.com/spurs-discussion-threads/112259/its-time-for-basketball-san-antonio-spurs-vs-chicago-bulls",
-          "published": "2026-12-19T00:30:00Z"
+          "title": "Lakers player grades: L.A.'s star duo leads the way again",
+          "source": "USA Today",
+          "link": "https://lakerswire.usatoday.com/story/sports/nba/lakers/2026/12/18/lakers-player-grades-l-a-s-star-duo-leads-the-way-again/93305459007/",
+          "published": "2026-12-19T04:13:18Z"
         },
         {
-          "title": "Celtics get good news about Payton Pritchard",
-          "source": "Celtics Blog",
-          "link": "https://www.celticsblog.com/boston-celtics-news/152759/celtics-payton-pritchard-injury-report-starting-lineup",
-          "published": "2026-12-19T00:23:13Z"
+          "title": "'Unacceptable': Brown calls out New York's starting 5 after Knicks lose to Washington again",
+          "source": "Yahoo Entertainment",
+          "link": "https://sports.yahoo.com/nba/articles/unacceptable-brown-calls-yorks-starting-041033985.html",
+          "published": "2026-12-19T04:10:33Z"
         }
       ]
     },
     {
-      "game": "Orlando Magic @ Atlanta Hawks",
-      "home_team": "Atlanta Hawks",
-      "away_team": "Orlando Magic",
-      "home_abbr": "ATL",
-      "away_abbr": "ORL",
-      "home_ml": "-167",
-      "away_ml": "+128",
-      "home_ml_raw": -167,
-      "away_ml_raw": 128,
-      "home_prob": 58.8,
-      "away_prob": 41.2,
-      "spread": "ATL -3.5",
-      "favorite": "Atlanta Hawks",
-      "pick": "Atlanta Hawks",
-      "pick_abbr": "ATL",
-      "moneyline": "-167",
-      "win_probability": 58.8,
+      "game": "Washington Wizards @ Brooklyn Nets",
+      "home_team": "Brooklyn Nets",
+      "away_team": "Washington Wizards",
+      "home_abbr": "BKN",
+      "away_abbr": "WAS",
+      "home_ml": "-154",
+      "away_ml": "+129",
+      "home_ml_raw": -154,
+      "away_ml_raw": 129,
+      "home_prob": 58.1,
+      "away_prob": 41.9,
+      "spread": "BKN -3.5",
+      "favorite": "Brooklyn Nets",
+      "pick": "Brooklyn Nets",
+      "pick_abbr": "BKN",
+      "moneyline": "-154",
+      "win_probability": 58.1,
       "confidence": "MEDIUM",
       "confidence_stars": "\u2605\u2605\u2606",
-      "commence_time": "2026-12-20T00:11:00Z",
+      "commence_time": "2026-12-20T20:10:00Z",
       "line_movement": {
         "home": {
-          "direction": "longer",
-          "points_moved": 17,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -167 \u2190 -184",
-          "old_ml": "-184",
-          "new_ml": "-167"
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
         },
         "away": {
-          "direction": "shorter",
-          "points_moved": 26,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM +128 \u2190 +154",
-          "old_ml": "+154",
-          "new_ml": "+128"
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
         },
         "pick": {
-          "direction": "longer",
-          "points_moved": 17,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -167 \u2190 -184",
-          "old_ml": "-184",
-          "new_ml": "-167"
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
         },
-        "snapshot_time": "December 19, 2026 at 03:41 PM UTC"
+        "snapshot_time": "\u2014"
+      },
+      "fatigue": {
+        "home": {
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
+          "last_game": "Dec 18",
+          "days_rest": 2,
+          "games_last_4d": 2,
+          "travel_miles": 0,
+          "travel_desc": "",
+          "source": "ESPN Scoreboard API"
+        },
+        "away": {
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
+          "last_game": "Dec 18",
+          "days_rest": 2,
+          "games_last_4d": 2,
+          "travel_miles": 394,
+          "travel_desc": "394 mi road trip",
+          "source": "ESPN Scoreboard API"
+        }
+      },
+      "edge_factors": [
+        "\ud83d\udcca 16.2pt probability edge"
+      ],
+      "injury_notes": "No key injuries.",
+      "sharp": {
+        "away_t": null,
+        "home_t": null,
+        "source": null,
+        "sharp_signal": null,
+        "sharp_label": "Pending \u2014 check closer to tip-off",
+        "rlm": false
+      },
+      "form": {
+        "home": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        },
+        "away": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        }
+      },
+      "h2h": {
+        "total_meetings": 0,
+        "home_wins": 0,
+        "away_wins": 0,
+        "meetings": [],
+        "source": "\u2014"
+      },
+      "briefing": {
+        "trend": "Brooklyn Nets hold a 58.1% edge.",
+        "matchup": "Both rosters appear healthy \u2014 clean line.",
+        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
+        "injury_notes": "No key injuries."
+      },
+      "live": {
+        "status": "pre",
+        "status_detail": "Upcoming",
+        "period": 0,
+        "clock": "",
+        "home_score": 0,
+        "away_score": 0,
+        "spread_alert": null
+      },
+      "news": [
+        {
+          "title": "Steph Curry held in check in arm-sleeved return as Warriors fall in close loss to Raptors",
+          "source": "San Francisco Chronicle",
+          "link": "https://www.sfchronicle.com/sports/warriors/article/stephen-curry-held-check-return-warriors-edged-22588536.php",
+          "published": "2026-12-19T04:13:32Z"
+        },
+        {
+          "title": "Lakers player grades: L.A.'s star duo leads the way again",
+          "source": "USA Today",
+          "link": "https://lakerswire.usatoday.com/story/sports/nba/lakers/2026/12/18/lakers-player-grades-l-a-s-star-duo-leads-the-way-again/93305459007/",
+          "published": "2026-12-19T04:13:18Z"
+        },
+        {
+          "title": "'Unacceptable': Brown calls out New York's starting 5 after Knicks lose to Washington again",
+          "source": "Yahoo Entertainment",
+          "link": "https://sports.yahoo.com/nba/articles/unacceptable-brown-calls-yorks-starting-041033985.html",
+          "published": "2026-12-19T04:10:33Z"
+        }
+      ]
+    },
+    {
+      "game": "Houston Rockets @ Toronto Raptors",
+      "home_team": "Toronto Raptors",
+      "away_team": "Houston Rockets",
+      "home_abbr": "TOR",
+      "away_abbr": "HOU",
+      "home_ml": "+219",
+      "away_ml": "-268",
+      "home_ml_raw": 219,
+      "away_ml_raw": -268,
+      "home_prob": 30.1,
+      "away_prob": 69.9,
+      "spread": "TOR +7.5",
+      "favorite": "Houston Rockets",
+      "pick": "Houston Rockets",
+      "pick_abbr": "HOU",
+      "moneyline": "-268",
+      "win_probability": 69.9,
+      "confidence": "MEDIUM",
+      "confidence_stars": "\u2605\u2605\u2606",
+      "commence_time": "2026-12-20T20:40:00Z",
+      "line_movement": {
+        "home": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "away": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "pick": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "snapshot_time": "\u2014"
+      },
+      "fatigue": {
+        "home": {
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
+          "last_game": "Dec 18",
+          "days_rest": 2,
+          "games_last_4d": 2,
+          "travel_miles": 0,
+          "travel_desc": "",
+          "source": "ESPN Scoreboard API"
+        },
+        "away": {
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
+          "last_game": "Dec 18",
+          "days_rest": 2,
+          "games_last_4d": 2,
+          "travel_miles": 484,
+          "travel_desc": "484 mi road trip",
+          "source": "ESPN Scoreboard API"
+        }
+      },
+      "edge_factors": [
+        "\ud83d\udcca 39.8pt probability edge"
+      ],
+      "injury_notes": "No key injuries.",
+      "sharp": {
+        "away_t": null,
+        "home_t": null,
+        "source": null,
+        "sharp_signal": null,
+        "sharp_label": "Pending \u2014 check closer to tip-off",
+        "rlm": false
+      },
+      "form": {
+        "home": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        },
+        "away": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        }
+      },
+      "h2h": {
+        "total_meetings": 0,
+        "home_wins": 0,
+        "away_wins": 0,
+        "meetings": [],
+        "source": "\u2014"
+      },
+      "briefing": {
+        "trend": "Houston Rockets hold a 69.9% edge.",
+        "matchup": "Both rosters appear healthy \u2014 clean line.",
+        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
+        "injury_notes": "No key injuries."
+      },
+      "live": {
+        "status": "pre",
+        "status_detail": "Upcoming",
+        "period": 0,
+        "clock": "",
+        "home_score": 0,
+        "away_score": 0,
+        "spread_alert": null
+      },
+      "news": [
+        {
+          "title": "Steph Curry held in check in arm-sleeved return as Warriors fall in close loss to Raptors",
+          "source": "San Francisco Chronicle",
+          "link": "https://www.sfchronicle.com/sports/warriors/article/stephen-curry-held-check-return-warriors-edged-22588536.php",
+          "published": "2026-12-19T04:13:32Z"
+        },
+        {
+          "title": "Lakers player grades: L.A.'s star duo leads the way again",
+          "source": "USA Today",
+          "link": "https://lakerswire.usatoday.com/story/sports/nba/lakers/2026/12/18/lakers-player-grades-l-a-s-star-duo-leads-the-way-again/93305459007/",
+          "published": "2026-12-19T04:13:18Z"
+        },
+        {
+          "title": "'Unacceptable': Brown calls out New York's starting 5 after Knicks lose to Washington again",
+          "source": "Yahoo Entertainment",
+          "link": "https://sports.yahoo.com/nba/articles/unacceptable-brown-calls-yorks-starting-041033985.html",
+          "published": "2026-12-19T04:10:33Z"
+        }
+      ]
+    },
+    {
+      "game": "Phoenix Suns @ Memphis Grizzlies",
+      "home_team": "Memphis Grizzlies",
+      "away_team": "Phoenix Suns",
+      "home_abbr": "MEM",
+      "away_abbr": "PHX",
+      "home_ml": "-179",
+      "away_ml": "+150",
+      "home_ml_raw": -179,
+      "away_ml_raw": 150,
+      "home_prob": 61.6,
+      "away_prob": 38.4,
+      "spread": "MEM -4.5",
+      "favorite": "Memphis Grizzlies",
+      "pick": "Memphis Grizzlies",
+      "pick_abbr": "MEM",
+      "moneyline": "-179",
+      "win_probability": 61.6,
+      "confidence": "MEDIUM",
+      "confidence_stars": "\u2605\u2605\u2606",
+      "commence_time": "2026-12-20T21:10:00Z",
+      "line_movement": {
+        "home": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "away": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "pick": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "snapshot_time": "\u2014"
+      },
+      "fatigue": {
+        "home": {
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
+          "last_game": "Dec 18",
+          "days_rest": 2,
+          "games_last_4d": 2,
+          "travel_miles": 0,
+          "travel_desc": "",
+          "source": "ESPN Scoreboard API"
+        },
+        "away": {
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
+          "last_game": "Dec 18",
+          "days_rest": 2,
+          "games_last_4d": 2,
+          "travel_miles": 1462,
+          "travel_desc": "1,462 mi road trip",
+          "source": "ESPN Scoreboard API"
+        }
+      },
+      "edge_factors": [
+        "\ud83d\udcca 23.2pt probability edge"
+      ],
+      "injury_notes": "No key injuries.",
+      "sharp": {
+        "away_t": null,
+        "home_t": null,
+        "source": null,
+        "sharp_signal": null,
+        "sharp_label": "Pending \u2014 check closer to tip-off",
+        "rlm": false
+      },
+      "form": {
+        "home": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        },
+        "away": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        }
+      },
+      "h2h": {
+        "total_meetings": 0,
+        "home_wins": 0,
+        "away_wins": 0,
+        "meetings": [],
+        "source": "\u2014"
+      },
+      "briefing": {
+        "trend": "Memphis Grizzlies hold a 61.6% edge.",
+        "matchup": "Both rosters appear healthy \u2014 clean line.",
+        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
+        "injury_notes": "No key injuries."
+      },
+      "live": {
+        "status": "pre",
+        "status_detail": "Upcoming",
+        "period": 0,
+        "clock": "",
+        "home_score": 0,
+        "away_score": 0,
+        "spread_alert": null
+      },
+      "news": [
+        {
+          "title": "Steph Curry held in check in arm-sleeved return as Warriors fall in close loss to Raptors",
+          "source": "San Francisco Chronicle",
+          "link": "https://www.sfchronicle.com/sports/warriors/article/stephen-curry-held-check-return-warriors-edged-22588536.php",
+          "published": "2026-12-19T04:13:32Z"
+        },
+        {
+          "title": "Lakers player grades: L.A.'s star duo leads the way again",
+          "source": "USA Today",
+          "link": "https://lakerswire.usatoday.com/story/sports/nba/lakers/2026/12/18/lakers-player-grades-l-a-s-star-duo-leads-the-way-again/93305459007/",
+          "published": "2026-12-19T04:13:18Z"
+        },
+        {
+          "title": "'Unacceptable': Brown calls out New York's starting 5 after Knicks lose to Washington again",
+          "source": "Yahoo Entertainment",
+          "link": "https://sports.yahoo.com/nba/articles/unacceptable-brown-calls-yorks-starting-041033985.html",
+          "published": "2026-12-19T04:10:33Z"
+        }
+      ]
+    },
+    {
+      "game": "Utah Jazz @ Cleveland Cavaliers",
+      "home_team": "Cleveland Cavaliers",
+      "away_team": "Utah Jazz",
+      "home_abbr": "CLE",
+      "away_abbr": "UTA",
+      "home_ml": "-308",
+      "away_ml": "+249",
+      "home_ml_raw": -308,
+      "away_ml_raw": 249,
+      "home_prob": 72.5,
+      "away_prob": 27.5,
+      "spread": "CLE -7.5",
+      "favorite": "Cleveland Cavaliers",
+      "pick": "Cleveland Cavaliers",
+      "pick_abbr": "CLE",
+      "moneyline": "-308",
+      "win_probability": 72.5,
+      "confidence": "HIGH",
+      "confidence_stars": "\u2605\u2605\u2605",
+      "commence_time": "2026-12-20T23:10:00Z",
+      "line_movement": {
+        "home": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "away": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "pick": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "snapshot_time": "\u2014"
+      },
+      "fatigue": {
+        "home": {
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
+          "last_game": "Dec 18",
+          "days_rest": 2,
+          "games_last_4d": 2,
+          "travel_miles": 91,
+          "travel_desc": "91 mi road trip",
+          "source": "ESPN Scoreboard API"
+        },
+        "away": {
+          "status": "FRESH",
+          "label": "Well rested \u2705",
+          "battery": 100,
+          "last_game": "\u2014",
+          "days_rest": 99,
+          "games_last_4d": 0,
+          "travel_miles": 0,
+          "travel_desc": "",
+          "source": "ESPN Scoreboard API"
+        }
+      },
+      "edge_factors": [
+        "\ud83d\udcca 45.0pt probability edge"
+      ],
+      "injury_notes": "No key injuries.",
+      "sharp": {
+        "away_t": null,
+        "home_t": null,
+        "source": null,
+        "sharp_signal": null,
+        "sharp_label": "Pending \u2014 check closer to tip-off",
+        "rlm": false
+      },
+      "form": {
+        "home": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        },
+        "away": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        }
+      },
+      "h2h": {
+        "total_meetings": 0,
+        "home_wins": 0,
+        "away_wins": 0,
+        "meetings": [],
+        "source": "\u2014"
+      },
+      "briefing": {
+        "trend": "Cleveland Cavaliers hold a 72.5% edge.",
+        "matchup": "Both rosters appear healthy \u2014 clean line.",
+        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
+        "injury_notes": "No key injuries."
+      },
+      "live": {
+        "status": "pre",
+        "status_detail": "Upcoming",
+        "period": 0,
+        "clock": "",
+        "home_score": 0,
+        "away_score": 0,
+        "spread_alert": null
+      },
+      "news": [
+        {
+          "title": "Steph Curry held in check in arm-sleeved return as Warriors fall in close loss to Raptors",
+          "source": "San Francisco Chronicle",
+          "link": "https://www.sfchronicle.com/sports/warriors/article/stephen-curry-held-check-return-warriors-edged-22588536.php",
+          "published": "2026-12-19T04:13:32Z"
+        },
+        {
+          "title": "Lakers player grades: L.A.'s star duo leads the way again",
+          "source": "USA Today",
+          "link": "https://lakerswire.usatoday.com/story/sports/nba/lakers/2026/12/18/lakers-player-grades-l-a-s-star-duo-leads-the-way-again/93305459007/",
+          "published": "2026-12-19T04:13:18Z"
+        },
+        {
+          "title": "'Unacceptable': Brown calls out New York's starting 5 after Knicks lose to Washington again",
+          "source": "Yahoo Entertainment",
+          "link": "https://sports.yahoo.com/nba/articles/unacceptable-brown-calls-yorks-starting-041033985.html",
+          "published": "2026-12-19T04:10:33Z"
+        }
+      ]
+    },
+    {
+      "game": "Sacramento Kings @ Miami Heat",
+      "home_team": "Miami Heat",
+      "away_team": "Sacramento Kings",
+      "home_abbr": "MIA",
+      "away_abbr": "SAC",
+      "home_ml": "-660",
+      "away_ml": "+480",
+      "home_ml_raw": -660,
+      "away_ml_raw": 480,
+      "home_prob": 83.4,
+      "away_prob": 16.6,
+      "spread": "MIA -13.5",
+      "favorite": "Miami Heat",
+      "pick": "Miami Heat",
+      "pick_abbr": "MIA",
+      "moneyline": "-660",
+      "win_probability": 83.4,
+      "confidence": "HIGH",
+      "confidence_stars": "\u2605\u2605\u2605",
+      "commence_time": "2026-12-20T23:10:00Z",
+      "line_movement": {
+        "home": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "away": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "pick": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "snapshot_time": "\u2014"
+      },
+      "fatigue": {
+        "home": {
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
+          "last_game": "Dec 18",
+          "days_rest": 2,
+          "games_last_4d": 2,
+          "travel_miles": 872,
+          "travel_desc": "872 mi road trip",
+          "source": "ESPN Scoreboard API"
+        },
+        "away": {
+          "status": "TRAVEL",
+          "label": "Cross-country travel \ud83d\udfe3",
+          "battery": 50,
+          "last_game": "Dec 18",
+          "days_rest": 2,
+          "games_last_4d": 2,
+          "travel_miles": 1880,
+          "travel_desc": "1,880 mi road trip",
+          "source": "ESPN Scoreboard API"
+        }
+      },
+      "edge_factors": [
+        "\u2708\ufe0f SAC traveled 1,880 mi"
+      ],
+      "injury_notes": "No key injuries.",
+      "sharp": {
+        "away_t": null,
+        "home_t": null,
+        "source": null,
+        "sharp_signal": null,
+        "sharp_label": "Pending \u2014 check closer to tip-off",
+        "rlm": false
+      },
+      "form": {
+        "home": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        },
+        "away": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        }
+      },
+      "h2h": {
+        "total_meetings": 0,
+        "home_wins": 0,
+        "away_wins": 0,
+        "meetings": [],
+        "source": "\u2014"
+      },
+      "briefing": {
+        "trend": "Miami Heat hold a 83.4% edge.",
+        "matchup": "Both rosters appear healthy \u2014 clean line.",
+        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
+        "injury_notes": "No key injuries."
+      },
+      "live": {
+        "status": "pre",
+        "status_detail": "Upcoming",
+        "period": 0,
+        "clock": "",
+        "home_score": 0,
+        "away_score": 0,
+        "spread_alert": null
+      },
+      "news": [
+        {
+          "title": "Steph Curry held in check in arm-sleeved return as Warriors fall in close loss to Raptors",
+          "source": "San Francisco Chronicle",
+          "link": "https://www.sfchronicle.com/sports/warriors/article/stephen-curry-held-check-return-warriors-edged-22588536.php",
+          "published": "2026-12-19T04:13:32Z"
+        },
+        {
+          "title": "Lakers player grades: L.A.'s star duo leads the way again",
+          "source": "USA Today",
+          "link": "https://lakerswire.usatoday.com/story/sports/nba/lakers/2026/12/18/lakers-player-grades-l-a-s-star-duo-leads-the-way-again/93305459007/",
+          "published": "2026-12-19T04:13:18Z"
+        },
+        {
+          "title": "'Unacceptable': Brown calls out New York's starting 5 after Knicks lose to Washington again",
+          "source": "Yahoo Entertainment",
+          "link": "https://sports.yahoo.com/nba/articles/unacceptable-brown-calls-yorks-starting-041033985.html",
+          "published": "2026-12-19T04:10:33Z"
+        }
+      ]
+    },
+    {
+      "game": "Oklahoma City Thunder @ Atlanta Hawks",
+      "home_team": "Atlanta Hawks",
+      "away_team": "Oklahoma City Thunder",
+      "home_abbr": "ATL",
+      "away_abbr": "OKC",
+      "home_ml": "+103",
+      "away_ml": "-122",
+      "home_ml_raw": 103,
+      "away_ml_raw": -122,
+      "home_prob": 47.3,
+      "away_prob": 52.7,
+      "spread": "ATL +1.5",
+      "favorite": "Oklahoma City Thunder",
+      "pick": "Oklahoma City Thunder",
+      "pick_abbr": "OKC",
+      "moneyline": "-122",
+      "win_probability": 52.7,
+      "confidence": "LOW",
+      "confidence_stars": "\u2605\u2606\u2606",
+      "commence_time": "2026-12-21T00:10:00Z",
+      "line_movement": {
+        "home": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "away": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "pick": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "snapshot_time": "\u2014"
       },
       "fatigue": {
         "home": {
@@ -210,165 +934,19 @@
           "source": "ESPN Scoreboard API"
         },
         "away": {
-          "status": "B2B",
-          "label": "Back-to-Back \u26a0\ufe0f",
-          "battery": 20,
-          "last_game": "Dec 19",
-          "days_rest": 1,
-          "games_last_4d": 3,
-          "travel_miles": 402,
-          "travel_desc": "402 mi road trip",
-          "source": "ESPN Scoreboard API"
-        }
-      },
-      "edge_factors": [
-        "\ud83d\udd25 Sharp steam detected",
-        "\ud83d\udca4 ORL fatigued (B2B) \u2014 source: ESPN"
-      ],
-      "injury_notes": "No key injuries.",
-      "sharp": {
-        "away_t": null,
-        "home_t": null,
-        "source": null,
-        "sharp_signal": null,
-        "sharp_label": "Pending \u2014 check closer to tip-off",
-        "rlm": false
-      },
-      "form": {
-        "home": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        },
-        "away": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        }
-      },
-      "h2h": {
-        "total_meetings": 0,
-        "home_wins": 0,
-        "away_wins": 0,
-        "meetings": [],
-        "source": "\u2014"
-      },
-      "briefing": {
-        "trend": "ATL on Back-to-Back \u26a0\ufe0f per ESPN schedule data. ORL on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
-        "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line steamed from -184 to -167 (17pt move) \u2014 heavy professional action on Atlanta Hawks.",
-        "injury_notes": "No key injuries."
-      },
-      "live": {
-        "status": "pre",
-        "status_detail": "Upcoming",
-        "period": 0,
-        "clock": "",
-        "home_score": 0,
-        "away_score": 0,
-        "spread_alert": null
-      },
-      "news": [
-        {
-          "title": "Lakers Aaron Gordon Trade Package Emerges With News Of Clippers Plans",
-          "source": "Heavy.com",
-          "link": "https://heavy.com/sports/nba/los-angeles-lakers/aaron-gordon-trade-package-news-clippers-plans/",
-          "published": "2026-12-19T00:30:57Z"
-        },
-        {
-          "title": "It\u2019s time for Basketball: San Antonio Spurs vs Chicago Bulls",
-          "source": "Pounding The Rock ",
-          "link": "https://www.poundingtherock.com/spurs-discussion-threads/112259/its-time-for-basketball-san-antonio-spurs-vs-chicago-bulls",
-          "published": "2026-12-19T00:30:00Z"
-        },
-        {
-          "title": "Celtics get good news about Payton Pritchard",
-          "source": "Celtics Blog",
-          "link": "https://www.celticsblog.com/boston-celtics-news/152759/celtics-payton-pritchard-injury-report-starting-lineup",
-          "published": "2026-12-19T00:23:13Z"
-        }
-      ]
-    },
-    {
-      "game": "Chicago Bulls @ Dallas Mavericks",
-      "home_team": "Dallas Mavericks",
-      "away_team": "Chicago Bulls",
-      "home_abbr": "DAL",
-      "away_abbr": "CHI",
-      "home_ml": "-205",
-      "away_ml": "+171",
-      "home_ml_raw": -205,
-      "away_ml_raw": 171,
-      "home_prob": 64.6,
-      "away_prob": 35.4,
-      "spread": "DAL -5.5",
-      "favorite": "Dallas Mavericks",
-      "pick": "Dallas Mavericks",
-      "pick_abbr": "DAL",
-      "moneyline": "-205",
-      "win_probability": 64.6,
-      "confidence": "MEDIUM",
-      "confidence_stars": "\u2605\u2605\u2606",
-      "commence_time": "2026-12-20T01:10:00Z",
-      "line_movement": {
-        "home": {
-          "direction": "longer",
-          "points_moved": 24,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -205 \u2190 -229",
-          "old_ml": "-229",
-          "new_ml": "-205"
-        },
-        "away": {
-          "direction": "shorter",
-          "points_moved": 19,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM +171 \u2190 +190",
-          "old_ml": "+190",
-          "new_ml": "+171"
-        },
-        "pick": {
-          "direction": "longer",
-          "points_moved": 24,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -205 \u2190 -229",
-          "old_ml": "-229",
-          "new_ml": "-205"
-        },
-        "snapshot_time": "December 19, 2026 at 03:41 PM UTC"
-      },
-      "fatigue": {
-        "home": {
-          "status": "RESTED",
-          "label": "2 days rest \u2705",
-          "battery": 88,
-          "last_game": "Dec 17",
-          "days_rest": 3,
-          "games_last_4d": 2,
-          "travel_miles": 1296,
-          "travel_desc": "1,296 mi road trip",
-          "source": "ESPN Scoreboard API"
-        },
-        "away": {
           "status": "SOME_REST",
           "label": "1 day rest",
           "battery": 68,
           "last_game": "Dec 18",
           "days_rest": 2,
           "games_last_4d": 2,
-          "travel_miles": 1050,
-          "travel_desc": "1,050 mi road trip",
+          "travel_miles": 939,
+          "travel_desc": "939 mi road trip",
           "source": "ESPN Scoreboard API"
         }
       },
       "edge_factors": [
-        "\ud83d\udd25 Sharp steam detected"
+        "\ud83d\udca4 ATL fatigued (B2B) \u2014 source: ESPN"
       ],
       "injury_notes": "No key injuries.",
       "sharp": {
@@ -405,9 +983,9 @@
         "source": "\u2014"
       },
       "briefing": {
-        "trend": "Dallas Mavericks hold a 64.6% edge.",
+        "trend": "ATL on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line steamed from -229 to -205 (24pt move) \u2014 heavy professional action on Dallas Mavericks.",
+        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
         "injury_notes": "No key injuries."
       },
       "live": {
@@ -421,81 +999,81 @@
       },
       "news": [
         {
-          "title": "Lakers Aaron Gordon Trade Package Emerges With News Of Clippers Plans",
-          "source": "Heavy.com",
-          "link": "https://heavy.com/sports/nba/los-angeles-lakers/aaron-gordon-trade-package-news-clippers-plans/",
-          "published": "2026-12-19T00:30:57Z"
+          "title": "Steph Curry held in check in arm-sleeved return as Warriors fall in close loss to Raptors",
+          "source": "San Francisco Chronicle",
+          "link": "https://www.sfchronicle.com/sports/warriors/article/stephen-curry-held-check-return-warriors-edged-22588536.php",
+          "published": "2026-12-19T04:13:32Z"
         },
         {
-          "title": "It\u2019s time for Basketball: San Antonio Spurs vs Chicago Bulls",
-          "source": "Pounding The Rock ",
-          "link": "https://www.poundingtherock.com/spurs-discussion-threads/112259/its-time-for-basketball-san-antonio-spurs-vs-chicago-bulls",
-          "published": "2026-12-19T00:30:00Z"
+          "title": "Lakers player grades: L.A.'s star duo leads the way again",
+          "source": "USA Today",
+          "link": "https://lakerswire.usatoday.com/story/sports/nba/lakers/2026/12/18/lakers-player-grades-l-a-s-star-duo-leads-the-way-again/93305459007/",
+          "published": "2026-12-19T04:13:18Z"
         },
         {
-          "title": "Celtics get good news about Payton Pritchard",
-          "source": "Celtics Blog",
-          "link": "https://www.celticsblog.com/boston-celtics-news/152759/celtics-payton-pritchard-injury-report-starting-lineup",
-          "published": "2026-12-19T00:23:13Z"
+          "title": "'Unacceptable': Brown calls out New York's starting 5 after Knicks lose to Washington again",
+          "source": "Yahoo Entertainment",
+          "link": "https://sports.yahoo.com/nba/articles/unacceptable-brown-calls-yorks-starting-041033985.html",
+          "published": "2026-12-19T04:10:33Z"
         }
       ]
     },
     {
-      "game": "Los Angeles Lakers @ Denver Nuggets",
-      "home_team": "Denver Nuggets",
-      "away_team": "Los Angeles Lakers",
-      "home_abbr": "DEN",
-      "away_abbr": "LAL",
-      "home_ml": "-264",
-      "away_ml": "+217",
-      "home_ml_raw": -264,
-      "away_ml_raw": 217,
-      "home_prob": 69.7,
-      "away_prob": 30.3,
-      "spread": "DEN -7.5",
-      "favorite": "Denver Nuggets",
-      "pick": "Denver Nuggets",
-      "pick_abbr": "DEN",
-      "moneyline": "-264",
-      "win_probability": 69.7,
-      "confidence": "MEDIUM",
-      "confidence_stars": "\u2605\u2605\u2606",
-      "commence_time": "2026-12-20T02:10:00Z",
+      "game": "San Antonio Spurs @ New Orleans Pelicans",
+      "home_team": "New Orleans Pelicans",
+      "away_team": "San Antonio Spurs",
+      "home_abbr": "NOP",
+      "away_abbr": "SAS",
+      "home_ml": "+330",
+      "away_ml": "-422",
+      "home_ml_raw": 330,
+      "away_ml_raw": -422,
+      "home_prob": 22.3,
+      "away_prob": 77.7,
+      "spread": "NOP +10.5",
+      "favorite": "San Antonio Spurs",
+      "pick": "San Antonio Spurs",
+      "pick_abbr": "SAS",
+      "moneyline": "-422",
+      "win_probability": 77.7,
+      "confidence": "HIGH",
+      "confidence_stars": "\u2605\u2605\u2605",
+      "commence_time": "2026-12-21T00:10:00Z",
       "line_movement": {
         "home": {
-          "direction": "shorter",
-          "points_moved": 61,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -264 \u2190 -203",
-          "old_ml": "-203",
-          "new_ml": "-264"
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
         },
         "away": {
-          "direction": "longer",
-          "points_moved": 48,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM +217 \u2190 +169",
-          "old_ml": "+169",
-          "new_ml": "+217"
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
         },
         "pick": {
-          "direction": "shorter",
-          "points_moved": 61,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -264 \u2190 -203",
-          "old_ml": "-203",
-          "new_ml": "-264"
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
         },
-        "snapshot_time": "December 19, 2026 at 03:41 PM UTC"
+        "snapshot_time": "\u2014"
       },
       "fatigue": {
         "home": {
-          "status": "RESTED",
-          "label": "2 days rest \u2705",
-          "battery": 88,
-          "last_game": "Dec 17",
-          "days_rest": 3,
-          "games_last_4d": 1,
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
+          "last_game": "Dec 18",
+          "days_rest": 2,
+          "games_last_4d": 2,
           "travel_miles": 0,
           "travel_desc": "",
           "source": "ESPN Scoreboard API"
@@ -507,13 +1085,13 @@
           "last_game": "Dec 18",
           "days_rest": 2,
           "games_last_4d": 2,
-          "travel_miles": 1522,
-          "travel_desc": "1,522 mi road trip",
+          "travel_miles": 1437,
+          "travel_desc": "1,437 mi road trip",
           "source": "ESPN Scoreboard API"
         }
       },
       "edge_factors": [
-        "\ud83d\udd25 Sharp steam detected"
+        "\ud83d\udcca 55.4pt probability edge"
       ],
       "injury_notes": "No key injuries.",
       "sharp": {
@@ -550,9 +1128,9 @@
         "source": "\u2014"
       },
       "briefing": {
-        "trend": "Denver Nuggets hold a 69.7% edge.",
+        "trend": "San Antonio Spurs hold a 77.7% edge.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line steamed from -203 to -264 (61pt move) \u2014 heavy professional action on Denver Nuggets.",
+        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
         "injury_notes": "No key injuries."
       },
       "live": {
@@ -566,34 +1144,469 @@
       },
       "news": [
         {
-          "title": "Lakers Aaron Gordon Trade Package Emerges With News Of Clippers Plans",
-          "source": "Heavy.com",
-          "link": "https://heavy.com/sports/nba/los-angeles-lakers/aaron-gordon-trade-package-news-clippers-plans/",
-          "published": "2026-12-19T00:30:57Z"
+          "title": "Steph Curry held in check in arm-sleeved return as Warriors fall in close loss to Raptors",
+          "source": "San Francisco Chronicle",
+          "link": "https://www.sfchronicle.com/sports/warriors/article/stephen-curry-held-check-return-warriors-edged-22588536.php",
+          "published": "2026-12-19T04:13:32Z"
         },
         {
-          "title": "It\u2019s time for Basketball: San Antonio Spurs vs Chicago Bulls",
-          "source": "Pounding The Rock ",
-          "link": "https://www.poundingtherock.com/spurs-discussion-threads/112259/its-time-for-basketball-san-antonio-spurs-vs-chicago-bulls",
-          "published": "2026-12-19T00:30:00Z"
+          "title": "Lakers player grades: L.A.'s star duo leads the way again",
+          "source": "USA Today",
+          "link": "https://lakerswire.usatoday.com/story/sports/nba/lakers/2026/12/18/lakers-player-grades-l-a-s-star-duo-leads-the-way-again/93305459007/",
+          "published": "2026-12-19T04:13:18Z"
         },
         {
-          "title": "Celtics get good news about Payton Pritchard",
-          "source": "Celtics Blog",
-          "link": "https://www.celticsblog.com/boston-celtics-news/152759/celtics-payton-pritchard-injury-report-starting-lineup",
-          "published": "2026-12-19T00:23:13Z"
+          "title": "'Unacceptable': Brown calls out New York's starting 5 after Knicks lose to Washington again",
+          "source": "Yahoo Entertainment",
+          "link": "https://sports.yahoo.com/nba/articles/unacceptable-brown-calls-yorks-starting-041033985.html",
+          "published": "2026-12-19T04:10:33Z"
+        }
+      ]
+    },
+    {
+      "game": "Detroit Pistons @ Boston Celtics",
+      "home_team": "Boston Celtics",
+      "away_team": "Detroit Pistons",
+      "home_abbr": "BOS",
+      "away_abbr": "DET",
+      "home_ml": "-280",
+      "away_ml": "+229",
+      "home_ml_raw": -280,
+      "away_ml_raw": 229,
+      "home_prob": 70.8,
+      "away_prob": 29.2,
+      "spread": "BOS -6.5",
+      "favorite": "Boston Celtics",
+      "pick": "Boston Celtics",
+      "pick_abbr": "BOS",
+      "moneyline": "-280",
+      "win_probability": 70.8,
+      "confidence": "MEDIUM",
+      "confidence_stars": "\u2605\u2605\u2606",
+      "commence_time": "2026-12-21T01:10:00Z",
+      "line_movement": {
+        "home": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "away": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "pick": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "snapshot_time": "\u2014"
+      },
+      "fatigue": {
+        "home": {
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
+          "last_game": "Dec 18",
+          "days_rest": 2,
+          "games_last_4d": 2,
+          "travel_miles": 0,
+          "travel_desc": "",
+          "source": "ESPN Scoreboard API"
+        },
+        "away": {
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
+          "last_game": "Dec 18",
+          "days_rest": 2,
+          "games_last_4d": 2,
+          "travel_miles": 0,
+          "travel_desc": "",
+          "source": "ESPN Scoreboard API"
+        }
+      },
+      "edge_factors": [
+        "\ud83d\udcca 41.6pt probability edge"
+      ],
+      "injury_notes": "No key injuries.",
+      "sharp": {
+        "away_t": null,
+        "home_t": null,
+        "source": null,
+        "sharp_signal": null,
+        "sharp_label": "Pending \u2014 check closer to tip-off",
+        "rlm": false
+      },
+      "form": {
+        "home": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        },
+        "away": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        }
+      },
+      "h2h": {
+        "total_meetings": 0,
+        "home_wins": 0,
+        "away_wins": 0,
+        "meetings": [],
+        "source": "\u2014"
+      },
+      "briefing": {
+        "trend": "Boston Celtics hold a 70.8% edge.",
+        "matchup": "Both rosters appear healthy \u2014 clean line.",
+        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
+        "injury_notes": "No key injuries."
+      },
+      "live": {
+        "status": "pre",
+        "status_detail": "Upcoming",
+        "period": 0,
+        "clock": "",
+        "home_score": 0,
+        "away_score": 0,
+        "spread_alert": null
+      },
+      "news": [
+        {
+          "title": "Steph Curry held in check in arm-sleeved return as Warriors fall in close loss to Raptors",
+          "source": "San Francisco Chronicle",
+          "link": "https://www.sfchronicle.com/sports/warriors/article/stephen-curry-held-check-return-warriors-edged-22588536.php",
+          "published": "2026-12-19T04:13:32Z"
+        },
+        {
+          "title": "Lakers player grades: L.A.'s star duo leads the way again",
+          "source": "USA Today",
+          "link": "https://lakerswire.usatoday.com/story/sports/nba/lakers/2026/12/18/lakers-player-grades-l-a-s-star-duo-leads-the-way-again/93305459007/",
+          "published": "2026-12-19T04:13:18Z"
+        },
+        {
+          "title": "'Unacceptable': Brown calls out New York's starting 5 after Knicks lose to Washington again",
+          "source": "Yahoo Entertainment",
+          "link": "https://sports.yahoo.com/nba/articles/unacceptable-brown-calls-yorks-starting-041033985.html",
+          "published": "2026-12-19T04:10:33Z"
+        }
+      ]
+    },
+    {
+      "game": "Golden State Warriors @ Milwaukee Bucks",
+      "home_team": "Milwaukee Bucks",
+      "away_team": "Golden State Warriors",
+      "home_abbr": "MIL",
+      "away_abbr": "GSW",
+      "home_ml": "+165",
+      "away_ml": "-198",
+      "home_ml_raw": 165,
+      "away_ml_raw": -198,
+      "home_prob": 36.2,
+      "away_prob": 63.8,
+      "spread": "MIL +5.5",
+      "favorite": "Golden State Warriors",
+      "pick": "Golden State Warriors",
+      "pick_abbr": "GSW",
+      "moneyline": "-198",
+      "win_probability": 63.8,
+      "confidence": "MEDIUM",
+      "confidence_stars": "\u2605\u2605\u2606",
+      "commence_time": "2026-12-21T01:10:00Z",
+      "line_movement": {
+        "home": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "away": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "pick": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "snapshot_time": "\u2014"
+      },
+      "fatigue": {
+        "home": {
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
+          "last_game": "Dec 18",
+          "days_rest": 2,
+          "games_last_4d": 2,
+          "travel_miles": 1006,
+          "travel_desc": "1,006 mi road trip",
+          "source": "ESPN Scoreboard API"
+        },
+        "away": {
+          "status": "TRAVEL",
+          "label": "Cross-country travel \ud83d\udfe3",
+          "battery": 50,
+          "last_game": "Dec 18",
+          "days_rest": 2,
+          "games_last_4d": 2,
+          "travel_miles": 2263,
+          "travel_desc": "2,263 mi road trip",
+          "source": "ESPN Scoreboard API"
+        }
+      },
+      "edge_factors": [
+        "\ud83d\udcca 27.6pt probability edge"
+      ],
+      "injury_notes": "No key injuries.",
+      "sharp": {
+        "away_t": null,
+        "home_t": null,
+        "source": null,
+        "sharp_signal": null,
+        "sharp_label": "Pending \u2014 check closer to tip-off",
+        "rlm": false
+      },
+      "form": {
+        "home": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        },
+        "away": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        }
+      },
+      "h2h": {
+        "total_meetings": 0,
+        "home_wins": 0,
+        "away_wins": 0,
+        "meetings": [],
+        "source": "\u2014"
+      },
+      "briefing": {
+        "trend": "Golden State Warriors hold a 63.8% edge.",
+        "matchup": "Both rosters appear healthy \u2014 clean line.",
+        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
+        "injury_notes": "No key injuries."
+      },
+      "live": {
+        "status": "pre",
+        "status_detail": "Upcoming",
+        "period": 0,
+        "clock": "",
+        "home_score": 0,
+        "away_score": 0,
+        "spread_alert": null
+      },
+      "news": [
+        {
+          "title": "Steph Curry held in check in arm-sleeved return as Warriors fall in close loss to Raptors",
+          "source": "San Francisco Chronicle",
+          "link": "https://www.sfchronicle.com/sports/warriors/article/stephen-curry-held-check-return-warriors-edged-22588536.php",
+          "published": "2026-12-19T04:13:32Z"
+        },
+        {
+          "title": "Lakers player grades: L.A.'s star duo leads the way again",
+          "source": "USA Today",
+          "link": "https://lakerswire.usatoday.com/story/sports/nba/lakers/2026/12/18/lakers-player-grades-l-a-s-star-duo-leads-the-way-again/93305459007/",
+          "published": "2026-12-19T04:13:18Z"
+        },
+        {
+          "title": "'Unacceptable': Brown calls out New York's starting 5 after Knicks lose to Washington again",
+          "source": "Yahoo Entertainment",
+          "link": "https://sports.yahoo.com/nba/articles/unacceptable-brown-calls-yorks-starting-041033985.html",
+          "published": "2026-12-19T04:10:33Z"
+        }
+      ]
+    },
+    {
+      "game": "Indiana Pacers @ Los Angeles Clippers",
+      "home_team": "Los Angeles Clippers",
+      "away_team": "Indiana Pacers",
+      "home_abbr": "LAC",
+      "away_abbr": "IND",
+      "home_ml": "+143",
+      "away_ml": "-171",
+      "home_ml_raw": 143,
+      "away_ml_raw": -171,
+      "home_prob": 39.5,
+      "away_prob": 60.5,
+      "spread": "LAC +4.5",
+      "favorite": "Indiana Pacers",
+      "pick": "Indiana Pacers",
+      "pick_abbr": "IND",
+      "moneyline": "-171",
+      "win_probability": 60.5,
+      "confidence": "MEDIUM",
+      "confidence_stars": "\u2605\u2605\u2606",
+      "commence_time": "2026-12-21T03:10:00Z",
+      "line_movement": {
+        "home": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "away": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "pick": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "snapshot_time": "\u2014"
+      },
+      "fatigue": {
+        "home": {
+          "status": "TRAVEL",
+          "label": "Cross-country travel \ud83d\udfe3",
+          "battery": 50,
+          "last_game": "Dec 18",
+          "days_rest": 2,
+          "games_last_4d": 2,
+          "travel_miles": 2337,
+          "travel_desc": "2,337 mi road trip",
+          "source": "ESPN Scoreboard API"
+        },
+        "away": {
+          "status": "RESTED",
+          "label": "2 days rest \u2705",
+          "battery": 88,
+          "last_game": "Dec 17",
+          "days_rest": 3,
+          "games_last_4d": 2,
+          "travel_miles": 0,
+          "travel_desc": "",
+          "source": "ESPN Scoreboard API"
+        }
+      },
+      "edge_factors": [
+        "\u2708\ufe0f LAC traveled 2,337 mi"
+      ],
+      "injury_notes": "No key injuries.",
+      "sharp": {
+        "away_t": null,
+        "home_t": null,
+        "source": null,
+        "sharp_signal": null,
+        "sharp_label": "Pending \u2014 check closer to tip-off",
+        "rlm": false
+      },
+      "form": {
+        "home": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        },
+        "away": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        }
+      },
+      "h2h": {
+        "total_meetings": 0,
+        "home_wins": 0,
+        "away_wins": 0,
+        "meetings": [],
+        "source": "\u2014"
+      },
+      "briefing": {
+        "trend": "Indiana Pacers hold a 60.5% edge.",
+        "matchup": "Both rosters appear healthy \u2014 clean line.",
+        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
+        "injury_notes": "No key injuries."
+      },
+      "live": {
+        "status": "pre",
+        "status_detail": "Upcoming",
+        "period": 0,
+        "clock": "",
+        "home_score": 0,
+        "away_score": 0,
+        "spread_alert": null
+      },
+      "news": [
+        {
+          "title": "Steph Curry held in check in arm-sleeved return as Warriors fall in close loss to Raptors",
+          "source": "San Francisco Chronicle",
+          "link": "https://www.sfchronicle.com/sports/warriors/article/stephen-curry-held-check-return-warriors-edged-22588536.php",
+          "published": "2026-12-19T04:13:32Z"
+        },
+        {
+          "title": "Lakers player grades: L.A.'s star duo leads the way again",
+          "source": "USA Today",
+          "link": "https://lakerswire.usatoday.com/story/sports/nba/lakers/2026/12/18/lakers-player-grades-l-a-s-star-duo-leads-the-way-again/93305459007/",
+          "published": "2026-12-19T04:13:18Z"
+        },
+        {
+          "title": "'Unacceptable': Brown calls out New York's starting 5 after Knicks lose to Washington again",
+          "source": "Yahoo Entertainment",
+          "link": "https://sports.yahoo.com/nba/articles/unacceptable-brown-calls-yorks-starting-041033985.html",
+          "published": "2026-12-19T04:10:33Z"
         }
       ]
     }
   ],
   "track_record": {
     "MEDIUM": {
-      "wins": 92,
+      "wins": 95,
       "losses": 44,
-      "total": 136,
-      "win_pct": 67.6,
-      "roi": 0.8,
-      "profit": 102.74
+      "total": 139,
+      "win_pct": 68.3,
+      "roi": 1.9,
+      "profit": 264.01
     },
     "HIGH": {
       "wins": 83,
@@ -613,19 +1626,19 @@
     },
     "overall_7d": {
       "wins": 27,
-      "losses": 12,
-      "total": 39,
-      "win_pct": 69.2,
-      "roi": 6.2,
-      "profit": 241.1
+      "losses": 11,
+      "total": 38,
+      "win_pct": 71.1,
+      "roi": 8.8,
+      "profit": 333.7
     },
     "overall_30d": {
-      "wins": 98,
+      "wins": 91,
       "losses": 53,
-      "total": 151,
-      "win_pct": 64.9,
-      "roi": -2.1,
-      "profit": -313.4
+      "total": 144,
+      "win_pct": 63.2,
+      "roi": -4.1,
+      "profit": -596.65
     }
   }
 }
