@@ -5654,9 +5654,11 @@
       "win_probability": 60.5,
       "commence_time": "2026-12-21T03:10:00Z",
       "date": "2026-12-20T04:18:53.279696+00:00",
-      "graded": false,
-      "result": null,
-      "profit": null
+      "graded": true,
+      "result": "WIN",
+      "profit": 58.48,
+      "home_score": 124,
+      "away_score": 132
     },
     {
       "game": "Sacramento Kings @ Orlando Magic",
@@ -5741,16 +5743,30 @@
       "graded": false,
       "result": null,
       "profit": null
+    },
+    {
+      "game": "Milwaukee Bucks @ San Antonio Spurs",
+      "pick": "San Antonio Spurs",
+      "pick_abbr": "SAS",
+      "moneyline": "-950",
+      "moneyline_raw": -950,
+      "confidence": "HIGH",
+      "win_probability": 86.9,
+      "commence_time": "2026-12-22T01:10:00Z",
+      "date": "2026-12-21T12:46:06.588962+00:00",
+      "graded": false,
+      "result": null,
+      "profit": null
     }
   ],
   "summary": {
     "MEDIUM": {
-      "wins": 98,
+      "wins": 99,
       "losses": 46,
-      "total": 144,
-      "win_pct": 68.1,
-      "roi": 1.5,
-      "profit": 215.17
+      "total": 145,
+      "win_pct": 68.3,
+      "roi": 1.9,
+      "profit": 273.65
     },
     "HIGH": {
       "wins": 86,
@@ -5769,21 +5785,21 @@
       "profit": 617.87
     },
     "overall_7d": {
-      "wins": 34,
-      "losses": 14,
-      "total": 48,
-      "win_pct": 70.8,
-      "roi": 7.0,
-      "profit": 338.15
+      "wins": 29,
+      "losses": 11,
+      "total": 40,
+      "win_pct": 72.5,
+      "roi": 11.0,
+      "profit": 441.42
     },
     "overall_30d": {
-      "wins": 94,
-      "losses": 56,
+      "wins": 95,
+      "losses": 55,
       "total": 150,
-      "win_pct": 62.7,
-      "roi": -5.0,
-      "profit": -749.66
+      "win_pct": 63.3,
+      "roi": -3.9,
+      "profit": -591.18
     }
   },
-  "last_graded": "2026-12-21T04:47:11.909767+00:00"
+  "last_graded": "2026-12-21T12:45:17.488395+00:00"
 }
