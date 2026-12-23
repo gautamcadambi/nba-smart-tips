@@ -1,6 +1,6 @@
 {
-  "last_updated": "December 22, 2026 at 05:51 PM UTC",
-  "total_games": 8,
+  "last_updated": "December 23, 2026 at 01:58 AM UTC",
+  "total_games": 17,
   "games": [
     {
       "game": "Toronto Raptors @ Washington Wizards",
@@ -8,74 +8,75 @@
       "away_team": "Toronto Raptors",
       "home_abbr": "WAS",
       "away_abbr": "TOR",
-      "home_ml": "-117",
-      "away_ml": "-101",
-      "home_ml_raw": -117,
-      "away_ml_raw": -101,
-      "home_prob": 51.8,
-      "away_prob": 48.2,
-      "spread": "WAS -1.5",
-      "favorite": "Washington Wizards",
-      "pick": "Washington Wizards",
-      "pick_abbr": "WAS",
-      "moneyline": "-117",
-      "win_probability": 51.8,
-      "confidence": "LOW",
-      "confidence_stars": "\u2605\u2606\u2606",
-      "commence_time": "2026-12-23T00:10:00Z",
+      "home_ml": "+175",
+      "away_ml": "-231",
+      "home_ml_raw": 175,
+      "away_ml_raw": -231,
+      "home_prob": 34.3,
+      "away_prob": 65.7,
+      "spread": "WAS +4.5",
+      "favorite": "Toronto Raptors",
+      "pick": "Toronto Raptors",
+      "pick_abbr": "TOR",
+      "moneyline": "-231",
+      "win_probability": 65.7,
+      "confidence": "MEDIUM",
+      "confidence_stars": "\u2605\u2605\u2606",
+      "commence_time": "2026-12-23T00:12:06Z",
       "line_movement": {
         "home": {
-          "direction": "shorter",
-          "points_moved": 9,
+          "direction": "longer",
+          "points_moved": 292,
           "steam": true,
-          "label": "\ud83d\udd25 STEAM -117 \u2190 -108",
-          "old_ml": "-108",
-          "new_ml": "-117"
+          "label": "\ud83d\udd25 STEAM +175 \u2190 -117",
+          "old_ml": "-117",
+          "new_ml": "+175"
         },
         "away": {
-          "direction": "longer",
-          "points_moved": 9,
+          "direction": "shorter",
+          "points_moved": 130,
           "steam": true,
-          "label": "\ud83d\udd25 STEAM -101 \u2190 -110",
-          "old_ml": "-110",
-          "new_ml": "-101"
+          "label": "\ud83d\udd25 STEAM -231 \u2190 -101",
+          "old_ml": "-101",
+          "new_ml": "-231"
         },
         "pick": {
           "direction": "shorter",
-          "points_moved": 9,
+          "points_moved": 130,
           "steam": true,
-          "label": "\ud83d\udd25 STEAM -117 \u2190 -108",
-          "old_ml": "-108",
-          "new_ml": "-117"
+          "label": "\ud83d\udd25 STEAM -231 \u2190 -101",
+          "old_ml": "-101",
+          "new_ml": "-231"
         },
-        "snapshot_time": "December 22, 2026 at 06:01 AM UTC"
+        "snapshot_time": "December 22, 2026 at 05:51 PM UTC"
       },
       "fatigue": {
         "home": {
-          "status": "SOME_REST",
-          "label": "1 day rest",
-          "battery": 68,
-          "last_game": "Dec 20",
-          "days_rest": 2,
+          "status": "B2B",
+          "label": "Back-to-Back \u26a0\ufe0f",
+          "battery": 20,
+          "last_game": "Dec 22",
+          "days_rest": 1,
           "games_last_4d": 2,
           "travel_miles": 203,
           "travel_desc": "203 mi road trip",
           "source": "ESPN Scoreboard API"
         },
         "away": {
-          "status": "SOME_REST",
-          "label": "1 day rest",
-          "battery": 68,
-          "last_game": "Dec 20",
-          "days_rest": 2,
+          "status": "B2B",
+          "label": "Back-to-Back \u26a0\ufe0f",
+          "battery": 20,
+          "last_game": "Dec 22",
+          "days_rest": 1,
           "games_last_4d": 2,
-          "travel_miles": 0,
-          "travel_desc": "",
+          "travel_miles": 350,
+          "travel_desc": "350 mi road trip",
           "source": "ESPN Scoreboard API"
         }
       },
       "edge_factors": [
-        "\ud83d\udd25 Sharp steam detected"
+        "\ud83d\udd25 Sharp steam detected",
+        "\ud83d\udca4 WAS fatigued (B2B) \u2014 source: ESPN"
       ],
       "injury_notes": "No key injuries.",
       "sharp": {
@@ -112,9 +113,9 @@
         "source": "\u2014"
       },
       "briefing": {
-        "trend": "Washington Wizards hold a 51.8% edge.",
+        "trend": "WAS on Back-to-Back \u26a0\ufe0f per ESPN schedule data. TOR on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line steamed from -108 to -117 (9pt move) \u2014 heavy professional action on Washington Wizards.",
+        "steam": "Line steamed from -101 to -231 (130pt move) \u2014 heavy professional action on Toronto Raptors.",
         "injury_notes": "No key injuries."
       },
       "live": {
@@ -128,22 +129,22 @@
       },
       "news": [
         {
-          "title": "Luka Doncic reveals first 35 winners of grant giveaway of up to $1.9 million",
-          "source": "New York Post",
-          "link": "https://nypost.com/2026/12/21/sports/luka-doncic-foundation-awards-grants-to-35-young-athletes/",
-          "published": "2026-12-21T17:38:43Z"
+          "title": "NBA\u300b\u67ef\u745e\u63a5\u73ed\u4eba\uff1f\u502b\u5fb7\u67cf\u683c\u8b9a\u6ce2\u5091\u59c6\u65af\u57fa\u662f\u300c\u5929\u751f\u9818\u8896\u300d",
+          "source": "Yahoo Entertainment",
+          "link": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_8d5c22f5-8f20-4084-98be-ee840133cf88",
+          "published": "2026-12-22T01:47:11Z"
         },
         {
-          "title": "Fanatics Last Minute Gifts Deals: Up to extra 40% off + shipping varies",
-          "source": "Dealnews.com",
-          "link": "https://www.dealnews.com/Fanatics-Last-Minute-Gifts-Deals-Up-to-extra-40-off-shipping-varies/22526558.html",
-          "published": "2026-12-21T17:37:19Z"
+          "title": "Micah Nori on Deni Avdija: \u201cI think he\u2019s definitely established himself as one of those top 15 players in the NBA when you talk about the Al",
+          "source": "Hoops Hype",
+          "link": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/21/micah-nori-on-deni-avdija-i-think-he-s-definitely-established-himself-as-one-of/93341443007/",
+          "published": "2026-12-22T01:40:14Z"
         },
         {
-          "title": "From Kobe Bryant to Freddie Freeman, one artist's journey capturing LA's soul",
-          "source": "USA Today",
-          "link": "https://www.usatoday.com/story/sports/2026/12/21/jonas-never-los-angeles-sports-murals-kobe-lakers-dodgers/93313118007/",
-          "published": "2026-12-21T17:32:59Z"
+          "title": "Knicks' Jalen Brunson reportedly received cortisone shot in injured left wrist, misses first game of season",
+          "source": "Yahoo Entertainment",
+          "link": "https://sports.yahoo.com/nba/article/knicks-jalen-brunson-reportedly-received-cortisone-shot-in-injured-left-wrist-misses-first-game-of-season-013745112.html",
+          "published": "2026-12-22T01:37:45Z"
         }
       ]
     },
@@ -153,74 +154,75 @@
       "away_team": "Detroit Pistons",
       "home_abbr": "OKC",
       "away_abbr": "DET",
-      "home_ml": "-117",
-      "away_ml": "-101",
-      "home_ml_raw": -117,
-      "away_ml_raw": -101,
-      "home_prob": 51.8,
-      "away_prob": 48.2,
-      "spread": "OKC -1.5",
-      "favorite": "Oklahoma City Thunder",
-      "pick": "Oklahoma City Thunder",
-      "pick_abbr": "OKC",
-      "moneyline": "-117",
-      "win_probability": 51.8,
+      "home_ml": "-103",
+      "away_ml": "-125",
+      "home_ml_raw": -103,
+      "away_ml_raw": -125,
+      "home_prob": 47.7,
+      "away_prob": 52.3,
+      "spread": "OKC +1.5",
+      "favorite": "Detroit Pistons",
+      "pick": "Detroit Pistons",
+      "pick_abbr": "DET",
+      "moneyline": "-125",
+      "win_probability": 52.3,
       "confidence": "LOW",
       "confidence_stars": "\u2605\u2606\u2606",
-      "commence_time": "2026-12-23T01:10:00Z",
+      "commence_time": "2026-12-23T01:11:00Z",
       "line_movement": {
         "home": {
           "direction": "longer",
           "points_moved": 14,
           "steam": true,
-          "label": "\ud83d\udd25 STEAM -117 \u2190 -131",
-          "old_ml": "-131",
-          "new_ml": "-117"
+          "label": "\ud83d\udd25 STEAM -103 \u2190 -117",
+          "old_ml": "-117",
+          "new_ml": "-103"
         },
         "away": {
           "direction": "shorter",
-          "points_moved": 212,
+          "points_moved": 24,
           "steam": true,
-          "label": "\ud83d\udd25 STEAM -101 \u2190 +111",
-          "old_ml": "+111",
-          "new_ml": "-101"
+          "label": "\ud83d\udd25 STEAM -125 \u2190 -101",
+          "old_ml": "-101",
+          "new_ml": "-125"
         },
         "pick": {
-          "direction": "longer",
-          "points_moved": 14,
+          "direction": "shorter",
+          "points_moved": 24,
           "steam": true,
-          "label": "\ud83d\udd25 STEAM -117 \u2190 -131",
-          "old_ml": "-131",
-          "new_ml": "-117"
+          "label": "\ud83d\udd25 STEAM -125 \u2190 -101",
+          "old_ml": "-101",
+          "new_ml": "-125"
         },
-        "snapshot_time": "December 22, 2026 at 06:01 AM UTC"
+        "snapshot_time": "December 22, 2026 at 05:51 PM UTC"
       },
       "fatigue": {
         "home": {
-          "status": "SOME_REST",
-          "label": "1 day rest",
-          "battery": 68,
-          "last_game": "Dec 20",
-          "days_rest": 2,
+          "status": "B2B",
+          "label": "Back-to-Back \u26a0\ufe0f",
+          "battery": 20,
+          "last_game": "Dec 22",
+          "days_rest": 1,
           "games_last_4d": 2,
           "travel_miles": 755,
           "travel_desc": "755 mi road trip",
           "source": "ESPN Scoreboard API"
         },
         "away": {
-          "status": "SOME_REST",
-          "label": "1 day rest",
-          "battery": 68,
-          "last_game": "Dec 20",
-          "days_rest": 2,
+          "status": "B2B",
+          "label": "Back-to-Back \u26a0\ufe0f",
+          "battery": 20,
+          "last_game": "Dec 22",
+          "days_rest": 1,
           "games_last_4d": 2,
-          "travel_miles": 612,
-          "travel_desc": "612 mi road trip",
+          "travel_miles": 909,
+          "travel_desc": "909 mi road trip",
           "source": "ESPN Scoreboard API"
         }
       },
       "edge_factors": [
-        "\ud83d\udd25 Sharp steam detected"
+        "\ud83d\udd25 Sharp steam detected",
+        "\ud83d\udca4 OKC fatigued (B2B) \u2014 source: ESPN"
       ],
       "injury_notes": "No key injuries.",
       "sharp": {
@@ -257,9 +259,9 @@
         "source": "\u2014"
       },
       "briefing": {
-        "trend": "Oklahoma City Thunder hold a 51.8% edge.",
+        "trend": "OKC on Back-to-Back \u26a0\ufe0f per ESPN schedule data. DET on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line steamed from -131 to -117 (14pt move) \u2014 heavy professional action on Oklahoma City Thunder.",
+        "steam": "Line steamed from -101 to -125 (24pt move) \u2014 heavy professional action on Detroit Pistons.",
         "injury_notes": "No key injuries."
       },
       "live": {
@@ -273,22 +275,22 @@
       },
       "news": [
         {
-          "title": "Luka Doncic reveals first 35 winners of grant giveaway of up to $1.9 million",
-          "source": "New York Post",
-          "link": "https://nypost.com/2026/12/21/sports/luka-doncic-foundation-awards-grants-to-35-young-athletes/",
-          "published": "2026-12-21T17:38:43Z"
+          "title": "NBA\u300b\u67ef\u745e\u63a5\u73ed\u4eba\uff1f\u502b\u5fb7\u67cf\u683c\u8b9a\u6ce2\u5091\u59c6\u65af\u57fa\u662f\u300c\u5929\u751f\u9818\u8896\u300d",
+          "source": "Yahoo Entertainment",
+          "link": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_8d5c22f5-8f20-4084-98be-ee840133cf88",
+          "published": "2026-12-22T01:47:11Z"
         },
         {
-          "title": "Fanatics Last Minute Gifts Deals: Up to extra 40% off + shipping varies",
-          "source": "Dealnews.com",
-          "link": "https://www.dealnews.com/Fanatics-Last-Minute-Gifts-Deals-Up-to-extra-40-off-shipping-varies/22526558.html",
-          "published": "2026-12-21T17:37:19Z"
+          "title": "Micah Nori on Deni Avdija: \u201cI think he\u2019s definitely established himself as one of those top 15 players in the NBA when you talk about the Al",
+          "source": "Hoops Hype",
+          "link": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/21/micah-nori-on-deni-avdija-i-think-he-s-definitely-established-himself-as-one-of/93341443007/",
+          "published": "2026-12-22T01:40:14Z"
         },
         {
-          "title": "From Kobe Bryant to Freddie Freeman, one artist's journey capturing LA's soul",
-          "source": "USA Today",
-          "link": "https://www.usatoday.com/story/sports/2026/12/21/jonas-never-los-angeles-sports-murals-kobe-lakers-dodgers/93313118007/",
-          "published": "2026-12-21T17:32:59Z"
+          "title": "Knicks' Jalen Brunson reportedly received cortisone shot in injured left wrist, misses first game of season",
+          "source": "Yahoo Entertainment",
+          "link": "https://sports.yahoo.com/nba/article/knicks-jalen-brunson-reportedly-received-cortisone-shot-in-injured-left-wrist-misses-first-game-of-season-013745112.html",
+          "published": "2026-12-22T01:37:45Z"
         }
       ]
     },
@@ -298,66 +300,66 @@
       "away_team": "Dallas Mavericks",
       "home_abbr": "GSW",
       "away_abbr": "DAL",
-      "home_ml": "-149",
-      "away_ml": "+125",
-      "home_ml_raw": -149,
-      "away_ml_raw": 125,
-      "home_prob": 57.4,
-      "away_prob": 42.6,
-      "spread": "GSW -3.5",
-      "favorite": "Golden State Warriors",
-      "pick": "Golden State Warriors",
-      "pick_abbr": "GSW",
-      "moneyline": "-149",
-      "win_probability": 57.4,
-      "confidence": "LOW",
-      "confidence_stars": "\u2605\u2606\u2606",
+      "home_ml": "+129",
+      "away_ml": "-153",
+      "home_ml_raw": 129,
+      "away_ml_raw": -153,
+      "home_prob": 41.9,
+      "away_prob": 58.1,
+      "spread": "GSW +3.5",
+      "favorite": "Dallas Mavericks",
+      "pick": "Dallas Mavericks",
+      "pick_abbr": "DAL",
+      "moneyline": "-153",
+      "win_probability": 58.1,
+      "confidence": "MEDIUM",
+      "confidence_stars": "\u2605\u2605\u2606",
       "commence_time": "2026-12-23T03:40:00Z",
       "line_movement": {
         "home": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "No movement",
+          "direction": "longer",
+          "points_moved": 278,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM +129 \u2190 -149",
           "old_ml": "-149",
-          "new_ml": "-149"
+          "new_ml": "+129"
         },
         "away": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "No movement",
+          "direction": "shorter",
+          "points_moved": 278,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM -153 \u2190 +125",
           "old_ml": "+125",
-          "new_ml": "+125"
+          "new_ml": "-153"
         },
         "pick": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "No movement",
-          "old_ml": "-149",
-          "new_ml": "-149"
+          "direction": "shorter",
+          "points_moved": 278,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM -153 \u2190 +125",
+          "old_ml": "+125",
+          "new_ml": "-153"
         },
-        "snapshot_time": "December 22, 2026 at 06:01 AM UTC"
+        "snapshot_time": "December 22, 2026 at 05:51 PM UTC"
       },
       "fatigue": {
         "home": {
-          "status": "TRAVEL",
-          "label": "Cross-country travel \ud83d\udfe3",
-          "battery": 50,
+          "status": "RESTED",
+          "label": "2 days rest \u2705",
+          "battery": 88,
           "last_game": "Dec 20",
-          "days_rest": 2,
-          "games_last_4d": 2,
+          "days_rest": 3,
+          "games_last_4d": 1,
           "travel_miles": 1836,
           "travel_desc": "1,836 mi road trip",
           "source": "ESPN Scoreboard API"
         },
         "away": {
-          "status": "RESTED",
-          "label": "2 days rest \u2705",
-          "battery": 88,
+          "status": "FRESH",
+          "label": "Well rested \u2705",
+          "battery": 100,
           "last_game": "Dec 19",
-          "days_rest": 3,
+          "days_rest": 4,
           "games_last_4d": 1,
           "travel_miles": 0,
           "travel_desc": "",
@@ -365,7 +367,8 @@
         }
       },
       "edge_factors": [
-        "\ud83d\udcca 14.8pt probability edge"
+        "\ud83d\udd25 Sharp steam detected",
+        "\u2708\ufe0f GSW traveled 1,836 mi"
       ],
       "injury_notes": "No key injuries.",
       "sharp": {
@@ -402,7 +405,152 @@
         "source": "\u2014"
       },
       "briefing": {
-        "trend": "Golden State Warriors hold a 57.4% edge.",
+        "trend": "Dallas Mavericks hold a 58.1% edge.",
+        "matchup": "Both rosters appear healthy \u2014 clean line.",
+        "steam": "Line steamed from +125 to -153 (278pt move) \u2014 heavy professional action on Dallas Mavericks.",
+        "injury_notes": "No key injuries."
+      },
+      "live": {
+        "status": "pre",
+        "status_detail": "Upcoming",
+        "period": 0,
+        "clock": "",
+        "home_score": 0,
+        "away_score": 0,
+        "spread_alert": null
+      },
+      "news": [
+        {
+          "title": "NBA\u300b\u67ef\u745e\u63a5\u73ed\u4eba\uff1f\u502b\u5fb7\u67cf\u683c\u8b9a\u6ce2\u5091\u59c6\u65af\u57fa\u662f\u300c\u5929\u751f\u9818\u8896\u300d",
+          "source": "Yahoo Entertainment",
+          "link": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_8d5c22f5-8f20-4084-98be-ee840133cf88",
+          "published": "2026-12-22T01:47:11Z"
+        },
+        {
+          "title": "Micah Nori on Deni Avdija: \u201cI think he\u2019s definitely established himself as one of those top 15 players in the NBA when you talk about the Al",
+          "source": "Hoops Hype",
+          "link": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/21/micah-nori-on-deni-avdija-i-think-he-s-definitely-established-himself-as-one-of/93341443007/",
+          "published": "2026-12-22T01:40:14Z"
+        },
+        {
+          "title": "Knicks' Jalen Brunson reportedly received cortisone shot in injured left wrist, misses first game of season",
+          "source": "Yahoo Entertainment",
+          "link": "https://sports.yahoo.com/nba/article/knicks-jalen-brunson-reportedly-received-cortisone-shot-in-injured-left-wrist-misses-first-game-of-season-013745112.html",
+          "published": "2026-12-22T01:37:45Z"
+        }
+      ]
+    },
+    {
+      "game": "Charlotte Hornets @ Orlando Magic",
+      "home_team": "Orlando Magic",
+      "away_team": "Charlotte Hornets",
+      "home_abbr": "ORL",
+      "away_abbr": "CHA",
+      "home_ml": "-148",
+      "away_ml": "+125",
+      "home_ml_raw": -148,
+      "away_ml_raw": 125,
+      "home_prob": 57.3,
+      "away_prob": 42.7,
+      "spread": "ORL -3.5",
+      "favorite": "Orlando Magic",
+      "pick": "Orlando Magic",
+      "pick_abbr": "ORL",
+      "moneyline": "-148",
+      "win_probability": 57.3,
+      "confidence": "LOW",
+      "confidence_stars": "\u2605\u2606\u2606",
+      "commence_time": "2026-12-24T00:10:00Z",
+      "line_movement": {
+        "home": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "away": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "pick": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "snapshot_time": "\u2014"
+      },
+      "fatigue": {
+        "home": {
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
+          "last_game": "Dec 21",
+          "days_rest": 2,
+          "games_last_4d": 2,
+          "travel_miles": 402,
+          "travel_desc": "402 mi road trip",
+          "source": "ESPN Scoreboard API"
+        },
+        "away": {
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
+          "last_game": "Dec 21",
+          "days_rest": 2,
+          "games_last_4d": 2,
+          "travel_miles": 0,
+          "travel_desc": "",
+          "source": "ESPN Scoreboard API"
+        }
+      },
+      "edge_factors": [
+        "\ud83d\udcca 14.6pt probability edge"
+      ],
+      "injury_notes": "No key injuries.",
+      "sharp": {
+        "away_t": null,
+        "home_t": null,
+        "source": null,
+        "sharp_signal": null,
+        "sharp_label": "Pending \u2014 check closer to tip-off",
+        "rlm": false
+      },
+      "form": {
+        "home": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        },
+        "away": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        }
+      },
+      "h2h": {
+        "total_meetings": 0,
+        "home_wins": 0,
+        "away_wins": 0,
+        "meetings": [],
+        "source": "\u2014"
+      },
+      "briefing": {
+        "trend": "Orlando Magic hold a 57.3% edge.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
         "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
         "injury_notes": "No key injuries."
@@ -418,22 +566,1182 @@
       },
       "news": [
         {
-          "title": "Luka Doncic reveals first 35 winners of grant giveaway of up to $1.9 million",
-          "source": "New York Post",
-          "link": "https://nypost.com/2026/12/21/sports/luka-doncic-foundation-awards-grants-to-35-young-athletes/",
-          "published": "2026-12-21T17:38:43Z"
+          "title": "NBA\u300b\u67ef\u745e\u63a5\u73ed\u4eba\uff1f\u502b\u5fb7\u67cf\u683c\u8b9a\u6ce2\u5091\u59c6\u65af\u57fa\u662f\u300c\u5929\u751f\u9818\u8896\u300d",
+          "source": "Yahoo Entertainment",
+          "link": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_8d5c22f5-8f20-4084-98be-ee840133cf88",
+          "published": "2026-12-22T01:47:11Z"
         },
         {
-          "title": "Fanatics Last Minute Gifts Deals: Up to extra 40% off + shipping varies",
-          "source": "Dealnews.com",
-          "link": "https://www.dealnews.com/Fanatics-Last-Minute-Gifts-Deals-Up-to-extra-40-off-shipping-varies/22526558.html",
-          "published": "2026-12-21T17:37:19Z"
+          "title": "Micah Nori on Deni Avdija: \u201cI think he\u2019s definitely established himself as one of those top 15 players in the NBA when you talk about the Al",
+          "source": "Hoops Hype",
+          "link": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/21/micah-nori-on-deni-avdija-i-think-he-s-definitely-established-himself-as-one-of/93341443007/",
+          "published": "2026-12-22T01:40:14Z"
         },
         {
-          "title": "From Kobe Bryant to Freddie Freeman, one artist's journey capturing LA's soul",
-          "source": "USA Today",
-          "link": "https://www.usatoday.com/story/sports/2026/12/21/jonas-never-los-angeles-sports-murals-kobe-lakers-dodgers/93313118007/",
-          "published": "2026-12-21T17:32:59Z"
+          "title": "Knicks' Jalen Brunson reportedly received cortisone shot in injured left wrist, misses first game of season",
+          "source": "Yahoo Entertainment",
+          "link": "https://sports.yahoo.com/nba/article/knicks-jalen-brunson-reportedly-received-cortisone-shot-in-injured-left-wrist-misses-first-game-of-season-013745112.html",
+          "published": "2026-12-22T01:37:45Z"
+        }
+      ]
+    },
+    {
+      "game": "Portland Trail Blazers @ Boston Celtics",
+      "home_team": "Boston Celtics",
+      "away_team": "Portland Trail Blazers",
+      "home_abbr": "BOS",
+      "away_abbr": "POR",
+      "home_ml": "-413",
+      "away_ml": "+324",
+      "home_ml_raw": -413,
+      "away_ml_raw": 324,
+      "home_prob": 77.3,
+      "away_prob": 22.7,
+      "spread": "BOS -9.5",
+      "favorite": "Boston Celtics",
+      "pick": "Boston Celtics",
+      "pick_abbr": "BOS",
+      "moneyline": "-413",
+      "win_probability": 77.3,
+      "confidence": "HIGH",
+      "confidence_stars": "\u2605\u2605\u2605",
+      "commence_time": "2026-12-24T00:40:00Z",
+      "line_movement": {
+        "home": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "away": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "pick": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "snapshot_time": "\u2014"
+      },
+      "fatigue": {
+        "home": {
+          "status": "RESTED",
+          "label": "2 days rest \u2705",
+          "battery": 88,
+          "last_game": "Dec 20",
+          "days_rest": 3,
+          "games_last_4d": 1,
+          "travel_miles": 0,
+          "travel_desc": "",
+          "source": "ESPN Scoreboard API"
+        },
+        "away": {
+          "status": "TRAVEL",
+          "label": "Cross-country travel \ud83d\udfe3",
+          "battery": 50,
+          "last_game": "Dec 21",
+          "days_rest": 2,
+          "games_last_4d": 2,
+          "travel_miles": 2441,
+          "travel_desc": "2,441 mi road trip",
+          "source": "ESPN Scoreboard API"
+        }
+      },
+      "edge_factors": [
+        "\u2708\ufe0f POR traveled 2,441 mi"
+      ],
+      "injury_notes": "No key injuries.",
+      "sharp": {
+        "away_t": null,
+        "home_t": null,
+        "source": null,
+        "sharp_signal": null,
+        "sharp_label": "Pending \u2014 check closer to tip-off",
+        "rlm": false
+      },
+      "form": {
+        "home": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        },
+        "away": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        }
+      },
+      "h2h": {
+        "total_meetings": 0,
+        "home_wins": 0,
+        "away_wins": 0,
+        "meetings": [],
+        "source": "\u2014"
+      },
+      "briefing": {
+        "trend": "Boston Celtics hold a 77.3% edge.",
+        "matchup": "Both rosters appear healthy \u2014 clean line.",
+        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
+        "injury_notes": "No key injuries."
+      },
+      "live": {
+        "status": "pre",
+        "status_detail": "Upcoming",
+        "period": 0,
+        "clock": "",
+        "home_score": 0,
+        "away_score": 0,
+        "spread_alert": null
+      },
+      "news": [
+        {
+          "title": "NBA\u300b\u67ef\u745e\u63a5\u73ed\u4eba\uff1f\u502b\u5fb7\u67cf\u683c\u8b9a\u6ce2\u5091\u59c6\u65af\u57fa\u662f\u300c\u5929\u751f\u9818\u8896\u300d",
+          "source": "Yahoo Entertainment",
+          "link": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_8d5c22f5-8f20-4084-98be-ee840133cf88",
+          "published": "2026-12-22T01:47:11Z"
+        },
+        {
+          "title": "Micah Nori on Deni Avdija: \u201cI think he\u2019s definitely established himself as one of those top 15 players in the NBA when you talk about the Al",
+          "source": "Hoops Hype",
+          "link": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/21/micah-nori-on-deni-avdija-i-think-he-s-definitely-established-himself-as-one-of/93341443007/",
+          "published": "2026-12-22T01:40:14Z"
+        },
+        {
+          "title": "Knicks' Jalen Brunson reportedly received cortisone shot in injured left wrist, misses first game of season",
+          "source": "Yahoo Entertainment",
+          "link": "https://sports.yahoo.com/nba/article/knicks-jalen-brunson-reportedly-received-cortisone-shot-in-injured-left-wrist-misses-first-game-of-season-013745112.html",
+          "published": "2026-12-22T01:37:45Z"
+        }
+      ]
+    },
+    {
+      "game": "San Antonio Spurs @ Brooklyn Nets",
+      "home_team": "Brooklyn Nets",
+      "away_team": "San Antonio Spurs",
+      "home_abbr": "BKN",
+      "away_abbr": "SAS",
+      "home_ml": "+398",
+      "away_ml": "-524",
+      "home_ml_raw": 398,
+      "away_ml_raw": -524,
+      "home_prob": 19.3,
+      "away_prob": 80.7,
+      "spread": "BKN +11.5",
+      "favorite": "San Antonio Spurs",
+      "pick": "San Antonio Spurs",
+      "pick_abbr": "SAS",
+      "moneyline": "-524",
+      "win_probability": 80.7,
+      "confidence": "HIGH",
+      "confidence_stars": "\u2605\u2605\u2605",
+      "commence_time": "2026-12-24T00:40:00Z",
+      "line_movement": {
+        "home": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "away": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "pick": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "snapshot_time": "\u2014"
+      },
+      "fatigue": {
+        "home": {
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
+          "last_game": "Dec 21",
+          "days_rest": 2,
+          "games_last_4d": 2,
+          "travel_miles": 0,
+          "travel_desc": "",
+          "source": "ESPN Scoreboard API"
+        },
+        "away": {
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
+          "last_game": "Dec 21",
+          "days_rest": 2,
+          "games_last_4d": 2,
+          "travel_miles": 503,
+          "travel_desc": "503 mi road trip",
+          "source": "ESPN Scoreboard API"
+        }
+      },
+      "edge_factors": [
+        "\ud83d\udcca 61.4pt probability edge"
+      ],
+      "injury_notes": "No key injuries.",
+      "sharp": {
+        "away_t": null,
+        "home_t": null,
+        "source": null,
+        "sharp_signal": null,
+        "sharp_label": "Pending \u2014 check closer to tip-off",
+        "rlm": false
+      },
+      "form": {
+        "home": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        },
+        "away": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        }
+      },
+      "h2h": {
+        "total_meetings": 0,
+        "home_wins": 0,
+        "away_wins": 0,
+        "meetings": [],
+        "source": "\u2014"
+      },
+      "briefing": {
+        "trend": "San Antonio Spurs hold a 80.7% edge.",
+        "matchup": "Both rosters appear healthy \u2014 clean line.",
+        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
+        "injury_notes": "No key injuries."
+      },
+      "live": {
+        "status": "pre",
+        "status_detail": "Upcoming",
+        "period": 0,
+        "clock": "",
+        "home_score": 0,
+        "away_score": 0,
+        "spread_alert": null
+      },
+      "news": [
+        {
+          "title": "NBA\u300b\u67ef\u745e\u63a5\u73ed\u4eba\uff1f\u502b\u5fb7\u67cf\u683c\u8b9a\u6ce2\u5091\u59c6\u65af\u57fa\u662f\u300c\u5929\u751f\u9818\u8896\u300d",
+          "source": "Yahoo Entertainment",
+          "link": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_8d5c22f5-8f20-4084-98be-ee840133cf88",
+          "published": "2026-12-22T01:47:11Z"
+        },
+        {
+          "title": "Micah Nori on Deni Avdija: \u201cI think he\u2019s definitely established himself as one of those top 15 players in the NBA when you talk about the Al",
+          "source": "Hoops Hype",
+          "link": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/21/micah-nori-on-deni-avdija-i-think-he-s-definitely-established-himself-as-one-of/93341443007/",
+          "published": "2026-12-22T01:40:14Z"
+        },
+        {
+          "title": "Knicks' Jalen Brunson reportedly received cortisone shot in injured left wrist, misses first game of season",
+          "source": "Yahoo Entertainment",
+          "link": "https://sports.yahoo.com/nba/article/knicks-jalen-brunson-reportedly-received-cortisone-shot-in-injured-left-wrist-misses-first-game-of-season-013745112.html",
+          "published": "2026-12-22T01:37:45Z"
+        }
+      ]
+    },
+    {
+      "game": "Chicago Bulls @ Miami Heat",
+      "home_team": "Miami Heat",
+      "away_team": "Chicago Bulls",
+      "home_abbr": "MIA",
+      "away_abbr": "CHI",
+      "home_ml": "-333",
+      "away_ml": "+268",
+      "home_ml_raw": -333,
+      "away_ml_raw": 268,
+      "home_prob": 73.9,
+      "away_prob": 26.1,
+      "spread": "MIA -8.5",
+      "favorite": "Miami Heat",
+      "pick": "Miami Heat",
+      "pick_abbr": "MIA",
+      "moneyline": "-333",
+      "win_probability": 73.9,
+      "confidence": "HIGH",
+      "confidence_stars": "\u2605\u2605\u2605",
+      "commence_time": "2026-12-24T00:40:00Z",
+      "line_movement": {
+        "home": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "away": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "pick": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "snapshot_time": "\u2014"
+      },
+      "fatigue": {
+        "home": {
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
+          "last_game": "Dec 21",
+          "days_rest": 2,
+          "games_last_4d": 2,
+          "travel_miles": 0,
+          "travel_desc": "",
+          "source": "ESPN Scoreboard API"
+        },
+        "away": {
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
+          "last_game": "Dec 21",
+          "days_rest": 2,
+          "games_last_4d": 2,
+          "travel_miles": 1191,
+          "travel_desc": "1,191 mi road trip",
+          "source": "ESPN Scoreboard API"
+        }
+      },
+      "edge_factors": [
+        "\ud83d\udcca 47.8pt probability edge"
+      ],
+      "injury_notes": "No key injuries.",
+      "sharp": {
+        "away_t": null,
+        "home_t": null,
+        "source": null,
+        "sharp_signal": null,
+        "sharp_label": "Pending \u2014 check closer to tip-off",
+        "rlm": false
+      },
+      "form": {
+        "home": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        },
+        "away": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        }
+      },
+      "h2h": {
+        "total_meetings": 0,
+        "home_wins": 0,
+        "away_wins": 0,
+        "meetings": [],
+        "source": "\u2014"
+      },
+      "briefing": {
+        "trend": "Miami Heat hold a 73.9% edge.",
+        "matchup": "Both rosters appear healthy \u2014 clean line.",
+        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
+        "injury_notes": "No key injuries."
+      },
+      "live": {
+        "status": "pre",
+        "status_detail": "Upcoming",
+        "period": 0,
+        "clock": "",
+        "home_score": 0,
+        "away_score": 0,
+        "spread_alert": null
+      },
+      "news": [
+        {
+          "title": "NBA\u300b\u67ef\u745e\u63a5\u73ed\u4eba\uff1f\u502b\u5fb7\u67cf\u683c\u8b9a\u6ce2\u5091\u59c6\u65af\u57fa\u662f\u300c\u5929\u751f\u9818\u8896\u300d",
+          "source": "Yahoo Entertainment",
+          "link": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_8d5c22f5-8f20-4084-98be-ee840133cf88",
+          "published": "2026-12-22T01:47:11Z"
+        },
+        {
+          "title": "Micah Nori on Deni Avdija: \u201cI think he\u2019s definitely established himself as one of those top 15 players in the NBA when you talk about the Al",
+          "source": "Hoops Hype",
+          "link": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/21/micah-nori-on-deni-avdija-i-think-he-s-definitely-established-himself-as-one-of/93341443007/",
+          "published": "2026-12-22T01:40:14Z"
+        },
+        {
+          "title": "Knicks' Jalen Brunson reportedly received cortisone shot in injured left wrist, misses first game of season",
+          "source": "Yahoo Entertainment",
+          "link": "https://sports.yahoo.com/nba/article/knicks-jalen-brunson-reportedly-received-cortisone-shot-in-injured-left-wrist-misses-first-game-of-season-013745112.html",
+          "published": "2026-12-22T01:37:45Z"
+        }
+      ]
+    },
+    {
+      "game": "Houston Rockets @ Philadelphia 76ers",
+      "home_team": "Philadelphia 76ers",
+      "away_team": "Houston Rockets",
+      "home_abbr": "PHI",
+      "away_abbr": "HOU",
+      "home_ml": "+186",
+      "away_ml": "-225",
+      "home_ml_raw": 186,
+      "away_ml_raw": -225,
+      "home_prob": 33.6,
+      "away_prob": 66.4,
+      "spread": "PHI +5.5",
+      "favorite": "Houston Rockets",
+      "pick": "Houston Rockets",
+      "pick_abbr": "HOU",
+      "moneyline": "-225",
+      "win_probability": 66.4,
+      "confidence": "MEDIUM",
+      "confidence_stars": "\u2605\u2605\u2606",
+      "commence_time": "2026-12-24T00:40:00Z",
+      "line_movement": {
+        "home": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "away": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "pick": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "snapshot_time": "\u2014"
+      },
+      "fatigue": {
+        "home": {
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
+          "last_game": "Dec 21",
+          "days_rest": 2,
+          "games_last_4d": 1,
+          "travel_miles": 448,
+          "travel_desc": "448 mi road trip",
+          "source": "ESPN Scoreboard API"
+        },
+        "away": {
+          "status": "RESTED",
+          "label": "2 days rest \u2705",
+          "battery": 88,
+          "last_game": "Dec 20",
+          "days_rest": 3,
+          "games_last_4d": 1,
+          "travel_miles": 1301,
+          "travel_desc": "1,301 mi road trip",
+          "source": "ESPN Scoreboard API"
+        }
+      },
+      "edge_factors": [
+        "\ud83d\udcca 32.8pt probability edge"
+      ],
+      "injury_notes": "No key injuries.",
+      "sharp": {
+        "away_t": null,
+        "home_t": null,
+        "source": null,
+        "sharp_signal": null,
+        "sharp_label": "Pending \u2014 check closer to tip-off",
+        "rlm": false
+      },
+      "form": {
+        "home": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        },
+        "away": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        }
+      },
+      "h2h": {
+        "total_meetings": 0,
+        "home_wins": 0,
+        "away_wins": 0,
+        "meetings": [],
+        "source": "\u2014"
+      },
+      "briefing": {
+        "trend": "Houston Rockets hold a 66.4% edge.",
+        "matchup": "Both rosters appear healthy \u2014 clean line.",
+        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
+        "injury_notes": "No key injuries."
+      },
+      "live": {
+        "status": "pre",
+        "status_detail": "Upcoming",
+        "period": 0,
+        "clock": "",
+        "home_score": 0,
+        "away_score": 0,
+        "spread_alert": null
+      },
+      "news": [
+        {
+          "title": "NBA\u300b\u67ef\u745e\u63a5\u73ed\u4eba\uff1f\u502b\u5fb7\u67cf\u683c\u8b9a\u6ce2\u5091\u59c6\u65af\u57fa\u662f\u300c\u5929\u751f\u9818\u8896\u300d",
+          "source": "Yahoo Entertainment",
+          "link": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_8d5c22f5-8f20-4084-98be-ee840133cf88",
+          "published": "2026-12-22T01:47:11Z"
+        },
+        {
+          "title": "Micah Nori on Deni Avdija: \u201cI think he\u2019s definitely established himself as one of those top 15 players in the NBA when you talk about the Al",
+          "source": "Hoops Hype",
+          "link": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/21/micah-nori-on-deni-avdija-i-think-he-s-definitely-established-himself-as-one-of/93341443007/",
+          "published": "2026-12-22T01:40:14Z"
+        },
+        {
+          "title": "Knicks' Jalen Brunson reportedly received cortisone shot in injured left wrist, misses first game of season",
+          "source": "Yahoo Entertainment",
+          "link": "https://sports.yahoo.com/nba/article/knicks-jalen-brunson-reportedly-received-cortisone-shot-in-injured-left-wrist-misses-first-game-of-season-013745112.html",
+          "published": "2026-12-22T01:37:45Z"
+        }
+      ]
+    },
+    {
+      "game": "Utah Jazz @ New York Knicks",
+      "home_team": "New York Knicks",
+      "away_team": "Utah Jazz",
+      "home_abbr": "NYK",
+      "away_abbr": "UTA",
+      "home_ml": "-289",
+      "away_ml": "+235",
+      "home_ml_raw": -289,
+      "away_ml_raw": 235,
+      "home_prob": 71.3,
+      "away_prob": 28.7,
+      "spread": "NYK -8.5",
+      "favorite": "New York Knicks",
+      "pick": "New York Knicks",
+      "pick_abbr": "NYK",
+      "moneyline": "-289",
+      "win_probability": 71.3,
+      "confidence": "MEDIUM",
+      "confidence_stars": "\u2605\u2605\u2606",
+      "commence_time": "2026-12-24T00:40:00Z",
+      "line_movement": {
+        "home": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "away": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "pick": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "snapshot_time": "\u2014"
+      },
+      "fatigue": {
+        "home": {
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
+          "last_game": "Dec 21",
+          "days_rest": 2,
+          "games_last_4d": 1,
+          "travel_miles": 404,
+          "travel_desc": "404 mi road trip",
+          "source": "ESPN Scoreboard API"
+        },
+        "away": {
+          "status": "FRESH",
+          "label": "Well rested \u2705",
+          "battery": 100,
+          "last_game": "\u2014",
+          "days_rest": 99,
+          "games_last_4d": 0,
+          "travel_miles": 0,
+          "travel_desc": "",
+          "source": "ESPN Scoreboard API"
+        }
+      },
+      "edge_factors": [
+        "\ud83d\udcca 42.6pt probability edge"
+      ],
+      "injury_notes": "No key injuries.",
+      "sharp": {
+        "away_t": null,
+        "home_t": null,
+        "source": null,
+        "sharp_signal": null,
+        "sharp_label": "Pending \u2014 check closer to tip-off",
+        "rlm": false
+      },
+      "form": {
+        "home": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        },
+        "away": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        }
+      },
+      "h2h": {
+        "total_meetings": 0,
+        "home_wins": 0,
+        "away_wins": 0,
+        "meetings": [],
+        "source": "\u2014"
+      },
+      "briefing": {
+        "trend": "New York Knicks hold a 71.3% edge.",
+        "matchup": "Both rosters appear healthy \u2014 clean line.",
+        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
+        "injury_notes": "No key injuries."
+      },
+      "live": {
+        "status": "pre",
+        "status_detail": "Upcoming",
+        "period": 0,
+        "clock": "",
+        "home_score": 0,
+        "away_score": 0,
+        "spread_alert": null
+      },
+      "news": [
+        {
+          "title": "NBA\u300b\u67ef\u745e\u63a5\u73ed\u4eba\uff1f\u502b\u5fb7\u67cf\u683c\u8b9a\u6ce2\u5091\u59c6\u65af\u57fa\u662f\u300c\u5929\u751f\u9818\u8896\u300d",
+          "source": "Yahoo Entertainment",
+          "link": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_8d5c22f5-8f20-4084-98be-ee840133cf88",
+          "published": "2026-12-22T01:47:11Z"
+        },
+        {
+          "title": "Micah Nori on Deni Avdija: \u201cI think he\u2019s definitely established himself as one of those top 15 players in the NBA when you talk about the Al",
+          "source": "Hoops Hype",
+          "link": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/21/micah-nori-on-deni-avdija-i-think-he-s-definitely-established-himself-as-one-of/93341443007/",
+          "published": "2026-12-22T01:40:14Z"
+        },
+        {
+          "title": "Knicks' Jalen Brunson reportedly received cortisone shot in injured left wrist, misses first game of season",
+          "source": "Yahoo Entertainment",
+          "link": "https://sports.yahoo.com/nba/article/knicks-jalen-brunson-reportedly-received-cortisone-shot-in-injured-left-wrist-misses-first-game-of-season-013745112.html",
+          "published": "2026-12-22T01:37:45Z"
+        }
+      ]
+    },
+    {
+      "game": "Minnesota Timberwolves @ Milwaukee Bucks",
+      "home_team": "Milwaukee Bucks",
+      "away_team": "Minnesota Timberwolves",
+      "home_abbr": "MIL",
+      "away_abbr": "MIN",
+      "home_ml": "+384",
+      "away_ml": "-503",
+      "home_ml_raw": 384,
+      "away_ml_raw": -503,
+      "home_prob": 19.9,
+      "away_prob": 80.1,
+      "spread": "MIL +10.5",
+      "favorite": "Minnesota Timberwolves",
+      "pick": "Minnesota Timberwolves",
+      "pick_abbr": "MIN",
+      "moneyline": "-503",
+      "win_probability": 80.1,
+      "confidence": "HIGH",
+      "confidence_stars": "\u2605\u2605\u2605",
+      "commence_time": "2026-12-24T01:10:00Z",
+      "line_movement": {
+        "home": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "away": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "pick": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "snapshot_time": "\u2014"
+      },
+      "fatigue": {
+        "home": {
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
+          "last_game": "Dec 21",
+          "days_rest": 2,
+          "games_last_4d": 2,
+          "travel_miles": 1107,
+          "travel_desc": "1,107 mi road trip",
+          "source": "ESPN Scoreboard API"
+        },
+        "away": {
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
+          "last_game": "Dec 21",
+          "days_rest": 2,
+          "games_last_4d": 1,
+          "travel_miles": 0,
+          "travel_desc": "",
+          "source": "ESPN Scoreboard API"
+        }
+      },
+      "edge_factors": [
+        "\ud83d\udcca 60.2pt probability edge"
+      ],
+      "injury_notes": "No key injuries.",
+      "sharp": {
+        "away_t": null,
+        "home_t": null,
+        "source": null,
+        "sharp_signal": null,
+        "sharp_label": "Pending \u2014 check closer to tip-off",
+        "rlm": false
+      },
+      "form": {
+        "home": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        },
+        "away": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        }
+      },
+      "h2h": {
+        "total_meetings": 0,
+        "home_wins": 0,
+        "away_wins": 0,
+        "meetings": [],
+        "source": "\u2014"
+      },
+      "briefing": {
+        "trend": "Minnesota Timberwolves hold a 80.1% edge.",
+        "matchup": "Both rosters appear healthy \u2014 clean line.",
+        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
+        "injury_notes": "No key injuries."
+      },
+      "live": {
+        "status": "pre",
+        "status_detail": "Upcoming",
+        "period": 0,
+        "clock": "",
+        "home_score": 0,
+        "away_score": 0,
+        "spread_alert": null
+      },
+      "news": [
+        {
+          "title": "NBA\u300b\u67ef\u745e\u63a5\u73ed\u4eba\uff1f\u502b\u5fb7\u67cf\u683c\u8b9a\u6ce2\u5091\u59c6\u65af\u57fa\u662f\u300c\u5929\u751f\u9818\u8896\u300d",
+          "source": "Yahoo Entertainment",
+          "link": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_8d5c22f5-8f20-4084-98be-ee840133cf88",
+          "published": "2026-12-22T01:47:11Z"
+        },
+        {
+          "title": "Micah Nori on Deni Avdija: \u201cI think he\u2019s definitely established himself as one of those top 15 players in the NBA when you talk about the Al",
+          "source": "Hoops Hype",
+          "link": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/21/micah-nori-on-deni-avdija-i-think-he-s-definitely-established-himself-as-one-of/93341443007/",
+          "published": "2026-12-22T01:40:14Z"
+        },
+        {
+          "title": "Knicks' Jalen Brunson reportedly received cortisone shot in injured left wrist, misses first game of season",
+          "source": "Yahoo Entertainment",
+          "link": "https://sports.yahoo.com/nba/article/knicks-jalen-brunson-reportedly-received-cortisone-shot-in-injured-left-wrist-misses-first-game-of-season-013745112.html",
+          "published": "2026-12-22T01:37:45Z"
+        }
+      ]
+    },
+    {
+      "game": "Indiana Pacers @ Phoenix Suns",
+      "home_team": "Phoenix Suns",
+      "away_team": "Indiana Pacers",
+      "home_abbr": "PHX",
+      "away_abbr": "IND",
+      "home_ml": "-148",
+      "away_ml": "+125",
+      "home_ml_raw": -148,
+      "away_ml_raw": 125,
+      "home_prob": 57.3,
+      "away_prob": 42.7,
+      "spread": "PHX -3.5",
+      "favorite": "Phoenix Suns",
+      "pick": "Phoenix Suns",
+      "pick_abbr": "PHX",
+      "moneyline": "-148",
+      "win_probability": 57.3,
+      "confidence": "LOW",
+      "confidence_stars": "\u2605\u2606\u2606",
+      "commence_time": "2026-12-24T02:10:00Z",
+      "line_movement": {
+        "home": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "away": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "pick": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "snapshot_time": "\u2014"
+      },
+      "fatigue": {
+        "home": {
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
+          "last_game": "Dec 21",
+          "days_rest": 2,
+          "games_last_4d": 2,
+          "travel_miles": 1278,
+          "travel_desc": "1,278 mi road trip",
+          "source": "ESPN Scoreboard API"
+        },
+        "away": {
+          "status": "TRAVEL",
+          "label": "Cross-country travel \ud83d\udfe3",
+          "battery": 50,
+          "last_game": "Dec 21",
+          "days_rest": 2,
+          "games_last_4d": 2,
+          "travel_miles": 1807,
+          "travel_desc": "1,807 mi road trip",
+          "source": "ESPN Scoreboard API"
+        }
+      },
+      "edge_factors": [
+        "\u2708\ufe0f IND traveled 1,807 mi"
+      ],
+      "injury_notes": "No key injuries.",
+      "sharp": {
+        "away_t": null,
+        "home_t": null,
+        "source": null,
+        "sharp_signal": null,
+        "sharp_label": "Pending \u2014 check closer to tip-off",
+        "rlm": false
+      },
+      "form": {
+        "home": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        },
+        "away": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        }
+      },
+      "h2h": {
+        "total_meetings": 0,
+        "home_wins": 0,
+        "away_wins": 0,
+        "meetings": [],
+        "source": "\u2014"
+      },
+      "briefing": {
+        "trend": "Phoenix Suns hold a 57.3% edge.",
+        "matchup": "Both rosters appear healthy \u2014 clean line.",
+        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
+        "injury_notes": "No key injuries."
+      },
+      "live": {
+        "status": "pre",
+        "status_detail": "Upcoming",
+        "period": 0,
+        "clock": "",
+        "home_score": 0,
+        "away_score": 0,
+        "spread_alert": null
+      },
+      "news": [
+        {
+          "title": "NBA\u300b\u67ef\u745e\u63a5\u73ed\u4eba\uff1f\u502b\u5fb7\u67cf\u683c\u8b9a\u6ce2\u5091\u59c6\u65af\u57fa\u662f\u300c\u5929\u751f\u9818\u8896\u300d",
+          "source": "Yahoo Entertainment",
+          "link": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_8d5c22f5-8f20-4084-98be-ee840133cf88",
+          "published": "2026-12-22T01:47:11Z"
+        },
+        {
+          "title": "Micah Nori on Deni Avdija: \u201cI think he\u2019s definitely established himself as one of those top 15 players in the NBA when you talk about the Al",
+          "source": "Hoops Hype",
+          "link": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/21/micah-nori-on-deni-avdija-i-think-he-s-definitely-established-himself-as-one-of/93341443007/",
+          "published": "2026-12-22T01:40:14Z"
+        },
+        {
+          "title": "Knicks' Jalen Brunson reportedly received cortisone shot in injured left wrist, misses first game of season",
+          "source": "Yahoo Entertainment",
+          "link": "https://sports.yahoo.com/nba/article/knicks-jalen-brunson-reportedly-received-cortisone-shot-in-injured-left-wrist-misses-first-game-of-season-013745112.html",
+          "published": "2026-12-22T01:37:45Z"
+        }
+      ]
+    },
+    {
+      "game": "Denver Nuggets @ Los Angeles Lakers",
+      "home_team": "Los Angeles Lakers",
+      "away_team": "Denver Nuggets",
+      "home_abbr": "LAL",
+      "away_abbr": "DEN",
+      "home_ml": "-185",
+      "away_ml": "+155",
+      "home_ml_raw": -185,
+      "away_ml_raw": 155,
+      "home_prob": 62.3,
+      "away_prob": 37.7,
+      "spread": "LAL -4.5",
+      "favorite": "Los Angeles Lakers",
+      "pick": "Los Angeles Lakers",
+      "pick_abbr": "LAL",
+      "moneyline": "-185",
+      "win_probability": 62.3,
+      "confidence": "MEDIUM",
+      "confidence_stars": "\u2605\u2605\u2606",
+      "commence_time": "2026-12-24T03:10:00Z",
+      "line_movement": {
+        "home": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "away": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "pick": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "snapshot_time": "\u2014"
+      },
+      "fatigue": {
+        "home": {
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
+          "last_game": "Dec 21",
+          "days_rest": 2,
+          "games_last_4d": 2,
+          "travel_miles": 831,
+          "travel_desc": "831 mi road trip",
+          "source": "ESPN Scoreboard API"
+        },
+        "away": {
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
+          "last_game": "Dec 21",
+          "days_rest": 2,
+          "games_last_4d": 2,
+          "travel_miles": 831,
+          "travel_desc": "831 mi road trip",
+          "source": "ESPN Scoreboard API"
+        }
+      },
+      "edge_factors": [
+        "\ud83d\udcca 24.6pt probability edge"
+      ],
+      "injury_notes": "No key injuries.",
+      "sharp": {
+        "away_t": null,
+        "home_t": null,
+        "source": null,
+        "sharp_signal": null,
+        "sharp_label": "Pending \u2014 check closer to tip-off",
+        "rlm": false
+      },
+      "form": {
+        "home": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        },
+        "away": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        }
+      },
+      "h2h": {
+        "total_meetings": 0,
+        "home_wins": 0,
+        "away_wins": 0,
+        "meetings": [],
+        "source": "\u2014"
+      },
+      "briefing": {
+        "trend": "Los Angeles Lakers hold a 62.3% edge.",
+        "matchup": "Both rosters appear healthy \u2014 clean line.",
+        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
+        "injury_notes": "No key injuries."
+      },
+      "live": {
+        "status": "pre",
+        "status_detail": "Upcoming",
+        "period": 0,
+        "clock": "",
+        "home_score": 0,
+        "away_score": 0,
+        "spread_alert": null
+      },
+      "news": [
+        {
+          "title": "NBA\u300b\u67ef\u745e\u63a5\u73ed\u4eba\uff1f\u502b\u5fb7\u67cf\u683c\u8b9a\u6ce2\u5091\u59c6\u65af\u57fa\u662f\u300c\u5929\u751f\u9818\u8896\u300d",
+          "source": "Yahoo Entertainment",
+          "link": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_8d5c22f5-8f20-4084-98be-ee840133cf88",
+          "published": "2026-12-22T01:47:11Z"
+        },
+        {
+          "title": "Micah Nori on Deni Avdija: \u201cI think he\u2019s definitely established himself as one of those top 15 players in the NBA when you talk about the Al",
+          "source": "Hoops Hype",
+          "link": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/21/micah-nori-on-deni-avdija-i-think-he-s-definitely-established-himself-as-one-of/93341443007/",
+          "published": "2026-12-22T01:40:14Z"
+        },
+        {
+          "title": "Knicks' Jalen Brunson reportedly received cortisone shot in injured left wrist, misses first game of season",
+          "source": "Yahoo Entertainment",
+          "link": "https://sports.yahoo.com/nba/article/knicks-jalen-brunson-reportedly-received-cortisone-shot-in-injured-left-wrist-misses-first-game-of-season-013745112.html",
+          "published": "2026-12-22T01:37:45Z"
         }
       ]
     },
@@ -463,484 +1771,49 @@
           "direction": "none",
           "points_moved": 0,
           "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "label": "No movement",
+          "old_ml": "+133",
+          "new_ml": "+133"
         },
         "away": {
           "direction": "none",
           "points_moved": 0,
           "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "label": "No movement",
+          "old_ml": "-158",
+          "new_ml": "-158"
         },
         "pick": {
           "direction": "none",
           "points_moved": 0,
           "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "label": "No movement",
+          "old_ml": "-158",
+          "new_ml": "-158"
         },
-        "snapshot_time": "December 22, 2026 at 06:01 AM UTC"
+        "snapshot_time": "December 22, 2026 at 05:51 PM UTC"
       },
       "fatigue": {
         "home": {
-          "status": "B2B",
-          "label": "Back-to-Back \u26a0\ufe0f",
-          "battery": 20,
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
           "last_game": "Dec 21",
-          "days_rest": 1,
-          "games_last_4d": 2,
+          "days_rest": 2,
+          "games_last_4d": 1,
           "travel_miles": 404,
           "travel_desc": "404 mi road trip",
           "source": "ESPN Scoreboard API"
         },
         "away": {
-          "status": "B2B",
-          "label": "Back-to-Back \u26a0\ufe0f",
-          "battery": 20,
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
           "last_game": "Dec 21",
-          "days_rest": 1,
-          "games_last_4d": 3,
+          "days_rest": 2,
+          "games_last_4d": 2,
           "travel_miles": 503,
           "travel_desc": "503 mi road trip",
-          "source": "ESPN Scoreboard API"
-        }
-      },
-      "edge_factors": [
-        "\ud83d\udca4 NYK fatigued (B2B) \u2014 source: ESPN"
-      ],
-      "injury_notes": "No key injuries.",
-      "sharp": {
-        "away_t": null,
-        "home_t": null,
-        "source": null,
-        "sharp_signal": null,
-        "sharp_label": "Pending \u2014 check closer to tip-off",
-        "rlm": false
-      },
-      "form": {
-        "home": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        },
-        "away": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        }
-      },
-      "h2h": {
-        "total_meetings": 0,
-        "home_wins": 0,
-        "away_wins": 0,
-        "meetings": [],
-        "source": "\u2014"
-      },
-      "briefing": {
-        "trend": "NYK on Back-to-Back \u26a0\ufe0f per ESPN schedule data. SAS on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
-        "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
-        "injury_notes": "No key injuries."
-      },
-      "live": {
-        "status": "pre",
-        "status_detail": "Upcoming",
-        "period": 0,
-        "clock": "",
-        "home_score": 0,
-        "away_score": 0,
-        "spread_alert": null
-      },
-      "news": [
-        {
-          "title": "Luka Doncic reveals first 35 winners of grant giveaway of up to $1.9 million",
-          "source": "New York Post",
-          "link": "https://nypost.com/2026/12/21/sports/luka-doncic-foundation-awards-grants-to-35-young-athletes/",
-          "published": "2026-12-21T17:38:43Z"
-        },
-        {
-          "title": "Fanatics Last Minute Gifts Deals: Up to extra 40% off + shipping varies",
-          "source": "Dealnews.com",
-          "link": "https://www.dealnews.com/Fanatics-Last-Minute-Gifts-Deals-Up-to-extra-40-off-shipping-varies/22526558.html",
-          "published": "2026-12-21T17:37:19Z"
-        },
-        {
-          "title": "From Kobe Bryant to Freddie Freeman, one artist's journey capturing LA's soul",
-          "source": "USA Today",
-          "link": "https://www.usatoday.com/story/sports/2026/12/21/jonas-never-los-angeles-sports-murals-kobe-lakers-dodgers/93313118007/",
-          "published": "2026-12-21T17:32:59Z"
-        }
-      ]
-    },
-    {
-      "game": "Miami Heat @ Boston Celtics",
-      "home_team": "Boston Celtics",
-      "away_team": "Miami Heat",
-      "home_abbr": "BOS",
-      "away_abbr": "MIA",
-      "home_ml": "-231",
-      "away_ml": "+191",
-      "home_ml_raw": -231,
-      "away_ml_raw": 191,
-      "home_prob": 67.0,
-      "away_prob": 33.0,
-      "spread": "BOS -6.5",
-      "favorite": "Boston Celtics",
-      "pick": "Boston Celtics",
-      "pick_abbr": "BOS",
-      "moneyline": "-231",
-      "win_probability": 67.0,
-      "confidence": "MEDIUM",
-      "confidence_stars": "\u2605\u2605\u2606",
-      "commence_time": "2026-12-25T19:30:00Z",
-      "line_movement": {
-        "home": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
-        },
-        "away": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
-        },
-        "pick": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
-        },
-        "snapshot_time": "December 22, 2026 at 06:01 AM UTC"
-      },
-      "fatigue": {
-        "home": {
-          "status": "SOME_REST",
-          "label": "1 day rest",
-          "battery": 68,
-          "last_game": "Dec 20",
-          "days_rest": 2,
-          "games_last_4d": 2,
-          "travel_miles": 0,
-          "travel_desc": "",
-          "source": "ESPN Scoreboard API"
-        },
-        "away": {
-          "status": "B2B",
-          "label": "Back-to-Back \u26a0\ufe0f",
-          "battery": 20,
-          "last_game": "Dec 21",
-          "days_rest": 1,
-          "games_last_4d": 3,
-          "travel_miles": 0,
-          "travel_desc": "",
-          "source": "ESPN Scoreboard API"
-        }
-      },
-      "edge_factors": [
-        "\ud83d\udca4 MIA fatigued (B2B) \u2014 source: ESPN"
-      ],
-      "injury_notes": "No key injuries.",
-      "sharp": {
-        "away_t": null,
-        "home_t": null,
-        "source": null,
-        "sharp_signal": null,
-        "sharp_label": "Pending \u2014 check closer to tip-off",
-        "rlm": false
-      },
-      "form": {
-        "home": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        },
-        "away": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        }
-      },
-      "h2h": {
-        "total_meetings": 0,
-        "home_wins": 0,
-        "away_wins": 0,
-        "meetings": [],
-        "source": "\u2014"
-      },
-      "briefing": {
-        "trend": "MIA on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
-        "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
-        "injury_notes": "No key injuries."
-      },
-      "live": {
-        "status": "pre",
-        "status_detail": "Upcoming",
-        "period": 0,
-        "clock": "",
-        "home_score": 0,
-        "away_score": 0,
-        "spread_alert": null
-      },
-      "news": [
-        {
-          "title": "Luka Doncic reveals first 35 winners of grant giveaway of up to $1.9 million",
-          "source": "New York Post",
-          "link": "https://nypost.com/2026/12/21/sports/luka-doncic-foundation-awards-grants-to-35-young-athletes/",
-          "published": "2026-12-21T17:38:43Z"
-        },
-        {
-          "title": "Fanatics Last Minute Gifts Deals: Up to extra 40% off + shipping varies",
-          "source": "Dealnews.com",
-          "link": "https://www.dealnews.com/Fanatics-Last-Minute-Gifts-Deals-Up-to-extra-40-off-shipping-varies/22526558.html",
-          "published": "2026-12-21T17:37:19Z"
-        },
-        {
-          "title": "From Kobe Bryant to Freddie Freeman, one artist's journey capturing LA's soul",
-          "source": "USA Today",
-          "link": "https://www.usatoday.com/story/sports/2026/12/21/jonas-never-los-angeles-sports-murals-kobe-lakers-dodgers/93313118007/",
-          "published": "2026-12-21T17:32:59Z"
-        }
-      ]
-    },
-    {
-      "game": "Philadelphia 76ers @ Los Angeles Lakers",
-      "home_team": "Los Angeles Lakers",
-      "away_team": "Philadelphia 76ers",
-      "home_abbr": "LAL",
-      "away_abbr": "PHI",
-      "home_ml": "-304",
-      "away_ml": "+247",
-      "home_ml_raw": -304,
-      "away_ml_raw": 247,
-      "home_prob": 72.3,
-      "away_prob": 27.7,
-      "spread": "LAL -7.5",
-      "favorite": "Los Angeles Lakers",
-      "pick": "Los Angeles Lakers",
-      "pick_abbr": "LAL",
-      "moneyline": "-304",
-      "win_probability": 72.3,
-      "confidence": "HIGH",
-      "confidence_stars": "\u2605\u2605\u2605",
-      "commence_time": "2026-12-25T22:00:00Z",
-      "line_movement": {
-        "home": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
-        },
-        "away": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
-        },
-        "pick": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
-        },
-        "snapshot_time": "December 22, 2026 at 06:01 AM UTC"
-      },
-      "fatigue": {
-        "home": {
-          "status": "B2B",
-          "label": "Back-to-Back \u26a0\ufe0f",
-          "battery": 20,
-          "last_game": "Dec 21",
-          "days_rest": 1,
-          "games_last_4d": 3,
-          "travel_miles": 831,
-          "travel_desc": "831 mi road trip",
-          "source": "ESPN Scoreboard API"
-        },
-        "away": {
-          "status": "B2B",
-          "label": "Back-to-Back \u26a0\ufe0f",
-          "battery": 20,
-          "last_game": "Dec 21",
-          "days_rest": 1,
-          "games_last_4d": 1,
-          "travel_miles": 448,
-          "travel_desc": "448 mi road trip",
-          "source": "ESPN Scoreboard API"
-        }
-      },
-      "edge_factors": [
-        "\ud83d\udca4 PHI fatigued (B2B) \u2014 source: ESPN"
-      ],
-      "injury_notes": "No key injuries.",
-      "sharp": {
-        "away_t": null,
-        "home_t": null,
-        "source": null,
-        "sharp_signal": null,
-        "sharp_label": "Pending \u2014 check closer to tip-off",
-        "rlm": false
-      },
-      "form": {
-        "home": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        },
-        "away": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        }
-      },
-      "h2h": {
-        "total_meetings": 0,
-        "home_wins": 0,
-        "away_wins": 0,
-        "meetings": [],
-        "source": "\u2014"
-      },
-      "briefing": {
-        "trend": "LAL on Back-to-Back \u26a0\ufe0f per ESPN schedule data. PHI on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
-        "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
-        "injury_notes": "No key injuries."
-      },
-      "live": {
-        "status": "pre",
-        "status_detail": "Upcoming",
-        "period": 0,
-        "clock": "",
-        "home_score": 0,
-        "away_score": 0,
-        "spread_alert": null
-      },
-      "news": [
-        {
-          "title": "Luka Doncic reveals first 35 winners of grant giveaway of up to $1.9 million",
-          "source": "New York Post",
-          "link": "https://nypost.com/2026/12/21/sports/luka-doncic-foundation-awards-grants-to-35-young-athletes/",
-          "published": "2026-12-21T17:38:43Z"
-        },
-        {
-          "title": "Fanatics Last Minute Gifts Deals: Up to extra 40% off + shipping varies",
-          "source": "Dealnews.com",
-          "link": "https://www.dealnews.com/Fanatics-Last-Minute-Gifts-Deals-Up-to-extra-40-off-shipping-varies/22526558.html",
-          "published": "2026-12-21T17:37:19Z"
-        },
-        {
-          "title": "From Kobe Bryant to Freddie Freeman, one artist's journey capturing LA's soul",
-          "source": "USA Today",
-          "link": "https://www.usatoday.com/story/sports/2026/12/21/jonas-never-los-angeles-sports-murals-kobe-lakers-dodgers/93313118007/",
-          "published": "2026-12-21T17:32:59Z"
-        }
-      ]
-    },
-    {
-      "game": "Oklahoma City Thunder @ Minnesota Timberwolves",
-      "home_team": "Minnesota Timberwolves",
-      "away_team": "Oklahoma City Thunder",
-      "home_abbr": "MIN",
-      "away_abbr": "OKC",
-      "home_ml": "-158",
-      "away_ml": "+133",
-      "home_ml_raw": -158,
-      "away_ml_raw": 133,
-      "home_prob": 58.8,
-      "away_prob": 41.2,
-      "spread": "MIN -3.5",
-      "favorite": "Minnesota Timberwolves",
-      "pick": "Minnesota Timberwolves",
-      "pick_abbr": "MIN",
-      "moneyline": "-158",
-      "win_probability": 58.8,
-      "confidence": "MEDIUM",
-      "confidence_stars": "\u2605\u2605\u2606",
-      "commence_time": "2026-12-26T01:00:00Z",
-      "line_movement": {
-        "home": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
-        },
-        "away": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
-        },
-        "pick": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
-        },
-        "snapshot_time": "December 22, 2026 at 06:01 AM UTC"
-      },
-      "fatigue": {
-        "home": {
-          "status": "B2B",
-          "label": "Back-to-Back \u26a0\ufe0f",
-          "battery": 20,
-          "last_game": "Dec 21",
-          "days_rest": 1,
-          "games_last_4d": 2,
-          "travel_miles": 0,
-          "travel_desc": "",
-          "source": "ESPN Scoreboard API"
-        },
-        "away": {
-          "status": "SOME_REST",
-          "label": "1 day rest",
-          "battery": 68,
-          "last_game": "Dec 20",
-          "days_rest": 2,
-          "games_last_4d": 2,
-          "travel_miles": 755,
-          "travel_desc": "755 mi road trip",
           "source": "ESPN Scoreboard API"
         }
       },
@@ -982,7 +1855,7 @@
         "source": "\u2014"
       },
       "briefing": {
-        "trend": "MIN on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
+        "trend": "San Antonio Spurs hold a 58.8% edge.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
         "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
         "injury_notes": "No key injuries."
@@ -998,99 +1871,99 @@
       },
       "news": [
         {
-          "title": "Luka Doncic reveals first 35 winners of grant giveaway of up to $1.9 million",
-          "source": "New York Post",
-          "link": "https://nypost.com/2026/12/21/sports/luka-doncic-foundation-awards-grants-to-35-young-athletes/",
-          "published": "2026-12-21T17:38:43Z"
+          "title": "NBA\u300b\u67ef\u745e\u63a5\u73ed\u4eba\uff1f\u502b\u5fb7\u67cf\u683c\u8b9a\u6ce2\u5091\u59c6\u65af\u57fa\u662f\u300c\u5929\u751f\u9818\u8896\u300d",
+          "source": "Yahoo Entertainment",
+          "link": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_8d5c22f5-8f20-4084-98be-ee840133cf88",
+          "published": "2026-12-22T01:47:11Z"
         },
         {
-          "title": "Fanatics Last Minute Gifts Deals: Up to extra 40% off + shipping varies",
-          "source": "Dealnews.com",
-          "link": "https://www.dealnews.com/Fanatics-Last-Minute-Gifts-Deals-Up-to-extra-40-off-shipping-varies/22526558.html",
-          "published": "2026-12-21T17:37:19Z"
+          "title": "Micah Nori on Deni Avdija: \u201cI think he\u2019s definitely established himself as one of those top 15 players in the NBA when you talk about the Al",
+          "source": "Hoops Hype",
+          "link": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/21/micah-nori-on-deni-avdija-i-think-he-s-definitely-established-himself-as-one-of/93341443007/",
+          "published": "2026-12-22T01:40:14Z"
         },
         {
-          "title": "From Kobe Bryant to Freddie Freeman, one artist's journey capturing LA's soul",
-          "source": "USA Today",
-          "link": "https://www.usatoday.com/story/sports/2026/12/21/jonas-never-los-angeles-sports-murals-kobe-lakers-dodgers/93313118007/",
-          "published": "2026-12-21T17:32:59Z"
+          "title": "Knicks' Jalen Brunson reportedly received cortisone shot in injured left wrist, misses first game of season",
+          "source": "Yahoo Entertainment",
+          "link": "https://sports.yahoo.com/nba/article/knicks-jalen-brunson-reportedly-received-cortisone-shot-in-injured-left-wrist-misses-first-game-of-season-013745112.html",
+          "published": "2026-12-22T01:37:45Z"
         }
       ]
     },
     {
-      "game": "Denver Nuggets @ Golden State Warriors",
-      "home_team": "Golden State Warriors",
-      "away_team": "Denver Nuggets",
-      "home_abbr": "GSW",
-      "away_abbr": "DEN",
-      "home_ml": "-112",
-      "away_ml": "-106",
-      "home_ml_raw": -112,
-      "away_ml_raw": -106,
-      "home_prob": 50.7,
-      "away_prob": 49.3,
-      "spread": "GSW -1.5",
-      "favorite": "Golden State Warriors",
-      "pick": "Golden State Warriors",
-      "pick_abbr": "GSW",
-      "moneyline": "-112",
-      "win_probability": 50.7,
-      "confidence": "LOW",
-      "confidence_stars": "\u2605\u2606\u2606",
-      "commence_time": "2026-12-26T03:30:00Z",
+      "game": "Miami Heat @ Boston Celtics",
+      "home_team": "Boston Celtics",
+      "away_team": "Miami Heat",
+      "home_abbr": "BOS",
+      "away_abbr": "MIA",
+      "home_ml": "-231",
+      "away_ml": "+191",
+      "home_ml_raw": -231,
+      "away_ml_raw": 191,
+      "home_prob": 67.0,
+      "away_prob": 33.0,
+      "spread": "BOS -6.5",
+      "favorite": "Boston Celtics",
+      "pick": "Boston Celtics",
+      "pick_abbr": "BOS",
+      "moneyline": "-231",
+      "win_probability": 67.0,
+      "confidence": "MEDIUM",
+      "confidence_stars": "\u2605\u2605\u2606",
+      "commence_time": "2026-12-25T19:30:00Z",
       "line_movement": {
         "home": {
           "direction": "none",
           "points_moved": 0,
           "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "label": "No movement",
+          "old_ml": "-231",
+          "new_ml": "-231"
         },
         "away": {
           "direction": "none",
           "points_moved": 0,
           "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "label": "No movement",
+          "old_ml": "+191",
+          "new_ml": "+191"
         },
         "pick": {
           "direction": "none",
           "points_moved": 0,
           "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "label": "No movement",
+          "old_ml": "-231",
+          "new_ml": "-231"
         },
-        "snapshot_time": "December 22, 2026 at 06:01 AM UTC"
+        "snapshot_time": "December 22, 2026 at 05:51 PM UTC"
       },
       "fatigue": {
         "home": {
-          "status": "TRAVEL",
-          "label": "Cross-country travel \ud83d\udfe3",
-          "battery": 50,
+          "status": "RESTED",
+          "label": "2 days rest \u2705",
+          "battery": 88,
           "last_game": "Dec 20",
-          "days_rest": 2,
-          "games_last_4d": 2,
-          "travel_miles": 1836,
-          "travel_desc": "1,836 mi road trip",
+          "days_rest": 3,
+          "games_last_4d": 1,
+          "travel_miles": 0,
+          "travel_desc": "",
           "source": "ESPN Scoreboard API"
         },
         "away": {
-          "status": "B2B",
-          "label": "Back-to-Back \u26a0\ufe0f",
-          "battery": 20,
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
           "last_game": "Dec 21",
-          "days_rest": 1,
+          "days_rest": 2,
           "games_last_4d": 2,
-          "travel_miles": 831,
-          "travel_desc": "831 mi road trip",
+          "travel_miles": 0,
+          "travel_desc": "",
           "source": "ESPN Scoreboard API"
         }
       },
       "edge_factors": [
-        "\ud83d\udca4 DEN fatigued (B2B) \u2014 source: ESPN"
+        "\ud83d\udcca 34.0pt probability edge"
       ],
       "injury_notes": "No key injuries.",
       "sharp": {
@@ -1127,7 +2000,7 @@
         "source": "\u2014"
       },
       "briefing": {
-        "trend": "DEN on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
+        "trend": "Boston Celtics hold a 67.0% edge.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
         "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
         "injury_notes": "No key injuries."
@@ -1143,22 +2016,458 @@
       },
       "news": [
         {
-          "title": "Luka Doncic reveals first 35 winners of grant giveaway of up to $1.9 million",
-          "source": "New York Post",
-          "link": "https://nypost.com/2026/12/21/sports/luka-doncic-foundation-awards-grants-to-35-young-athletes/",
-          "published": "2026-12-21T17:38:43Z"
+          "title": "NBA\u300b\u67ef\u745e\u63a5\u73ed\u4eba\uff1f\u502b\u5fb7\u67cf\u683c\u8b9a\u6ce2\u5091\u59c6\u65af\u57fa\u662f\u300c\u5929\u751f\u9818\u8896\u300d",
+          "source": "Yahoo Entertainment",
+          "link": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_8d5c22f5-8f20-4084-98be-ee840133cf88",
+          "published": "2026-12-22T01:47:11Z"
         },
         {
-          "title": "Fanatics Last Minute Gifts Deals: Up to extra 40% off + shipping varies",
-          "source": "Dealnews.com",
-          "link": "https://www.dealnews.com/Fanatics-Last-Minute-Gifts-Deals-Up-to-extra-40-off-shipping-varies/22526558.html",
-          "published": "2026-12-21T17:37:19Z"
+          "title": "Micah Nori on Deni Avdija: \u201cI think he\u2019s definitely established himself as one of those top 15 players in the NBA when you talk about the Al",
+          "source": "Hoops Hype",
+          "link": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/21/micah-nori-on-deni-avdija-i-think-he-s-definitely-established-himself-as-one-of/93341443007/",
+          "published": "2026-12-22T01:40:14Z"
         },
         {
-          "title": "From Kobe Bryant to Freddie Freeman, one artist's journey capturing LA's soul",
-          "source": "USA Today",
-          "link": "https://www.usatoday.com/story/sports/2026/12/21/jonas-never-los-angeles-sports-murals-kobe-lakers-dodgers/93313118007/",
-          "published": "2026-12-21T17:32:59Z"
+          "title": "Knicks' Jalen Brunson reportedly received cortisone shot in injured left wrist, misses first game of season",
+          "source": "Yahoo Entertainment",
+          "link": "https://sports.yahoo.com/nba/article/knicks-jalen-brunson-reportedly-received-cortisone-shot-in-injured-left-wrist-misses-first-game-of-season-013745112.html",
+          "published": "2026-12-22T01:37:45Z"
+        }
+      ]
+    },
+    {
+      "game": "Philadelphia 76ers @ Los Angeles Lakers",
+      "home_team": "Los Angeles Lakers",
+      "away_team": "Philadelphia 76ers",
+      "home_abbr": "LAL",
+      "away_abbr": "PHI",
+      "home_ml": "-305",
+      "away_ml": "+248",
+      "home_ml_raw": -305,
+      "away_ml_raw": 248,
+      "home_prob": 72.4,
+      "away_prob": 27.6,
+      "spread": "LAL -7.5",
+      "favorite": "Los Angeles Lakers",
+      "pick": "Los Angeles Lakers",
+      "pick_abbr": "LAL",
+      "moneyline": "-305",
+      "win_probability": 72.4,
+      "confidence": "HIGH",
+      "confidence_stars": "\u2605\u2605\u2605",
+      "commence_time": "2026-12-25T22:00:00Z",
+      "line_movement": {
+        "home": {
+          "direction": "shorter",
+          "points_moved": 1,
+          "steam": false,
+          "label": "\ud83d\udfe2 -305 \u2190 -304",
+          "old_ml": "-304",
+          "new_ml": "-305"
+        },
+        "away": {
+          "direction": "longer",
+          "points_moved": 1,
+          "steam": false,
+          "label": "\ud83d\udd34 +248 \u2190 +247",
+          "old_ml": "+247",
+          "new_ml": "+248"
+        },
+        "pick": {
+          "direction": "shorter",
+          "points_moved": 1,
+          "steam": false,
+          "label": "\ud83d\udfe2 -305 \u2190 -304",
+          "old_ml": "-304",
+          "new_ml": "-305"
+        },
+        "snapshot_time": "December 22, 2026 at 05:51 PM UTC"
+      },
+      "fatigue": {
+        "home": {
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
+          "last_game": "Dec 21",
+          "days_rest": 2,
+          "games_last_4d": 2,
+          "travel_miles": 831,
+          "travel_desc": "831 mi road trip",
+          "source": "ESPN Scoreboard API"
+        },
+        "away": {
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
+          "last_game": "Dec 21",
+          "days_rest": 2,
+          "games_last_4d": 1,
+          "travel_miles": 448,
+          "travel_desc": "448 mi road trip",
+          "source": "ESPN Scoreboard API"
+        }
+      },
+      "edge_factors": [
+        "\ud83d\udcca 44.8pt probability edge"
+      ],
+      "injury_notes": "No key injuries.",
+      "sharp": {
+        "away_t": null,
+        "home_t": null,
+        "source": null,
+        "sharp_signal": null,
+        "sharp_label": "Pending \u2014 check closer to tip-off",
+        "rlm": false
+      },
+      "form": {
+        "home": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        },
+        "away": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        }
+      },
+      "h2h": {
+        "total_meetings": 0,
+        "home_wins": 0,
+        "away_wins": 0,
+        "meetings": [],
+        "source": "\u2014"
+      },
+      "briefing": {
+        "trend": "Los Angeles Lakers hold a 72.4% edge.",
+        "matchup": "Both rosters appear healthy \u2014 clean line.",
+        "steam": "Line moved -304\u2192-305 (1pts). Pending \u2014 check closer to tip-off",
+        "injury_notes": "No key injuries."
+      },
+      "live": {
+        "status": "pre",
+        "status_detail": "Upcoming",
+        "period": 0,
+        "clock": "",
+        "home_score": 0,
+        "away_score": 0,
+        "spread_alert": null
+      },
+      "news": [
+        {
+          "title": "NBA\u300b\u67ef\u745e\u63a5\u73ed\u4eba\uff1f\u502b\u5fb7\u67cf\u683c\u8b9a\u6ce2\u5091\u59c6\u65af\u57fa\u662f\u300c\u5929\u751f\u9818\u8896\u300d",
+          "source": "Yahoo Entertainment",
+          "link": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_8d5c22f5-8f20-4084-98be-ee840133cf88",
+          "published": "2026-12-22T01:47:11Z"
+        },
+        {
+          "title": "Micah Nori on Deni Avdija: \u201cI think he\u2019s definitely established himself as one of those top 15 players in the NBA when you talk about the Al",
+          "source": "Hoops Hype",
+          "link": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/21/micah-nori-on-deni-avdija-i-think-he-s-definitely-established-himself-as-one-of/93341443007/",
+          "published": "2026-12-22T01:40:14Z"
+        },
+        {
+          "title": "Knicks' Jalen Brunson reportedly received cortisone shot in injured left wrist, misses first game of season",
+          "source": "Yahoo Entertainment",
+          "link": "https://sports.yahoo.com/nba/article/knicks-jalen-brunson-reportedly-received-cortisone-shot-in-injured-left-wrist-misses-first-game-of-season-013745112.html",
+          "published": "2026-12-22T01:37:45Z"
+        }
+      ]
+    },
+    {
+      "game": "Oklahoma City Thunder @ Minnesota Timberwolves",
+      "home_team": "Minnesota Timberwolves",
+      "away_team": "Oklahoma City Thunder",
+      "home_abbr": "MIN",
+      "away_abbr": "OKC",
+      "home_ml": "-163",
+      "away_ml": "+137",
+      "home_ml_raw": -163,
+      "away_ml_raw": 137,
+      "home_prob": 59.5,
+      "away_prob": 40.5,
+      "spread": "MIN -3.5",
+      "favorite": "Minnesota Timberwolves",
+      "pick": "Minnesota Timberwolves",
+      "pick_abbr": "MIN",
+      "moneyline": "-163",
+      "win_probability": 59.5,
+      "confidence": "MEDIUM",
+      "confidence_stars": "\u2605\u2605\u2606",
+      "commence_time": "2026-12-26T01:00:00Z",
+      "line_movement": {
+        "home": {
+          "direction": "shorter",
+          "points_moved": 5,
+          "steam": false,
+          "label": "\ud83d\udfe2 -163 \u2190 -158",
+          "old_ml": "-158",
+          "new_ml": "-163"
+        },
+        "away": {
+          "direction": "longer",
+          "points_moved": 4,
+          "steam": false,
+          "label": "\ud83d\udd34 +137 \u2190 +133",
+          "old_ml": "+133",
+          "new_ml": "+137"
+        },
+        "pick": {
+          "direction": "shorter",
+          "points_moved": 5,
+          "steam": false,
+          "label": "\ud83d\udfe2 -163 \u2190 -158",
+          "old_ml": "-158",
+          "new_ml": "-163"
+        },
+        "snapshot_time": "December 22, 2026 at 05:51 PM UTC"
+      },
+      "fatigue": {
+        "home": {
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
+          "last_game": "Dec 21",
+          "days_rest": 2,
+          "games_last_4d": 1,
+          "travel_miles": 0,
+          "travel_desc": "",
+          "source": "ESPN Scoreboard API"
+        },
+        "away": {
+          "status": "B2B",
+          "label": "Back-to-Back \u26a0\ufe0f",
+          "battery": 20,
+          "last_game": "Dec 22",
+          "days_rest": 1,
+          "games_last_4d": 2,
+          "travel_miles": 755,
+          "travel_desc": "755 mi road trip",
+          "source": "ESPN Scoreboard API"
+        }
+      },
+      "edge_factors": [
+        "\ud83d\udca4 OKC fatigued (B2B) \u2014 source: ESPN"
+      ],
+      "injury_notes": "No key injuries.",
+      "sharp": {
+        "away_t": null,
+        "home_t": null,
+        "source": null,
+        "sharp_signal": null,
+        "sharp_label": "Pending \u2014 check closer to tip-off",
+        "rlm": false
+      },
+      "form": {
+        "home": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        },
+        "away": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        }
+      },
+      "h2h": {
+        "total_meetings": 0,
+        "home_wins": 0,
+        "away_wins": 0,
+        "meetings": [],
+        "source": "\u2014"
+      },
+      "briefing": {
+        "trend": "OKC on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
+        "matchup": "Both rosters appear healthy \u2014 clean line.",
+        "steam": "Line moved -158\u2192-163 (5pts). Pending \u2014 check closer to tip-off",
+        "injury_notes": "No key injuries."
+      },
+      "live": {
+        "status": "pre",
+        "status_detail": "Upcoming",
+        "period": 0,
+        "clock": "",
+        "home_score": 0,
+        "away_score": 0,
+        "spread_alert": null
+      },
+      "news": [
+        {
+          "title": "NBA\u300b\u67ef\u745e\u63a5\u73ed\u4eba\uff1f\u502b\u5fb7\u67cf\u683c\u8b9a\u6ce2\u5091\u59c6\u65af\u57fa\u662f\u300c\u5929\u751f\u9818\u8896\u300d",
+          "source": "Yahoo Entertainment",
+          "link": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_8d5c22f5-8f20-4084-98be-ee840133cf88",
+          "published": "2026-12-22T01:47:11Z"
+        },
+        {
+          "title": "Micah Nori on Deni Avdija: \u201cI think he\u2019s definitely established himself as one of those top 15 players in the NBA when you talk about the Al",
+          "source": "Hoops Hype",
+          "link": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/21/micah-nori-on-deni-avdija-i-think-he-s-definitely-established-himself-as-one-of/93341443007/",
+          "published": "2026-12-22T01:40:14Z"
+        },
+        {
+          "title": "Knicks' Jalen Brunson reportedly received cortisone shot in injured left wrist, misses first game of season",
+          "source": "Yahoo Entertainment",
+          "link": "https://sports.yahoo.com/nba/article/knicks-jalen-brunson-reportedly-received-cortisone-shot-in-injured-left-wrist-misses-first-game-of-season-013745112.html",
+          "published": "2026-12-22T01:37:45Z"
+        }
+      ]
+    },
+    {
+      "game": "Denver Nuggets @ Golden State Warriors",
+      "home_team": "Golden State Warriors",
+      "away_team": "Denver Nuggets",
+      "home_abbr": "GSW",
+      "away_abbr": "DEN",
+      "home_ml": "-103",
+      "away_ml": "-115",
+      "home_ml_raw": -103,
+      "away_ml_raw": -115,
+      "home_prob": 48.7,
+      "away_prob": 51.3,
+      "spread": "GSW +1.5",
+      "favorite": "Denver Nuggets",
+      "pick": "Denver Nuggets",
+      "pick_abbr": "DEN",
+      "moneyline": "-115",
+      "win_probability": 51.3,
+      "confidence": "LOW",
+      "confidence_stars": "\u2605\u2606\u2606",
+      "commence_time": "2026-12-26T03:30:00Z",
+      "line_movement": {
+        "home": {
+          "direction": "longer",
+          "points_moved": 9,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM -103 \u2190 -112",
+          "old_ml": "-112",
+          "new_ml": "-103"
+        },
+        "away": {
+          "direction": "shorter",
+          "points_moved": 9,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM -115 \u2190 -106",
+          "old_ml": "-106",
+          "new_ml": "-115"
+        },
+        "pick": {
+          "direction": "shorter",
+          "points_moved": 9,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM -115 \u2190 -106",
+          "old_ml": "-106",
+          "new_ml": "-115"
+        },
+        "snapshot_time": "December 22, 2026 at 05:51 PM UTC"
+      },
+      "fatigue": {
+        "home": {
+          "status": "RESTED",
+          "label": "2 days rest \u2705",
+          "battery": 88,
+          "last_game": "Dec 20",
+          "days_rest": 3,
+          "games_last_4d": 1,
+          "travel_miles": 1836,
+          "travel_desc": "1,836 mi road trip",
+          "source": "ESPN Scoreboard API"
+        },
+        "away": {
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
+          "last_game": "Dec 21",
+          "days_rest": 2,
+          "games_last_4d": 2,
+          "travel_miles": 831,
+          "travel_desc": "831 mi road trip",
+          "source": "ESPN Scoreboard API"
+        }
+      },
+      "edge_factors": [
+        "\ud83d\udd25 Sharp steam detected",
+        "\u2708\ufe0f GSW traveled 1,836 mi"
+      ],
+      "injury_notes": "No key injuries.",
+      "sharp": {
+        "away_t": null,
+        "home_t": null,
+        "source": null,
+        "sharp_signal": null,
+        "sharp_label": "Pending \u2014 check closer to tip-off",
+        "rlm": false
+      },
+      "form": {
+        "home": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        },
+        "away": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        }
+      },
+      "h2h": {
+        "total_meetings": 0,
+        "home_wins": 0,
+        "away_wins": 0,
+        "meetings": [],
+        "source": "\u2014"
+      },
+      "briefing": {
+        "trend": "Denver Nuggets hold a 51.3% edge.",
+        "matchup": "Both rosters appear healthy \u2014 clean line.",
+        "steam": "Line steamed from -106 to -115 (9pt move) \u2014 heavy professional action on Denver Nuggets.",
+        "injury_notes": "No key injuries."
+      },
+      "live": {
+        "status": "pre",
+        "status_detail": "Upcoming",
+        "period": 0,
+        "clock": "",
+        "home_score": 0,
+        "away_score": 0,
+        "spread_alert": null
+      },
+      "news": [
+        {
+          "title": "NBA\u300b\u67ef\u745e\u63a5\u73ed\u4eba\uff1f\u502b\u5fb7\u67cf\u683c\u8b9a\u6ce2\u5091\u59c6\u65af\u57fa\u662f\u300c\u5929\u751f\u9818\u8896\u300d",
+          "source": "Yahoo Entertainment",
+          "link": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_8d5c22f5-8f20-4084-98be-ee840133cf88",
+          "published": "2026-12-22T01:47:11Z"
+        },
+        {
+          "title": "Micah Nori on Deni Avdija: \u201cI think he\u2019s definitely established himself as one of those top 15 players in the NBA when you talk about the Al",
+          "source": "Hoops Hype",
+          "link": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/21/micah-nori-on-deni-avdija-i-think-he-s-definitely-established-himself-as-one-of/93341443007/",
+          "published": "2026-12-22T01:40:14Z"
+        },
+        {
+          "title": "Knicks' Jalen Brunson reportedly received cortisone shot in injured left wrist, misses first game of season",
+          "source": "Yahoo Entertainment",
+          "link": "https://sports.yahoo.com/nba/article/knicks-jalen-brunson-reportedly-received-cortisone-shot-in-injured-left-wrist-misses-first-game-of-season-013745112.html",
+          "published": "2026-12-22T01:37:45Z"
         }
       ]
     }
