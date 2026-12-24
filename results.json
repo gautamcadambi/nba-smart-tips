@@ -5842,9 +5842,11 @@
       "win_probability": 57.3,
       "commence_time": "2026-12-24T00:10:00Z",
       "date": "2026-12-23T01:58:51.065204+00:00",
-      "graded": false,
-      "result": null,
-      "profit": null
+      "graded": true,
+      "result": "LOSS",
+      "profit": -100,
+      "home_score": 114,
+      "away_score": 129
     },
     {
       "game": "Portland Trail Blazers @ Boston Celtics",
@@ -5856,9 +5858,11 @@
       "win_probability": 77.3,
       "commence_time": "2026-12-24T00:40:00Z",
       "date": "2026-12-23T01:58:51.065204+00:00",
-      "graded": false,
-      "result": null,
-      "profit": null
+      "graded": true,
+      "result": "WIN",
+      "profit": 24.21,
+      "home_score": 107,
+      "away_score": 104
     },
     {
       "game": "San Antonio Spurs @ Brooklyn Nets",
@@ -5870,9 +5874,11 @@
       "win_probability": 80.7,
       "commence_time": "2026-12-24T00:40:00Z",
       "date": "2026-12-23T01:58:51.065204+00:00",
-      "graded": false,
-      "result": null,
-      "profit": null
+      "graded": true,
+      "result": "WIN",
+      "profit": 19.08,
+      "home_score": 90,
+      "away_score": 94
     },
     {
       "game": "Houston Rockets @ Philadelphia 76ers",
@@ -5884,9 +5890,11 @@
       "win_probability": 66.4,
       "commence_time": "2026-12-24T00:40:00Z",
       "date": "2026-12-23T01:58:51.065204+00:00",
-      "graded": false,
-      "result": null,
-      "profit": null
+      "graded": true,
+      "result": "WIN",
+      "profit": 44.44,
+      "home_score": 97,
+      "away_score": 124
     },
     {
       "game": "Utah Jazz @ New York Knicks",
@@ -5898,9 +5906,11 @@
       "win_probability": 71.3,
       "commence_time": "2026-12-24T00:40:00Z",
       "date": "2026-12-23T01:58:51.065204+00:00",
-      "graded": false,
-      "result": null,
-      "profit": null
+      "graded": true,
+      "result": "LOSS",
+      "profit": -100,
+      "home_score": 114,
+      "away_score": 127
     },
     {
       "game": "Minnesota Timberwolves @ Milwaukee Bucks",
@@ -5912,9 +5922,11 @@
       "win_probability": 80.1,
       "commence_time": "2026-12-24T01:10:00Z",
       "date": "2026-12-23T01:58:51.065204+00:00",
-      "graded": false,
-      "result": null,
-      "profit": null
+      "graded": true,
+      "result": "WIN",
+      "profit": 19.88,
+      "home_score": 96,
+      "away_score": 104
     },
     {
       "game": "Indiana Pacers @ Phoenix Suns",
@@ -5926,9 +5938,11 @@
       "win_probability": 57.3,
       "commence_time": "2026-12-24T02:10:00Z",
       "date": "2026-12-23T01:58:51.065204+00:00",
-      "graded": false,
-      "result": null,
-      "profit": null
+      "graded": true,
+      "result": "LOSS",
+      "profit": -100,
+      "home_score": 82,
+      "away_score": 111
     },
     {
       "game": "Denver Nuggets @ Los Angeles Lakers",
@@ -5954,9 +5968,11 @@
       "win_probability": 73.2,
       "commence_time": "2026-12-24T00:10:00Z",
       "date": "2026-12-23T05:26:20.009879+00:00",
-      "graded": false,
-      "result": null,
-      "profit": null
+      "graded": true,
+      "result": "WIN",
+      "profit": 31.35,
+      "home_score": 112,
+      "away_score": 125
     },
     {
       "game": "Toronto Raptors @ Memphis Grizzlies",
@@ -5968,9 +5984,11 @@
       "win_probability": 69.7,
       "commence_time": "2026-12-24T01:10:00Z",
       "date": "2026-12-23T05:26:20.009879+00:00",
-      "graded": false,
-      "result": null,
-      "profit": null
+      "graded": true,
+      "result": "WIN",
+      "profit": 37.88,
+      "home_score": 141,
+      "away_score": 104
     },
     {
       "game": "Oklahoma City Thunder @ New Orleans Pelicans",
@@ -5982,9 +6000,11 @@
       "win_probability": 50.9,
       "commence_time": "2026-12-24T01:10:00Z",
       "date": "2026-12-23T05:26:20.009879+00:00",
-      "graded": false,
-      "result": null,
-      "profit": null
+      "graded": true,
+      "result": "LOSS",
+      "profit": -100,
+      "home_score": 98,
+      "away_score": 108
     },
     {
       "game": "Dallas Mavericks @ Sacramento Kings",
@@ -6017,45 +6037,45 @@
   ],
   "summary": {
     "MEDIUM": {
-      "wins": 99,
-      "losses": 47,
-      "total": 146,
+      "wins": 101,
+      "losses": 48,
+      "total": 149,
       "win_pct": 67.8,
-      "roi": 1.2,
-      "profit": 173.65
+      "roi": 1.0,
+      "profit": 155.97
     },
     "HIGH": {
-      "wins": 91,
+      "wins": 95,
       "losses": 24,
-      "total": 115,
-      "win_pct": 79.1,
-      "roi": -4.3,
-      "profit": -495.96
+      "total": 119,
+      "win_pct": 79.8,
+      "roi": -3.4,
+      "profit": -401.44
     },
     "LOW": {
       "wins": 57,
-      "losses": 43,
-      "total": 100,
-      "win_pct": 57.0,
-      "roi": 4.2,
-      "profit": 417.87
+      "losses": 46,
+      "total": 103,
+      "win_pct": 55.3,
+      "roi": 1.1,
+      "profit": 117.87
     },
     "overall_7d": {
-      "wins": 24,
-      "losses": 11,
-      "total": 35,
-      "win_pct": 68.6,
-      "roi": -0.4,
-      "profit": -13.28
+      "wins": 28,
+      "losses": 14,
+      "total": 42,
+      "win_pct": 66.7,
+      "roi": -6.4,
+      "profit": -270.57
     },
     "overall_30d": {
-      "wins": 90,
-      "losses": 54,
-      "total": 144,
-      "win_pct": 62.5,
-      "roi": -6.5,
-      "profit": -941.56
+      "wins": 96,
+      "losses": 58,
+      "total": 154,
+      "win_pct": 62.3,
+      "roi": -7.6,
+      "profit": -1164.72
     }
   },
-  "last_graded": "2026-12-23T12:40:19.727345+00:00"
+  "last_graded": "2026-12-24T05:29:13.679944+00:00"
 }
