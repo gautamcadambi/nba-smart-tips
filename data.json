@@ -1,5 +1,5 @@
 {
-  "last_updated": "December 24, 2026 at 05:33 PM UTC",
+  "last_updated": "December 25, 2026 at 02:11 AM UTC",
   "total_games": 5,
   "games": [
     {
@@ -8,76 +8,76 @@
       "away_team": "San Antonio Spurs",
       "home_abbr": "NYK",
       "away_abbr": "SAS",
-      "home_ml": "+150",
-      "away_ml": "-178",
-      "home_ml_raw": 150,
-      "away_ml_raw": -178,
-      "home_prob": 38.5,
-      "away_prob": 61.5,
-      "spread": "NYK +4.5",
+      "home_ml": "+180",
+      "away_ml": "-216",
+      "home_ml_raw": 180,
+      "away_ml_raw": -216,
+      "home_prob": 34.3,
+      "away_prob": 65.7,
+      "spread": "NYK +5.5",
       "favorite": "San Antonio Spurs",
       "pick": "San Antonio Spurs",
       "pick_abbr": "SAS",
-      "moneyline": "-178",
-      "win_probability": 61.5,
+      "moneyline": "-216",
+      "win_probability": 65.7,
       "confidence": "MEDIUM",
       "confidence_stars": "\u2605\u2605\u2606",
       "commence_time": "2026-12-25T17:00:00Z",
       "line_movement": {
         "home": {
           "direction": "longer",
-          "points_moved": 2,
-          "steam": false,
-          "label": "\ud83d\udd34 +150 \u2190 +148",
-          "old_ml": "+148",
-          "new_ml": "+150"
+          "points_moved": 30,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM +180 \u2190 +150",
+          "old_ml": "+150",
+          "new_ml": "+180"
         },
         "away": {
           "direction": "shorter",
-          "points_moved": 1,
-          "steam": false,
-          "label": "\ud83d\udfe2 -178 \u2190 -177",
-          "old_ml": "-177",
-          "new_ml": "-178"
+          "points_moved": 38,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM -216 \u2190 -178",
+          "old_ml": "-178",
+          "new_ml": "-216"
         },
         "pick": {
           "direction": "shorter",
-          "points_moved": 1,
-          "steam": false,
-          "label": "\ud83d\udfe2 -178 \u2190 -177",
-          "old_ml": "-177",
-          "new_ml": "-178"
+          "points_moved": 38,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM -216 \u2190 -178",
+          "old_ml": "-178",
+          "new_ml": "-216"
         },
-        "snapshot_time": "December 24, 2026 at 12:47 PM UTC"
+        "snapshot_time": "December 24, 2026 at 05:33 PM UTC"
       },
       "fatigue": {
         "home": {
-          "status": "B2B",
-          "label": "Back-to-Back \u26a0\ufe0f",
-          "battery": 20,
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
           "last_game": "Dec 23",
-          "days_rest": 1,
+          "days_rest": 2,
           "games_last_4d": 2,
           "travel_miles": 404,
           "travel_desc": "404 mi road trip",
           "source": "ESPN Scoreboard API"
         },
         "away": {
-          "status": "B2B",
-          "label": "Back-to-Back \u26a0\ufe0f",
-          "battery": 20,
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
           "last_game": "Dec 23",
-          "days_rest": 1,
-          "games_last_4d": 3,
+          "days_rest": 2,
+          "games_last_4d": 2,
           "travel_miles": 1579,
           "travel_desc": "1,579 mi road trip",
           "source": "ESPN Scoreboard API"
         }
       },
       "edge_factors": [
-        "\ud83d\udca4 NYK fatigued (B2B) \u2014 source: ESPN"
+        "\ud83d\udd25 Sharp steam detected"
       ],
-      "injury_notes": "No key injuries.",
+      "injury_notes": "Miles McBride (G); Landry Shamet (G); Jordan Clarkson (G); Mohamed Diawara (F)",
       "sharp": {
         "away_t": null,
         "home_t": null,
@@ -112,10 +112,10 @@
         "source": "\u2014"
       },
       "briefing": {
-        "trend": "NYK on Back-to-Back \u26a0\ufe0f per ESPN schedule data. SAS on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
+        "trend": "San Antonio Spurs hold a 65.7% edge.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line moved -177\u2192-178 (1pts). Pending \u2014 check closer to tip-off",
-        "injury_notes": "No key injuries."
+        "steam": "Line steamed from -178 to -216 (38pt move) \u2014 heavy professional action on San Antonio Spurs.",
+        "injury_notes": "Miles McBride (G); Landry Shamet (G); Jordan Clarkson (G); Mohamed Diawara (F)"
       },
       "live": {
         "status": "pre",
@@ -128,22 +128,22 @@
       },
       "news": [
         {
-          "title": "Kentavious Caldwell-Pope doesn\u2019t hold back on Lakers fans vs. 76ers fans",
-          "source": "ClutchPoints",
-          "link": "https://clutchpoints.com/nba/philadelphia-76ers/76ers-news-kentavious-caldwell-pope-doesnt-hold-back-lakers-fans-vs-philly-fans",
-          "published": "2026-12-23T17:32:58Z"
+          "title": "Knicks lock up All-Star center Towns with four-year, $220 million extension",
+          "source": "www.espn.com - NBA",
+          "link": "https://www.espn.com/nba/story/_/id/50875713/knicks-lock-karl-anthony-towns-220-million-extension",
+          "published": "Thu, 24 Dec 2026 20:08:57 EST"
         },
         {
-          "title": "Kevin Durant Nike sneakers are seeing a surge in resale action after his shocking split with the company",
-          "source": "Fox News",
-          "link": "https://www.foxnews.com/outkick-sports/kevin-durant-nike-sneakers-surge-resale-action-shocking-split-company",
-          "published": "2026-12-23T17:32:37Z"
+          "title": "Through grief, change and a ring, KAT knows his 'value'",
+          "source": "www.espn.com - NBA",
+          "link": "https://www.espn.com/nba/story/_/id/50733807/new-york-knicks-karl-anthony-towns-contract-mindset",
+          "published": "Thu, 24 Dec 2026 20:08:57 EST"
         },
         {
-          "title": "First Look At Air Jordan 8 \u201cNew Orleans Hornets\u201d Revealed",
-          "source": "Hip-Hop Wired",
-          "link": "https://hiphopwired.com/3072070/first-look-at-air-jordan-8-new-orleans-hornets-revealed/",
-          "published": "2026-12-23T17:32:04Z"
+          "title": "NBA on Christmas: What to watch in LeBron's return to L.A. and a Finals rematch",
+          "source": "www.espn.com - NBA",
+          "link": "https://www.espn.com/nba/story/_/id/50849172/nba-christmas-day-games-picks-schedules-odds-stats",
+          "published": "Thu, 24 Dec 2026 20:56:24 EST"
         }
       ]
     },
@@ -153,76 +153,76 @@
       "away_team": "Miami Heat",
       "home_abbr": "BOS",
       "away_abbr": "MIA",
-      "home_ml": "-231",
-      "away_ml": "+191",
-      "home_ml_raw": -231,
-      "away_ml_raw": 191,
-      "home_prob": 67.0,
-      "away_prob": 33.0,
+      "home_ml": "-229",
+      "away_ml": "+190",
+      "home_ml_raw": -229,
+      "away_ml_raw": 190,
+      "home_prob": 66.9,
+      "away_prob": 33.1,
       "spread": "BOS -6.5",
       "favorite": "Boston Celtics",
       "pick": "Boston Celtics",
       "pick_abbr": "BOS",
-      "moneyline": "-231",
-      "win_probability": 67.0,
+      "moneyline": "-229",
+      "win_probability": 66.9,
       "confidence": "MEDIUM",
       "confidence_stars": "\u2605\u2605\u2606",
       "commence_time": "2026-12-25T19:30:00Z",
       "line_movement": {
         "home": {
-          "direction": "none",
-          "points_moved": 0,
+          "direction": "longer",
+          "points_moved": 2,
           "steam": false,
-          "label": "No movement",
+          "label": "\ud83d\udd34 -229 \u2190 -231",
           "old_ml": "-231",
-          "new_ml": "-231"
+          "new_ml": "-229"
         },
         "away": {
-          "direction": "none",
-          "points_moved": 0,
+          "direction": "shorter",
+          "points_moved": 1,
           "steam": false,
-          "label": "No movement",
+          "label": "\ud83d\udfe2 +190 \u2190 +191",
           "old_ml": "+191",
-          "new_ml": "+191"
+          "new_ml": "+190"
         },
         "pick": {
-          "direction": "none",
-          "points_moved": 0,
+          "direction": "longer",
+          "points_moved": 2,
           "steam": false,
-          "label": "No movement",
+          "label": "\ud83d\udd34 -229 \u2190 -231",
           "old_ml": "-231",
-          "new_ml": "-231"
+          "new_ml": "-229"
         },
-        "snapshot_time": "December 24, 2026 at 12:47 PM UTC"
+        "snapshot_time": "December 24, 2026 at 05:33 PM UTC"
       },
       "fatigue": {
         "home": {
-          "status": "B2B",
-          "label": "Back-to-Back \u26a0\ufe0f",
-          "battery": 20,
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
           "last_game": "Dec 23",
-          "days_rest": 1,
-          "games_last_4d": 2,
+          "days_rest": 2,
+          "games_last_4d": 1,
           "travel_miles": 0,
           "travel_desc": "",
           "source": "ESPN Scoreboard API"
         },
         "away": {
-          "status": "B2B",
-          "label": "Back-to-Back \u26a0\ufe0f",
-          "battery": 20,
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
           "last_game": "Dec 23",
-          "days_rest": 1,
-          "games_last_4d": 3,
+          "days_rest": 2,
+          "games_last_4d": 2,
           "travel_miles": 0,
           "travel_desc": "",
           "source": "ESPN Scoreboard API"
         }
       },
       "edge_factors": [
-        "\ud83d\udca4 MIA fatigued (B2B) \u2014 source: ESPN"
+        "\ud83d\udcca 33.8pt probability edge"
       ],
-      "injury_notes": "No key injuries.",
+      "injury_notes": "Amari Williams (F)",
       "sharp": {
         "away_t": null,
         "home_t": null,
@@ -257,10 +257,10 @@
         "source": "\u2014"
       },
       "briefing": {
-        "trend": "BOS on Back-to-Back \u26a0\ufe0f per ESPN schedule data. MIA on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
+        "trend": "Boston Celtics hold a 66.9% edge.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
-        "injury_notes": "No key injuries."
+        "steam": "Line moved -231\u2192-229 (2pts). Pending \u2014 check closer to tip-off",
+        "injury_notes": "Amari Williams (F)"
       },
       "live": {
         "status": "pre",
@@ -273,22 +273,22 @@
       },
       "news": [
         {
-          "title": "Kentavious Caldwell-Pope doesn\u2019t hold back on Lakers fans vs. 76ers fans",
+          "title": "Key Lakers statistic spells good news for championship dreams",
+          "source": "New York Post",
+          "link": "https://nypost.com/2026/12/23/sports/lakers-right-side-nba-history-telling-statistic/",
+          "published": "2026-12-24T02:11:07Z"
+        },
+        {
+          "title": "How has Lakers\u2019 Luka Doncic improved his defense? He has the answer",
           "source": "ClutchPoints",
-          "link": "https://clutchpoints.com/nba/philadelphia-76ers/76ers-news-kentavious-caldwell-pope-doesnt-hold-back-lakers-fans-vs-philly-fans",
-          "published": "2026-12-23T17:32:58Z"
+          "link": "https://clutchpoints.com/nba/los-angeles-lakers/lakers-news-luka-doncic-improved-defense-answer",
+          "published": "2026-12-24T02:09:07Z"
         },
         {
-          "title": "Kevin Durant Nike sneakers are seeing a surge in resale action after his shocking split with the company",
-          "source": "Fox News",
-          "link": "https://www.foxnews.com/outkick-sports/kevin-durant-nike-sneakers-surge-resale-action-shocking-split-company",
-          "published": "2026-12-23T17:32:37Z"
-        },
-        {
-          "title": "First Look At Air Jordan 8 \u201cNew Orleans Hornets\u201d Revealed",
-          "source": "Hip-Hop Wired",
-          "link": "https://hiphopwired.com/3072070/first-look-at-air-jordan-8-new-orleans-hornets-revealed/",
-          "published": "2026-12-23T17:32:04Z"
+          "title": "Kings' Mike Woodson says Darius Acuff Jr. has 'responded' early",
+          "source": "USA Today",
+          "link": "https://therookiewire.usatoday.com/story/sports/nba/rookie/2026/12/23/kings-darius-acuff-jr-mike-woodson-rookie-year/93339303007/",
+          "published": "2026-12-24T02:03:07Z"
         }
       ]
     },
@@ -298,66 +298,66 @@
       "away_team": "Philadelphia 76ers",
       "home_abbr": "LAL",
       "away_abbr": "PHI",
-      "home_ml": "-149",
-      "away_ml": "+125",
-      "home_ml_raw": -149,
-      "away_ml_raw": 125,
-      "home_prob": 57.4,
-      "away_prob": 42.6,
-      "spread": "LAL -3.5",
-      "favorite": "Los Angeles Lakers",
-      "pick": "Los Angeles Lakers",
-      "pick_abbr": "LAL",
-      "moneyline": "-149",
-      "win_probability": 57.4,
+      "home_ml": "-104",
+      "away_ml": "-114",
+      "home_ml_raw": -104,
+      "away_ml_raw": -114,
+      "home_prob": 48.9,
+      "away_prob": 51.1,
+      "spread": "LAL +1.5",
+      "favorite": "Philadelphia 76ers",
+      "pick": "Philadelphia 76ers",
+      "pick_abbr": "PHI",
+      "moneyline": "-114",
+      "win_probability": 51.1,
       "confidence": "LOW",
       "confidence_stars": "\u2605\u2606\u2606",
       "commence_time": "2026-12-25T22:00:00Z",
       "line_movement": {
         "home": {
-          "direction": "shorter",
-          "points_moved": 1,
-          "steam": false,
-          "label": "\ud83d\udfe2 -149 \u2190 -148",
-          "old_ml": "-148",
-          "new_ml": "-149"
+          "direction": "longer",
+          "points_moved": 45,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM -104 \u2190 -149",
+          "old_ml": "-149",
+          "new_ml": "-104"
         },
         "away": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "No movement",
+          "direction": "shorter",
+          "points_moved": 239,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM -114 \u2190 +125",
           "old_ml": "+125",
-          "new_ml": "+125"
+          "new_ml": "-114"
         },
         "pick": {
           "direction": "shorter",
-          "points_moved": 1,
-          "steam": false,
-          "label": "\ud83d\udfe2 -149 \u2190 -148",
-          "old_ml": "-148",
-          "new_ml": "-149"
+          "points_moved": 239,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM -114 \u2190 +125",
+          "old_ml": "+125",
+          "new_ml": "-114"
         },
-        "snapshot_time": "December 24, 2026 at 12:47 PM UTC"
+        "snapshot_time": "December 24, 2026 at 05:33 PM UTC"
       },
       "fatigue": {
         "home": {
-          "status": "B2B",
-          "label": "Back-to-Back \u26a0\ufe0f",
-          "battery": 20,
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
           "last_game": "Dec 23",
-          "days_rest": 1,
+          "days_rest": 2,
           "games_last_4d": 2,
           "travel_miles": 0,
           "travel_desc": "",
           "source": "ESPN Scoreboard API"
         },
         "away": {
-          "status": "B2B",
-          "label": "Back-to-Back \u26a0\ufe0f",
-          "battery": 20,
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
           "last_game": "Dec 23",
-          "days_rest": 1,
+          "days_rest": 2,
           "games_last_4d": 2,
           "travel_miles": 448,
           "travel_desc": "448 mi road trip",
@@ -365,9 +365,9 @@
         }
       },
       "edge_factors": [
-        "\ud83d\udca4 PHI fatigued (B2B) \u2014 source: ESPN"
+        "\ud83d\udd25 Sharp steam detected"
       ],
-      "injury_notes": "No key injuries.",
+      "injury_notes": "Luka Doncic (G); Adem Bona (C); LeBron James (F); Joel Embiid (C)",
       "sharp": {
         "away_t": null,
         "home_t": null,
@@ -402,10 +402,10 @@
         "source": "\u2014"
       },
       "briefing": {
-        "trend": "LAL on Back-to-Back \u26a0\ufe0f per ESPN schedule data. PHI on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
+        "trend": "Philadelphia 76ers hold a 51.1% edge.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line moved -148\u2192-149 (1pts). Pending \u2014 check closer to tip-off",
-        "injury_notes": "No key injuries."
+        "steam": "Line steamed from +125 to -114 (239pt move) \u2014 heavy professional action on Philadelphia 76ers.",
+        "injury_notes": "Luka Doncic (G); Adem Bona (C); LeBron James (F); Joel Embiid (C)"
       },
       "live": {
         "status": "pre",
@@ -418,22 +418,16 @@
       },
       "news": [
         {
-          "title": "Kentavious Caldwell-Pope doesn\u2019t hold back on Lakers fans vs. 76ers fans",
-          "source": "ClutchPoints",
-          "link": "https://clutchpoints.com/nba/philadelphia-76ers/76ers-news-kentavious-caldwell-pope-doesnt-hold-back-lakers-fans-vs-philly-fans",
-          "published": "2026-12-23T17:32:58Z"
+          "title": "Lakers' Doncic out with quad injury for Christmas Day clash with LeBron, 76ers",
+          "source": "www.espn.com - NBA",
+          "link": "https://www.espn.com/nba/story/_/id/50876022/lakers-luka-doncic-miss-christmas-day-clash-sixers",
+          "published": "Thu, 24 Dec 2026 20:28:05 EST"
         },
         {
-          "title": "Kevin Durant Nike sneakers are seeing a surge in resale action after his shocking split with the company",
-          "source": "Fox News",
-          "link": "https://www.foxnews.com/outkick-sports/kevin-durant-nike-sneakers-surge-resale-action-shocking-split-company",
-          "published": "2026-12-23T17:32:37Z"
-        },
-        {
-          "title": "First Look At Air Jordan 8 \u201cNew Orleans Hornets\u201d Revealed",
-          "source": "Hip-Hop Wired",
-          "link": "https://hiphopwired.com/3072070/first-look-at-air-jordan-8-new-orleans-hornets-revealed/",
-          "published": "2026-12-23T17:32:04Z"
+          "title": "Lakers sued in preemptive move by Charter, Spectrum SportsNet",
+          "source": "www.espn.com - NBA",
+          "link": "https://www.espn.com/nba/story/_/id/50871492/lakers-sued-charter-spectrum-sportsnet-2-others-tv-rights",
+          "published": "Thu, 24 Dec 2026 20:28:05 EST"
         }
       ]
     },
@@ -443,77 +437,76 @@
       "away_team": "Oklahoma City Thunder",
       "home_abbr": "MIN",
       "away_abbr": "OKC",
-      "home_ml": "-214",
-      "away_ml": "+178",
-      "home_ml_raw": -214,
-      "away_ml_raw": 178,
-      "home_prob": 65.5,
-      "away_prob": 34.5,
+      "home_ml": "-213",
+      "away_ml": "+177",
+      "home_ml_raw": -213,
+      "away_ml_raw": 177,
+      "home_prob": 65.3,
+      "away_prob": 34.7,
       "spread": "MIN -5.5",
       "favorite": "Minnesota Timberwolves",
       "pick": "Minnesota Timberwolves",
       "pick_abbr": "MIN",
-      "moneyline": "-214",
-      "win_probability": 65.5,
+      "moneyline": "-213",
+      "win_probability": 65.3,
       "confidence": "MEDIUM",
       "confidence_stars": "\u2605\u2605\u2606",
       "commence_time": "2026-12-26T01:00:00Z",
       "line_movement": {
         "home": {
-          "direction": "shorter",
-          "points_moved": 8,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -214 \u2190 -206",
-          "old_ml": "-206",
-          "new_ml": "-214"
+          "direction": "longer",
+          "points_moved": 1,
+          "steam": false,
+          "label": "\ud83d\udd34 -213 \u2190 -214",
+          "old_ml": "-214",
+          "new_ml": "-213"
         },
         "away": {
-          "direction": "longer",
-          "points_moved": 6,
+          "direction": "shorter",
+          "points_moved": 1,
           "steam": false,
-          "label": "\ud83d\udd34 +178 \u2190 +172",
-          "old_ml": "+172",
-          "new_ml": "+178"
+          "label": "\ud83d\udfe2 +177 \u2190 +178",
+          "old_ml": "+178",
+          "new_ml": "+177"
         },
         "pick": {
-          "direction": "shorter",
-          "points_moved": 8,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -214 \u2190 -206",
-          "old_ml": "-206",
-          "new_ml": "-214"
+          "direction": "longer",
+          "points_moved": 1,
+          "steam": false,
+          "label": "\ud83d\udd34 -213 \u2190 -214",
+          "old_ml": "-214",
+          "new_ml": "-213"
         },
-        "snapshot_time": "December 24, 2026 at 12:47 PM UTC"
+        "snapshot_time": "December 24, 2026 at 05:33 PM UTC"
       },
       "fatigue": {
         "home": {
-          "status": "B2B",
-          "label": "Back-to-Back \u26a0\ufe0f",
-          "battery": 20,
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
           "last_game": "Dec 23",
-          "days_rest": 1,
+          "days_rest": 2,
           "games_last_4d": 2,
           "travel_miles": 298,
           "travel_desc": "298 mi road trip",
           "source": "ESPN Scoreboard API"
         },
         "away": {
-          "status": "B2B",
-          "label": "Back-to-Back \u26a0\ufe0f",
-          "battery": 20,
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
           "last_game": "Dec 23",
-          "days_rest": 1,
-          "games_last_4d": 3,
+          "days_rest": 2,
+          "games_last_4d": 2,
           "travel_miles": 576,
           "travel_desc": "576 mi road trip",
           "source": "ESPN Scoreboard API"
         }
       },
       "edge_factors": [
-        "\ud83d\udd25 Sharp steam detected",
-        "\ud83d\udca4 OKC fatigued (B2B) \u2014 source: ESPN"
+        "\ud83d\udcca 30.6pt probability edge"
       ],
-      "injury_notes": "No key injuries.",
+      "injury_notes": "Donte DiVincenzo (G); Terrence Shannon Jr. (G); Bones Hyland (G); Joan Beringer (F)",
       "sharp": {
         "away_t": null,
         "home_t": null,
@@ -548,10 +541,10 @@
         "source": "\u2014"
       },
       "briefing": {
-        "trend": "MIN on Back-to-Back \u26a0\ufe0f per ESPN schedule data. OKC on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
+        "trend": "Minnesota Timberwolves hold a 65.3% edge.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line steamed from -206 to -214 (8pt move) \u2014 heavy professional action on Minnesota Timberwolves.",
-        "injury_notes": "No key injuries."
+        "steam": "Line moved -214\u2192-213 (1pts). Pending \u2014 check closer to tip-off",
+        "injury_notes": "Donte DiVincenzo (G); Terrence Shannon Jr. (G); Bones Hyland (G); Joan Beringer (F)"
       },
       "live": {
         "status": "pre",
@@ -564,22 +557,10 @@
       },
       "news": [
         {
-          "title": "Kentavious Caldwell-Pope doesn\u2019t hold back on Lakers fans vs. 76ers fans",
-          "source": "ClutchPoints",
-          "link": "https://clutchpoints.com/nba/philadelphia-76ers/76ers-news-kentavious-caldwell-pope-doesnt-hold-back-lakers-fans-vs-philly-fans",
-          "published": "2026-12-23T17:32:58Z"
-        },
-        {
-          "title": "Kevin Durant Nike sneakers are seeing a surge in resale action after his shocking split with the company",
-          "source": "Fox News",
-          "link": "https://www.foxnews.com/outkick-sports/kevin-durant-nike-sneakers-surge-resale-action-shocking-split-company",
-          "published": "2026-12-23T17:32:37Z"
-        },
-        {
-          "title": "First Look At Air Jordan 8 \u201cNew Orleans Hornets\u201d Revealed",
-          "source": "Hip-Hop Wired",
-          "link": "https://hiphopwired.com/3072070/first-look-at-air-jordan-8-new-orleans-hornets-revealed/",
-          "published": "2026-12-23T17:32:04Z"
+          "title": "Wolves' star guard Edwards (knee) targeting mid-to-late January return",
+          "source": "www.espn.com - NBA",
+          "link": "https://www.espn.com/nba/story/_/id/50874652/timberwolves-anthony-edwards-knee-targeting-january-return",
+          "published": "Thu, 24 Dec 2026 20:28:05 EST"
         }
       ]
     },
@@ -589,66 +570,66 @@
       "away_team": "Denver Nuggets",
       "home_abbr": "GSW",
       "away_abbr": "DEN",
-      "home_ml": "+123",
-      "away_ml": "-146",
-      "home_ml_raw": 123,
-      "away_ml_raw": -146,
-      "home_prob": 43.0,
-      "away_prob": 57.0,
-      "spread": "GSW +2.5",
+      "home_ml": "+160",
+      "away_ml": "-191",
+      "home_ml_raw": 160,
+      "away_ml_raw": -191,
+      "home_prob": 36.9,
+      "away_prob": 63.1,
+      "spread": "GSW +4.5",
       "favorite": "Denver Nuggets",
       "pick": "Denver Nuggets",
       "pick_abbr": "DEN",
-      "moneyline": "-146",
-      "win_probability": 57.0,
-      "confidence": "LOW",
-      "confidence_stars": "\u2605\u2606\u2606",
+      "moneyline": "-191",
+      "win_probability": 63.1,
+      "confidence": "MEDIUM",
+      "confidence_stars": "\u2605\u2605\u2606",
       "commence_time": "2026-12-26T03:30:00Z",
       "line_movement": {
         "home": {
           "direction": "longer",
-          "points_moved": 8,
+          "points_moved": 37,
           "steam": true,
-          "label": "\ud83d\udd25 STEAM +123 \u2190 +115",
-          "old_ml": "+115",
-          "new_ml": "+123"
+          "label": "\ud83d\udd25 STEAM +160 \u2190 +123",
+          "old_ml": "+123",
+          "new_ml": "+160"
         },
         "away": {
           "direction": "shorter",
-          "points_moved": 9,
+          "points_moved": 45,
           "steam": true,
-          "label": "\ud83d\udd25 STEAM -146 \u2190 -137",
-          "old_ml": "-137",
-          "new_ml": "-146"
+          "label": "\ud83d\udd25 STEAM -191 \u2190 -146",
+          "old_ml": "-146",
+          "new_ml": "-191"
         },
         "pick": {
           "direction": "shorter",
-          "points_moved": 9,
+          "points_moved": 45,
           "steam": true,
-          "label": "\ud83d\udd25 STEAM -146 \u2190 -137",
-          "old_ml": "-137",
-          "new_ml": "-146"
+          "label": "\ud83d\udd25 STEAM -191 \u2190 -146",
+          "old_ml": "-146",
+          "new_ml": "-191"
         },
-        "snapshot_time": "December 24, 2026 at 12:47 PM UTC"
+        "snapshot_time": "December 24, 2026 at 05:33 PM UTC"
       },
       "fatigue": {
         "home": {
-          "status": "B2B",
-          "label": "Back-to-Back \u26a0\ufe0f",
-          "battery": 20,
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
           "last_game": "Dec 23",
-          "days_rest": 1,
-          "games_last_4d": 3,
+          "days_rest": 2,
+          "games_last_4d": 2,
           "travel_miles": 346,
           "travel_desc": "346 mi road trip",
           "source": "ESPN Scoreboard API"
         },
         "away": {
-          "status": "B2B",
-          "label": "Back-to-Back \u26a0\ufe0f",
-          "battery": 20,
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
           "last_game": "Dec 23",
-          "days_rest": 1,
+          "days_rest": 2,
           "games_last_4d": 2,
           "travel_miles": 831,
           "travel_desc": "831 mi road trip",
@@ -656,10 +637,9 @@
         }
       },
       "edge_factors": [
-        "\ud83d\udd25 Sharp steam detected",
-        "\ud83d\udca4 GSW fatigued (B2B) \u2014 source: ESPN"
+        "\ud83d\udd25 Sharp steam detected"
       ],
-      "injury_notes": "No key injuries.",
+      "injury_notes": "De'Anthony Melton (G); Draymond Green (F); Stephen Curry (G); Moses Moody (G)",
       "sharp": {
         "away_t": null,
         "home_t": null,
@@ -694,10 +674,10 @@
         "source": "\u2014"
       },
       "briefing": {
-        "trend": "GSW on Back-to-Back \u26a0\ufe0f per ESPN schedule data. DEN on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
+        "trend": "Denver Nuggets hold a 63.1% edge.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line steamed from -137 to -146 (9pt move) \u2014 heavy professional action on Denver Nuggets.",
-        "injury_notes": "No key injuries."
+        "steam": "Line steamed from -146 to -191 (45pt move) \u2014 heavy professional action on Denver Nuggets.",
+        "injury_notes": "De'Anthony Melton (G); Draymond Green (F); Stephen Curry (G); Moses Moody (G)"
       },
       "live": {
         "status": "pre",
@@ -710,22 +690,22 @@
       },
       "news": [
         {
-          "title": "Kentavious Caldwell-Pope doesn\u2019t hold back on Lakers fans vs. 76ers fans",
-          "source": "ClutchPoints",
-          "link": "https://clutchpoints.com/nba/philadelphia-76ers/76ers-news-kentavious-caldwell-pope-doesnt-hold-back-lakers-fans-vs-philly-fans",
-          "published": "2026-12-23T17:32:58Z"
+          "title": "Sources: DeRozan, Nuggets exploring split amid frustration over his role",
+          "source": "www.espn.com - NBA",
+          "link": "https://www.espn.com/nba/story/_/id/50875643/demar-derozan-nuggets-exploring-split-amid-reduced-role",
+          "published": "Thu, 24 Dec 2026 20:28:05 EST"
         },
         {
-          "title": "Kevin Durant Nike sneakers are seeing a surge in resale action after his shocking split with the company",
-          "source": "Fox News",
-          "link": "https://www.foxnews.com/outkick-sports/kevin-durant-nike-sneakers-surge-resale-action-shocking-split-company",
-          "published": "2026-12-23T17:32:37Z"
+          "title": "Curry's flurry falls short as star still bothered by 'mysterious' injury in loss",
+          "source": "www.espn.com - NBA",
+          "link": "https://www.espn.com/nba/story/_/id/50872572/stephen-curry-plays-elbow-injury-warriors-lose",
+          "published": "Thu, 24 Dec 2026 20:28:05 EST"
         },
         {
-          "title": "First Look At Air Jordan 8 \u201cNew Orleans Hornets\u201d Revealed",
-          "source": "Hip-Hop Wired",
-          "link": "https://hiphopwired.com/3072070/first-look-at-air-jordan-8-new-orleans-hornets-revealed/",
-          "published": "2026-12-23T17:32:04Z"
+          "title": "NBA on Christmas: What to watch in LeBron's return to L.A. and a Finals rematch",
+          "source": "www.espn.com - NBA",
+          "link": "https://www.espn.com/nba/story/_/id/50849172/nba-christmas-day-games-picks-schedules-odds-stats",
+          "published": "Thu, 24 Dec 2026 20:56:24 EST"
         }
       ]
     }
