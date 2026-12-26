@@ -2090,9 +2090,11 @@
       "win_probability": 50.0,
       "commence_time": "2026-12-25T19:30:00Z",
       "date": "2026-11-10T06:40:55.704224+00:00",
-      "graded": false,
-      "result": null,
-      "profit": null
+      "graded": true,
+      "result": "WIN",
+      "profit": 100,
+      "home_score": 131,
+      "away_score": 85
     },
     {
       "game": "Philadelphia 76ers @ Los Angeles Lakers",
@@ -2104,9 +2106,11 @@
       "win_probability": 50.0,
       "commence_time": "2026-12-25T22:00:00Z",
       "date": "2026-11-10T06:40:55.704224+00:00",
-      "graded": false,
-      "result": null,
-      "profit": null
+      "graded": true,
+      "result": "LOSS",
+      "profit": -100,
+      "home_score": 104,
+      "away_score": 126
     },
     {
       "game": "Denver Nuggets @ Golden State Warriors",
@@ -5814,9 +5818,11 @@
       "win_probability": 50.0,
       "commence_time": "2026-12-25T17:00:00Z",
       "date": "2026-12-22T06:01:37.858370+00:00",
-      "graded": false,
-      "result": null,
-      "profit": null
+      "graded": true,
+      "result": "LOSS",
+      "profit": -100,
+      "home_score": 91,
+      "away_score": 93
     },
     {
       "game": "Oklahoma City Thunder @ Minnesota Timberwolves",
@@ -6039,6 +6045,20 @@
       "profit": -100,
       "home_score": 114,
       "away_score": 109
+    },
+    {
+      "game": "Portland Trail Blazers @ Washington Wizards",
+      "pick": "Portland Trail Blazers",
+      "pick_abbr": "POR",
+      "moneyline": "-210",
+      "moneyline_raw": -210,
+      "confidence": "MEDIUM",
+      "win_probability": 65.1,
+      "commence_time": "2026-12-26T18:10:00Z",
+      "date": "2026-12-26T02:03:38.800876+00:00",
+      "graded": false,
+      "result": null,
+      "profit": null
     }
   ],
   "summary": {
@@ -6059,29 +6079,29 @@
       "profit": -401.44
     },
     "LOW": {
-      "wins": 57,
-      "losses": 46,
-      "total": 103,
-      "win_pct": 55.3,
-      "roi": 1.1,
-      "profit": 117.87
+      "wins": 58,
+      "losses": 48,
+      "total": 106,
+      "win_pct": 54.7,
+      "roi": 0.2,
+      "profit": 17.87
     },
     "overall_7d": {
-      "wins": 29,
-      "losses": 16,
-      "total": 45,
-      "win_pct": 64.4,
-      "roi": -9.5,
-      "profit": -425.93
+      "wins": 23,
+      "losses": 14,
+      "total": 37,
+      "win_pct": 62.2,
+      "roi": -14.6,
+      "profit": -538.46
     },
     "overall_30d": {
-      "wins": 93,
-      "losses": 58,
-      "total": 151,
-      "win_pct": 61.6,
-      "roi": -9.4,
-      "profit": -1419.08
+      "wins": 91,
+      "losses": 56,
+      "total": 147,
+      "win_pct": 61.9,
+      "roi": -8.8,
+      "profit": -1298.45
     }
   },
-  "last_graded": "2026-12-24T12:46:47.675222+00:00"
+  "last_graded": "2026-12-26T02:02:52.952829+00:00"
 }

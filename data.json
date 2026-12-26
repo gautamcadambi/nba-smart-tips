@@ -1,516 +1,82 @@
 {
-  "last_updated": "December 25, 2026 at 05:30 PM UTC",
-  "total_games": 5,
+  "last_updated": "December 26, 2026 at 02:03 AM UTC",
+  "total_games": 4,
   "games": [
-    {
-      "game": "San Antonio Spurs @ New York Knicks",
-      "home_team": "New York Knicks",
-      "away_team": "San Antonio Spurs",
-      "home_abbr": "NYK",
-      "away_abbr": "SAS",
-      "home_ml": "+189",
-      "away_ml": "-250",
-      "home_ml_raw": 189,
-      "away_ml_raw": -250,
-      "home_prob": 32.6,
-      "away_prob": 67.4,
-      "spread": "NYK +5.5",
-      "favorite": "San Antonio Spurs",
-      "pick": "San Antonio Spurs",
-      "pick_abbr": "SAS",
-      "moneyline": "-250",
-      "win_probability": 67.4,
-      "confidence": "MEDIUM",
-      "confidence_stars": "\u2605\u2605\u2606",
-      "commence_time": "2026-12-25T17:11:00Z",
-      "line_movement": {
-        "home": {
-          "direction": "longer",
-          "points_moved": 19,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM +189 \u2190 +170",
-          "old_ml": "+170",
-          "new_ml": "+189"
-        },
-        "away": {
-          "direction": "shorter",
-          "points_moved": 46,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -250 \u2190 -204",
-          "old_ml": "-204",
-          "new_ml": "-250"
-        },
-        "pick": {
-          "direction": "shorter",
-          "points_moved": 46,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -250 \u2190 -204",
-          "old_ml": "-204",
-          "new_ml": "-250"
-        },
-        "snapshot_time": "December 25, 2026 at 12:23 PM UTC"
-      },
-      "fatigue": {
-        "home": {
-          "status": "SOME_REST",
-          "label": "1 day rest",
-          "battery": 68,
-          "last_game": "Dec 23",
-          "days_rest": 2,
-          "games_last_4d": 2,
-          "travel_miles": 404,
-          "travel_desc": "404 mi road trip",
-          "source": "ESPN Scoreboard API"
-        },
-        "away": {
-          "status": "SOME_REST",
-          "label": "1 day rest",
-          "battery": 68,
-          "last_game": "Dec 23",
-          "days_rest": 2,
-          "games_last_4d": 2,
-          "travel_miles": 1579,
-          "travel_desc": "1,579 mi road trip",
-          "source": "ESPN Scoreboard API"
-        }
-      },
-      "edge_factors": [
-        "\ud83d\udd25 Sharp steam detected"
-      ],
-      "injury_notes": "No key injuries.",
-      "sharp": {
-        "away_t": null,
-        "home_t": null,
-        "source": null,
-        "sharp_signal": null,
-        "sharp_label": "Pending \u2014 check closer to tip-off",
-        "rlm": false
-      },
-      "form": {
-        "home": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        },
-        "away": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        }
-      },
-      "h2h": {
-        "total_meetings": 0,
-        "home_wins": 0,
-        "away_wins": 0,
-        "meetings": [],
-        "source": "\u2014"
-      },
-      "briefing": {
-        "trend": "San Antonio Spurs hold a 67.4% edge.",
-        "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line steamed from -204 to -250 (46pt move) \u2014 heavy professional action on San Antonio Spurs.",
-        "injury_notes": "No key injuries."
-      },
-      "live": {
-        "status": "pre",
-        "status_detail": "Upcoming",
-        "period": 0,
-        "clock": "",
-        "home_score": 0,
-        "away_score": 0,
-        "spread_alert": null
-      },
-      "news": [
-        {
-          "title": "Stephen A. Smith has one Christmas wish for LeBron James",
-          "source": "The Big Lead",
-          "link": "https://www.thebiglead.com/stephen-a-smith-one-christmas-wish-lebron-james/",
-          "published": "2026-12-24T17:25:10Z"
-        },
-        {
-          "title": "How the Protect College Sports Act could affect international players",
-          "source": "USA Today",
-          "link": "https://uclawire.usatoday.com/story/sports/college/ucla/mens-basketball/2026/12/24/how-the-protect-college-sports-act-could-affect-international-players-ucla-bruins-kusturica/93372699007/",
-          "published": "2026-12-24T17:24:04Z"
-        },
-        {
-          "title": "Sixers enter Christmas spiraling down and with real reasons for alarm",
-          "source": "Nbcsportsphiladelphia.com",
-          "link": "https://www.nbcsportsphiladelphia.com/nba/philadelphia-76ers/sixers-enter-christmas-spiraling-down-and-with-real-reasons-for-alarm/776585/?partner=yahoo",
-          "published": "2026-12-24T17:21:42Z"
-        }
-      ]
-    },
-    {
-      "game": "Miami Heat @ Boston Celtics",
-      "home_team": "Boston Celtics",
-      "away_team": "Miami Heat",
-      "home_abbr": "BOS",
-      "away_abbr": "MIA",
-      "home_ml": "-230",
-      "away_ml": "+191",
-      "home_ml_raw": -230,
-      "away_ml_raw": 191,
-      "home_prob": 67.0,
-      "away_prob": 33.0,
-      "spread": "BOS -6.5",
-      "favorite": "Boston Celtics",
-      "pick": "Boston Celtics",
-      "pick_abbr": "BOS",
-      "moneyline": "-230",
-      "win_probability": 67.0,
-      "confidence": "MEDIUM",
-      "confidence_stars": "\u2605\u2605\u2606",
-      "commence_time": "2026-12-25T19:30:00Z",
-      "line_movement": {
-        "home": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "No movement",
-          "old_ml": "-230",
-          "new_ml": "-230"
-        },
-        "away": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "No movement",
-          "old_ml": "+191",
-          "new_ml": "+191"
-        },
-        "pick": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "No movement",
-          "old_ml": "-230",
-          "new_ml": "-230"
-        },
-        "snapshot_time": "December 25, 2026 at 12:23 PM UTC"
-      },
-      "fatigue": {
-        "home": {
-          "status": "SOME_REST",
-          "label": "1 day rest",
-          "battery": 68,
-          "last_game": "Dec 23",
-          "days_rest": 2,
-          "games_last_4d": 1,
-          "travel_miles": 0,
-          "travel_desc": "",
-          "source": "ESPN Scoreboard API"
-        },
-        "away": {
-          "status": "SOME_REST",
-          "label": "1 day rest",
-          "battery": 68,
-          "last_game": "Dec 23",
-          "days_rest": 2,
-          "games_last_4d": 2,
-          "travel_miles": 0,
-          "travel_desc": "",
-          "source": "ESPN Scoreboard API"
-        }
-      },
-      "edge_factors": [
-        "\ud83d\udcca 34.0pt probability edge"
-      ],
-      "injury_notes": "No key injuries.",
-      "sharp": {
-        "away_t": null,
-        "home_t": null,
-        "source": null,
-        "sharp_signal": null,
-        "sharp_label": "Pending \u2014 check closer to tip-off",
-        "rlm": false
-      },
-      "form": {
-        "home": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        },
-        "away": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        }
-      },
-      "h2h": {
-        "total_meetings": 0,
-        "home_wins": 0,
-        "away_wins": 0,
-        "meetings": [],
-        "source": "\u2014"
-      },
-      "briefing": {
-        "trend": "Boston Celtics hold a 67.0% edge.",
-        "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
-        "injury_notes": "No key injuries."
-      },
-      "live": {
-        "status": "pre",
-        "status_detail": "Upcoming",
-        "period": 0,
-        "clock": "",
-        "home_score": 0,
-        "away_score": 0,
-        "spread_alert": null
-      },
-      "news": [
-        {
-          "title": "Stephen A. Smith has one Christmas wish for LeBron James",
-          "source": "The Big Lead",
-          "link": "https://www.thebiglead.com/stephen-a-smith-one-christmas-wish-lebron-james/",
-          "published": "2026-12-24T17:25:10Z"
-        },
-        {
-          "title": "How the Protect College Sports Act could affect international players",
-          "source": "USA Today",
-          "link": "https://uclawire.usatoday.com/story/sports/college/ucla/mens-basketball/2026/12/24/how-the-protect-college-sports-act-could-affect-international-players-ucla-bruins-kusturica/93372699007/",
-          "published": "2026-12-24T17:24:04Z"
-        },
-        {
-          "title": "Sixers enter Christmas spiraling down and with real reasons for alarm",
-          "source": "Nbcsportsphiladelphia.com",
-          "link": "https://www.nbcsportsphiladelphia.com/nba/philadelphia-76ers/sixers-enter-christmas-spiraling-down-and-with-real-reasons-for-alarm/776585/?partner=yahoo",
-          "published": "2026-12-24T17:21:42Z"
-        }
-      ]
-    },
-    {
-      "game": "Philadelphia 76ers @ Los Angeles Lakers",
-      "home_team": "Los Angeles Lakers",
-      "away_team": "Philadelphia 76ers",
-      "home_abbr": "LAL",
-      "away_abbr": "PHI",
-      "home_ml": "-112",
-      "away_ml": "-105",
-      "home_ml_raw": -112,
-      "away_ml_raw": -105,
-      "home_prob": 50.8,
-      "away_prob": 49.2,
-      "spread": "LAL -1.5",
-      "favorite": "Los Angeles Lakers",
-      "pick": "Los Angeles Lakers",
-      "pick_abbr": "LAL",
-      "moneyline": "-112",
-      "win_probability": 50.8,
-      "confidence": "LOW",
-      "confidence_stars": "\u2605\u2606\u2606",
-      "commence_time": "2026-12-25T22:00:00Z",
-      "line_movement": {
-        "home": {
-          "direction": "shorter",
-          "points_moved": 8,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -112 \u2190 -104",
-          "old_ml": "-104",
-          "new_ml": "-112"
-        },
-        "away": {
-          "direction": "longer",
-          "points_moved": 9,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -105 \u2190 -114",
-          "old_ml": "-114",
-          "new_ml": "-105"
-        },
-        "pick": {
-          "direction": "shorter",
-          "points_moved": 8,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -112 \u2190 -104",
-          "old_ml": "-104",
-          "new_ml": "-112"
-        },
-        "snapshot_time": "December 25, 2026 at 12:23 PM UTC"
-      },
-      "fatigue": {
-        "home": {
-          "status": "SOME_REST",
-          "label": "1 day rest",
-          "battery": 68,
-          "last_game": "Dec 23",
-          "days_rest": 2,
-          "games_last_4d": 2,
-          "travel_miles": 0,
-          "travel_desc": "",
-          "source": "ESPN Scoreboard API"
-        },
-        "away": {
-          "status": "SOME_REST",
-          "label": "1 day rest",
-          "battery": 68,
-          "last_game": "Dec 23",
-          "days_rest": 2,
-          "games_last_4d": 2,
-          "travel_miles": 448,
-          "travel_desc": "448 mi road trip",
-          "source": "ESPN Scoreboard API"
-        }
-      },
-      "edge_factors": [
-        "\ud83d\udd25 Sharp steam detected"
-      ],
-      "injury_notes": "No key injuries.",
-      "sharp": {
-        "away_t": null,
-        "home_t": null,
-        "source": null,
-        "sharp_signal": null,
-        "sharp_label": "Pending \u2014 check closer to tip-off",
-        "rlm": false
-      },
-      "form": {
-        "home": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        },
-        "away": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        }
-      },
-      "h2h": {
-        "total_meetings": 0,
-        "home_wins": 0,
-        "away_wins": 0,
-        "meetings": [],
-        "source": "\u2014"
-      },
-      "briefing": {
-        "trend": "Los Angeles Lakers hold a 50.8% edge.",
-        "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line steamed from -104 to -112 (8pt move) \u2014 heavy professional action on Los Angeles Lakers.",
-        "injury_notes": "No key injuries."
-      },
-      "live": {
-        "status": "pre",
-        "status_detail": "Upcoming",
-        "period": 0,
-        "clock": "",
-        "home_score": 0,
-        "away_score": 0,
-        "spread_alert": null
-      },
-      "news": [
-        {
-          "title": "Stephen A. Smith has one Christmas wish for LeBron James",
-          "source": "The Big Lead",
-          "link": "https://www.thebiglead.com/stephen-a-smith-one-christmas-wish-lebron-james/",
-          "published": "2026-12-24T17:25:10Z"
-        },
-        {
-          "title": "How the Protect College Sports Act could affect international players",
-          "source": "USA Today",
-          "link": "https://uclawire.usatoday.com/story/sports/college/ucla/mens-basketball/2026/12/24/how-the-protect-college-sports-act-could-affect-international-players-ucla-bruins-kusturica/93372699007/",
-          "published": "2026-12-24T17:24:04Z"
-        },
-        {
-          "title": "Sixers enter Christmas spiraling down and with real reasons for alarm",
-          "source": "Nbcsportsphiladelphia.com",
-          "link": "https://www.nbcsportsphiladelphia.com/nba/philadelphia-76ers/sixers-enter-christmas-spiraling-down-and-with-real-reasons-for-alarm/776585/?partner=yahoo",
-          "published": "2026-12-24T17:21:42Z"
-        }
-      ]
-    },
     {
       "game": "Oklahoma City Thunder @ Minnesota Timberwolves",
       "home_team": "Minnesota Timberwolves",
       "away_team": "Oklahoma City Thunder",
       "home_abbr": "MIN",
       "away_abbr": "OKC",
-      "home_ml": "-185",
-      "away_ml": "+155",
-      "home_ml_raw": -185,
-      "away_ml_raw": 155,
-      "home_prob": 62.3,
-      "away_prob": 37.7,
-      "spread": "MIN -4.5",
+      "home_ml": "-322",
+      "away_ml": "+238",
+      "home_ml_raw": -322,
+      "away_ml_raw": 238,
+      "home_prob": 72.1,
+      "away_prob": 27.9,
+      "spread": "MIN -6.5",
       "favorite": "Minnesota Timberwolves",
       "pick": "Minnesota Timberwolves",
       "pick_abbr": "MIN",
-      "moneyline": "-185",
-      "win_probability": 62.3,
-      "confidence": "MEDIUM",
-      "confidence_stars": "\u2605\u2605\u2606",
-      "commence_time": "2026-12-26T01:00:00Z",
+      "moneyline": "-322",
+      "win_probability": 72.1,
+      "confidence": "HIGH",
+      "confidence_stars": "\u2605\u2605\u2605",
+      "commence_time": "2026-12-26T01:13:00Z",
       "line_movement": {
         "home": {
-          "direction": "longer",
-          "points_moved": 19,
+          "direction": "shorter",
+          "points_moved": 137,
           "steam": true,
-          "label": "\ud83d\udd25 STEAM -185 \u2190 -204",
-          "old_ml": "-204",
-          "new_ml": "-185"
+          "label": "\ud83d\udd25 STEAM -322 \u2190 -185",
+          "old_ml": "-185",
+          "new_ml": "-322"
         },
         "away": {
-          "direction": "shorter",
-          "points_moved": 15,
+          "direction": "longer",
+          "points_moved": 83,
           "steam": true,
-          "label": "\ud83d\udd25 STEAM +155 \u2190 +170",
-          "old_ml": "+170",
-          "new_ml": "+155"
+          "label": "\ud83d\udd25 STEAM +238 \u2190 +155",
+          "old_ml": "+155",
+          "new_ml": "+238"
         },
         "pick": {
-          "direction": "longer",
-          "points_moved": 19,
+          "direction": "shorter",
+          "points_moved": 137,
           "steam": true,
-          "label": "\ud83d\udd25 STEAM -185 \u2190 -204",
-          "old_ml": "-204",
-          "new_ml": "-185"
+          "label": "\ud83d\udd25 STEAM -322 \u2190 -185",
+          "old_ml": "-185",
+          "new_ml": "-322"
         },
-        "snapshot_time": "December 25, 2026 at 12:23 PM UTC"
+        "snapshot_time": "December 25, 2026 at 05:30 PM UTC"
       },
       "fatigue": {
         "home": {
-          "status": "SOME_REST",
-          "label": "1 day rest",
-          "battery": 68,
-          "last_game": "Dec 23",
-          "days_rest": 2,
+          "status": "B2B",
+          "label": "Back-to-Back \u26a0\ufe0f",
+          "battery": 20,
+          "last_game": "Dec 25",
+          "days_rest": 1,
           "games_last_4d": 2,
           "travel_miles": 298,
           "travel_desc": "298 mi road trip",
           "source": "ESPN Scoreboard API"
         },
         "away": {
-          "status": "SOME_REST",
-          "label": "1 day rest",
-          "battery": 68,
-          "last_game": "Dec 23",
-          "days_rest": 2,
-          "games_last_4d": 2,
-          "travel_miles": 576,
-          "travel_desc": "576 mi road trip",
+          "status": "B2B",
+          "label": "Back-to-Back \u26a0\ufe0f",
+          "battery": 20,
+          "last_game": "Dec 25",
+          "days_rest": 1,
+          "games_last_4d": 3,
+          "travel_miles": 694,
+          "travel_desc": "694 mi road trip",
           "source": "ESPN Scoreboard API"
         }
       },
       "edge_factors": [
-        "\ud83d\udd25 Sharp steam detected"
+        "\ud83d\udd25 Sharp steam detected",
+        "\ud83d\udca4 OKC fatigued (B2B) \u2014 source: ESPN"
       ],
       "injury_notes": "No key injuries.",
       "sharp": {
@@ -547,9 +113,9 @@
         "source": "\u2014"
       },
       "briefing": {
-        "trend": "Minnesota Timberwolves hold a 62.3% edge.",
+        "trend": "MIN on Back-to-Back \u26a0\ufe0f per ESPN schedule data. OKC on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line steamed from -204 to -185 (19pt move) \u2014 heavy professional action on Minnesota Timberwolves.",
+        "steam": "Line steamed from -185 to -322 (137pt move) \u2014 heavy professional action on Minnesota Timberwolves.",
         "injury_notes": "No key injuries."
       },
       "live": {
@@ -563,22 +129,22 @@
       },
       "news": [
         {
-          "title": "Stephen A. Smith has one Christmas wish for LeBron James",
-          "source": "The Big Lead",
-          "link": "https://www.thebiglead.com/stephen-a-smith-one-christmas-wish-lebron-james/",
-          "published": "2026-12-24T17:25:10Z"
+          "title": "Charlotte Bobcats jersey history No. 11 Earl Boykins 2007-2008",
+          "source": "Yahoo Entertainment",
+          "link": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_ba768b87-2945-49b4-b0e4-defabe1929e3",
+          "published": "2026-12-25T02:00:51Z"
         },
         {
-          "title": "How the Protect College Sports Act could affect international players",
+          "title": "Every player from California to play for the Golden State Warriors - Pete Verhoeven",
           "source": "USA Today",
-          "link": "https://uclawire.usatoday.com/story/sports/college/ucla/mens-basketball/2026/12/24/how-the-protect-college-sports-act-could-affect-international-players-ucla-bruins-kusturica/93372699007/",
-          "published": "2026-12-24T17:24:04Z"
+          "link": "https://warriorswire.usatoday.com/story/sports/nba/warriors/2026/12/24/every-player-from-california-to-play-for-the-warriors-pete-verhoeven/93307663007/",
+          "published": "2026-12-25T02:00:27Z"
         },
         {
-          "title": "Sixers enter Christmas spiraling down and with real reasons for alarm",
-          "source": "Nbcsportsphiladelphia.com",
-          "link": "https://www.nbcsportsphiladelphia.com/nba/philadelphia-76ers/sixers-enter-christmas-spiraling-down-and-with-real-reasons-for-alarm/776585/?partner=yahoo",
-          "published": "2026-12-24T17:21:42Z"
+          "title": "Houston Rockets jersey history No. 55 - Dikembe Mutombo",
+          "source": "USA Today",
+          "link": "https://rocketswire.usatoday.com/story/sports/nba/rockets/2026/12/24/rockets-jersey-history-no-55-dikembe-mutombo/93305463007/",
+          "published": "2026-12-25T02:00:20Z"
         }
       ]
     },
@@ -588,74 +154,74 @@
       "away_team": "Denver Nuggets",
       "home_abbr": "GSW",
       "away_abbr": "DEN",
-      "home_ml": "+160",
-      "away_ml": "-191",
-      "home_ml_raw": 160,
-      "away_ml_raw": -191,
-      "home_prob": 36.9,
-      "away_prob": 63.1,
-      "spread": "GSW +4.5",
+      "home_ml": "+137",
+      "away_ml": "-162",
+      "home_ml_raw": 137,
+      "away_ml_raw": -162,
+      "home_prob": 40.6,
+      "away_prob": 59.4,
+      "spread": "GSW +3.5",
       "favorite": "Denver Nuggets",
       "pick": "Denver Nuggets",
       "pick_abbr": "DEN",
-      "moneyline": "-191",
-      "win_probability": 63.1,
+      "moneyline": "-162",
+      "win_probability": 59.4,
       "confidence": "MEDIUM",
       "confidence_stars": "\u2605\u2605\u2606",
-      "commence_time": "2026-12-26T03:30:00Z",
+      "commence_time": "2026-12-26T03:40:00Z",
       "line_movement": {
         "home": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "No movement",
+          "direction": "shorter",
+          "points_moved": 23,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM +137 \u2190 +160",
           "old_ml": "+160",
-          "new_ml": "+160"
+          "new_ml": "+137"
         },
         "away": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "No movement",
+          "direction": "longer",
+          "points_moved": 29,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM -162 \u2190 -191",
           "old_ml": "-191",
-          "new_ml": "-191"
+          "new_ml": "-162"
         },
         "pick": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "No movement",
+          "direction": "longer",
+          "points_moved": 29,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM -162 \u2190 -191",
           "old_ml": "-191",
-          "new_ml": "-191"
+          "new_ml": "-162"
         },
-        "snapshot_time": "December 25, 2026 at 12:23 PM UTC"
+        "snapshot_time": "December 25, 2026 at 05:30 PM UTC"
       },
       "fatigue": {
         "home": {
-          "status": "SOME_REST",
-          "label": "1 day rest",
-          "battery": 68,
+          "status": "RESTED",
+          "label": "2 days rest \u2705",
+          "battery": 88,
           "last_game": "Dec 23",
-          "days_rest": 2,
+          "days_rest": 3,
           "games_last_4d": 2,
           "travel_miles": 346,
           "travel_desc": "346 mi road trip",
           "source": "ESPN Scoreboard API"
         },
         "away": {
-          "status": "SOME_REST",
-          "label": "1 day rest",
-          "battery": 68,
+          "status": "RESTED",
+          "label": "2 days rest \u2705",
+          "battery": 88,
           "last_game": "Dec 23",
-          "days_rest": 2,
-          "games_last_4d": 2,
+          "days_rest": 3,
+          "games_last_4d": 1,
           "travel_miles": 831,
           "travel_desc": "831 mi road trip",
           "source": "ESPN Scoreboard API"
         }
       },
       "edge_factors": [
-        "\ud83d\udcca 26.2pt probability edge"
+        "\ud83d\udd25 Sharp steam detected"
       ],
       "injury_notes": "No key injuries.",
       "sharp": {
@@ -692,7 +258,152 @@
         "source": "\u2014"
       },
       "briefing": {
-        "trend": "Denver Nuggets hold a 63.1% edge.",
+        "trend": "Denver Nuggets hold a 59.4% edge.",
+        "matchup": "Both rosters appear healthy \u2014 clean line.",
+        "steam": "Line steamed from -191 to -162 (29pt move) \u2014 heavy professional action on Denver Nuggets.",
+        "injury_notes": "No key injuries."
+      },
+      "live": {
+        "status": "pre",
+        "status_detail": "Upcoming",
+        "period": 0,
+        "clock": "",
+        "home_score": 0,
+        "away_score": 0,
+        "spread_alert": null
+      },
+      "news": [
+        {
+          "title": "Charlotte Bobcats jersey history No. 11 Earl Boykins 2007-2008",
+          "source": "Yahoo Entertainment",
+          "link": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_ba768b87-2945-49b4-b0e4-defabe1929e3",
+          "published": "2026-12-25T02:00:51Z"
+        },
+        {
+          "title": "Every player from California to play for the Golden State Warriors - Pete Verhoeven",
+          "source": "USA Today",
+          "link": "https://warriorswire.usatoday.com/story/sports/nba/warriors/2026/12/24/every-player-from-california-to-play-for-the-warriors-pete-verhoeven/93307663007/",
+          "published": "2026-12-25T02:00:27Z"
+        },
+        {
+          "title": "Houston Rockets jersey history No. 55 - Dikembe Mutombo",
+          "source": "USA Today",
+          "link": "https://rocketswire.usatoday.com/story/sports/nba/rockets/2026/12/24/rockets-jersey-history-no-55-dikembe-mutombo/93305463007/",
+          "published": "2026-12-25T02:00:20Z"
+        }
+      ]
+    },
+    {
+      "game": "Portland Trail Blazers @ Washington Wizards",
+      "home_team": "Washington Wizards",
+      "away_team": "Portland Trail Blazers",
+      "home_abbr": "WAS",
+      "away_abbr": "POR",
+      "home_ml": "+175",
+      "away_ml": "-210",
+      "home_ml_raw": 175,
+      "away_ml_raw": -210,
+      "home_prob": 34.9,
+      "away_prob": 65.1,
+      "spread": "WAS +5.5",
+      "favorite": "Portland Trail Blazers",
+      "pick": "Portland Trail Blazers",
+      "pick_abbr": "POR",
+      "moneyline": "-210",
+      "win_probability": 65.1,
+      "confidence": "MEDIUM",
+      "confidence_stars": "\u2605\u2605\u2606",
+      "commence_time": "2026-12-26T18:10:00Z",
+      "line_movement": {
+        "home": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "away": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "pick": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "snapshot_time": "\u2014"
+      },
+      "fatigue": {
+        "home": {
+          "status": "RESTED",
+          "label": "2 days rest \u2705",
+          "battery": 88,
+          "last_game": "Dec 23",
+          "days_rest": 3,
+          "games_last_4d": 2,
+          "travel_miles": 0,
+          "travel_desc": "",
+          "source": "ESPN Scoreboard API"
+        },
+        "away": {
+          "status": "RESTED",
+          "label": "2 days rest \u2705",
+          "battery": 88,
+          "last_game": "Dec 23",
+          "days_rest": 3,
+          "games_last_4d": 1,
+          "travel_miles": 2532,
+          "travel_desc": "2,532 mi road trip",
+          "source": "ESPN Scoreboard API"
+        }
+      },
+      "edge_factors": [
+        "\ud83d\udcca 30.2pt probability edge"
+      ],
+      "injury_notes": "No key injuries.",
+      "sharp": {
+        "away_t": null,
+        "home_t": null,
+        "source": null,
+        "sharp_signal": null,
+        "sharp_label": "Pending \u2014 check closer to tip-off",
+        "rlm": false
+      },
+      "form": {
+        "home": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        },
+        "away": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        }
+      },
+      "h2h": {
+        "total_meetings": 0,
+        "home_wins": 0,
+        "away_wins": 0,
+        "meetings": [],
+        "source": "\u2014"
+      },
+      "briefing": {
+        "trend": "Portland Trail Blazers hold a 65.1% edge.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
         "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
         "injury_notes": "No key injuries."
@@ -708,22 +419,167 @@
       },
       "news": [
         {
-          "title": "Stephen A. Smith has one Christmas wish for LeBron James",
-          "source": "The Big Lead",
-          "link": "https://www.thebiglead.com/stephen-a-smith-one-christmas-wish-lebron-james/",
-          "published": "2026-12-24T17:25:10Z"
+          "title": "Charlotte Bobcats jersey history No. 11 Earl Boykins 2007-2008",
+          "source": "Yahoo Entertainment",
+          "link": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_ba768b87-2945-49b4-b0e4-defabe1929e3",
+          "published": "2026-12-25T02:00:51Z"
         },
         {
-          "title": "How the Protect College Sports Act could affect international players",
+          "title": "Every player from California to play for the Golden State Warriors - Pete Verhoeven",
           "source": "USA Today",
-          "link": "https://uclawire.usatoday.com/story/sports/college/ucla/mens-basketball/2026/12/24/how-the-protect-college-sports-act-could-affect-international-players-ucla-bruins-kusturica/93372699007/",
-          "published": "2026-12-24T17:24:04Z"
+          "link": "https://warriorswire.usatoday.com/story/sports/nba/warriors/2026/12/24/every-player-from-california-to-play-for-the-warriors-pete-verhoeven/93307663007/",
+          "published": "2026-12-25T02:00:27Z"
         },
         {
-          "title": "Sixers enter Christmas spiraling down and with real reasons for alarm",
-          "source": "Nbcsportsphiladelphia.com",
-          "link": "https://www.nbcsportsphiladelphia.com/nba/philadelphia-76ers/sixers-enter-christmas-spiraling-down-and-with-real-reasons-for-alarm/776585/?partner=yahoo",
-          "published": "2026-12-24T17:21:42Z"
+          "title": "Houston Rockets jersey history No. 55 - Dikembe Mutombo",
+          "source": "USA Today",
+          "link": "https://rocketswire.usatoday.com/story/sports/nba/rockets/2026/12/24/rockets-jersey-history-no-55-dikembe-mutombo/93305463007/",
+          "published": "2026-12-25T02:00:20Z"
+        }
+      ]
+    },
+    {
+      "game": "Charlotte Hornets @ Atlanta Hawks",
+      "home_team": "Atlanta Hawks",
+      "away_team": "Charlotte Hornets",
+      "home_abbr": "ATL",
+      "away_abbr": "CHA",
+      "home_ml": "-178",
+      "away_ml": "+150",
+      "home_ml_raw": -178,
+      "away_ml_raw": 150,
+      "home_prob": 61.5,
+      "away_prob": 38.5,
+      "spread": "ATL -4.5",
+      "favorite": "Atlanta Hawks",
+      "pick": "Atlanta Hawks",
+      "pick_abbr": "ATL",
+      "moneyline": "-178",
+      "win_probability": 61.5,
+      "confidence": "MEDIUM",
+      "confidence_stars": "\u2605\u2605\u2606",
+      "commence_time": "2026-12-26T20:40:00Z",
+      "line_movement": {
+        "home": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "away": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "pick": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "snapshot_time": "\u2014"
+      },
+      "fatigue": {
+        "home": {
+          "status": "RESTED",
+          "label": "2 days rest \u2705",
+          "battery": 88,
+          "last_game": "Dec 23",
+          "days_rest": 3,
+          "games_last_4d": 1,
+          "travel_miles": 0,
+          "travel_desc": "",
+          "source": "ESPN Scoreboard API"
+        },
+        "away": {
+          "status": "RESTED",
+          "label": "2 days rest \u2705",
+          "battery": 88,
+          "last_game": "Dec 23",
+          "days_rest": 3,
+          "games_last_4d": 1,
+          "travel_miles": 463,
+          "travel_desc": "463 mi road trip",
+          "source": "ESPN Scoreboard API"
+        }
+      },
+      "edge_factors": [
+        "\ud83d\udcca 23.0pt probability edge"
+      ],
+      "injury_notes": "No key injuries.",
+      "sharp": {
+        "away_t": null,
+        "home_t": null,
+        "source": null,
+        "sharp_signal": null,
+        "sharp_label": "Pending \u2014 check closer to tip-off",
+        "rlm": false
+      },
+      "form": {
+        "home": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        },
+        "away": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        }
+      },
+      "h2h": {
+        "total_meetings": 0,
+        "home_wins": 0,
+        "away_wins": 0,
+        "meetings": [],
+        "source": "\u2014"
+      },
+      "briefing": {
+        "trend": "Atlanta Hawks hold a 61.5% edge.",
+        "matchup": "Both rosters appear healthy \u2014 clean line.",
+        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
+        "injury_notes": "No key injuries."
+      },
+      "live": {
+        "status": "pre",
+        "status_detail": "Upcoming",
+        "period": 0,
+        "clock": "",
+        "home_score": 0,
+        "away_score": 0,
+        "spread_alert": null
+      },
+      "news": [
+        {
+          "title": "Charlotte Bobcats jersey history No. 11 Earl Boykins 2007-2008",
+          "source": "Yahoo Entertainment",
+          "link": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_ba768b87-2945-49b4-b0e4-defabe1929e3",
+          "published": "2026-12-25T02:00:51Z"
+        },
+        {
+          "title": "Every player from California to play for the Golden State Warriors - Pete Verhoeven",
+          "source": "USA Today",
+          "link": "https://warriorswire.usatoday.com/story/sports/nba/warriors/2026/12/24/every-player-from-california-to-play-for-the-warriors-pete-verhoeven/93307663007/",
+          "published": "2026-12-25T02:00:27Z"
+        },
+        {
+          "title": "Houston Rockets jersey history No. 55 - Dikembe Mutombo",
+          "source": "USA Today",
+          "link": "https://rocketswire.usatoday.com/story/sports/nba/rockets/2026/12/24/rockets-jersey-history-no-55-dikembe-mutombo/93305463007/",
+          "published": "2026-12-25T02:00:20Z"
         }
       ]
     }
@@ -746,28 +602,28 @@
       "profit": -401.44
     },
     "LOW": {
-      "wins": 57,
-      "losses": 46,
-      "total": 103,
-      "win_pct": 55.3,
-      "roi": 1.1,
-      "profit": 117.87
+      "wins": 58,
+      "losses": 48,
+      "total": 106,
+      "win_pct": 54.7,
+      "roi": 0.2,
+      "profit": 17.87
     },
     "overall_7d": {
-      "wins": 29,
-      "losses": 16,
-      "total": 45,
-      "win_pct": 64.4,
-      "roi": -9.5,
-      "profit": -425.93
+      "wins": 23,
+      "losses": 14,
+      "total": 37,
+      "win_pct": 62.2,
+      "roi": -14.6,
+      "profit": -538.46
     },
     "overall_30d": {
-      "wins": 93,
-      "losses": 58,
-      "total": 151,
-      "win_pct": 61.6,
-      "roi": -9.4,
-      "profit": -1419.08
+      "wins": 91,
+      "losses": 56,
+      "total": 147,
+      "win_pct": 61.9,
+      "roi": -8.8,
+      "profit": -1298.45
     }
   }
 }
