@@ -1,54 +1,6 @@
 {
   "picks": [
     {
-      "game": "Orlando Magic @ Toronto Raptors",
-      "pick": "Toronto Raptors",
-      "pick_abbr": "TOR",
-      "moneyline": "-155",
-      "moneyline_raw": -155,
-      "confidence": "MEDIUM",
-      "win_probability": 58.3,
-      "commence_time": "2026-10-30T23:40:00Z",
-      "date": "2026-09-29T01:31:23.968893+00:00",
-      "graded": true,
-      "result": "WIN",
-      "profit": 64.52,
-      "home_score": 129,
-      "away_score": 99
-    },
-    {
-      "game": "Los Angeles Clippers @ Minnesota Timberwolves",
-      "pick": "Minnesota Timberwolves",
-      "pick_abbr": "MIN",
-      "moneyline": "-360",
-      "moneyline_raw": -360,
-      "confidence": "HIGH",
-      "win_probability": 75.1,
-      "commence_time": "2026-10-31T00:10:00Z",
-      "date": "2026-09-29T01:31:23.968893+00:00",
-      "graded": true,
-      "result": "WIN",
-      "profit": 27.78,
-      "home_score": 127,
-      "away_score": 101
-    },
-    {
-      "game": "Toronto Raptors @ Detroit Pistons",
-      "pick": "Detroit Pistons",
-      "pick_abbr": "DET",
-      "moneyline": "-115",
-      "moneyline_raw": -115,
-      "confidence": "LOW",
-      "win_probability": 51.1,
-      "commence_time": "2026-11-21T00:40:00Z",
-      "date": "2026-09-29T01:31:23.968893+00:00",
-      "graded": true,
-      "result": "LOSS",
-      "profit": -100,
-      "home_score": 102,
-      "away_score": 105
-    },
-    {
       "game": "Chicago Bulls @ Toronto Raptors",
       "pick": "Toronto Raptors",
       "pick_abbr": "TOR",
@@ -6154,9 +6106,11 @@
       "win_probability": 77.9,
       "commence_time": "2026-12-27T23:10:00Z",
       "date": "2026-12-27T01:13:48.210372+00:00",
-      "graded": false,
-      "result": null,
-      "profit": null
+      "graded": true,
+      "result": "LOSS",
+      "profit": -100,
+      "home_score": 123,
+      "away_score": 129
     },
     {
       "game": "Utah Jazz @ Sacramento Kings",
@@ -6168,9 +6122,11 @@
       "win_probability": 55.5,
       "commence_time": "2026-12-27T23:10:00Z",
       "date": "2026-12-27T04:59:09.093705+00:00",
-      "graded": false,
-      "result": null,
-      "profit": null
+      "graded": true,
+      "result": "WIN",
+      "profit": 72.99,
+      "home_score": 117,
+      "away_score": 122
     },
     {
       "game": "Atlanta Hawks @ San Antonio Spurs",
@@ -6255,6 +6211,20 @@
       "graded": false,
       "result": null,
       "profit": null
+    },
+    {
+      "game": "New Orleans Pelicans @ Toronto Raptors",
+      "pick": "Toronto Raptors",
+      "pick_abbr": "TOR",
+      "moneyline": "-236",
+      "moneyline_raw": -236,
+      "confidence": "MEDIUM",
+      "win_probability": 67.4,
+      "commence_time": "2026-12-29T00:40:00Z",
+      "date": "2026-12-28T01:57:58.051456+00:00",
+      "graded": false,
+      "result": null,
+      "profit": null
     }
   ],
   "summary": {
@@ -6268,36 +6238,36 @@
     },
     "HIGH": {
       "wins": 96,
-      "losses": 24,
-      "total": 120,
-      "win_pct": 80.0,
-      "roi": -3.1,
-      "profit": -372.37
+      "losses": 25,
+      "total": 121,
+      "win_pct": 79.3,
+      "roi": -3.9,
+      "profit": -472.37
     },
     "LOW": {
-      "wins": 58,
+      "wins": 59,
       "losses": 49,
-      "total": 107,
-      "win_pct": 54.2,
-      "roi": -0.8,
-      "profit": -82.13
+      "total": 108,
+      "win_pct": 54.6,
+      "roi": -0.1,
+      "profit": -9.14
     },
     "overall_7d": {
-      "wins": 17,
-      "losses": 13,
-      "total": 30,
-      "win_pct": 56.7,
-      "roi": -22.7,
-      "profit": -681.89
+      "wins": 18,
+      "losses": 14,
+      "total": 32,
+      "win_pct": 56.2,
+      "roi": -22.2,
+      "profit": -708.9
     },
     "overall_30d": {
-      "wins": 91,
-      "losses": 55,
-      "total": 146,
-      "win_pct": 62.3,
+      "wins": 92,
+      "losses": 56,
+      "total": 148,
+      "win_pct": 62.2,
       "roi": -7.4,
-      "profit": -1075.21
+      "profit": -1102.22
     }
   },
-  "last_graded": "2026-12-27T11:41:36.446033+00:00"
+  "last_graded": "2026-12-28T01:57:10.748512+00:00"
 }
