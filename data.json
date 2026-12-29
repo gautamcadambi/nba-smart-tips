@@ -1,353 +1,63 @@
 {
-  "last_updated": "December 28, 2026 at 09:22 PM UTC",
-  "total_games": 4,
+  "last_updated": "December 29, 2026 at 04:08 AM UTC",
+  "total_games": 11,
   "games": [
-    {
-      "game": "New Orleans Pelicans @ Toronto Raptors",
-      "home_team": "Toronto Raptors",
-      "away_team": "New Orleans Pelicans",
-      "home_abbr": "TOR",
-      "away_abbr": "NOP",
-      "home_ml": "-179",
-      "away_ml": "+150",
-      "home_ml_raw": -179,
-      "away_ml_raw": 150,
-      "home_prob": 61.6,
-      "away_prob": 38.4,
-      "spread": "TOR -4.5",
-      "favorite": "Toronto Raptors",
-      "pick": "Toronto Raptors",
-      "pick_abbr": "TOR",
-      "moneyline": "-179",
-      "win_probability": 61.6,
-      "confidence": "MEDIUM",
-      "confidence_stars": "\u2605\u2605\u2606",
-      "commence_time": "2026-12-29T00:40:00Z",
-      "line_movement": {
-        "home": {
-          "direction": "longer",
-          "points_moved": 5,
-          "steam": false,
-          "label": "\ud83d\udd34 -179 \u2190 -184",
-          "old_ml": "-184",
-          "new_ml": "-179"
-        },
-        "away": {
-          "direction": "shorter",
-          "points_moved": 5,
-          "steam": false,
-          "label": "\ud83d\udfe2 +150 \u2190 +155",
-          "old_ml": "+155",
-          "new_ml": "+150"
-        },
-        "pick": {
-          "direction": "longer",
-          "points_moved": 5,
-          "steam": false,
-          "label": "\ud83d\udd34 -179 \u2190 -184",
-          "old_ml": "-184",
-          "new_ml": "-179"
-        },
-        "snapshot_time": "December 28, 2026 at 02:50 PM UTC"
-      },
-      "fatigue": {
-        "home": {
-          "status": "SOME_REST",
-          "label": "1 day rest",
-          "battery": 68,
-          "last_game": "Dec 26",
-          "days_rest": 2,
-          "games_last_4d": 1,
-          "travel_miles": 1049,
-          "travel_desc": "1,049 mi road trip",
-          "source": "ESPN Scoreboard API"
-        },
-        "away": {
-          "status": "SOME_REST",
-          "label": "1 day rest",
-          "battery": 68,
-          "last_game": "Dec 26",
-          "days_rest": 2,
-          "games_last_4d": 1,
-          "travel_miles": 1169,
-          "travel_desc": "1,169 mi road trip",
-          "source": "ESPN Scoreboard API"
-        }
-      },
-      "edge_factors": [
-        "\ud83d\udcca 23.2pt probability edge"
-      ],
-      "injury_notes": "No key injuries.",
-      "sharp": {
-        "away_t": null,
-        "home_t": null,
-        "source": null,
-        "sharp_signal": null,
-        "sharp_label": "Pending \u2014 check closer to tip-off",
-        "rlm": false
-      },
-      "form": {
-        "home": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        },
-        "away": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        }
-      },
-      "h2h": {
-        "total_meetings": 0,
-        "home_wins": 0,
-        "away_wins": 0,
-        "meetings": [],
-        "source": "\u2014"
-      },
-      "briefing": {
-        "trend": "Toronto Raptors hold a 61.6% edge.",
-        "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line moved -184\u2192-179 (5pts). Pending \u2014 check closer to tip-off",
-        "injury_notes": "No key injuries."
-      },
-      "live": {
-        "status": "pre",
-        "status_detail": "Upcoming",
-        "period": 0,
-        "clock": "",
-        "home_score": 0,
-        "away_score": 0,
-        "spread_alert": null
-      },
-      "news": [
-        {
-          "title": "Sixers\u2019 Jaylen Brown gives praise to star teammate Tyrese Maxey",
-          "source": "USA Today",
-          "link": "https://sixerswire.usatoday.com/story/sports/nba/sixers/2026/12/27/sixers-jaylen-brown-gives-praise-to-star-teammate-tyrese-maxey/93386262007/",
-          "published": "2026-12-27T21:20:26Z"
-        },
-        {
-          "title": "LaMelo Ball\u2019s GTA6 driving clip is exactly what you would expect",
-          "source": "ClutchPoints",
-          "link": "https://clutchpoints.com/nba/minnesota-timberwolves/timberwolves-news-lamelo-ball-gta6-driving-clip-exactly-what-expect",
-          "published": "2026-12-27T21:18:17Z"
-        },
-        {
-          "title": "Bucks vs. Magic, Milwaukee looking for fresh start after week of controversy",
-          "source": "Milwaukee Journal Sentinel",
-          "link": "https://www.jsonline.com/story/sports/nba/bucks/2026/12/27/milwaukee-bucks-orlando-magic-live-updates-injury-report-odds/93384729007/",
-          "published": "2026-12-27T21:10:52Z"
-        }
-      ]
-    },
-    {
-      "game": "Cleveland Cavaliers @ Boston Celtics",
-      "home_team": "Boston Celtics",
-      "away_team": "Cleveland Cavaliers",
-      "home_abbr": "BOS",
-      "away_abbr": "CLE",
-      "home_ml": "-405",
-      "away_ml": "+319",
-      "home_ml_raw": -405,
-      "away_ml_raw": 319,
-      "home_prob": 77.1,
-      "away_prob": 22.9,
-      "spread": "BOS -10.5",
-      "favorite": "Boston Celtics",
-      "pick": "Boston Celtics",
-      "pick_abbr": "BOS",
-      "moneyline": "-405",
-      "win_probability": 77.1,
-      "confidence": "HIGH",
-      "confidence_stars": "\u2605\u2605\u2605",
-      "commence_time": "2026-12-29T01:10:00Z",
-      "line_movement": {
-        "home": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "No movement",
-          "old_ml": "-405",
-          "new_ml": "-405"
-        },
-        "away": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "No movement",
-          "old_ml": "+319",
-          "new_ml": "+319"
-        },
-        "pick": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "No movement",
-          "old_ml": "-405",
-          "new_ml": "-405"
-        },
-        "snapshot_time": "December 28, 2026 at 02:50 PM UTC"
-      },
-      "fatigue": {
-        "home": {
-          "status": "RESTED",
-          "label": "2 days rest \u2705",
-          "battery": 88,
-          "last_game": "Dec 25",
-          "days_rest": 3,
-          "games_last_4d": 1,
-          "travel_miles": 0,
-          "travel_desc": "",
-          "source": "ESPN Scoreboard API"
-        },
-        "away": {
-          "status": "B2B",
-          "label": "Back-to-Back \u26a0\ufe0f",
-          "battery": 20,
-          "last_game": "Dec 27",
-          "days_rest": 1,
-          "games_last_4d": 1,
-          "travel_miles": 0,
-          "travel_desc": "",
-          "source": "ESPN Scoreboard API"
-        }
-      },
-      "edge_factors": [
-        "\ud83d\udca4 CLE fatigued (B2B) \u2014 source: ESPN"
-      ],
-      "injury_notes": "No key injuries.",
-      "sharp": {
-        "away_t": null,
-        "home_t": null,
-        "source": null,
-        "sharp_signal": null,
-        "sharp_label": "Pending \u2014 check closer to tip-off",
-        "rlm": false
-      },
-      "form": {
-        "home": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        },
-        "away": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        }
-      },
-      "h2h": {
-        "total_meetings": 0,
-        "home_wins": 0,
-        "away_wins": 0,
-        "meetings": [],
-        "source": "\u2014"
-      },
-      "briefing": {
-        "trend": "CLE on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
-        "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
-        "injury_notes": "No key injuries."
-      },
-      "live": {
-        "status": "pre",
-        "status_detail": "Upcoming",
-        "period": 0,
-        "clock": "",
-        "home_score": 0,
-        "away_score": 0,
-        "spread_alert": null
-      },
-      "news": [
-        {
-          "title": "Sixers\u2019 Jaylen Brown gives praise to star teammate Tyrese Maxey",
-          "source": "USA Today",
-          "link": "https://sixerswire.usatoday.com/story/sports/nba/sixers/2026/12/27/sixers-jaylen-brown-gives-praise-to-star-teammate-tyrese-maxey/93386262007/",
-          "published": "2026-12-27T21:20:26Z"
-        },
-        {
-          "title": "LaMelo Ball\u2019s GTA6 driving clip is exactly what you would expect",
-          "source": "ClutchPoints",
-          "link": "https://clutchpoints.com/nba/minnesota-timberwolves/timberwolves-news-lamelo-ball-gta6-driving-clip-exactly-what-expect",
-          "published": "2026-12-27T21:18:17Z"
-        },
-        {
-          "title": "Bucks vs. Magic, Milwaukee looking for fresh start after week of controversy",
-          "source": "Milwaukee Journal Sentinel",
-          "link": "https://www.jsonline.com/story/sports/nba/bucks/2026/12/27/milwaukee-bucks-orlando-magic-live-updates-injury-report-odds/93384729007/",
-          "published": "2026-12-27T21:10:52Z"
-        }
-      ]
-    },
     {
       "game": "Golden State Warriors @ Phoenix Suns",
       "home_team": "Phoenix Suns",
       "away_team": "Golden State Warriors",
       "home_abbr": "PHX",
       "away_abbr": "GSW",
-      "home_ml": "-372",
-      "away_ml": "+296",
-      "home_ml_raw": -372,
-      "away_ml_raw": 296,
-      "home_prob": 75.7,
-      "away_prob": 24.3,
-      "spread": "PHX -9.5",
+      "home_ml": "-5100",
+      "away_ml": "+1880",
+      "home_ml_raw": -5100,
+      "away_ml_raw": 1880,
+      "home_prob": 95.1,
+      "away_prob": 4.9,
+      "spread": "PHX -10.5",
       "favorite": "Phoenix Suns",
       "pick": "Phoenix Suns",
       "pick_abbr": "PHX",
-      "moneyline": "-372",
-      "win_probability": 75.7,
+      "moneyline": "-5100",
+      "win_probability": 95.1,
       "confidence": "HIGH",
       "confidence_stars": "\u2605\u2605\u2605",
-      "commence_time": "2026-12-29T02:10:00Z",
+      "commence_time": "2026-12-29T02:11:00Z",
       "line_movement": {
         "home": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "No movement",
+          "direction": "shorter",
+          "points_moved": 4728,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM -5100 \u2190 -372",
           "old_ml": "-372",
-          "new_ml": "-372"
+          "new_ml": "-5100"
         },
         "away": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "No movement",
+          "direction": "longer",
+          "points_moved": 1584,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM +1880 \u2190 +296",
           "old_ml": "+296",
-          "new_ml": "+296"
+          "new_ml": "+1880"
         },
         "pick": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "No movement",
+          "direction": "shorter",
+          "points_moved": 4728,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM -5100 \u2190 -372",
           "old_ml": "-372",
-          "new_ml": "-372"
+          "new_ml": "-5100"
         },
-        "snapshot_time": "December 28, 2026 at 02:50 PM UTC"
+        "snapshot_time": "December 28, 2026 at 09:22 PM UTC"
       },
       "fatigue": {
         "home": {
-          "status": "SOME_REST",
-          "label": "1 day rest",
-          "battery": 68,
-          "last_game": "Dec 26",
-          "days_rest": 2,
-          "games_last_4d": 1,
+          "status": "B2B",
+          "label": "Back-to-Back \u26a0\ufe0f",
+          "battery": 20,
+          "last_game": "Dec 28",
+          "days_rest": 1,
+          "games_last_4d": 2,
           "travel_miles": 884,
           "travel_desc": "884 mi road trip",
           "source": "ESPN Scoreboard API"
@@ -356,15 +66,16 @@
           "status": "B2B",
           "label": "Back-to-Back \u26a0\ufe0f",
           "battery": 20,
-          "last_game": "Dec 27",
+          "last_game": "Dec 28",
           "days_rest": 1,
-          "games_last_4d": 2,
-          "travel_miles": 0,
-          "travel_desc": "",
+          "games_last_4d": 3,
+          "travel_miles": 651,
+          "travel_desc": "651 mi road trip",
           "source": "ESPN Scoreboard API"
         }
       },
       "edge_factors": [
+        "\ud83d\udd25 Sharp steam detected",
         "\ud83d\udca4 GSW fatigued (B2B) \u2014 source: ESPN"
       ],
       "injury_notes": "No key injuries.",
@@ -402,9 +113,9 @@
         "source": "\u2014"
       },
       "briefing": {
-        "trend": "GSW on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
+        "trend": "PHX on Back-to-Back \u26a0\ufe0f per ESPN schedule data. GSW on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
+        "steam": "Line steamed from -372 to -5100 (4728pt move) \u2014 heavy professional action on Phoenix Suns.",
         "injury_notes": "No key injuries."
       },
       "live": {
@@ -418,22 +129,22 @@
       },
       "news": [
         {
-          "title": "Sixers\u2019 Jaylen Brown gives praise to star teammate Tyrese Maxey",
-          "source": "USA Today",
-          "link": "https://sixerswire.usatoday.com/story/sports/nba/sixers/2026/12/27/sixers-jaylen-brown-gives-praise-to-star-teammate-tyrese-maxey/93386262007/",
-          "published": "2026-12-27T21:20:26Z"
+          "title": "Bilodeau Impresses During Recent Stretch With Nets",
+          "source": "Roundtable.io",
+          "link": "https://roundtable.io/sports/nba/nets/players/bilodeau-impresses-during-recent-stretch-with-nets",
+          "published": "2026-12-28T04:00:04Z"
         },
         {
-          "title": "LaMelo Ball\u2019s GTA6 driving clip is exactly what you would expect",
-          "source": "ClutchPoints",
-          "link": "https://clutchpoints.com/nba/minnesota-timberwolves/timberwolves-news-lamelo-ball-gta6-driving-clip-exactly-what-expect",
-          "published": "2026-12-27T21:18:17Z"
+          "title": "\u2018Incredibly Reckless,\u2019 \u2018Felt Intentional\u2019 \u2014 Spurs Legend Goes Off on Karl-Anthony Towns Over Dangerous Closeouts on Victor Wembanyama",
+          "source": "Pro Football Network",
+          "link": "https://www.profootballnetwork.com/nba/sean-elliott-rips-karl-anthony-towns-victor-wembanyama/",
+          "published": "2026-12-28T03:58:03Z"
         },
         {
-          "title": "Bucks vs. Magic, Milwaukee looking for fresh start after week of controversy",
-          "source": "Milwaukee Journal Sentinel",
-          "link": "https://www.jsonline.com/story/sports/nba/bucks/2026/12/27/milwaukee-bucks-orlando-magic-live-updates-injury-report-odds/93384729007/",
-          "published": "2026-12-27T21:10:52Z"
+          "title": "Four undefeated teams remain in college basketball. Which has the best chance to be the last one standing?",
+          "source": "Basketunderreview.com",
+          "link": "https://www.basketunderreview.com/four-undefeated-teams-remain-in-college-basketball-which-has-the-best-chance-to-be-the-last-one-standing/",
+          "published": "2026-12-28T03:51:45Z"
         }
       ]
     },
@@ -443,56 +154,56 @@
       "away_team": "Minnesota Timberwolves",
       "home_abbr": "DEN",
       "away_abbr": "MIN",
-      "home_ml": "-228",
-      "away_ml": "+189",
-      "home_ml_raw": -228,
-      "away_ml_raw": 189,
-      "home_prob": 66.8,
-      "away_prob": 33.2,
-      "spread": "DEN -5.5",
+      "home_ml": "-138",
+      "away_ml": "+106",
+      "home_ml_raw": -138,
+      "away_ml_raw": 106,
+      "home_prob": 54.4,
+      "away_prob": 45.6,
+      "spread": "DEN -2.5",
       "favorite": "Denver Nuggets",
       "pick": "Denver Nuggets",
       "pick_abbr": "DEN",
-      "moneyline": "-228",
-      "win_probability": 66.8,
-      "confidence": "MEDIUM",
-      "confidence_stars": "\u2605\u2605\u2606",
-      "commence_time": "2026-12-29T03:40:00Z",
+      "moneyline": "-138",
+      "win_probability": 54.4,
+      "confidence": "LOW",
+      "confidence_stars": "\u2605\u2606\u2606",
+      "commence_time": "2026-12-29T03:46:00Z",
       "line_movement": {
         "home": {
-          "direction": "shorter",
-          "points_moved": 12,
+          "direction": "longer",
+          "points_moved": 90,
           "steam": true,
-          "label": "\ud83d\udd25 STEAM -228 \u2190 -216",
-          "old_ml": "-216",
-          "new_ml": "-228"
+          "label": "\ud83d\udd25 STEAM -138 \u2190 -228",
+          "old_ml": "-228",
+          "new_ml": "-138"
         },
         "away": {
-          "direction": "longer",
-          "points_moved": 9,
+          "direction": "shorter",
+          "points_moved": 83,
           "steam": true,
-          "label": "\ud83d\udd25 STEAM +189 \u2190 +180",
-          "old_ml": "+180",
-          "new_ml": "+189"
+          "label": "\ud83d\udd25 STEAM +106 \u2190 +189",
+          "old_ml": "+189",
+          "new_ml": "+106"
         },
         "pick": {
-          "direction": "shorter",
-          "points_moved": 12,
+          "direction": "longer",
+          "points_moved": 90,
           "steam": true,
-          "label": "\ud83d\udd25 STEAM -228 \u2190 -216",
-          "old_ml": "-216",
-          "new_ml": "-228"
+          "label": "\ud83d\udd25 STEAM -138 \u2190 -228",
+          "old_ml": "-228",
+          "new_ml": "-138"
         },
-        "snapshot_time": "December 28, 2026 at 02:50 PM UTC"
+        "snapshot_time": "December 28, 2026 at 09:22 PM UTC"
       },
       "fatigue": {
         "home": {
           "status": "B2B",
           "label": "Back-to-Back \u26a0\ufe0f",
           "battery": 20,
-          "last_game": "Dec 27",
+          "last_game": "Dec 28",
           "days_rest": 1,
-          "games_last_4d": 2,
+          "games_last_4d": 3,
           "travel_miles": 945,
           "travel_desc": "945 mi road trip",
           "source": "ESPN Scoreboard API"
@@ -501,11 +212,11 @@
           "status": "B2B",
           "label": "Back-to-Back \u26a0\ufe0f",
           "battery": 20,
-          "last_game": "Dec 27",
+          "last_game": "Dec 28",
           "days_rest": 1,
-          "games_last_4d": 2,
-          "travel_miles": 1580,
-          "travel_desc": "1,580 mi road trip",
+          "games_last_4d": 3,
+          "travel_miles": 698,
+          "travel_desc": "698 mi road trip",
           "source": "ESPN Scoreboard API"
         }
       },
@@ -550,7 +261,7 @@
       "briefing": {
         "trend": "DEN on Back-to-Back \u26a0\ufe0f per ESPN schedule data. MIN on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line steamed from -216 to -228 (12pt move) \u2014 heavy professional action on Denver Nuggets.",
+        "steam": "Line steamed from -228 to -138 (90pt move) \u2014 heavy professional action on Denver Nuggets.",
         "injury_notes": "No key injuries."
       },
       "live": {
@@ -564,22 +275,1327 @@
       },
       "news": [
         {
-          "title": "Sixers\u2019 Jaylen Brown gives praise to star teammate Tyrese Maxey",
-          "source": "USA Today",
-          "link": "https://sixerswire.usatoday.com/story/sports/nba/sixers/2026/12/27/sixers-jaylen-brown-gives-praise-to-star-teammate-tyrese-maxey/93386262007/",
-          "published": "2026-12-27T21:20:26Z"
+          "title": "Bilodeau Impresses During Recent Stretch With Nets",
+          "source": "Roundtable.io",
+          "link": "https://roundtable.io/sports/nba/nets/players/bilodeau-impresses-during-recent-stretch-with-nets",
+          "published": "2026-12-28T04:00:04Z"
         },
         {
-          "title": "LaMelo Ball\u2019s GTA6 driving clip is exactly what you would expect",
-          "source": "ClutchPoints",
-          "link": "https://clutchpoints.com/nba/minnesota-timberwolves/timberwolves-news-lamelo-ball-gta6-driving-clip-exactly-what-expect",
-          "published": "2026-12-27T21:18:17Z"
+          "title": "\u2018Incredibly Reckless,\u2019 \u2018Felt Intentional\u2019 \u2014 Spurs Legend Goes Off on Karl-Anthony Towns Over Dangerous Closeouts on Victor Wembanyama",
+          "source": "Pro Football Network",
+          "link": "https://www.profootballnetwork.com/nba/sean-elliott-rips-karl-anthony-towns-victor-wembanyama/",
+          "published": "2026-12-28T03:58:03Z"
         },
         {
-          "title": "Bucks vs. Magic, Milwaukee looking for fresh start after week of controversy",
-          "source": "Milwaukee Journal Sentinel",
-          "link": "https://www.jsonline.com/story/sports/nba/bucks/2026/12/27/milwaukee-bucks-orlando-magic-live-updates-injury-report-odds/93384729007/",
-          "published": "2026-12-27T21:10:52Z"
+          "title": "Four undefeated teams remain in college basketball. Which has the best chance to be the last one standing?",
+          "source": "Basketunderreview.com",
+          "link": "https://www.basketunderreview.com/four-undefeated-teams-remain-in-college-basketball-which-has-the-best-chance-to-be-the-last-one-standing/",
+          "published": "2026-12-28T03:51:45Z"
+        }
+      ]
+    },
+    {
+      "game": "Chicago Bulls @ Atlanta Hawks",
+      "home_team": "Atlanta Hawks",
+      "away_team": "Chicago Bulls",
+      "home_abbr": "ATL",
+      "away_abbr": "CHI",
+      "home_ml": "-217",
+      "away_ml": "+180",
+      "home_ml_raw": -217,
+      "away_ml_raw": 180,
+      "home_prob": 65.7,
+      "away_prob": 34.3,
+      "spread": "ATL -5.5",
+      "favorite": "Atlanta Hawks",
+      "pick": "Atlanta Hawks",
+      "pick_abbr": "ATL",
+      "moneyline": "-217",
+      "win_probability": 65.7,
+      "confidence": "MEDIUM",
+      "confidence_stars": "\u2605\u2605\u2606",
+      "commence_time": "2026-12-30T00:10:00Z",
+      "line_movement": {
+        "home": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "away": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "pick": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "snapshot_time": "\u2014"
+      },
+      "fatigue": {
+        "home": {
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
+          "last_game": "Dec 27",
+          "days_rest": 2,
+          "games_last_4d": 2,
+          "travel_miles": 878,
+          "travel_desc": "878 mi road trip",
+          "source": "ESPN Scoreboard API"
+        },
+        "away": {
+          "status": "RESTED",
+          "label": "2 days rest \u2705",
+          "battery": 88,
+          "last_game": "Dec 26",
+          "days_rest": 3,
+          "games_last_4d": 1,
+          "travel_miles": 0,
+          "travel_desc": "",
+          "source": "ESPN Scoreboard API"
+        }
+      },
+      "edge_factors": [
+        "\ud83d\udcca 31.4pt probability edge"
+      ],
+      "injury_notes": "No key injuries.",
+      "sharp": {
+        "away_t": null,
+        "home_t": null,
+        "source": null,
+        "sharp_signal": null,
+        "sharp_label": "Pending \u2014 check closer to tip-off",
+        "rlm": false
+      },
+      "form": {
+        "home": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        },
+        "away": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        }
+      },
+      "h2h": {
+        "total_meetings": 0,
+        "home_wins": 0,
+        "away_wins": 0,
+        "meetings": [],
+        "source": "\u2014"
+      },
+      "briefing": {
+        "trend": "Atlanta Hawks hold a 65.7% edge.",
+        "matchup": "Both rosters appear healthy \u2014 clean line.",
+        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
+        "injury_notes": "No key injuries."
+      },
+      "live": {
+        "status": "pre",
+        "status_detail": "Upcoming",
+        "period": 0,
+        "clock": "",
+        "home_score": 0,
+        "away_score": 0,
+        "spread_alert": null
+      },
+      "news": [
+        {
+          "title": "Bilodeau Impresses During Recent Stretch With Nets",
+          "source": "Roundtable.io",
+          "link": "https://roundtable.io/sports/nba/nets/players/bilodeau-impresses-during-recent-stretch-with-nets",
+          "published": "2026-12-28T04:00:04Z"
+        },
+        {
+          "title": "\u2018Incredibly Reckless,\u2019 \u2018Felt Intentional\u2019 \u2014 Spurs Legend Goes Off on Karl-Anthony Towns Over Dangerous Closeouts on Victor Wembanyama",
+          "source": "Pro Football Network",
+          "link": "https://www.profootballnetwork.com/nba/sean-elliott-rips-karl-anthony-towns-victor-wembanyama/",
+          "published": "2026-12-28T03:58:03Z"
+        },
+        {
+          "title": "Four undefeated teams remain in college basketball. Which has the best chance to be the last one standing?",
+          "source": "Basketunderreview.com",
+          "link": "https://www.basketunderreview.com/four-undefeated-teams-remain-in-college-basketball-which-has-the-best-chance-to-be-the-last-one-standing/",
+          "published": "2026-12-28T03:51:45Z"
+        }
+      ]
+    },
+    {
+      "game": "Orlando Magic @ Charlotte Hornets",
+      "home_team": "Charlotte Hornets",
+      "away_team": "Orlando Magic",
+      "home_abbr": "CHA",
+      "away_abbr": "ORL",
+      "home_ml": "-115",
+      "away_ml": "-103",
+      "home_ml_raw": -115,
+      "away_ml_raw": -103,
+      "home_prob": 51.3,
+      "away_prob": 48.7,
+      "spread": "CHA -1.5",
+      "favorite": "Charlotte Hornets",
+      "pick": "Charlotte Hornets",
+      "pick_abbr": "CHA",
+      "moneyline": "-115",
+      "win_probability": 51.3,
+      "confidence": "LOW",
+      "confidence_stars": "\u2605\u2606\u2606",
+      "commence_time": "2026-12-30T00:10:00Z",
+      "line_movement": {
+        "home": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "away": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "pick": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "snapshot_time": "\u2014"
+      },
+      "fatigue": {
+        "home": {
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
+          "last_game": "Dec 27",
+          "days_rest": 2,
+          "games_last_4d": 2,
+          "travel_miles": 654,
+          "travel_desc": "654 mi road trip",
+          "source": "ESPN Scoreboard API"
+        },
+        "away": {
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
+          "last_game": "Dec 27",
+          "days_rest": 2,
+          "games_last_4d": 2,
+          "travel_miles": 0,
+          "travel_desc": "",
+          "source": "ESPN Scoreboard API"
+        }
+      },
+      "edge_factors": [
+        "\ud83d\udcca 2.6pt probability edge"
+      ],
+      "injury_notes": "No key injuries.",
+      "sharp": {
+        "away_t": null,
+        "home_t": null,
+        "source": null,
+        "sharp_signal": null,
+        "sharp_label": "Pending \u2014 check closer to tip-off",
+        "rlm": false
+      },
+      "form": {
+        "home": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        },
+        "away": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        }
+      },
+      "h2h": {
+        "total_meetings": 0,
+        "home_wins": 0,
+        "away_wins": 0,
+        "meetings": [],
+        "source": "\u2014"
+      },
+      "briefing": {
+        "trend": "Charlotte Hornets hold a 51.3% edge.",
+        "matchup": "Both rosters appear healthy \u2014 clean line.",
+        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
+        "injury_notes": "No key injuries."
+      },
+      "live": {
+        "status": "pre",
+        "status_detail": "Upcoming",
+        "period": 0,
+        "clock": "",
+        "home_score": 0,
+        "away_score": 0,
+        "spread_alert": null
+      },
+      "news": [
+        {
+          "title": "Bilodeau Impresses During Recent Stretch With Nets",
+          "source": "Roundtable.io",
+          "link": "https://roundtable.io/sports/nba/nets/players/bilodeau-impresses-during-recent-stretch-with-nets",
+          "published": "2026-12-28T04:00:04Z"
+        },
+        {
+          "title": "\u2018Incredibly Reckless,\u2019 \u2018Felt Intentional\u2019 \u2014 Spurs Legend Goes Off on Karl-Anthony Towns Over Dangerous Closeouts on Victor Wembanyama",
+          "source": "Pro Football Network",
+          "link": "https://www.profootballnetwork.com/nba/sean-elliott-rips-karl-anthony-towns-victor-wembanyama/",
+          "published": "2026-12-28T03:58:03Z"
+        },
+        {
+          "title": "Four undefeated teams remain in college basketball. Which has the best chance to be the last one standing?",
+          "source": "Basketunderreview.com",
+          "link": "https://www.basketunderreview.com/four-undefeated-teams-remain-in-college-basketball-which-has-the-best-chance-to-be-the-last-one-standing/",
+          "published": "2026-12-28T03:51:45Z"
+        }
+      ]
+    },
+    {
+      "game": "Los Angeles Clippers @ Indiana Pacers",
+      "home_team": "Indiana Pacers",
+      "away_team": "Los Angeles Clippers",
+      "home_abbr": "IND",
+      "away_abbr": "LAC",
+      "home_ml": "-277",
+      "away_ml": "+226",
+      "home_ml_raw": -277,
+      "away_ml_raw": 226,
+      "home_prob": 70.5,
+      "away_prob": 29.5,
+      "spread": "IND -7.5",
+      "favorite": "Indiana Pacers",
+      "pick": "Indiana Pacers",
+      "pick_abbr": "IND",
+      "moneyline": "-277",
+      "win_probability": 70.5,
+      "confidence": "MEDIUM",
+      "confidence_stars": "\u2605\u2605\u2606",
+      "commence_time": "2026-12-30T00:10:00Z",
+      "line_movement": {
+        "home": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "away": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "pick": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "snapshot_time": "\u2014"
+      },
+      "fatigue": {
+        "home": {
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
+          "last_game": "Dec 27",
+          "days_rest": 2,
+          "games_last_4d": 2,
+          "travel_miles": 999,
+          "travel_desc": "999 mi road trip",
+          "source": "ESPN Scoreboard API"
+        },
+        "away": {
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
+          "last_game": "Dec 27",
+          "days_rest": 2,
+          "games_last_4d": 2,
+          "travel_miles": 0,
+          "travel_desc": "",
+          "source": "ESPN Scoreboard API"
+        }
+      },
+      "edge_factors": [
+        "\ud83d\udcca 41.0pt probability edge"
+      ],
+      "injury_notes": "No key injuries.",
+      "sharp": {
+        "away_t": null,
+        "home_t": null,
+        "source": null,
+        "sharp_signal": null,
+        "sharp_label": "Pending \u2014 check closer to tip-off",
+        "rlm": false
+      },
+      "form": {
+        "home": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        },
+        "away": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        }
+      },
+      "h2h": {
+        "total_meetings": 0,
+        "home_wins": 0,
+        "away_wins": 0,
+        "meetings": [],
+        "source": "\u2014"
+      },
+      "briefing": {
+        "trend": "Indiana Pacers hold a 70.5% edge.",
+        "matchup": "Both rosters appear healthy \u2014 clean line.",
+        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
+        "injury_notes": "No key injuries."
+      },
+      "live": {
+        "status": "pre",
+        "status_detail": "Upcoming",
+        "period": 0,
+        "clock": "",
+        "home_score": 0,
+        "away_score": 0,
+        "spread_alert": null
+      },
+      "news": [
+        {
+          "title": "Bilodeau Impresses During Recent Stretch With Nets",
+          "source": "Roundtable.io",
+          "link": "https://roundtable.io/sports/nba/nets/players/bilodeau-impresses-during-recent-stretch-with-nets",
+          "published": "2026-12-28T04:00:04Z"
+        },
+        {
+          "title": "\u2018Incredibly Reckless,\u2019 \u2018Felt Intentional\u2019 \u2014 Spurs Legend Goes Off on Karl-Anthony Towns Over Dangerous Closeouts on Victor Wembanyama",
+          "source": "Pro Football Network",
+          "link": "https://www.profootballnetwork.com/nba/sean-elliott-rips-karl-anthony-towns-victor-wembanyama/",
+          "published": "2026-12-28T03:58:03Z"
+        },
+        {
+          "title": "Four undefeated teams remain in college basketball. Which has the best chance to be the last one standing?",
+          "source": "Basketunderreview.com",
+          "link": "https://www.basketunderreview.com/four-undefeated-teams-remain-in-college-basketball-which-has-the-best-chance-to-be-the-last-one-standing/",
+          "published": "2026-12-28T03:51:45Z"
+        }
+      ]
+    },
+    {
+      "game": "Miami Heat @ Dallas Mavericks",
+      "home_team": "Dallas Mavericks",
+      "away_team": "Miami Heat",
+      "home_abbr": "DAL",
+      "away_abbr": "MIA",
+      "home_ml": "-101",
+      "away_ml": "-117",
+      "home_ml_raw": -101,
+      "away_ml_raw": -117,
+      "home_prob": 48.2,
+      "away_prob": 51.8,
+      "spread": "DAL +1.5",
+      "favorite": "Miami Heat",
+      "pick": "Miami Heat",
+      "pick_abbr": "MIA",
+      "moneyline": "-117",
+      "win_probability": 51.8,
+      "confidence": "LOW",
+      "confidence_stars": "\u2605\u2606\u2606",
+      "commence_time": "2026-12-30T01:10:00Z",
+      "line_movement": {
+        "home": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "away": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "pick": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "snapshot_time": "\u2014"
+      },
+      "fatigue": {
+        "home": {
+          "status": "RESTED",
+          "label": "2 days rest \u2705",
+          "battery": 88,
+          "last_game": "Dec 26",
+          "days_rest": 3,
+          "games_last_4d": 1,
+          "travel_miles": 0,
+          "travel_desc": "",
+          "source": "ESPN Scoreboard API"
+        },
+        "away": {
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
+          "last_game": "Dec 27",
+          "days_rest": 2,
+          "games_last_4d": 2,
+          "travel_miles": 1257,
+          "travel_desc": "1,257 mi road trip",
+          "source": "ESPN Scoreboard API"
+        }
+      },
+      "edge_factors": [
+        "\ud83d\udcca 3.6pt probability edge"
+      ],
+      "injury_notes": "No key injuries.",
+      "sharp": {
+        "away_t": null,
+        "home_t": null,
+        "source": null,
+        "sharp_signal": null,
+        "sharp_label": "Pending \u2014 check closer to tip-off",
+        "rlm": false
+      },
+      "form": {
+        "home": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        },
+        "away": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        }
+      },
+      "h2h": {
+        "total_meetings": 0,
+        "home_wins": 0,
+        "away_wins": 0,
+        "meetings": [],
+        "source": "\u2014"
+      },
+      "briefing": {
+        "trend": "Miami Heat hold a 51.8% edge.",
+        "matchup": "Both rosters appear healthy \u2014 clean line.",
+        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
+        "injury_notes": "No key injuries."
+      },
+      "live": {
+        "status": "pre",
+        "status_detail": "Upcoming",
+        "period": 0,
+        "clock": "",
+        "home_score": 0,
+        "away_score": 0,
+        "spread_alert": null
+      },
+      "news": [
+        {
+          "title": "Bilodeau Impresses During Recent Stretch With Nets",
+          "source": "Roundtable.io",
+          "link": "https://roundtable.io/sports/nba/nets/players/bilodeau-impresses-during-recent-stretch-with-nets",
+          "published": "2026-12-28T04:00:04Z"
+        },
+        {
+          "title": "\u2018Incredibly Reckless,\u2019 \u2018Felt Intentional\u2019 \u2014 Spurs Legend Goes Off on Karl-Anthony Towns Over Dangerous Closeouts on Victor Wembanyama",
+          "source": "Pro Football Network",
+          "link": "https://www.profootballnetwork.com/nba/sean-elliott-rips-karl-anthony-towns-victor-wembanyama/",
+          "published": "2026-12-28T03:58:03Z"
+        },
+        {
+          "title": "Four undefeated teams remain in college basketball. Which has the best chance to be the last one standing?",
+          "source": "Basketunderreview.com",
+          "link": "https://www.basketunderreview.com/four-undefeated-teams-remain-in-college-basketball-which-has-the-best-chance-to-be-the-last-one-standing/",
+          "published": "2026-12-28T03:51:45Z"
+        }
+      ]
+    },
+    {
+      "game": "San Antonio Spurs @ Memphis Grizzlies",
+      "home_team": "Memphis Grizzlies",
+      "away_team": "San Antonio Spurs",
+      "home_abbr": "MEM",
+      "away_abbr": "SAS",
+      "home_ml": "+171",
+      "away_ml": "-205",
+      "home_ml_raw": 171,
+      "away_ml_raw": -205,
+      "home_prob": 35.4,
+      "away_prob": 64.6,
+      "spread": "MEM +5.5",
+      "favorite": "San Antonio Spurs",
+      "pick": "San Antonio Spurs",
+      "pick_abbr": "SAS",
+      "moneyline": "-205",
+      "win_probability": 64.6,
+      "confidence": "MEDIUM",
+      "confidence_stars": "\u2605\u2605\u2606",
+      "commence_time": "2026-12-30T01:10:00Z",
+      "line_movement": {
+        "home": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "away": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "pick": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "snapshot_time": "\u2014"
+      },
+      "fatigue": {
+        "home": {
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
+          "last_game": "Dec 27",
+          "days_rest": 2,
+          "games_last_4d": 2,
+          "travel_miles": 1601,
+          "travel_desc": "1,601 mi road trip",
+          "source": "ESPN Scoreboard API"
+        },
+        "away": {
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
+          "last_game": "Dec 27",
+          "days_rest": 2,
+          "games_last_4d": 2,
+          "travel_miles": 1580,
+          "travel_desc": "1,580 mi road trip",
+          "source": "ESPN Scoreboard API"
+        }
+      },
+      "edge_factors": [
+        "\ud83d\udcca 29.2pt probability edge"
+      ],
+      "injury_notes": "No key injuries.",
+      "sharp": {
+        "away_t": null,
+        "home_t": null,
+        "source": null,
+        "sharp_signal": null,
+        "sharp_label": "Pending \u2014 check closer to tip-off",
+        "rlm": false
+      },
+      "form": {
+        "home": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        },
+        "away": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        }
+      },
+      "h2h": {
+        "total_meetings": 0,
+        "home_wins": 0,
+        "away_wins": 0,
+        "meetings": [],
+        "source": "\u2014"
+      },
+      "briefing": {
+        "trend": "San Antonio Spurs hold a 64.6% edge.",
+        "matchup": "Both rosters appear healthy \u2014 clean line.",
+        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
+        "injury_notes": "No key injuries."
+      },
+      "live": {
+        "status": "pre",
+        "status_detail": "Upcoming",
+        "period": 0,
+        "clock": "",
+        "home_score": 0,
+        "away_score": 0,
+        "spread_alert": null
+      },
+      "news": [
+        {
+          "title": "Bilodeau Impresses During Recent Stretch With Nets",
+          "source": "Roundtable.io",
+          "link": "https://roundtable.io/sports/nba/nets/players/bilodeau-impresses-during-recent-stretch-with-nets",
+          "published": "2026-12-28T04:00:04Z"
+        },
+        {
+          "title": "\u2018Incredibly Reckless,\u2019 \u2018Felt Intentional\u2019 \u2014 Spurs Legend Goes Off on Karl-Anthony Towns Over Dangerous Closeouts on Victor Wembanyama",
+          "source": "Pro Football Network",
+          "link": "https://www.profootballnetwork.com/nba/sean-elliott-rips-karl-anthony-towns-victor-wembanyama/",
+          "published": "2026-12-28T03:58:03Z"
+        },
+        {
+          "title": "Four undefeated teams remain in college basketball. Which has the best chance to be the last one standing?",
+          "source": "Basketunderreview.com",
+          "link": "https://www.basketunderreview.com/four-undefeated-teams-remain-in-college-basketball-which-has-the-best-chance-to-be-the-last-one-standing/",
+          "published": "2026-12-28T03:51:45Z"
+        }
+      ]
+    },
+    {
+      "game": "Milwaukee Bucks @ Oklahoma City Thunder",
+      "home_team": "Oklahoma City Thunder",
+      "away_team": "Milwaukee Bucks",
+      "home_abbr": "OKC",
+      "away_abbr": "MIL",
+      "home_ml": "-640",
+      "away_ml": "+468",
+      "home_ml_raw": -640,
+      "away_ml_raw": 468,
+      "home_prob": 83.1,
+      "away_prob": 16.9,
+      "spread": "OKC -12.5",
+      "favorite": "Oklahoma City Thunder",
+      "pick": "Oklahoma City Thunder",
+      "pick_abbr": "OKC",
+      "moneyline": "-640",
+      "win_probability": 83.1,
+      "confidence": "HIGH",
+      "confidence_stars": "\u2605\u2605\u2605",
+      "commence_time": "2026-12-30T01:10:00Z",
+      "line_movement": {
+        "home": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "away": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "pick": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "snapshot_time": "\u2014"
+      },
+      "fatigue": {
+        "home": {
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
+          "last_game": "Dec 27",
+          "days_rest": 2,
+          "games_last_4d": 2,
+          "travel_miles": 414,
+          "travel_desc": "414 mi road trip",
+          "source": "ESPN Scoreboard API"
+        },
+        "away": {
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
+          "last_game": "Dec 27",
+          "days_rest": 2,
+          "games_last_4d": 1,
+          "travel_miles": 1066,
+          "travel_desc": "1,066 mi road trip",
+          "source": "ESPN Scoreboard API"
+        }
+      },
+      "edge_factors": [
+        "\ud83d\udcca 66.2pt probability edge"
+      ],
+      "injury_notes": "No key injuries.",
+      "sharp": {
+        "away_t": null,
+        "home_t": null,
+        "source": null,
+        "sharp_signal": null,
+        "sharp_label": "Pending \u2014 check closer to tip-off",
+        "rlm": false
+      },
+      "form": {
+        "home": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        },
+        "away": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        }
+      },
+      "h2h": {
+        "total_meetings": 0,
+        "home_wins": 0,
+        "away_wins": 0,
+        "meetings": [],
+        "source": "\u2014"
+      },
+      "briefing": {
+        "trend": "Oklahoma City Thunder hold a 83.1% edge.",
+        "matchup": "Both rosters appear healthy \u2014 clean line.",
+        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
+        "injury_notes": "No key injuries."
+      },
+      "live": {
+        "status": "pre",
+        "status_detail": "Upcoming",
+        "period": 0,
+        "clock": "",
+        "home_score": 0,
+        "away_score": 0,
+        "spread_alert": null
+      },
+      "news": [
+        {
+          "title": "Bilodeau Impresses During Recent Stretch With Nets",
+          "source": "Roundtable.io",
+          "link": "https://roundtable.io/sports/nba/nets/players/bilodeau-impresses-during-recent-stretch-with-nets",
+          "published": "2026-12-28T04:00:04Z"
+        },
+        {
+          "title": "\u2018Incredibly Reckless,\u2019 \u2018Felt Intentional\u2019 \u2014 Spurs Legend Goes Off on Karl-Anthony Towns Over Dangerous Closeouts on Victor Wembanyama",
+          "source": "Pro Football Network",
+          "link": "https://www.profootballnetwork.com/nba/sean-elliott-rips-karl-anthony-towns-victor-wembanyama/",
+          "published": "2026-12-28T03:58:03Z"
+        },
+        {
+          "title": "Four undefeated teams remain in college basketball. Which has the best chance to be the last one standing?",
+          "source": "Basketunderreview.com",
+          "link": "https://www.basketunderreview.com/four-undefeated-teams-remain-in-college-basketball-which-has-the-best-chance-to-be-the-last-one-standing/",
+          "published": "2026-12-28T03:51:45Z"
+        }
+      ]
+    },
+    {
+      "game": "Brooklyn Nets @ Portland Trail Blazers",
+      "home_team": "Portland Trail Blazers",
+      "away_team": "Brooklyn Nets",
+      "home_abbr": "POR",
+      "away_abbr": "BKN",
+      "home_ml": "-241",
+      "away_ml": "+199",
+      "home_ml_raw": -241,
+      "away_ml_raw": 199,
+      "home_prob": 67.9,
+      "away_prob": 32.1,
+      "spread": "POR -6.5",
+      "favorite": "Portland Trail Blazers",
+      "pick": "Portland Trail Blazers",
+      "pick_abbr": "POR",
+      "moneyline": "-241",
+      "win_probability": 67.9,
+      "confidence": "MEDIUM",
+      "confidence_stars": "\u2605\u2605\u2606",
+      "commence_time": "2026-12-30T03:10:00Z",
+      "line_movement": {
+        "home": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "away": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "pick": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "snapshot_time": "\u2014"
+      },
+      "fatigue": {
+        "home": {
+          "status": "TRAVEL",
+          "label": "Cross-country travel \ud83d\udfe3",
+          "battery": 50,
+          "last_game": "Dec 27",
+          "days_rest": 2,
+          "games_last_4d": 2,
+          "travel_miles": 1963,
+          "travel_desc": "1,963 mi road trip",
+          "source": "ESPN Scoreboard API"
+        },
+        "away": {
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
+          "last_game": "Dec 27",
+          "days_rest": 2,
+          "games_last_4d": 2,
+          "travel_miles": 5,
+          "travel_desc": "5 mi road trip",
+          "source": "ESPN Scoreboard API"
+        }
+      },
+      "edge_factors": [
+        "\ud83d\udcca 35.8pt probability edge"
+      ],
+      "injury_notes": "No key injuries.",
+      "sharp": {
+        "away_t": null,
+        "home_t": null,
+        "source": null,
+        "sharp_signal": null,
+        "sharp_label": "Pending \u2014 check closer to tip-off",
+        "rlm": false
+      },
+      "form": {
+        "home": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        },
+        "away": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        }
+      },
+      "h2h": {
+        "total_meetings": 0,
+        "home_wins": 0,
+        "away_wins": 0,
+        "meetings": [],
+        "source": "\u2014"
+      },
+      "briefing": {
+        "trend": "Portland Trail Blazers hold a 67.9% edge.",
+        "matchup": "Both rosters appear healthy \u2014 clean line.",
+        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
+        "injury_notes": "No key injuries."
+      },
+      "live": {
+        "status": "pre",
+        "status_detail": "Upcoming",
+        "period": 0,
+        "clock": "",
+        "home_score": 0,
+        "away_score": 0,
+        "spread_alert": null
+      },
+      "news": [
+        {
+          "title": "Bilodeau Impresses During Recent Stretch With Nets",
+          "source": "Roundtable.io",
+          "link": "https://roundtable.io/sports/nba/nets/players/bilodeau-impresses-during-recent-stretch-with-nets",
+          "published": "2026-12-28T04:00:04Z"
+        },
+        {
+          "title": "\u2018Incredibly Reckless,\u2019 \u2018Felt Intentional\u2019 \u2014 Spurs Legend Goes Off on Karl-Anthony Towns Over Dangerous Closeouts on Victor Wembanyama",
+          "source": "Pro Football Network",
+          "link": "https://www.profootballnetwork.com/nba/sean-elliott-rips-karl-anthony-towns-victor-wembanyama/",
+          "published": "2026-12-28T03:58:03Z"
+        },
+        {
+          "title": "Four undefeated teams remain in college basketball. Which has the best chance to be the last one standing?",
+          "source": "Basketunderreview.com",
+          "link": "https://www.basketunderreview.com/four-undefeated-teams-remain-in-college-basketball-which-has-the-best-chance-to-be-the-last-one-standing/",
+          "published": "2026-12-28T03:51:45Z"
+        }
+      ]
+    },
+    {
+      "game": "Philadelphia 76ers @ Sacramento Kings",
+      "home_team": "Sacramento Kings",
+      "away_team": "Philadelphia 76ers",
+      "home_abbr": "SAC",
+      "away_abbr": "PHI",
+      "home_ml": "+267",
+      "away_ml": "-332",
+      "home_ml_raw": 267,
+      "away_ml_raw": -332,
+      "home_prob": 26.2,
+      "away_prob": 73.8,
+      "spread": "SAC +8.5",
+      "favorite": "Philadelphia 76ers",
+      "pick": "Philadelphia 76ers",
+      "pick_abbr": "PHI",
+      "moneyline": "-332",
+      "win_probability": 73.8,
+      "confidence": "HIGH",
+      "confidence_stars": "\u2605\u2605\u2605",
+      "commence_time": "2026-12-30T03:10:00Z",
+      "line_movement": {
+        "home": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "away": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "pick": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "snapshot_time": "\u2014"
+      },
+      "fatigue": {
+        "home": {
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
+          "last_game": "Dec 27",
+          "days_rest": 2,
+          "games_last_4d": 1,
+          "travel_miles": 0,
+          "travel_desc": "",
+          "source": "ESPN Scoreboard API"
+        },
+        "away": {
+          "status": "TRAVEL",
+          "label": "Cross-country travel \ud83d\udfe3",
+          "battery": 50,
+          "last_game": "Dec 27",
+          "days_rest": 2,
+          "games_last_4d": 2,
+          "travel_miles": 2390,
+          "travel_desc": "2,390 mi road trip",
+          "source": "ESPN Scoreboard API"
+        }
+      },
+      "edge_factors": [
+        "\ud83d\udcca 47.6pt probability edge"
+      ],
+      "injury_notes": "No key injuries.",
+      "sharp": {
+        "away_t": null,
+        "home_t": null,
+        "source": null,
+        "sharp_signal": null,
+        "sharp_label": "Pending \u2014 check closer to tip-off",
+        "rlm": false
+      },
+      "form": {
+        "home": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        },
+        "away": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        }
+      },
+      "h2h": {
+        "total_meetings": 0,
+        "home_wins": 0,
+        "away_wins": 0,
+        "meetings": [],
+        "source": "\u2014"
+      },
+      "briefing": {
+        "trend": "Philadelphia 76ers hold a 73.8% edge.",
+        "matchup": "Both rosters appear healthy \u2014 clean line.",
+        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
+        "injury_notes": "No key injuries."
+      },
+      "live": {
+        "status": "pre",
+        "status_detail": "Upcoming",
+        "period": 0,
+        "clock": "",
+        "home_score": 0,
+        "away_score": 0,
+        "spread_alert": null
+      },
+      "news": [
+        {
+          "title": "Bilodeau Impresses During Recent Stretch With Nets",
+          "source": "Roundtable.io",
+          "link": "https://roundtable.io/sports/nba/nets/players/bilodeau-impresses-during-recent-stretch-with-nets",
+          "published": "2026-12-28T04:00:04Z"
+        },
+        {
+          "title": "\u2018Incredibly Reckless,\u2019 \u2018Felt Intentional\u2019 \u2014 Spurs Legend Goes Off on Karl-Anthony Towns Over Dangerous Closeouts on Victor Wembanyama",
+          "source": "Pro Football Network",
+          "link": "https://www.profootballnetwork.com/nba/sean-elliott-rips-karl-anthony-towns-victor-wembanyama/",
+          "published": "2026-12-28T03:58:03Z"
+        },
+        {
+          "title": "Four undefeated teams remain in college basketball. Which has the best chance to be the last one standing?",
+          "source": "Basketunderreview.com",
+          "link": "https://www.basketunderreview.com/four-undefeated-teams-remain-in-college-basketball-which-has-the-best-chance-to-be-the-last-one-standing/",
+          "published": "2026-12-28T03:51:45Z"
+        }
+      ]
+    },
+    {
+      "game": "Houston Rockets @ Los Angeles Lakers",
+      "home_team": "Los Angeles Lakers",
+      "away_team": "Houston Rockets",
+      "home_abbr": "LAL",
+      "away_abbr": "HOU",
+      "home_ml": "+106",
+      "away_ml": "-125",
+      "home_ml_raw": 106,
+      "away_ml_raw": -125,
+      "home_prob": 46.6,
+      "away_prob": 53.4,
+      "spread": "LAL +1.5",
+      "favorite": "Houston Rockets",
+      "pick": "Houston Rockets",
+      "pick_abbr": "HOU",
+      "moneyline": "-125",
+      "win_probability": 53.4,
+      "confidence": "LOW",
+      "confidence_stars": "\u2605\u2606\u2606",
+      "commence_time": "2026-12-30T03:40:00Z",
+      "line_movement": {
+        "home": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "away": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "pick": {
+          "direction": "none",
+          "points_moved": 0,
+          "steam": false,
+          "label": "\u2014",
+          "old_ml": "\u2014",
+          "new_ml": "\u2014"
+        },
+        "snapshot_time": "\u2014"
+      },
+      "fatigue": {
+        "home": {
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
+          "last_game": "Dec 27",
+          "days_rest": 2,
+          "games_last_4d": 2,
+          "travel_miles": 0,
+          "travel_desc": "",
+          "source": "ESPN Scoreboard API"
+        },
+        "away": {
+          "status": "SOME_REST",
+          "label": "1 day rest",
+          "battery": 68,
+          "last_game": "Dec 27",
+          "days_rest": 2,
+          "games_last_4d": 1,
+          "travel_miles": 0,
+          "travel_desc": "",
+          "source": "ESPN Scoreboard API"
+        }
+      },
+      "edge_factors": [
+        "\ud83d\udcca 6.8pt probability edge"
+      ],
+      "injury_notes": "No key injuries.",
+      "sharp": {
+        "away_t": null,
+        "home_t": null,
+        "source": null,
+        "sharp_signal": null,
+        "sharp_label": "Pending \u2014 check closer to tip-off",
+        "rlm": false
+      },
+      "form": {
+        "home": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        },
+        "away": {
+          "last_10": [],
+          "wins": 0,
+          "losses": 0,
+          "streak": "\u2014",
+          "form_str": "",
+          "source": "\u2014"
+        }
+      },
+      "h2h": {
+        "total_meetings": 0,
+        "home_wins": 0,
+        "away_wins": 0,
+        "meetings": [],
+        "source": "\u2014"
+      },
+      "briefing": {
+        "trend": "Houston Rockets hold a 53.4% edge.",
+        "matchup": "Both rosters appear healthy \u2014 clean line.",
+        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
+        "injury_notes": "No key injuries."
+      },
+      "live": {
+        "status": "pre",
+        "status_detail": "Upcoming",
+        "period": 0,
+        "clock": "",
+        "home_score": 0,
+        "away_score": 0,
+        "spread_alert": null
+      },
+      "news": [
+        {
+          "title": "Bilodeau Impresses During Recent Stretch With Nets",
+          "source": "Roundtable.io",
+          "link": "https://roundtable.io/sports/nba/nets/players/bilodeau-impresses-during-recent-stretch-with-nets",
+          "published": "2026-12-28T04:00:04Z"
+        },
+        {
+          "title": "\u2018Incredibly Reckless,\u2019 \u2018Felt Intentional\u2019 \u2014 Spurs Legend Goes Off on Karl-Anthony Towns Over Dangerous Closeouts on Victor Wembanyama",
+          "source": "Pro Football Network",
+          "link": "https://www.profootballnetwork.com/nba/sean-elliott-rips-karl-anthony-towns-victor-wembanyama/",
+          "published": "2026-12-28T03:58:03Z"
+        },
+        {
+          "title": "Four undefeated teams remain in college basketball. Which has the best chance to be the last one standing?",
+          "source": "Basketunderreview.com",
+          "link": "https://www.basketunderreview.com/four-undefeated-teams-remain-in-college-basketball-which-has-the-best-chance-to-be-the-last-one-standing/",
+          "published": "2026-12-28T03:51:45Z"
         }
       ]
     }
@@ -594,36 +1610,36 @@
       "profit": 133.43
     },
     "MEDIUM": {
-      "wins": 106,
+      "wins": 107,
       "losses": 51,
-      "total": 157,
-      "win_pct": 67.5,
-      "roi": 0.8,
-      "profit": 129.98
+      "total": 158,
+      "win_pct": 67.7,
+      "roi": 1.1,
+      "profit": 172.35
     },
     "HIGH": {
-      "wins": 97,
+      "wins": 98,
       "losses": 25,
-      "total": 122,
-      "win_pct": 79.5,
-      "roi": -3.7,
-      "profit": -445.55
+      "total": 123,
+      "win_pct": 79.7,
+      "roi": -3.4,
+      "profit": -421.51
     },
     "overall_7d": {
-      "wins": 19,
+      "wins": 20,
       "losses": 13,
-      "total": 32,
-      "win_pct": 59.4,
-      "roi": -14.8,
-      "profit": -474.87
+      "total": 33,
+      "win_pct": 60.6,
+      "roi": -12.7,
+      "profit": -418.99
     },
     "overall_30d": {
-      "wins": 95,
-      "losses": 54,
-      "total": 149,
-      "win_pct": 63.8,
-      "roi": -5.5,
-      "profit": -817.11
+      "wins": 92,
+      "losses": 50,
+      "total": 142,
+      "win_pct": 64.8,
+      "roi": -3.7,
+      "profit": -529.34
     }
   }
 }
