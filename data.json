@@ -1,346 +1,54 @@
 {
-  "last_updated": "December 29, 2026 at 04:08 AM UTC",
-  "total_games": 11,
+  "last_updated": "December 29, 2026 at 06:32 AM UTC",
+  "total_games": 9,
   "games": [
-    {
-      "game": "Golden State Warriors @ Phoenix Suns",
-      "home_team": "Phoenix Suns",
-      "away_team": "Golden State Warriors",
-      "home_abbr": "PHX",
-      "away_abbr": "GSW",
-      "home_ml": "-5100",
-      "away_ml": "+1880",
-      "home_ml_raw": -5100,
-      "away_ml_raw": 1880,
-      "home_prob": 95.1,
-      "away_prob": 4.9,
-      "spread": "PHX -10.5",
-      "favorite": "Phoenix Suns",
-      "pick": "Phoenix Suns",
-      "pick_abbr": "PHX",
-      "moneyline": "-5100",
-      "win_probability": 95.1,
-      "confidence": "HIGH",
-      "confidence_stars": "\u2605\u2605\u2605",
-      "commence_time": "2026-12-29T02:11:00Z",
-      "line_movement": {
-        "home": {
-          "direction": "shorter",
-          "points_moved": 4728,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -5100 \u2190 -372",
-          "old_ml": "-372",
-          "new_ml": "-5100"
-        },
-        "away": {
-          "direction": "longer",
-          "points_moved": 1584,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM +1880 \u2190 +296",
-          "old_ml": "+296",
-          "new_ml": "+1880"
-        },
-        "pick": {
-          "direction": "shorter",
-          "points_moved": 4728,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -5100 \u2190 -372",
-          "old_ml": "-372",
-          "new_ml": "-5100"
-        },
-        "snapshot_time": "December 28, 2026 at 09:22 PM UTC"
-      },
-      "fatigue": {
-        "home": {
-          "status": "B2B",
-          "label": "Back-to-Back \u26a0\ufe0f",
-          "battery": 20,
-          "last_game": "Dec 28",
-          "days_rest": 1,
-          "games_last_4d": 2,
-          "travel_miles": 884,
-          "travel_desc": "884 mi road trip",
-          "source": "ESPN Scoreboard API"
-        },
-        "away": {
-          "status": "B2B",
-          "label": "Back-to-Back \u26a0\ufe0f",
-          "battery": 20,
-          "last_game": "Dec 28",
-          "days_rest": 1,
-          "games_last_4d": 3,
-          "travel_miles": 651,
-          "travel_desc": "651 mi road trip",
-          "source": "ESPN Scoreboard API"
-        }
-      },
-      "edge_factors": [
-        "\ud83d\udd25 Sharp steam detected",
-        "\ud83d\udca4 GSW fatigued (B2B) \u2014 source: ESPN"
-      ],
-      "injury_notes": "No key injuries.",
-      "sharp": {
-        "away_t": null,
-        "home_t": null,
-        "source": null,
-        "sharp_signal": null,
-        "sharp_label": "Pending \u2014 check closer to tip-off",
-        "rlm": false
-      },
-      "form": {
-        "home": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        },
-        "away": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        }
-      },
-      "h2h": {
-        "total_meetings": 0,
-        "home_wins": 0,
-        "away_wins": 0,
-        "meetings": [],
-        "source": "\u2014"
-      },
-      "briefing": {
-        "trend": "PHX on Back-to-Back \u26a0\ufe0f per ESPN schedule data. GSW on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
-        "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line steamed from -372 to -5100 (4728pt move) \u2014 heavy professional action on Phoenix Suns.",
-        "injury_notes": "No key injuries."
-      },
-      "live": {
-        "status": "pre",
-        "status_detail": "Upcoming",
-        "period": 0,
-        "clock": "",
-        "home_score": 0,
-        "away_score": 0,
-        "spread_alert": null
-      },
-      "news": [
-        {
-          "title": "Bilodeau Impresses During Recent Stretch With Nets",
-          "source": "Roundtable.io",
-          "link": "https://roundtable.io/sports/nba/nets/players/bilodeau-impresses-during-recent-stretch-with-nets",
-          "published": "2026-12-28T04:00:04Z"
-        },
-        {
-          "title": "\u2018Incredibly Reckless,\u2019 \u2018Felt Intentional\u2019 \u2014 Spurs Legend Goes Off on Karl-Anthony Towns Over Dangerous Closeouts on Victor Wembanyama",
-          "source": "Pro Football Network",
-          "link": "https://www.profootballnetwork.com/nba/sean-elliott-rips-karl-anthony-towns-victor-wembanyama/",
-          "published": "2026-12-28T03:58:03Z"
-        },
-        {
-          "title": "Four undefeated teams remain in college basketball. Which has the best chance to be the last one standing?",
-          "source": "Basketunderreview.com",
-          "link": "https://www.basketunderreview.com/four-undefeated-teams-remain-in-college-basketball-which-has-the-best-chance-to-be-the-last-one-standing/",
-          "published": "2026-12-28T03:51:45Z"
-        }
-      ]
-    },
-    {
-      "game": "Minnesota Timberwolves @ Denver Nuggets",
-      "home_team": "Denver Nuggets",
-      "away_team": "Minnesota Timberwolves",
-      "home_abbr": "DEN",
-      "away_abbr": "MIN",
-      "home_ml": "-138",
-      "away_ml": "+106",
-      "home_ml_raw": -138,
-      "away_ml_raw": 106,
-      "home_prob": 54.4,
-      "away_prob": 45.6,
-      "spread": "DEN -2.5",
-      "favorite": "Denver Nuggets",
-      "pick": "Denver Nuggets",
-      "pick_abbr": "DEN",
-      "moneyline": "-138",
-      "win_probability": 54.4,
-      "confidence": "LOW",
-      "confidence_stars": "\u2605\u2606\u2606",
-      "commence_time": "2026-12-29T03:46:00Z",
-      "line_movement": {
-        "home": {
-          "direction": "longer",
-          "points_moved": 90,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -138 \u2190 -228",
-          "old_ml": "-228",
-          "new_ml": "-138"
-        },
-        "away": {
-          "direction": "shorter",
-          "points_moved": 83,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM +106 \u2190 +189",
-          "old_ml": "+189",
-          "new_ml": "+106"
-        },
-        "pick": {
-          "direction": "longer",
-          "points_moved": 90,
-          "steam": true,
-          "label": "\ud83d\udd25 STEAM -138 \u2190 -228",
-          "old_ml": "-228",
-          "new_ml": "-138"
-        },
-        "snapshot_time": "December 28, 2026 at 09:22 PM UTC"
-      },
-      "fatigue": {
-        "home": {
-          "status": "B2B",
-          "label": "Back-to-Back \u26a0\ufe0f",
-          "battery": 20,
-          "last_game": "Dec 28",
-          "days_rest": 1,
-          "games_last_4d": 3,
-          "travel_miles": 945,
-          "travel_desc": "945 mi road trip",
-          "source": "ESPN Scoreboard API"
-        },
-        "away": {
-          "status": "B2B",
-          "label": "Back-to-Back \u26a0\ufe0f",
-          "battery": 20,
-          "last_game": "Dec 28",
-          "days_rest": 1,
-          "games_last_4d": 3,
-          "travel_miles": 698,
-          "travel_desc": "698 mi road trip",
-          "source": "ESPN Scoreboard API"
-        }
-      },
-      "edge_factors": [
-        "\ud83d\udd25 Sharp steam detected",
-        "\ud83d\udca4 MIN fatigued (B2B) \u2014 source: ESPN"
-      ],
-      "injury_notes": "No key injuries.",
-      "sharp": {
-        "away_t": null,
-        "home_t": null,
-        "source": null,
-        "sharp_signal": null,
-        "sharp_label": "Pending \u2014 check closer to tip-off",
-        "rlm": false
-      },
-      "form": {
-        "home": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        },
-        "away": {
-          "last_10": [],
-          "wins": 0,
-          "losses": 0,
-          "streak": "\u2014",
-          "form_str": "",
-          "source": "\u2014"
-        }
-      },
-      "h2h": {
-        "total_meetings": 0,
-        "home_wins": 0,
-        "away_wins": 0,
-        "meetings": [],
-        "source": "\u2014"
-      },
-      "briefing": {
-        "trend": "DEN on Back-to-Back \u26a0\ufe0f per ESPN schedule data. MIN on Back-to-Back \u26a0\ufe0f per ESPN schedule data.",
-        "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line steamed from -228 to -138 (90pt move) \u2014 heavy professional action on Denver Nuggets.",
-        "injury_notes": "No key injuries."
-      },
-      "live": {
-        "status": "pre",
-        "status_detail": "Upcoming",
-        "period": 0,
-        "clock": "",
-        "home_score": 0,
-        "away_score": 0,
-        "spread_alert": null
-      },
-      "news": [
-        {
-          "title": "Bilodeau Impresses During Recent Stretch With Nets",
-          "source": "Roundtable.io",
-          "link": "https://roundtable.io/sports/nba/nets/players/bilodeau-impresses-during-recent-stretch-with-nets",
-          "published": "2026-12-28T04:00:04Z"
-        },
-        {
-          "title": "\u2018Incredibly Reckless,\u2019 \u2018Felt Intentional\u2019 \u2014 Spurs Legend Goes Off on Karl-Anthony Towns Over Dangerous Closeouts on Victor Wembanyama",
-          "source": "Pro Football Network",
-          "link": "https://www.profootballnetwork.com/nba/sean-elliott-rips-karl-anthony-towns-victor-wembanyama/",
-          "published": "2026-12-28T03:58:03Z"
-        },
-        {
-          "title": "Four undefeated teams remain in college basketball. Which has the best chance to be the last one standing?",
-          "source": "Basketunderreview.com",
-          "link": "https://www.basketunderreview.com/four-undefeated-teams-remain-in-college-basketball-which-has-the-best-chance-to-be-the-last-one-standing/",
-          "published": "2026-12-28T03:51:45Z"
-        }
-      ]
-    },
     {
       "game": "Chicago Bulls @ Atlanta Hawks",
       "home_team": "Atlanta Hawks",
       "away_team": "Chicago Bulls",
       "home_abbr": "ATL",
       "away_abbr": "CHI",
-      "home_ml": "-217",
-      "away_ml": "+180",
-      "home_ml_raw": -217,
-      "away_ml_raw": 180,
-      "home_prob": 65.7,
-      "away_prob": 34.3,
+      "home_ml": "-204",
+      "away_ml": "+170",
+      "home_ml_raw": -204,
+      "away_ml_raw": 170,
+      "home_prob": 64.4,
+      "away_prob": 35.6,
       "spread": "ATL -5.5",
       "favorite": "Atlanta Hawks",
       "pick": "Atlanta Hawks",
       "pick_abbr": "ATL",
-      "moneyline": "-217",
-      "win_probability": 65.7,
+      "moneyline": "-204",
+      "win_probability": 64.4,
       "confidence": "MEDIUM",
       "confidence_stars": "\u2605\u2605\u2606",
       "commence_time": "2026-12-30T00:10:00Z",
       "line_movement": {
         "home": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "direction": "longer",
+          "points_moved": 13,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM -204 \u2190 -217",
+          "old_ml": "-217",
+          "new_ml": "-204"
         },
         "away": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "direction": "shorter",
+          "points_moved": 10,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM +170 \u2190 +180",
+          "old_ml": "+180",
+          "new_ml": "+170"
         },
         "pick": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "direction": "longer",
+          "points_moved": 13,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM -204 \u2190 -217",
+          "old_ml": "-217",
+          "new_ml": "-204"
         },
-        "snapshot_time": "\u2014"
+        "snapshot_time": "December 29, 2026 at 04:08 AM UTC"
       },
       "fatigue": {
         "home": {
@@ -367,7 +75,7 @@
         }
       },
       "edge_factors": [
-        "\ud83d\udcca 31.4pt probability edge"
+        "\ud83d\udd25 Sharp steam detected"
       ],
       "injury_notes": "No key injuries.",
       "sharp": {
@@ -404,9 +112,9 @@
         "source": "\u2014"
       },
       "briefing": {
-        "trend": "Atlanta Hawks hold a 65.7% edge.",
+        "trend": "Atlanta Hawks hold a 64.4% edge.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
+        "steam": "Line steamed from -217 to -204 (13pt move) \u2014 heavy professional action on Atlanta Hawks.",
         "injury_notes": "No key injuries."
       },
       "live": {
@@ -420,22 +128,22 @@
       },
       "news": [
         {
-          "title": "Bilodeau Impresses During Recent Stretch With Nets",
-          "source": "Roundtable.io",
-          "link": "https://roundtable.io/sports/nba/nets/players/bilodeau-impresses-during-recent-stretch-with-nets",
-          "published": "2026-12-28T04:00:04Z"
+          "title": "Underrated 6\u201911\u201d Center Named As Perfect Warriors Trade Target",
+          "source": "Heavy.com",
+          "link": "https://heavy.com/sports/nba/golden-state-warriors/underrated-center-perfect-warriors-trade-target/",
+          "published": "2026-12-28T06:31:13Z"
         },
         {
-          "title": "\u2018Incredibly Reckless,\u2019 \u2018Felt Intentional\u2019 \u2014 Spurs Legend Goes Off on Karl-Anthony Towns Over Dangerous Closeouts on Victor Wembanyama",
-          "source": "Pro Football Network",
-          "link": "https://www.profootballnetwork.com/nba/sean-elliott-rips-karl-anthony-towns-victor-wembanyama/",
-          "published": "2026-12-28T03:58:03Z"
+          "title": "Austin Reaves powers through illness for 40-point night to lead Luka Doncic-less Lakers to win",
+          "source": "New York Post",
+          "link": "https://nypost.com/2026/12/28/sports/austin-reaves-leads-luka-less-lakers-to-win-over-grizzlies/",
+          "published": "2026-12-28T06:25:08Z"
         },
         {
-          "title": "Four undefeated teams remain in college basketball. Which has the best chance to be the last one standing?",
-          "source": "Basketunderreview.com",
-          "link": "https://www.basketunderreview.com/four-undefeated-teams-remain-in-college-basketball-which-has-the-best-chance-to-be-the-last-one-standing/",
-          "published": "2026-12-28T03:51:45Z"
+          "title": "Austin Reaves flips off camera in viral Lakers moment vs. Grizzlies",
+          "source": "New York Post",
+          "link": "https://nypost.com/2026/12/28/sports/lakers-austin-reaves-flips-off-arena-camera-vs-grizzlies/",
+          "published": "2026-12-28T06:24:31Z"
         }
       ]
     },
@@ -465,27 +173,27 @@
           "direction": "none",
           "points_moved": 0,
           "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "label": "No movement",
+          "old_ml": "-115",
+          "new_ml": "-115"
         },
         "away": {
           "direction": "none",
           "points_moved": 0,
           "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "label": "No movement",
+          "old_ml": "-103",
+          "new_ml": "-103"
         },
         "pick": {
           "direction": "none",
           "points_moved": 0,
           "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "label": "No movement",
+          "old_ml": "-115",
+          "new_ml": "-115"
         },
-        "snapshot_time": "\u2014"
+        "snapshot_time": "December 29, 2026 at 04:08 AM UTC"
       },
       "fatigue": {
         "home": {
@@ -565,22 +273,22 @@
       },
       "news": [
         {
-          "title": "Bilodeau Impresses During Recent Stretch With Nets",
-          "source": "Roundtable.io",
-          "link": "https://roundtable.io/sports/nba/nets/players/bilodeau-impresses-during-recent-stretch-with-nets",
-          "published": "2026-12-28T04:00:04Z"
+          "title": "Underrated 6\u201911\u201d Center Named As Perfect Warriors Trade Target",
+          "source": "Heavy.com",
+          "link": "https://heavy.com/sports/nba/golden-state-warriors/underrated-center-perfect-warriors-trade-target/",
+          "published": "2026-12-28T06:31:13Z"
         },
         {
-          "title": "\u2018Incredibly Reckless,\u2019 \u2018Felt Intentional\u2019 \u2014 Spurs Legend Goes Off on Karl-Anthony Towns Over Dangerous Closeouts on Victor Wembanyama",
-          "source": "Pro Football Network",
-          "link": "https://www.profootballnetwork.com/nba/sean-elliott-rips-karl-anthony-towns-victor-wembanyama/",
-          "published": "2026-12-28T03:58:03Z"
+          "title": "Austin Reaves powers through illness for 40-point night to lead Luka Doncic-less Lakers to win",
+          "source": "New York Post",
+          "link": "https://nypost.com/2026/12/28/sports/austin-reaves-leads-luka-less-lakers-to-win-over-grizzlies/",
+          "published": "2026-12-28T06:25:08Z"
         },
         {
-          "title": "Four undefeated teams remain in college basketball. Which has the best chance to be the last one standing?",
-          "source": "Basketunderreview.com",
-          "link": "https://www.basketunderreview.com/four-undefeated-teams-remain-in-college-basketball-which-has-the-best-chance-to-be-the-last-one-standing/",
-          "published": "2026-12-28T03:51:45Z"
+          "title": "Austin Reaves flips off camera in viral Lakers moment vs. Grizzlies",
+          "source": "New York Post",
+          "link": "https://nypost.com/2026/12/28/sports/lakers-austin-reaves-flips-off-arena-camera-vs-grizzlies/",
+          "published": "2026-12-28T06:24:31Z"
         }
       ]
     },
@@ -610,27 +318,27 @@
           "direction": "none",
           "points_moved": 0,
           "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "label": "No movement",
+          "old_ml": "-277",
+          "new_ml": "-277"
         },
         "away": {
           "direction": "none",
           "points_moved": 0,
           "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "label": "No movement",
+          "old_ml": "+226",
+          "new_ml": "+226"
         },
         "pick": {
           "direction": "none",
           "points_moved": 0,
           "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "label": "No movement",
+          "old_ml": "-277",
+          "new_ml": "-277"
         },
-        "snapshot_time": "\u2014"
+        "snapshot_time": "December 29, 2026 at 04:08 AM UTC"
       },
       "fatigue": {
         "home": {
@@ -710,22 +418,22 @@
       },
       "news": [
         {
-          "title": "Bilodeau Impresses During Recent Stretch With Nets",
-          "source": "Roundtable.io",
-          "link": "https://roundtable.io/sports/nba/nets/players/bilodeau-impresses-during-recent-stretch-with-nets",
-          "published": "2026-12-28T04:00:04Z"
+          "title": "Underrated 6\u201911\u201d Center Named As Perfect Warriors Trade Target",
+          "source": "Heavy.com",
+          "link": "https://heavy.com/sports/nba/golden-state-warriors/underrated-center-perfect-warriors-trade-target/",
+          "published": "2026-12-28T06:31:13Z"
         },
         {
-          "title": "\u2018Incredibly Reckless,\u2019 \u2018Felt Intentional\u2019 \u2014 Spurs Legend Goes Off on Karl-Anthony Towns Over Dangerous Closeouts on Victor Wembanyama",
-          "source": "Pro Football Network",
-          "link": "https://www.profootballnetwork.com/nba/sean-elliott-rips-karl-anthony-towns-victor-wembanyama/",
-          "published": "2026-12-28T03:58:03Z"
+          "title": "Austin Reaves powers through illness for 40-point night to lead Luka Doncic-less Lakers to win",
+          "source": "New York Post",
+          "link": "https://nypost.com/2026/12/28/sports/austin-reaves-leads-luka-less-lakers-to-win-over-grizzlies/",
+          "published": "2026-12-28T06:25:08Z"
         },
         {
-          "title": "Four undefeated teams remain in college basketball. Which has the best chance to be the last one standing?",
-          "source": "Basketunderreview.com",
-          "link": "https://www.basketunderreview.com/four-undefeated-teams-remain-in-college-basketball-which-has-the-best-chance-to-be-the-last-one-standing/",
-          "published": "2026-12-28T03:51:45Z"
+          "title": "Austin Reaves flips off camera in viral Lakers moment vs. Grizzlies",
+          "source": "New York Post",
+          "link": "https://nypost.com/2026/12/28/sports/lakers-austin-reaves-flips-off-arena-camera-vs-grizzlies/",
+          "published": "2026-12-28T06:24:31Z"
         }
       ]
     },
@@ -755,27 +463,27 @@
           "direction": "none",
           "points_moved": 0,
           "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "label": "No movement",
+          "old_ml": "-101",
+          "new_ml": "-101"
         },
         "away": {
           "direction": "none",
           "points_moved": 0,
           "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "label": "No movement",
+          "old_ml": "-117",
+          "new_ml": "-117"
         },
         "pick": {
           "direction": "none",
           "points_moved": 0,
           "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "label": "No movement",
+          "old_ml": "-117",
+          "new_ml": "-117"
         },
-        "snapshot_time": "\u2014"
+        "snapshot_time": "December 29, 2026 at 04:08 AM UTC"
       },
       "fatigue": {
         "home": {
@@ -855,22 +563,22 @@
       },
       "news": [
         {
-          "title": "Bilodeau Impresses During Recent Stretch With Nets",
-          "source": "Roundtable.io",
-          "link": "https://roundtable.io/sports/nba/nets/players/bilodeau-impresses-during-recent-stretch-with-nets",
-          "published": "2026-12-28T04:00:04Z"
+          "title": "Underrated 6\u201911\u201d Center Named As Perfect Warriors Trade Target",
+          "source": "Heavy.com",
+          "link": "https://heavy.com/sports/nba/golden-state-warriors/underrated-center-perfect-warriors-trade-target/",
+          "published": "2026-12-28T06:31:13Z"
         },
         {
-          "title": "\u2018Incredibly Reckless,\u2019 \u2018Felt Intentional\u2019 \u2014 Spurs Legend Goes Off on Karl-Anthony Towns Over Dangerous Closeouts on Victor Wembanyama",
-          "source": "Pro Football Network",
-          "link": "https://www.profootballnetwork.com/nba/sean-elliott-rips-karl-anthony-towns-victor-wembanyama/",
-          "published": "2026-12-28T03:58:03Z"
+          "title": "Austin Reaves powers through illness for 40-point night to lead Luka Doncic-less Lakers to win",
+          "source": "New York Post",
+          "link": "https://nypost.com/2026/12/28/sports/austin-reaves-leads-luka-less-lakers-to-win-over-grizzlies/",
+          "published": "2026-12-28T06:25:08Z"
         },
         {
-          "title": "Four undefeated teams remain in college basketball. Which has the best chance to be the last one standing?",
-          "source": "Basketunderreview.com",
-          "link": "https://www.basketunderreview.com/four-undefeated-teams-remain-in-college-basketball-which-has-the-best-chance-to-be-the-last-one-standing/",
-          "published": "2026-12-28T03:51:45Z"
+          "title": "Austin Reaves flips off camera in viral Lakers moment vs. Grizzlies",
+          "source": "New York Post",
+          "link": "https://nypost.com/2026/12/28/sports/lakers-austin-reaves-flips-off-arena-camera-vs-grizzlies/",
+          "published": "2026-12-28T06:24:31Z"
         }
       ]
     },
@@ -880,47 +588,47 @@
       "away_team": "San Antonio Spurs",
       "home_abbr": "MEM",
       "away_abbr": "SAS",
-      "home_ml": "+171",
-      "away_ml": "-205",
-      "home_ml_raw": 171,
-      "away_ml_raw": -205,
-      "home_prob": 35.4,
-      "away_prob": 64.6,
-      "spread": "MEM +5.5",
+      "home_ml": "+154",
+      "away_ml": "-184",
+      "home_ml_raw": 154,
+      "away_ml_raw": -184,
+      "home_prob": 37.8,
+      "away_prob": 62.2,
+      "spread": "MEM +4.5",
       "favorite": "San Antonio Spurs",
       "pick": "San Antonio Spurs",
       "pick_abbr": "SAS",
-      "moneyline": "-205",
-      "win_probability": 64.6,
+      "moneyline": "-184",
+      "win_probability": 62.2,
       "confidence": "MEDIUM",
       "confidence_stars": "\u2605\u2605\u2606",
       "commence_time": "2026-12-30T01:10:00Z",
       "line_movement": {
         "home": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "direction": "shorter",
+          "points_moved": 17,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM +154 \u2190 +171",
+          "old_ml": "+171",
+          "new_ml": "+154"
         },
         "away": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "direction": "longer",
+          "points_moved": 21,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM -184 \u2190 -205",
+          "old_ml": "-205",
+          "new_ml": "-184"
         },
         "pick": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "direction": "longer",
+          "points_moved": 21,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM -184 \u2190 -205",
+          "old_ml": "-205",
+          "new_ml": "-184"
         },
-        "snapshot_time": "\u2014"
+        "snapshot_time": "December 29, 2026 at 04:08 AM UTC"
       },
       "fatigue": {
         "home": {
@@ -947,7 +655,7 @@
         }
       },
       "edge_factors": [
-        "\ud83d\udcca 29.2pt probability edge"
+        "\ud83d\udd25 Sharp steam detected"
       ],
       "injury_notes": "No key injuries.",
       "sharp": {
@@ -984,9 +692,9 @@
         "source": "\u2014"
       },
       "briefing": {
-        "trend": "San Antonio Spurs hold a 64.6% edge.",
+        "trend": "San Antonio Spurs hold a 62.2% edge.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
+        "steam": "Line steamed from -205 to -184 (21pt move) \u2014 heavy professional action on San Antonio Spurs.",
         "injury_notes": "No key injuries."
       },
       "live": {
@@ -1000,22 +708,22 @@
       },
       "news": [
         {
-          "title": "Bilodeau Impresses During Recent Stretch With Nets",
-          "source": "Roundtable.io",
-          "link": "https://roundtable.io/sports/nba/nets/players/bilodeau-impresses-during-recent-stretch-with-nets",
-          "published": "2026-12-28T04:00:04Z"
+          "title": "Underrated 6\u201911\u201d Center Named As Perfect Warriors Trade Target",
+          "source": "Heavy.com",
+          "link": "https://heavy.com/sports/nba/golden-state-warriors/underrated-center-perfect-warriors-trade-target/",
+          "published": "2026-12-28T06:31:13Z"
         },
         {
-          "title": "\u2018Incredibly Reckless,\u2019 \u2018Felt Intentional\u2019 \u2014 Spurs Legend Goes Off on Karl-Anthony Towns Over Dangerous Closeouts on Victor Wembanyama",
-          "source": "Pro Football Network",
-          "link": "https://www.profootballnetwork.com/nba/sean-elliott-rips-karl-anthony-towns-victor-wembanyama/",
-          "published": "2026-12-28T03:58:03Z"
+          "title": "Austin Reaves powers through illness for 40-point night to lead Luka Doncic-less Lakers to win",
+          "source": "New York Post",
+          "link": "https://nypost.com/2026/12/28/sports/austin-reaves-leads-luka-less-lakers-to-win-over-grizzlies/",
+          "published": "2026-12-28T06:25:08Z"
         },
         {
-          "title": "Four undefeated teams remain in college basketball. Which has the best chance to be the last one standing?",
-          "source": "Basketunderreview.com",
-          "link": "https://www.basketunderreview.com/four-undefeated-teams-remain-in-college-basketball-which-has-the-best-chance-to-be-the-last-one-standing/",
-          "published": "2026-12-28T03:51:45Z"
+          "title": "Austin Reaves flips off camera in viral Lakers moment vs. Grizzlies",
+          "source": "New York Post",
+          "link": "https://nypost.com/2026/12/28/sports/lakers-austin-reaves-flips-off-arena-camera-vs-grizzlies/",
+          "published": "2026-12-28T06:24:31Z"
         }
       ]
     },
@@ -1025,47 +733,47 @@
       "away_team": "Milwaukee Bucks",
       "home_abbr": "OKC",
       "away_abbr": "MIL",
-      "home_ml": "-640",
-      "away_ml": "+468",
-      "home_ml_raw": -640,
-      "away_ml_raw": 468,
-      "home_prob": 83.1,
-      "away_prob": 16.9,
+      "home_ml": "-591",
+      "away_ml": "+439",
+      "home_ml_raw": -591,
+      "away_ml_raw": 439,
+      "home_prob": 82.2,
+      "away_prob": 17.8,
       "spread": "OKC -12.5",
       "favorite": "Oklahoma City Thunder",
       "pick": "Oklahoma City Thunder",
       "pick_abbr": "OKC",
-      "moneyline": "-640",
-      "win_probability": 83.1,
+      "moneyline": "-591",
+      "win_probability": 82.2,
       "confidence": "HIGH",
       "confidence_stars": "\u2605\u2605\u2605",
       "commence_time": "2026-12-30T01:10:00Z",
       "line_movement": {
         "home": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "direction": "longer",
+          "points_moved": 49,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM -591 \u2190 -640",
+          "old_ml": "-640",
+          "new_ml": "-591"
         },
         "away": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "direction": "shorter",
+          "points_moved": 29,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM +439 \u2190 +468",
+          "old_ml": "+468",
+          "new_ml": "+439"
         },
         "pick": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "direction": "longer",
+          "points_moved": 49,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM -591 \u2190 -640",
+          "old_ml": "-640",
+          "new_ml": "-591"
         },
-        "snapshot_time": "\u2014"
+        "snapshot_time": "December 29, 2026 at 04:08 AM UTC"
       },
       "fatigue": {
         "home": {
@@ -1092,7 +800,7 @@
         }
       },
       "edge_factors": [
-        "\ud83d\udcca 66.2pt probability edge"
+        "\ud83d\udd25 Sharp steam detected"
       ],
       "injury_notes": "No key injuries.",
       "sharp": {
@@ -1129,9 +837,9 @@
         "source": "\u2014"
       },
       "briefing": {
-        "trend": "Oklahoma City Thunder hold a 83.1% edge.",
+        "trend": "Oklahoma City Thunder hold a 82.2% edge.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
+        "steam": "Line steamed from -640 to -591 (49pt move) \u2014 heavy professional action on Oklahoma City Thunder.",
         "injury_notes": "No key injuries."
       },
       "live": {
@@ -1145,22 +853,22 @@
       },
       "news": [
         {
-          "title": "Bilodeau Impresses During Recent Stretch With Nets",
-          "source": "Roundtable.io",
-          "link": "https://roundtable.io/sports/nba/nets/players/bilodeau-impresses-during-recent-stretch-with-nets",
-          "published": "2026-12-28T04:00:04Z"
+          "title": "Underrated 6\u201911\u201d Center Named As Perfect Warriors Trade Target",
+          "source": "Heavy.com",
+          "link": "https://heavy.com/sports/nba/golden-state-warriors/underrated-center-perfect-warriors-trade-target/",
+          "published": "2026-12-28T06:31:13Z"
         },
         {
-          "title": "\u2018Incredibly Reckless,\u2019 \u2018Felt Intentional\u2019 \u2014 Spurs Legend Goes Off on Karl-Anthony Towns Over Dangerous Closeouts on Victor Wembanyama",
-          "source": "Pro Football Network",
-          "link": "https://www.profootballnetwork.com/nba/sean-elliott-rips-karl-anthony-towns-victor-wembanyama/",
-          "published": "2026-12-28T03:58:03Z"
+          "title": "Austin Reaves powers through illness for 40-point night to lead Luka Doncic-less Lakers to win",
+          "source": "New York Post",
+          "link": "https://nypost.com/2026/12/28/sports/austin-reaves-leads-luka-less-lakers-to-win-over-grizzlies/",
+          "published": "2026-12-28T06:25:08Z"
         },
         {
-          "title": "Four undefeated teams remain in college basketball. Which has the best chance to be the last one standing?",
-          "source": "Basketunderreview.com",
-          "link": "https://www.basketunderreview.com/four-undefeated-teams-remain-in-college-basketball-which-has-the-best-chance-to-be-the-last-one-standing/",
-          "published": "2026-12-28T03:51:45Z"
+          "title": "Austin Reaves flips off camera in viral Lakers moment vs. Grizzlies",
+          "source": "New York Post",
+          "link": "https://nypost.com/2026/12/28/sports/lakers-austin-reaves-flips-off-arena-camera-vs-grizzlies/",
+          "published": "2026-12-28T06:24:31Z"
         }
       ]
     },
@@ -1170,47 +878,47 @@
       "away_team": "Brooklyn Nets",
       "home_abbr": "POR",
       "away_abbr": "BKN",
-      "home_ml": "-241",
-      "away_ml": "+199",
-      "home_ml_raw": -241,
-      "away_ml_raw": 199,
-      "home_prob": 67.9,
-      "away_prob": 32.1,
+      "home_ml": "-251",
+      "away_ml": "+206",
+      "home_ml_raw": -251,
+      "away_ml_raw": 206,
+      "home_prob": 68.6,
+      "away_prob": 31.4,
       "spread": "POR -6.5",
       "favorite": "Portland Trail Blazers",
       "pick": "Portland Trail Blazers",
       "pick_abbr": "POR",
-      "moneyline": "-241",
-      "win_probability": 67.9,
+      "moneyline": "-251",
+      "win_probability": 68.6,
       "confidence": "MEDIUM",
       "confidence_stars": "\u2605\u2605\u2606",
       "commence_time": "2026-12-30T03:10:00Z",
       "line_movement": {
         "home": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "direction": "shorter",
+          "points_moved": 10,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM -251 \u2190 -241",
+          "old_ml": "-241",
+          "new_ml": "-251"
         },
         "away": {
-          "direction": "none",
-          "points_moved": 0,
+          "direction": "longer",
+          "points_moved": 7,
           "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "label": "\ud83d\udd34 +206 \u2190 +199",
+          "old_ml": "+199",
+          "new_ml": "+206"
         },
         "pick": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "direction": "shorter",
+          "points_moved": 10,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM -251 \u2190 -241",
+          "old_ml": "-241",
+          "new_ml": "-251"
         },
-        "snapshot_time": "\u2014"
+        "snapshot_time": "December 29, 2026 at 04:08 AM UTC"
       },
       "fatigue": {
         "home": {
@@ -1237,7 +945,7 @@
         }
       },
       "edge_factors": [
-        "\ud83d\udcca 35.8pt probability edge"
+        "\ud83d\udd25 Sharp steam detected"
       ],
       "injury_notes": "No key injuries.",
       "sharp": {
@@ -1274,9 +982,9 @@
         "source": "\u2014"
       },
       "briefing": {
-        "trend": "Portland Trail Blazers hold a 67.9% edge.",
+        "trend": "Portland Trail Blazers hold a 68.6% edge.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
+        "steam": "Line steamed from -241 to -251 (10pt move) \u2014 heavy professional action on Portland Trail Blazers.",
         "injury_notes": "No key injuries."
       },
       "live": {
@@ -1290,22 +998,22 @@
       },
       "news": [
         {
-          "title": "Bilodeau Impresses During Recent Stretch With Nets",
-          "source": "Roundtable.io",
-          "link": "https://roundtable.io/sports/nba/nets/players/bilodeau-impresses-during-recent-stretch-with-nets",
-          "published": "2026-12-28T04:00:04Z"
+          "title": "Underrated 6\u201911\u201d Center Named As Perfect Warriors Trade Target",
+          "source": "Heavy.com",
+          "link": "https://heavy.com/sports/nba/golden-state-warriors/underrated-center-perfect-warriors-trade-target/",
+          "published": "2026-12-28T06:31:13Z"
         },
         {
-          "title": "\u2018Incredibly Reckless,\u2019 \u2018Felt Intentional\u2019 \u2014 Spurs Legend Goes Off on Karl-Anthony Towns Over Dangerous Closeouts on Victor Wembanyama",
-          "source": "Pro Football Network",
-          "link": "https://www.profootballnetwork.com/nba/sean-elliott-rips-karl-anthony-towns-victor-wembanyama/",
-          "published": "2026-12-28T03:58:03Z"
+          "title": "Austin Reaves powers through illness for 40-point night to lead Luka Doncic-less Lakers to win",
+          "source": "New York Post",
+          "link": "https://nypost.com/2026/12/28/sports/austin-reaves-leads-luka-less-lakers-to-win-over-grizzlies/",
+          "published": "2026-12-28T06:25:08Z"
         },
         {
-          "title": "Four undefeated teams remain in college basketball. Which has the best chance to be the last one standing?",
-          "source": "Basketunderreview.com",
-          "link": "https://www.basketunderreview.com/four-undefeated-teams-remain-in-college-basketball-which-has-the-best-chance-to-be-the-last-one-standing/",
-          "published": "2026-12-28T03:51:45Z"
+          "title": "Austin Reaves flips off camera in viral Lakers moment vs. Grizzlies",
+          "source": "New York Post",
+          "link": "https://nypost.com/2026/12/28/sports/lakers-austin-reaves-flips-off-arena-camera-vs-grizzlies/",
+          "published": "2026-12-28T06:24:31Z"
         }
       ]
     },
@@ -1335,27 +1043,27 @@
           "direction": "none",
           "points_moved": 0,
           "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "label": "No movement",
+          "old_ml": "+267",
+          "new_ml": "+267"
         },
         "away": {
           "direction": "none",
           "points_moved": 0,
           "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "label": "No movement",
+          "old_ml": "-332",
+          "new_ml": "-332"
         },
         "pick": {
           "direction": "none",
           "points_moved": 0,
           "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "label": "No movement",
+          "old_ml": "-332",
+          "new_ml": "-332"
         },
-        "snapshot_time": "\u2014"
+        "snapshot_time": "December 29, 2026 at 04:08 AM UTC"
       },
       "fatigue": {
         "home": {
@@ -1435,22 +1143,22 @@
       },
       "news": [
         {
-          "title": "Bilodeau Impresses During Recent Stretch With Nets",
-          "source": "Roundtable.io",
-          "link": "https://roundtable.io/sports/nba/nets/players/bilodeau-impresses-during-recent-stretch-with-nets",
-          "published": "2026-12-28T04:00:04Z"
+          "title": "Underrated 6\u201911\u201d Center Named As Perfect Warriors Trade Target",
+          "source": "Heavy.com",
+          "link": "https://heavy.com/sports/nba/golden-state-warriors/underrated-center-perfect-warriors-trade-target/",
+          "published": "2026-12-28T06:31:13Z"
         },
         {
-          "title": "\u2018Incredibly Reckless,\u2019 \u2018Felt Intentional\u2019 \u2014 Spurs Legend Goes Off on Karl-Anthony Towns Over Dangerous Closeouts on Victor Wembanyama",
-          "source": "Pro Football Network",
-          "link": "https://www.profootballnetwork.com/nba/sean-elliott-rips-karl-anthony-towns-victor-wembanyama/",
-          "published": "2026-12-28T03:58:03Z"
+          "title": "Austin Reaves powers through illness for 40-point night to lead Luka Doncic-less Lakers to win",
+          "source": "New York Post",
+          "link": "https://nypost.com/2026/12/28/sports/austin-reaves-leads-luka-less-lakers-to-win-over-grizzlies/",
+          "published": "2026-12-28T06:25:08Z"
         },
         {
-          "title": "Four undefeated teams remain in college basketball. Which has the best chance to be the last one standing?",
-          "source": "Basketunderreview.com",
-          "link": "https://www.basketunderreview.com/four-undefeated-teams-remain-in-college-basketball-which-has-the-best-chance-to-be-the-last-one-standing/",
-          "published": "2026-12-28T03:51:45Z"
+          "title": "Austin Reaves flips off camera in viral Lakers moment vs. Grizzlies",
+          "source": "New York Post",
+          "link": "https://nypost.com/2026/12/28/sports/lakers-austin-reaves-flips-off-arena-camera-vs-grizzlies/",
+          "published": "2026-12-28T06:24:31Z"
         }
       ]
     },
@@ -1460,47 +1168,47 @@
       "away_team": "Houston Rockets",
       "home_abbr": "LAL",
       "away_abbr": "HOU",
-      "home_ml": "+106",
-      "away_ml": "-125",
-      "home_ml_raw": 106,
-      "away_ml_raw": -125,
-      "home_prob": 46.6,
-      "away_prob": 53.4,
-      "spread": "LAL +1.5",
+      "home_ml": "+118",
+      "away_ml": "-140",
+      "home_ml_raw": 118,
+      "away_ml_raw": -140,
+      "home_prob": 44.0,
+      "away_prob": 56.0,
+      "spread": "LAL +2.5",
       "favorite": "Houston Rockets",
       "pick": "Houston Rockets",
       "pick_abbr": "HOU",
-      "moneyline": "-125",
-      "win_probability": 53.4,
+      "moneyline": "-140",
+      "win_probability": 56.0,
       "confidence": "LOW",
       "confidence_stars": "\u2605\u2606\u2606",
       "commence_time": "2026-12-30T03:40:00Z",
       "line_movement": {
         "home": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "direction": "longer",
+          "points_moved": 12,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM +118 \u2190 +106",
+          "old_ml": "+106",
+          "new_ml": "+118"
         },
         "away": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "direction": "shorter",
+          "points_moved": 15,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM -140 \u2190 -125",
+          "old_ml": "-125",
+          "new_ml": "-140"
         },
         "pick": {
-          "direction": "none",
-          "points_moved": 0,
-          "steam": false,
-          "label": "\u2014",
-          "old_ml": "\u2014",
-          "new_ml": "\u2014"
+          "direction": "shorter",
+          "points_moved": 15,
+          "steam": true,
+          "label": "\ud83d\udd25 STEAM -140 \u2190 -125",
+          "old_ml": "-125",
+          "new_ml": "-140"
         },
-        "snapshot_time": "\u2014"
+        "snapshot_time": "December 29, 2026 at 04:08 AM UTC"
       },
       "fatigue": {
         "home": {
@@ -1527,7 +1235,7 @@
         }
       },
       "edge_factors": [
-        "\ud83d\udcca 6.8pt probability edge"
+        "\ud83d\udd25 Sharp steam detected"
       ],
       "injury_notes": "No key injuries.",
       "sharp": {
@@ -1564,9 +1272,9 @@
         "source": "\u2014"
       },
       "briefing": {
-        "trend": "Houston Rockets hold a 53.4% edge.",
+        "trend": "Houston Rockets hold a 56.0% edge.",
         "matchup": "Both rosters appear healthy \u2014 clean line.",
-        "steam": "Line stable since open. Pending \u2014 check closer to tip-off",
+        "steam": "Line steamed from -125 to -140 (15pt move) \u2014 heavy professional action on Houston Rockets.",
         "injury_notes": "No key injuries."
       },
       "live": {
@@ -1580,22 +1288,22 @@
       },
       "news": [
         {
-          "title": "Bilodeau Impresses During Recent Stretch With Nets",
-          "source": "Roundtable.io",
-          "link": "https://roundtable.io/sports/nba/nets/players/bilodeau-impresses-during-recent-stretch-with-nets",
-          "published": "2026-12-28T04:00:04Z"
+          "title": "Underrated 6\u201911\u201d Center Named As Perfect Warriors Trade Target",
+          "source": "Heavy.com",
+          "link": "https://heavy.com/sports/nba/golden-state-warriors/underrated-center-perfect-warriors-trade-target/",
+          "published": "2026-12-28T06:31:13Z"
         },
         {
-          "title": "\u2018Incredibly Reckless,\u2019 \u2018Felt Intentional\u2019 \u2014 Spurs Legend Goes Off on Karl-Anthony Towns Over Dangerous Closeouts on Victor Wembanyama",
-          "source": "Pro Football Network",
-          "link": "https://www.profootballnetwork.com/nba/sean-elliott-rips-karl-anthony-towns-victor-wembanyama/",
-          "published": "2026-12-28T03:58:03Z"
+          "title": "Austin Reaves powers through illness for 40-point night to lead Luka Doncic-less Lakers to win",
+          "source": "New York Post",
+          "link": "https://nypost.com/2026/12/28/sports/austin-reaves-leads-luka-less-lakers-to-win-over-grizzlies/",
+          "published": "2026-12-28T06:25:08Z"
         },
         {
-          "title": "Four undefeated teams remain in college basketball. Which has the best chance to be the last one standing?",
-          "source": "Basketunderreview.com",
-          "link": "https://www.basketunderreview.com/four-undefeated-teams-remain-in-college-basketball-which-has-the-best-chance-to-be-the-last-one-standing/",
-          "published": "2026-12-28T03:51:45Z"
+          "title": "Austin Reaves flips off camera in viral Lakers moment vs. Grizzlies",
+          "source": "New York Post",
+          "link": "https://nypost.com/2026/12/28/sports/lakers-austin-reaves-flips-off-arena-camera-vs-grizzlies/",
+          "published": "2026-12-28T06:24:31Z"
         }
       ]
     }
@@ -1611,11 +1319,11 @@
     },
     "MEDIUM": {
       "wins": 107,
-      "losses": 51,
-      "total": 158,
-      "win_pct": 67.7,
-      "roi": 1.1,
-      "profit": 172.35
+      "losses": 52,
+      "total": 159,
+      "win_pct": 67.3,
+      "roi": 0.5,
+      "profit": 72.35
     },
     "HIGH": {
       "wins": 98,
@@ -1627,19 +1335,19 @@
     },
     "overall_7d": {
       "wins": 20,
-      "losses": 13,
-      "total": 33,
-      "win_pct": 60.6,
-      "roi": -12.7,
-      "profit": -418.99
+      "losses": 10,
+      "total": 30,
+      "win_pct": 66.7,
+      "roi": -4.0,
+      "profit": -118.99
     },
     "overall_30d": {
       "wins": 92,
-      "losses": 50,
-      "total": 142,
-      "win_pct": 64.8,
-      "roi": -3.7,
-      "profit": -529.34
+      "losses": 51,
+      "total": 143,
+      "win_pct": 64.3,
+      "roi": -4.4,
+      "profit": -629.34
     }
   }
 }
