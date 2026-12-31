@@ -6410,9 +6410,11 @@
       "win_probability": 75.6,
       "commence_time": "2026-12-31T00:10:00Z",
       "date": "2026-12-30T02:28:35.270888+00:00",
-      "graded": false,
-      "result": null,
-      "profit": null
+      "graded": true,
+      "result": "WIN",
+      "profit": 27.1,
+      "home_score": 115,
+      "away_score": 97
     },
     {
       "game": "Boston Celtics @ Chicago Bulls",
@@ -6424,9 +6426,11 @@
       "win_probability": 50.0,
       "commence_time": "2026-12-31T01:10:00Z",
       "date": "2026-12-30T02:28:35.270888+00:00",
-      "graded": false,
-      "result": null,
-      "profit": null
+      "graded": true,
+      "result": "LOSS",
+      "profit": -100,
+      "home_score": 100,
+      "away_score": 115
     },
     {
       "game": "New York Knicks @ Utah Jazz",
@@ -6438,9 +6442,11 @@
       "win_probability": 50.0,
       "commence_time": "2026-12-31T02:10:00Z",
       "date": "2026-12-30T02:28:35.270888+00:00",
-      "graded": false,
-      "result": null,
-      "profit": null
+      "graded": true,
+      "result": "LOSS",
+      "profit": -100,
+      "home_score": 111,
+      "away_score": 115
     },
     {
       "game": "Philadelphia 76ers @ Phoenix Suns",
@@ -6452,9 +6458,11 @@
       "win_probability": 59.7,
       "commence_time": "2026-12-31T02:10:00Z",
       "date": "2026-12-30T05:38:58.801766+00:00",
-      "graded": false,
-      "result": null,
-      "profit": null
+      "graded": true,
+      "result": "WIN",
+      "profit": 60.98,
+      "home_score": 123,
+      "away_score": 117
     },
     {
       "game": "Houston Rockets @ Golden State Warriors",
@@ -6466,9 +6474,11 @@
       "win_probability": 71.4,
       "commence_time": "2026-12-31T03:10:00Z",
       "date": "2026-12-30T05:38:58.801766+00:00",
-      "graded": false,
-      "result": null,
-      "profit": null
+      "graded": true,
+      "result": "LOSS",
+      "profit": -100,
+      "home_score": 106,
+      "away_score": 105
     },
     {
       "game": "San Antonio Spurs @ Charlotte Hornets",
@@ -6567,49 +6577,63 @@
       "graded": false,
       "result": null,
       "profit": null
+    },
+    {
+      "game": "New York Knicks @ Phoenix Suns",
+      "pick": "New York Knicks",
+      "pick_abbr": "NYK",
+      "moneyline": "-131",
+      "moneyline_raw": -131,
+      "confidence": "LOW",
+      "win_probability": 54.5,
+      "commence_time": "2027-01-01T02:10:00Z",
+      "date": "2026-12-31T05:40:26.701550+00:00",
+      "graded": false,
+      "result": null,
+      "profit": null
     }
   ],
   "summary": {
     "LOW": {
       "wins": 62,
-      "losses": 51,
-      "total": 113,
-      "win_pct": 54.9,
-      "roi": 0.2,
-      "profit": 20.39
+      "losses": 53,
+      "total": 115,
+      "win_pct": 53.9,
+      "roi": -1.6,
+      "profit": -179.61
     },
     "MEDIUM": {
-      "wins": 110,
-      "losses": 52,
-      "total": 162,
-      "win_pct": 67.9,
-      "roi": 1.2,
-      "profit": 196.02
+      "wins": 111,
+      "losses": 53,
+      "total": 164,
+      "win_pct": 67.7,
+      "roi": 1.0,
+      "profit": 157.0
     },
     "HIGH": {
-      "wins": 100,
+      "wins": 101,
       "losses": 25,
-      "total": 125,
-      "win_pct": 80.0,
-      "roi": -3.0,
-      "profit": -375.77
+      "total": 126,
+      "win_pct": 80.2,
+      "roi": -2.8,
+      "profit": -348.67
     },
     "overall_7d": {
-      "wins": 19,
-      "losses": 6,
-      "total": 25,
-      "win_pct": 76.0,
-      "roi": 12.6,
-      "profit": 315.9
+      "wins": 21,
+      "losses": 9,
+      "total": 30,
+      "win_pct": 70.0,
+      "roi": 3.5,
+      "profit": 103.98
     },
     "overall_30d": {
-      "wins": 93,
-      "losses": 52,
-      "total": 145,
-      "win_pct": 64.1,
-      "roi": -5.3,
-      "profit": -766.19
+      "wins": 95,
+      "losses": 55,
+      "total": 150,
+      "win_pct": 63.3,
+      "roi": -6.5,
+      "profit": -978.11
     }
   },
-  "last_graded": "2026-12-30T13:10:59.425191+00:00"
+  "last_graded": "2026-12-31T05:39:41.757721+00:00"
 }
