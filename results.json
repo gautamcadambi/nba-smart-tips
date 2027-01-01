@@ -6586,9 +6586,11 @@
       "win_probability": 55.5,
       "commence_time": "2027-01-01T01:10:00Z",
       "date": "2026-12-31T02:13:05.527462+00:00",
-      "graded": false,
-      "result": null,
-      "profit": null
+      "graded": true,
+      "result": "WIN",
+      "profit": 72.99,
+      "home_score": 114,
+      "away_score": 109
     },
     {
       "game": "New York Knicks @ Phoenix Suns",
@@ -6600,9 +6602,11 @@
       "win_probability": 54.5,
       "commence_time": "2027-01-01T02:10:00Z",
       "date": "2026-12-31T05:40:26.701550+00:00",
-      "graded": false,
-      "result": null,
-      "profit": null
+      "graded": true,
+      "result": "LOSS",
+      "profit": -100,
+      "home_score": 121,
+      "away_score": 102
     },
     {
       "game": "Philadelphia 76ers @ Milwaukee Bucks",
@@ -6645,16 +6649,44 @@
       "graded": false,
       "result": null,
       "profit": null
+    },
+    {
+      "game": "San Antonio Spurs @ Washington Wizards",
+      "pick": "San Antonio Spurs",
+      "pick_abbr": "SAS",
+      "moneyline": "-740",
+      "moneyline_raw": -740,
+      "confidence": "HIGH",
+      "win_probability": 84.6,
+      "commence_time": "2027-01-01T22:10:00Z",
+      "date": "2027-01-01T05:59:10.802842+00:00",
+      "graded": false,
+      "result": null,
+      "profit": null
+    },
+    {
+      "game": "Los Angeles Clippers @ Toronto Raptors",
+      "pick": "Toronto Raptors",
+      "pick_abbr": "TOR",
+      "moneyline": "-326",
+      "moneyline_raw": -326,
+      "confidence": "HIGH",
+      "win_probability": 73.5,
+      "commence_time": "2027-01-02T00:40:00Z",
+      "date": "2027-01-01T05:59:10.802842+00:00",
+      "graded": false,
+      "result": null,
+      "profit": null
     }
   ],
   "summary": {
     "LOW": {
-      "wins": 63,
-      "losses": 54,
-      "total": 117,
+      "wins": 64,
+      "losses": 55,
+      "total": 119,
       "win_pct": 53.8,
-      "roi": -1.6,
-      "profit": -191.11
+      "roi": -1.8,
+      "profit": -218.12
     },
     "MEDIUM": {
       "wins": 112,
@@ -6673,21 +6705,21 @@
       "profit": -279.1
     },
     "overall_7d": {
-      "wins": 26,
-      "losses": 10,
-      "total": 36,
-      "win_pct": 72.2,
-      "roi": 6.0,
-      "profit": 215.53
+      "wins": 27,
+      "losses": 11,
+      "total": 38,
+      "win_pct": 71.1,
+      "roi": 5.0,
+      "profit": 188.52
     },
     "overall_30d": {
-      "wins": 97,
-      "losses": 54,
-      "total": 151,
-      "win_pct": 64.2,
-      "roi": -5.5,
-      "profit": -831.76
+      "wins": 98,
+      "losses": 55,
+      "total": 153,
+      "win_pct": 64.1,
+      "roi": -5.6,
+      "profit": -858.77
     }
   },
-  "last_graded": "2027-01-01T02:28:53.466065+00:00"
+  "last_graded": "2027-01-01T05:58:24.123569+00:00"
 }
