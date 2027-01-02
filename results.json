@@ -6660,9 +6660,11 @@
       "win_probability": 84.6,
       "commence_time": "2027-01-01T22:10:00Z",
       "date": "2027-01-01T05:59:10.802842+00:00",
-      "graded": false,
-      "result": null,
-      "profit": null
+      "graded": true,
+      "result": "WIN",
+      "profit": 13.51,
+      "home_score": 101,
+      "away_score": 120
     },
     {
       "game": "Los Angeles Clippers @ Toronto Raptors",
@@ -6674,6 +6676,76 @@
       "win_probability": 73.5,
       "commence_time": "2027-01-02T00:40:00Z",
       "date": "2027-01-01T05:59:10.802842+00:00",
+      "graded": false,
+      "result": null,
+      "profit": null
+    },
+    {
+      "game": "New York Knicks @ Denver Nuggets",
+      "pick": "Denver Nuggets",
+      "pick_abbr": "DEN",
+      "moneyline": "-191",
+      "moneyline_raw": -191,
+      "confidence": "MEDIUM",
+      "win_probability": 63.1,
+      "commence_time": "2027-01-02T22:10:00Z",
+      "date": "2027-01-02T02:27:15.979924+00:00",
+      "graded": false,
+      "result": null,
+      "profit": null
+    },
+    {
+      "game": "Minnesota Timberwolves @ Indiana Pacers",
+      "pick": "Minnesota Timberwolves",
+      "pick_abbr": "MIN",
+      "moneyline": "-147",
+      "moneyline_raw": -147,
+      "confidence": "LOW",
+      "win_probability": 57.1,
+      "commence_time": "2027-01-03T00:10:00Z",
+      "date": "2027-01-02T02:27:15.979924+00:00",
+      "graded": false,
+      "result": null,
+      "profit": null
+    },
+    {
+      "game": "Miami Heat @ New Orleans Pelicans",
+      "pick": "Miami Heat",
+      "pick_abbr": "MIA",
+      "moneyline": "-225",
+      "moneyline_raw": -225,
+      "confidence": "MEDIUM",
+      "win_probability": 66.4,
+      "commence_time": "2027-01-03T00:10:00Z",
+      "date": "2027-01-02T02:27:15.979924+00:00",
+      "graded": false,
+      "result": null,
+      "profit": null
+    },
+    {
+      "game": "Los Angeles Lakers @ Chicago Bulls",
+      "pick": "Los Angeles Lakers",
+      "pick_abbr": "LAL",
+      "moneyline": "-295",
+      "moneyline_raw": -295,
+      "confidence": "MEDIUM",
+      "win_probability": 71.7,
+      "commence_time": "2027-01-03T01:10:00Z",
+      "date": "2027-01-02T02:27:15.979924+00:00",
+      "graded": false,
+      "result": null,
+      "profit": null
+    },
+    {
+      "game": "Brooklyn Nets @ Golden State Warriors",
+      "pick": "Golden State Warriors",
+      "pick_abbr": "GSW",
+      "moneyline": "-322",
+      "moneyline_raw": -322,
+      "confidence": "HIGH",
+      "win_probability": 73.3,
+      "commence_time": "2027-01-03T01:40:00Z",
+      "date": "2027-01-02T02:27:15.979924+00:00",
       "graded": false,
       "result": null,
       "profit": null
@@ -6697,29 +6769,29 @@
       "profit": 210.48
     },
     "HIGH": {
-      "wins": 104,
+      "wins": 105,
       "losses": 25,
-      "total": 129,
-      "win_pct": 80.6,
-      "roi": -2.2,
-      "profit": -279.1
+      "total": 130,
+      "win_pct": 80.8,
+      "roi": -2.0,
+      "profit": -265.59
     },
     "overall_7d": {
-      "wins": 27,
-      "losses": 11,
+      "wins": 28,
+      "losses": 10,
       "total": 38,
-      "win_pct": 71.1,
-      "roi": 5.0,
-      "profit": 188.52
+      "win_pct": 73.7,
+      "roi": 7.9,
+      "profit": 302.03
     },
     "overall_30d": {
-      "wins": 98,
-      "losses": 55,
-      "total": 153,
-      "win_pct": 64.1,
-      "roi": -5.6,
-      "profit": -858.77
+      "wins": 93,
+      "losses": 50,
+      "total": 143,
+      "win_pct": 65.0,
+      "roi": -3.6,
+      "profit": -516.51
     }
   },
-  "last_graded": "2027-01-01T05:58:24.123569+00:00"
+  "last_graded": "2027-01-02T02:26:26.193238+00:00"
 }
